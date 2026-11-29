@@ -6,6 +6,13 @@ comparisons that get thousands of views on crypto X. Keep the matchup a real que
 
 TEMPLATE v2 (owner 2026-11-25: «top — keep this template»): real logos in coloured rings (big in the header, at each line end and on the final ranking), crown + pulsing glow on the current leader, subtle $ / coin symbols drifting up in the background, labels stacked so they never overlap. Do not change the look without the owner. Check the extracted frame: every asset must show its real logo (not a 3-letter badge) — if one is missing, pick another matchup or note it.
 
+## TikTok / YouTube Shorts copy (owner 2026-11-29)
+Every run also renders a 9:16 version for the owner to upload to TikTok and YouTube Shorts himself:
+`python3 scripts/race_video.py <same ids> --amt 100 [--since …] --lang en --fmt 9x16 --out <scratchpad>/<slug>-9x16.mp4`
+(1080x1920, UI-safe margins, higher bitrate ~2 MB). NOT committed to the repo (keeps the repo small). Hand it over with SendUserFile
+(file_uuid) → device_commit_files to `C:\Users\Valid\Videos\WhatIfStack\<YYYY-MM-DD> <slug> 9x16.mp4` (folder granted 2026-11-29).
+If the computer is offline, the SendUserFile card in the run is the copy.
+
 ## How to post (tested 2026-11-17)
 - **X** blocks downloads from other sites (CSP), and the built-in browser opens popups in the same tab. Hand-off via URL
   fragment: navigate the tab to `https://whatifstack.com/x-relay.html?vid=/assets/video/<slug>.mp4&to=x&hash=1` (the video

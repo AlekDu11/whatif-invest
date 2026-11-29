@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Animated "$100 a month in A vs B vs C" race video for X / Telegram (1080x1350, MP4, ~20 s).
+"""Animated "$100 a month in A vs B vs C" race video for X / Telegram (1080x1350, MP4, ~20 s; --fmt 9x16 = 1080x1920 for TikTok / YouTube Shorts).
 
   python3 scripts/race_video.py btc eth sol --amt 100 --since 2020-04 --lang en --out social/video/btc-eth-sol.mp4
 
@@ -107,7 +107,12 @@ def main():
     ap.add_argument('--lang', default='en', choices=list(TXT))
     ap.add_argument('--secs', type=float, default=16)
     ap.add_argument('--out', required=True)
+    ap.add_argument('--fmt', default='4x5', choices=('4x5', '9x16'), help='4x5 = X/Telegram (1080x1350); 9x16 = TikTok/YouTube Shorts/Reels (1080x1920, UI-safe margins, higher bitrate)')
     a = ap.parse_args()
+    global H
+    OY, BOT = 0, 0                     # extra top offset / bottom margin (9:16 keeps clear of the app's caption + buttons)
+    if a.fmt == '9x16':
+        H, OY, BOT = 1920, 170, 300
     m = json.load(open(os.path.join(ROOT, 'data', 'market.json')))
     A = m.get('assets', m)
     ids = [i for i in a.ids if i in A][:5]
@@ -148,13 +153,13 @@ def main():
     d0 = f'{L[start % 12]} {start // 12}'
     title = T['t'].format(amt=f'{a.amt:,.0f}', d=d0)
     # chart box
-    CX0, CX1, CY0, CY1 = 90, W - 230, 430, 1170
+    CX0, CX1, CY0, CY1 = 90, W - 230, 430 + OY, H - 180 - BOT
     n = len(months)
     anim = int(a.secs * FPS)
     hold = int(3.5 * FPS)
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     proc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '27', '-maxrate', '600k', '-bufsize', '1200k', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', a.out], stdin=subprocess.PIPE)
+                             '-c:v', 'libx264', '-preset', 'veryfast', *(['-crf', '27', '-maxrate', '600k', '-bufsize', '1200k'] if a.fmt == '4x5' else ['-crf', '21', '-maxrate', '4000k', '-bufsize', '8000k']), '-pix_fmt', 'yuv420p', '-movflags', '+faststart', a.out], stdin=subprocess.PIPE)
     ymax_s = None
     for fr in range(anim + hold):
         t = min(1.0, fr / anim)
@@ -176,22 +181,22 @@ def main():
             else:
                 d.text((xx_, yy_), sy['ch'], font=f_sym[sy['z']], fill=mix(ACC, sy['a'] + 30))
         # header
-        d.text((60, 46), 'whatifstack', font=f_mid, fill=ACC)
-        d.text((60, 92), title, font=f_title, fill=TEXT)
+        d.text((60, 46 + OY), 'whatifstack', font=f_mid, fill=ACC)
+        d.text((60, 92 + OY), title, font=f_title, fill=TEXT)
         # contenders row
         x = 60
         for k, i in enumerate(ids):
-            im.paste(lg[i], (int(x), 172), lg[i])
-            d.text((x + 96, 190), name(i), font=f_big, fill=col[i])
+            im.paste(lg[i], (int(x), 172 + OY), lg[i])
+            d.text((x + 96, 190 + OY), name(i), font=f_big, fill=col[i])
             x += 96 + d.textlength(name(i), font=f_big) + 26
             if k < len(ids) - 1:
-                d.text((x, 200), 'vs', font=f_sm, fill=MUTED)
+                d.text((x, 200 + OY), 'vs', font=f_sm, fill=MUTED)
                 x += d.textlength('vs', font=f_sm) + 26
         # current date + invested
         cur = months[min(j + (1 if fj > .5 else 0), n - 1)]
         invd = inv[j] + (inv[min(j + 1, n - 1)] - inv[j]) * fj
-        d.text((60, 290), f'{L[cur % 12]} {cur // 12}', font=f_title, fill=TEXT)
-        d.text((60, 356), f'{T["inv"]}: {money(invd)}', font=f_sm, fill=MUTED)
+        d.text((60, 290 + OY), f'{L[cur % 12]} {cur // 12}', font=f_title, fill=TEXT)
+        d.text((60, 356 + OY), f'{T["inv"]}: {money(invd)}', font=f_sm, fill=MUTED)
         # values at pos
         val = lambda series: series[j] + (series[min(j + 1, n - 1)] - series[j]) * fj
         cur_vals = {i: val(S[i]) for i in ids}
@@ -242,17 +247,17 @@ def main():
             d.text((tx, ly - 36), money(cur_vals[i]), font=f_mid, fill=col[i])
             d.text((tx, ly + 2), f'{roi * 100:+.0f}%', font=f_xs, fill=(ACC if roi >= 0 else (255, 122, 110)))
         # footer
-        d.text((60, H - 110), 'whatifstack.com', font=f_mid, fill=ACC)
-        d.text((60, H - 64), {'en': 'Real prices · not investment advice', 'uk': 'Реальні ціни · не інвестпорада', 'ru': 'Реальные цены · не инвестсовет'}[a.lang], font=f_xs, fill=MUTED)
+        d.text((60, H - 110 - BOT), 'whatifstack.com', font=f_mid, fill=ACC)
+        d.text((60, H - 64 - BOT), {'en': 'Real prices · not investment advice', 'uk': 'Реальні ціни · не інвестпорада', 'ru': 'Реальные цены · не инвестсовет'}[a.lang], font=f_xs, fill=MUTED)
         # final overlay
         if fr >= anim:
             k = min(1.0, (fr - anim) / (0.6 * FPS))
-            ov = Image.new('RGBA', (W, H - 400), BG + (int(255 * k),))
-            im.paste(ov, (0, 270), ov)
+            ov = Image.new('RGBA', (W, H - 400 - OY - BOT), BG + (int(255 * k),))
+            im.paste(ov, (0, 270 + OY), ov)
             d = ImageDraw.Draw(im, 'RGBA')
             if k >= 1:
                 rank = sorted(ids, key=lambda i: -S[i][-1])
-                y = 430
+                y = 430 + OY + (160 if a.fmt == '9x16' else 0)
                 d.text((80, y - 110), f'{T["inv"]}: {money(inv[-1])}', font=f_mid, fill=MUTED)
                 for r, i in enumerate(rank):
                     d.rounded_rectangle((70, y, W - 70, y + 150), radius=28, fill=CARD + (255,), outline=col[i] if r == 0 else None, width=4)
