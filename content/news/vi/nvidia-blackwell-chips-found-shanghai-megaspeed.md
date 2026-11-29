@@ -1,0 +1,32 @@
+---
+title: Chip Nvidia Blackwell bị phát hiện ở Trung Quốc? Tủ GB300 bị cấm xuất hiện tại Thượng Hải
+description: Chip Nvidia Blackwell ở Trung Quốc: Bloomberg lần ra tủ GB300 bị cấm tại trung tâm dữ liệu Thượng Hải gắn với Alice Huang, trước phiên điều trần 3/12.
+date: 2026-11-29 12:30
+tags: ai, markets, regulation
+assets: nvda, qqq
+---
+Đúng vậy — ít nhất một hệ thống Nvidia Blackwell vốn không được bán sang Trung Quốc nếu không có giấy phép của Mỹ dường như đang hoạt động ở Thượng Hải. Ngày 27/11, Bloomberg đưa tin hồ sơ vay vốn tại Trung Quốc cho thấy một tủ GB300 NVL72 nằm tại dự án trung tâm dữ liệu liên quan đến Alice Huang, nhà sáng lập Megaspeed đang ở tâm điểm cuộc khủng hoảng lãnh đạo của Nvidia. Chưa rõ thiết bị đến đó bằng cách nào, và Nvidia không trả lời câu hỏi của Bloomberg.
+
+## Chuyện gì đã xảy ra
+
+- **Chiếc tủ.** Shanghai Shuoyao đã thế chấp một tủ GB300 NVL72 — 72 GPU Blackwell Ultra, nặng khoảng 1,5 tấn — để vay 96 triệu nhân dân tệ (khoảng 14 triệu USD) từ Shanghai Innovation Bank. Số sê-ri của nó khớp với hồ sơ bảo hành cho thấy Gigabyte của Đài Loan là đơn vị lắp ráp.
+- **Thêm thiết bị.** Công ty chị em Shanghai Kezhan khai một máy chủ GB200 và 32 hệ thống H200 tại cùng địa điểm "Yangtze River Delta Project" cho các khoản vay khác.
+- **Mối liên hệ.** Địa điểm này gắn với Alice Huang, người nắm quyền kiểm soát công ty đám mây Singapore Megaspeed năm 2023 và rời đi vào tháng 8/2025. Bloomberg không tìm thấy bằng chứng chính Megaspeed đã đưa chip tới đó; Megaspeed phủ nhận sai phạm.
+- **Thời điểm.** Mỹ đã đưa Megaspeed vào Danh sách thực thể (Entity List), và Jensen Huang — được khôi phục chức CEO ngày 23/11 — sẽ điều trần trước Ủy ban Ngân hàng Thượng viện về kiểm soát xuất khẩu ngày 3/12, cùng Bộ trưởng Thương mại Howard Lutnick.
+
+## Vì sao điều này quan trọng với cổ đông Nvidia
+
+Câu chuyện bổ sung rủi ro kiểm soát xuất khẩu vào nỗi lo quản trị vốn đã khiến cổ phiếu biến động mạnh: Nvidia tăng khoảng 31% ngày 23/11 khi Huang trở lại ([tin của chúng tôi]({lang}/news/nvidia-reinstates-jensen-huang-shares-jump-32-percent/)), và S&P đưa xếp hạng AA của hãng vào diện theo dõi để hạ bậc ([tin]({lang}/news/nvidia-sp-creditwatch-negative-governance/)). Nvidia đang giao dịch ở {{price:nvda}} ({{chg1y:nvda}} trong 12 tháng); mức kỷ lục là {{ath:nvda}} ({{athd:nvda}}) — xem khoảng cách trên [trang so với đỉnh (ATH)]({lang}/ath/). Quỹ Nasdaq 100 ở mức {{price:qqq}}. Thêm tin thị trường AI trên [trang AI]({lang}/ai/) của chúng tôi.
+
+## Ý nghĩa nếu bạn mua đều đặn
+
+10 USD mỗi ngày vào Nvidia trong 5 năm nghĩa là đã đầu tư {{dcainv:5}}, nay trị giá {{dca:nvda:5}} ({{dcaroi:nvda:5}}); cùng kế hoạch đó với Nasdaq 100 trị giá {{dca:qqq:5}} ({{dcaroi:qqq:5}}). Một cổ phiếu mang rủi ro của một công ty — như rủi ro lần này. Đó là lịch sử, không phải dự báo; hãy so sánh các kế hoạch trong [máy tính DCA]({lang}/compare/).
+
+## Nguồn
+
+- [Bloomberg — Chip Nvidia Blackwell xuất hiện tại địa điểm ở Trung Quốc liên quan Alice Huang](https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang)
+- [Yahoo / Gadget Review — Thiết bị Nvidia Blackwell được tìm thấy tại cơ sở Thượng Hải liên quan Huang](https://www.yahoo.com/news/us/articles/nvidia-blackwell-equipment-found-huang-183514875.html)
+- [ForkLog — Máy chủ Nvidia bị cấm xuất sang Trung Quốc được phát hiện ở Thượng Hải](https://forklog.com/en/bloomberg-nvidia-servers-banned-for-export-to-china-found-in-shanghai/)
+- [Al Jazeera — Thượng viện Mỹ triệu tập Huang của Nvidia và Lutnick ra điều trần](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
+
+*Không phải lời khuyên đầu tư.*

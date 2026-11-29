@@ -1,0 +1,32 @@
+---
+title: 英伟达Blackwell芯片现身中国？禁售GB300机柜出现在上海
+description: 英伟达Blackwell芯片在中国被发现：彭博追踪到一台禁售GB300机柜位于与Alice Huang有关的上海数据中心，黄仁勋12月3日将出席听证。
+date: 2026-11-29 12:30
+tags: ai, markets, regulation
+assets: nvda, qqq
+---
+是的——至少一套未经美国许可不得售往中国的英伟达Blackwell系统，似乎正在上海运行。彭博社11月27日报道，中国的贷款文件显示，一台GB300 NVL72机柜位于一个与Alice Huang有关的数据中心项目中；她是Megaspeed的创始人，处在英伟达领导层危机的中心。这些硬件如何运抵当地尚不清楚，英伟达没有回答彭博的提问。
+
+## 发生了什么
+
+- **机柜。** Shanghai Shuoyao以一台GB300 NVL72机柜——72颗Blackwell Ultra GPU，重约1.5吨——作抵押，向Shanghai Innovation Bank借款9600万元人民币（约1400万美元）。其序列号与一份保修记录相符，记录显示组装商为台湾技嘉（Gigabyte）。
+- **更多硬件。** 关联公司Shanghai Kezhan为其他贷款登记了位于同一"长三角项目"地点的一台GB200服务器和32套H200系统。
+- **关联。** 该地点与Alice Huang有关，她于2023年取得新加坡云计算公司Megaspeed的控制权，并于2025年8月离开。彭博没有找到Megaspeed本身将芯片运到那里的证据；Megaspeed否认有不当行为。
+- **时间点。** 美国已将Megaspeed列入实体清单，而11月23日复任CEO的黄仁勋将于12月3日与美国商务部长卢特尼克（Howard Lutnick）一同就出口管制出席参议院银行委员会听证。
+
+## 对英伟达股东意味着什么
+
+这则消息在本已令股价剧烈波动的治理风波之上，又增添了出口管制风险：黄仁勋回归当天（11月23日）英伟达大涨约31%（[我们的快讯]({lang}/news/nvidia-reinstates-jensen-huang-shares-jump-32-percent/)），标普则将其AA评级列入可能下调的观察名单（[快讯]({lang}/news/nvidia-sp-creditwatch-negative-governance/)）。英伟达股价为{{price:nvda}}（12个月{{chg1y:nvda}}）；历史最高为{{ath:nvda}}（{{athd:nvda}}）——差距见我们的[距历史高点页面]({lang}/ath/)。纳斯达克100基金报{{price:qqq}}。更多AI市场新闻见[AI页面]({lang}/ai/)。
+
+## 如果你定投，这意味着什么
+
+5年来每天在英伟达投入10美元，累计投入{{dcainv:5}}，现值{{dca:nvda:5}}（{{dcaroi:nvda:5}}）；同样的计划投在纳斯达克100上现值{{dca:qqq:5}}（{{dcaroi:qqq:5}}）。单只股票承担的是单家公司的风险——比如这一次。这是历史数据，不是预测；可在[定投计算器]({lang}/compare/)中比较方案。
+
+## 资料来源
+
+- [Bloomberg — 英伟达Blackwell芯片现身与Alice Huang有关的中国地点](https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang)
+- [Yahoo / Gadget Review — 在与Huang有关的上海设施发现英伟达Blackwell设备](https://www.yahoo.com/news/us/articles/nvidia-blackwell-equipment-found-huang-183514875.html)
+- [ForkLog — 禁止出口中国的英伟达服务器在上海被发现](https://forklog.com/en/bloomberg-nvidia-servers-banned-for-export-to-china-found-in-shanghai/)
+- [Al Jazeera — 美国参议院传召英伟达黄仁勋和卢特尼克作证](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
+
+*不构成投资建议。*

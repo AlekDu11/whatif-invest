@@ -1,0 +1,32 @@
+---
+title: Nvidia Blackwell çipleri Çin'de mi? Yasaklı GB300 rafı Şanghay'da ortaya çıktı
+description: Nvidia Blackwell çipleri Çin'de: Bloomberg yasaklı bir GB300 rafını Alice Huang bağlantılı Şanghay veri merkezinde buldu; Huang 3 Aralık'ta ifade verecek.
+date: 2026-11-29 12:30
+tags: ai, markets, regulation
+assets: nvda, qqq
+---
+Evet — ABD lisansı olmadan Çin'e satılamayan en az bir Nvidia Blackwell sisteminin Şanghay'da çalıştığı görülüyor. Bloomberg 27 Kasım'da, Çin'deki kredi belgelerinin bir GB300 NVL72 rafını, Nvidia'daki yönetim krizinin merkezindeki Megaspeed kurucusu Alice Huang ile bağlantılı bir veri merkezi projesine yerleştirdiğini bildirdi. Donanımın oraya nasıl ulaştığı bilinmiyor ve Nvidia, Bloomberg'in sorularını yanıtlamadı.
+
+## Ne oldu
+
+- **Raf.** Shanghai Shuoyao, 72 Blackwell Ultra GPU'lu ve yaklaşık 1,5 ton ağırlığındaki bir GB300 NVL72 rafını, Shanghai Innovation Bank'tan aldığı 96 milyon yuanlık (yaklaşık 14 milyon dolar) kredi için teminat gösterdi. Seri numarası, montajcı olarak Tayvanlı Gigabyte'ı gösteren bir garanti kaydıyla eşleşti.
+- **Başka donanım.** Kardeş şirket Shanghai Kezhan, başka krediler için aynı "Yangtze Nehri Deltası Projesi" sahasında bir GB200 sunucusu ve 32 H200 sistemi listeledi.
+- **Bağlantı.** Saha, 2023'te Singapurlu bulut şirketi Megaspeed'in kontrolünü ele geçiren ve Ağustos 2025'te ayrılan Alice Huang ile bağlantılı. Bloomberg, çipleri oraya bizzat Megaspeed'in taşıdığına dair kanıt bulamadı; Megaspeed usulsüzlüğü reddediyor.
+- **Zamanlama.** ABD, Megaspeed'i Entity List'e ekledi; 23 Kasım'da CEO'luğa geri getirilen Jensen Huang ise 3 Aralık'ta Ticaret Bakanı Howard Lutnick ile birlikte ihracat kontrolleri konusunda Senato Bankacılık Komitesi'nde ifade verecek.
+
+## Nvidia hissedarları için neden önemli
+
+Bu haber, hisseyi zaten sert hareket ettiren yönetişim krizine ihracat kontrolü riskini ekliyor: Huang'ın döndüğü 23 Kasım'da Nvidia yaklaşık %31 yükseldi ([haberimiz]({lang}/news/nvidia-reinstates-jensen-huang-shares-jump-32-percent/)) ve S&P, AA notunu olası bir indirim için izlemeye aldı ([haber]({lang}/news/nvidia-sp-creditwatch-negative-governance/)). Nvidia şu anda {{price:nvda}} ({{chg1y:nvda}}, 12 ayda); rekoru {{ath:nvda}} ({{athd:nvda}}) — aradaki farkı [zirveden uzaklık sayfamızda]({lang}/ath/) görün. Nasdaq 100 fonu {{price:qqq}} seviyesinde. Yapay zekâ piyasasıyla ilgili daha fazla haber [yapay zekâ sayfamızda]({lang}/ai/).
+
+## Düzenli alım yapıyorsanız ne anlama geliyor
+
+5 yıl boyunca her gün Nvidia'ya 10 dolar, {{dcainv:5}} yatırım demek; bugünkü değeri {{dca:nvda:5}} ({{dcaroi:nvda:5}}). Aynı plan Nasdaq 100'de {{dca:qqq:5}} ({{dcaroi:qqq:5}}) ediyor. Tek bir hisse, tek bir şirketin risklerini taşır — bunun gibi. Bu geçmiştir, tahmin değil; planları [DCA hesaplayıcısında]({lang}/compare/) karşılaştırın.
+
+## Kaynaklar
+
+- [Bloomberg — Nvidia Blackwell çipleri Alice Huang bağlantılı Çin sahasında ortaya çıktı](https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang)
+- [Yahoo / Gadget Review — Huang bağlantılı Şanghay tesisinde Nvidia Blackwell ekipmanı bulundu](https://www.yahoo.com/news/us/articles/nvidia-blackwell-equipment-found-huang-183514875.html)
+- [ForkLog — Çin'e ihracatı yasak Nvidia sunucuları Şanghay'da bulundu](https://forklog.com/en/bloomberg-nvidia-servers-banned-for-export-to-china-found-in-shanghai/)
+- [Al Jazeera — ABD Senatosu Nvidia'dan Huang'ı ve Lutnick'i ifadeye çağırdı](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
+
+*Yatırım tavsiyesi değildir.*

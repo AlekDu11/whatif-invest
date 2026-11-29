@@ -1,0 +1,32 @@
+---
+title: Natagpuan ba ang Nvidia Blackwell chips sa China? Bawal na GB300 rack, lumitaw sa Shanghai
+description: Nvidia Blackwell chips sa China: natunton ng Bloomberg ang bawal na GB300 rack sa data center sa Shanghai na konektado kay Alice Huang, bago ang Dis 3.
+date: 2026-11-29 12:30
+tags: ai, markets, regulation
+assets: nvda, qqq
+---
+Oo — mukhang may kahit isang Nvidia Blackwell system, na hindi puwedeng ibenta sa China nang walang lisensya mula sa US, na tumatakbo sa Shanghai. Iniulat ng Bloomberg noong Nobyembre 27 na ayon sa mga dokumento ng pautang sa China, may GB300 NVL72 rack sa isang data-center project na konektado kay Alice Huang, ang founder ng Megaspeed na nasa gitna ng krisis sa pamunuan ng Nvidia. Hindi alam kung paano nakarating doon ang hardware, at hindi sumagot ang Nvidia sa mga tanong ng Bloomberg.
+
+## Ano ang nangyari
+
+- **Ang rack.** Isinangla ng Shanghai Shuoyao ang isang GB300 NVL72 rack — 72 Blackwell Ultra GPU, mga 1.5 tonelada — bilang collateral sa 96 milyong yuan (mga $14 milyon) na pautang mula sa Shanghai Innovation Bank. Tumugma ang serial number nito sa warranty record na tumuturo sa Gigabyte ng Taiwan bilang nag-assemble.
+- **Iba pang hardware.** Ang sister company na Shanghai Kezhan ay naglista ng isang GB200 server at 32 H200 system sa parehong site ng "Yangtze River Delta Project" para sa ibang pautang.
+- **Ang koneksyon.** Konektado ang site kay Alice Huang, na kumontrol sa Singapore cloud firm na Megaspeed noong 2023 at umalis noong Agosto 2025. Walang nakitang patunay ang Bloomberg na ang Megaspeed mismo ang naglipat ng chips doon; itinatanggi ng Megaspeed ang anumang paglabag.
+- **Ang timing.** Isinama na ng US ang Megaspeed sa Entity List nito, at si Jensen Huang — na ibinalik bilang CEO noong Nobyembre 23 — ay haharap sa Senate Banking Committee tungkol sa export controls sa Disyembre 3, kasama si Commerce Secretary Howard Lutnick.
+
+## Bakit mahalaga ito sa mga shareholder ng Nvidia
+
+Dinaragdagan ng balitang ito ng export-control risk ang governance scare na malakas nang gumalaw sa stock: tumalon ang Nvidia nang mga 31% noong Nobyembre 23 nang bumalik si Huang ([aming balita]({lang}/news/nvidia-reinstates-jensen-huang-shares-jump-32-percent/)), at inilagay ng S&P ang AA rating nito sa watch para sa downgrade ([balita]({lang}/news/nvidia-sp-creditwatch-negative-governance/)). Nasa {{price:nvda}} ang Nvidia ({{chg1y:nvda}} sa loob ng 12 buwan); ang record nito ay {{ath:nvda}} ({{athd:nvda}}) — tingnan ang agwat sa aming [page na layo mula sa ATH]({lang}/ath/). Nasa {{price:qqq}} ang Nasdaq 100 fund. Iba pang balita sa AI market sa aming [AI page]({lang}/ai/).
+
+## Ano ang ibig sabihin kung regular kang bumibili
+
+$10 kada araw sa Nvidia sa loob ng 5 taon ay {{dcainv:5}} na naipuhunan, na ngayon ay nagkakahalaga ng {{dca:nvda:5}} ({{dcaroi:nvda:5}}); ang parehong plano sa Nasdaq 100 ay {{dca:qqq:5}} ({{dcaroi:qqq:5}}). Ang isang stock ay may dalang panganib ng iisang kumpanya — tulad nito. Kasaysayan ito, hindi hula; ikumpara ang mga plano sa [DCA calculator]({lang}/compare/).
+
+## Mga pinagmulan
+
+- [Bloomberg — Nvidia Blackwell chips, lumitaw sa site sa China na konektado kay Alice Huang](https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang)
+- [Yahoo / Gadget Review — Nvidia Blackwell equipment, natagpuan sa pasilidad sa Shanghai na konektado kay Huang](https://www.yahoo.com/news/us/articles/nvidia-blackwell-equipment-found-huang-183514875.html)
+- [ForkLog — Mga Nvidia server na bawal i-export sa China, natagpuan sa Shanghai](https://forklog.com/en/bloomberg-nvidia-servers-banned-for-export-to-china-found-in-shanghai/)
+- [Al Jazeera — Ipinatawag ng US Senate sina Huang ng Nvidia at Lutnick para tumestigo](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
+
+*Hindi ito payo sa pamumuhunan.*

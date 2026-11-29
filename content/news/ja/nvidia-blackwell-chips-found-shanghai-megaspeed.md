@@ -1,0 +1,32 @@
+---
+title: エヌビディアのBlackwellチップ、中国で発見？　禁輸のGB300ラックが上海に
+description: 中国でエヌビディアのBlackwellチップ発見。ブルームバーグが禁輸のGB300ラックをアリス・ホアン氏関連の上海データセンターで確認、12月3日のフアン氏証言前に。
+date: 2026-11-29 12:30
+tags: ai, markets, regulation
+assets: nvda, qqq
+---
+答えは「イエス」だ。米国の許可なしに中国へ販売できないエヌビディアのBlackwellシステムが、少なくとも1台、上海で稼働しているとみられる。ブルームバーグは11月27日、中国の融資関連書類によると、GB300 NVL72ラックがアリス・ホアン氏に関連するデータセンター事業に置かれていると報じた。同氏はエヌビディアの経営危機の中心にいるMegaspeedの創業者だ。機器がどのように運び込まれたかは不明で、エヌビディアはブルームバーグの質問に回答していない。
+
+## 何が起きたか
+
+- **ラック。** Shanghai Shuoyaoは、GB300 NVL72ラック（Blackwell Ultra GPU 72基、重さ約1.5トン）を担保に、上海の銀行Shanghai Innovation Bankから9600万元（約1400万ドル）を借り入れた。シリアル番号は、台湾のギガバイト（Gigabyte）を組立業者とする保証記録と一致した。
+- **ほかの機器。** 姉妹会社のShanghai Kezhanは、同じ「長江デルタ・プロジェクト」の拠点にあるGB200サーバー1台とH200システム32台を別の融資の担保に計上していた。
+- **つながり。** この拠点は、2023年にシンガポールのクラウド企業Megaspeedの経営権を握り、2025年8月に離れたアリス・ホアン氏と関係がある。ブルームバーグは、Megaspeed自身がチップを運んだ証拠は見つけておらず、Megaspeedは不正を否定している。
+- **タイミング。** 米国はすでにMegaspeedをエンティティーリストに追加。11月23日にCEOに復帰したジェンスン・フアン氏は12月3日、ハワード・ラトニック商務長官とともに輸出規制をめぐり上院銀行委員会で証言する予定だ。
+
+## エヌビディア株主にとっての意味
+
+今回の報道は、すでに株価を大きく揺らしたガバナンス問題に輸出規制リスクを上乗せする。フアン氏の復帰を受け、エヌビディア株は11月23日に約31%急騰し（[ニュース]({lang}/news/nvidia-reinstates-jensen-huang-shares-jump-32-percent/)）、S&PはAA格付けを引き下げ方向で監視している（[ニュース]({lang}/news/nvidia-sp-creditwatch-negative-governance/)）。エヌビディアの株価は{{price:nvda}}（12カ月で{{chg1y:nvda}}）、最高値は{{ath:nvda}}（{{athd:nvda}}）—— 差は[最高値からの下落率ページ]({lang}/ath/)で確認できる。ナスダック100連動ファンドは{{price:qqq}}。AI市場のニュースは[AIページ]({lang}/ai/)へ。
+
+## 積立で買う人にとっての意味
+
+エヌビディアに5年間毎日10ドルを積み立てると投資額は{{dcainv:5}}で、現在の評価額は{{dca:nvda:5}}（{{dcaroi:nvda:5}}）。同じ積立をナスダック100で行うと{{dca:qqq:5}}（{{dcaroi:qqq:5}}）だ。個別株は1社のリスクをそのまま抱える —— 今回のように。過去の実績であり予測ではない。積立プランの比較は[DCA計算機]({lang}/compare/)で。
+
+## 出典
+
+- [Bloomberg — アリス・ホアン氏関連の中国拠点でエヌビディアのBlackwellチップ見つかる](https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang)
+- [Yahoo / Gadget Review — フアン氏関連の上海施設でエヌビディアBlackwell機器発見](https://www.yahoo.com/news/us/articles/nvidia-blackwell-equipment-found-huang-183514875.html)
+- [ForkLog — 中国への輸出が禁止されたエヌビディアのサーバー、上海で見つかる](https://forklog.com/en/bloomberg-nvidia-servers-banned-for-export-to-china-found-in-shanghai/)
+- [Al Jazeera — 米上院、エヌビディアのフアン氏とラトニック氏に証言を要請](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
+
+*投資助言ではありません。*
