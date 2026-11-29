@@ -2,10 +2,12 @@
 title: Bitcoin swings around $60,000 as November ETF outflows top $5 billion
 description: Bitcoin fell back below $60,000 on November 28 after briefly reaching $62,100, as $7 billion of options expired and November ETF outflows passed $5 billion.
 date: 2026-11-26 06:50
-updated: 2026-11-28 06:30
+updated: 2026-11-29 06:30
 tags: bitcoin, etf
 assets: btc, eth
 ---
+**Update November 29, 06:30 UTC:** Bitcoin spent the weekend just under $60,000. It closed Saturday near $59,370 after a 24-hour range of about $58,900–$60,300 (TokenPost), and the Crypto Fear & Greed Index stayed at 10–11, deep in "extreme fear". US spot bitcoin ETFs lost another $389 million on Friday, the eighth outflow day in a row, $327 million of it from BlackRock's IBIT; ether funds lost about $69 million (SoSoValue via CryptoTicker). That lifts November outflows to about $5.39 billion, above the previous monthly record of $4.51 billion set in June. Around $407 million of leveraged crypto positions were liquidated in 24 hours, $314 million of them bets on a rise (CoinGlass). Ether hovered near $1,650. Next week brings Monday's removal of Strategy from MSCI indexes ([our brief]({lang}/news/msci-removes-strategy-metaplanet-november-30/)), the US jobs report on December 4 and the Fed meeting on December 8–9.
+
 **Update November 28, 06:30 UTC:** Bitcoin slipped back below $60,000 early on Saturday and traded near $59,700 at 06:07 UTC, down about 3% in 24 hours, after swinging from a Friday high near $62,100 to a low near $58,700 (Investing.com). About $7 billion of bitcoin options expired on Deribit on Friday and roughly $478 million of leveraged crypto positions were liquidated. Ether fell about 4.5% to near $1,657, and the Trump-linked WLFI token crashed about 40% after a reserve wallet sold ETH at a loss ([our brief]({lang}/news/why-is-wlfi-crashing-november-2026/)). November outflows from US spot bitcoin ETFs passed $5 billion. On the other side, CryptoQuant data show wallets holding 1,000–10,000 BTC bought about 121,000 BTC between September 30 and November 21 while the price fell almost 30%.
 
 **Update November 27, 13:05 UTC:** Bitcoin kept rising and traded near $61,700 on Friday, about 8% above Wednesday's two-year low near $57,300 and its highest level since Monday; it is on course for its first weekly gain in eight weeks (Analytics Insight, Coinspeaker). It is still down about 20% for November, from roughly $77,600 on November 1. Ether added about 2.3% to near $1,734. The bounce came with a wider relief rally in AI and chip stocks and thin holiday trading; Binance also said on Thursday it had fully lifted withdrawal limits imposed after last month's $6.3 billion hack. Persistent US inflation and a likely Fed rate hike at the December 8–9 meeting remain the main headwinds, and traders watch resistance near $64,600.
@@ -31,5 +33,7 @@ Analysts quoted by crypto.news see resistance around $61,500–62,000 and suppor
 - [crypto.news — Bitcoin price reclaims $60K, but is the bottom really in?](https://crypto.news/bitcoin-price-prediction-btc-recovery-etf-outflows/)
 - [KuCoin — Crypto Daily Market Report, November 26, 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-november-26-2026)
 - [Business Standard (Reuters) — Asian shares bounce as AI concerns, fresh US tariffs lurk](https://www.business-standard.com/markets/news/asian-shares-bounce-as-ai-concerns-fresh-us-tariffs-lurk-in-background-126112600046_1.html)
+- [CryptoTicker — Bitcoin price at $59,600: eighth day of ETF outflows](https://cryptoticker.io/en/bitcoin-price-59600-eighth-day-etf-outflows-wall-street)
+- [TokenPost — Bitcoin falls 1.07% as ether drops 1.15% amid extreme fear](https://www.tokenpost.com/news/investing/64342)
 
 *Not investment advice.*
