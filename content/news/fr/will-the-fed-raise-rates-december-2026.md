@@ -1,0 +1,32 @@
+---
+title: La Fed va-t-elle relever ses taux en décembre ? Les marchés y croient à 95–98 %
+description: La Fed va-t-elle relever ses taux en décembre ? Les contrats à terme donnent 95–98 % à une hausse d'un quart de point le 9 décembre ; l'emploi vendredi.
+date: 2026-11-29 12:40
+tags: markets, bitcoin
+assets: spy, btc
+---
+Presque certainement, si les marchés ont raison : selon CME FedWatch, la probabilité d'une hausse d'un quart de point des taux de la Fed lors de la réunion des 8 et 9 décembre était d'environ 98 % le vendredi 27 novembre, et d'environ 95 % dimanche. Une hausse porterait la fourchette cible de 3,75–4,00 % à 4,00–4,25 %, la deuxième depuis septembre. Le dernier grand chiffre susceptible de faire changer d'avis est le rapport sur l'emploi américain du vendredi 4 décembre.
+
+## Ce qui s'est passé
+
+- **L'inflation est partie dans le mauvais sens.** L'indice PCE sous-jacent d'octobre, la mesure préférée de la Fed, est passé de 3,1 % à 3,3 % sur un an, au-dessus des prévisions ; le PCE global a atteint 3,8 % ([notre brève]({lang}/news/us-pce-inflation-october-core-3-3-percent/)).
+- **Les probabilités.** FedWatch affichait 97,8 % pour une hausse le 25 novembre et 98,4 % le 27 novembre ; le marché de prédiction Polymarket l'estimait à environ 94,5 % le 29 novembre. Les investisseurs voient aussi environ 40 à 60 % de chances d'une nouvelle hausse d'ici janvier.
+- **La semaine à venir.** ISM manufacturier (mardi), emplois ADP (mercredi), ISM des services (jeudi) et le rapport sur l'emploi de novembre (vendredi, 13 h 30 UTC ; consensus autour de +90 000 emplois selon Rio Times). Les responsables de la Fed sont en période de silence, et le président Kevin Warsh s'exprimera après la décision du 9 décembre.
+- **L'humeur côté crypto.** Le bitcoin s'est maintenu juste sous les 60 000 $, avec un indice Fear & Greed à 10–11.
+
+## Pourquoi les hausses de taux comptent pour votre argent
+
+Des taux plus élevés font mieux rémunérer l'épargne et les obligations, et pèsent souvent sur les actions et le bitcoin, dont les prix reposent sur la croissance future. Le bitcoin a fortement chuté depuis la hausse de septembre et se dirige vers son pire mois depuis juin 2022. Le fonds S&P 500 cote {{price:spy}} ({{chg1y:spy}} sur 12 mois) ; le bitcoin est à {{price:btc}} ({{chg1y:btc}}), contre un record de {{ath:btc}} ({{athd:btc}}) — voir notre [page sur l'écart au record]({lang}/ath/) et la comparaison des prix avec l'[inflation]({lang}/inflation/).
+
+## Ce que cela signifie si vous achetez régulièrement
+
+10 $ par jour pendant 5 ans, c'est {{dcainv:5}} investis : dans le S&P 500, cela vaut aujourd'hui {{dca:spy:5}} ({{dcaroi:spy:5}}), en bitcoin {{dca:btc:5}} ({{dcaroi:btc:5}}). Acheter régulièrement ne suppose pas de deviner la Fed, mais n'empêche pas les pertes. C'est du passé, pas une prévision — essayez dans le [calculateur DCA]({lang}/compare/).
+
+## Sources
+
+- [Gate News — CME FedWatch : 97,8 % de probabilité d'une hausse en décembre](https://www.gate.com/news/detail/cme-fedwatch-978-probability-of-25bp-fed-rate-hike-in-december-2026-25860188)
+- [Economics for Investors — Le rapport sur l'emploi de vendredi, dernier chiffre qui pourrait faire changer la Fed d'avis](https://economicsforinvestors.substack.com/p/applied-economics-fridays-jobs-report)
+- [CryptoTicker — La probabilité d'une hausse des taux de la Fed atteint 95 %](https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price)
+- [Rio Times — Les événements clés des marchés, semaine du 30 novembre au 4 décembre 2026](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/)
+
+*Ceci n'est pas un conseil en investissement.*
