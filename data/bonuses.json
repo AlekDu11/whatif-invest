@@ -509,14 +509,12 @@
    },
    "tz": [
     "Europe/Warsaw",
-    "Europe/Berlin",
     "Europe/Prague",
     "Europe/Vienna",
     "Europe/Bratislava",
     "Europe/Budapest",
     "Europe/Bucharest",
     "Europe/Rome",
-    "Europe/Madrid",
     "Europe/Lisbon",
     "Europe/Paris",
     "Europe/Brussels",
@@ -541,7 +539,6 @@
     "Europe/Sofia",
     "Europe/Athens",
     "Europe/Chisinau",
-    "Atlantic/Canary",
     "Europe/Malta",
     "Asia/Nicosia"
    ],
@@ -608,6 +605,253 @@
        "note": "Partner link. Terms and the minimum amount are in the TransferGo app."
       }
      }
+    }
+   ]
+  },
+  "de": {
+   "flag": "🇩🇪",
+   "name": {
+    "en": "Germany",
+    "de": "Deutschland",
+    "uk": "Німеччина",
+    "ru": "Германия"
+   },
+   "tz": [
+    "Europe/Berlin",
+    "Europe/Busingen"
+   ],
+   "feat": "transfergo",
+   "items": [
+    {
+     "id": "transfergo",
+     "go": "transfergo",
+     "kind": "bank",
+     "v": 10,
+     "cur": "€",
+     "until": null,
+     "checked": "2026-11-29",
+     "name": "TransferGo",
+     "you": {
+      "uk": "€10 на перший переказ за промокодом WhatIfStack1",
+      "ru": "€10 на первый перевод по промокоду WhatIfStack1",
+      "en": "€10 on your first transfer with promo code WhatIfStack1",
+      "de": "10 € auf die erste Überweisung mit dem Promo-Code WhatIfStack1"
+     },
+     "friend": {
+      "uk": "Той, хто запросив, отримує бонус, коли друг протягом 6 місяців надішле за кордон еквівалент £100",
+      "ru": "Пригласивший получает бонус, когда друг в течение 6 месяцев отправит за границу эквивалент £100",
+      "en": "The inviter gets a bonus once the friend sends the equivalent of £100 abroad within 6 months",
+      "de": "Wer einlädt, bekommt einen Bonus, wenn der Freund innerhalb von 6 Monaten den Gegenwert von 100 £ ins Ausland schickt"
+     },
+     "need": {
+      "uk": "Зареєструватися за посиланням, ввести промокод WhatIfStack1 і зробити міжнародний переказ. Мінімальну суму показує застосунок",
+      "ru": "Зарегистрироваться по ссылке, ввести промокод WhatIfStack1 и сделать международный перевод. Минимальную сумму показывает приложение",
+      "en": "Sign up through the link, enter promo code WhatIfStack1 and make an international transfer. The app shows the minimum amount",
+      "de": "Über den Link registrieren, Promo-Code WhatIfStack1 eingeben und eine internationale Überweisung machen. Den Mindestbetrag zeigt die App"
+     },
+     "cash": {
+      "uk": "Потрібні власні гроші на переказ. Перекази в тій самій валюті чи всередині країни не зараховуються, оплата з Revolut чи Apple Pay може не зарахуватись",
+      "ru": "Нужны свои деньги на перевод. Переводы в той же валюте или внутри страны не засчитываются, оплата с Revolut или Apple Pay может не засчитаться",
+      "en": "Needs your own money to send. Same-currency or domestic transfers don't count, and paying from Revolut or Apple Pay may not qualify",
+      "de": "Du brauchst eigenes Geld für die Überweisung. Überweisungen in derselben Währung oder im Inland zählen nicht, Zahlung per Revolut oder Apple Pay zählt eventuell nicht"
+     },
+     "src": [
+      [
+       "TransferGo — Refer a Friend terms",
+       "https://www.transfergo.com/en/referral-terms-and-conditions"
+      ],
+      [
+       "TransferGo — запрошення",
+       "https://trgo.co/uk/r/WhatIfStack1"
+      ]
+     ],
+     "c": "#0d1f3c",
+     "a": "T",
+     "banner": {
+      "uk": {
+       "t": "€10 на перший переказ з TransferGo",
+       "d": "Перекази з Європи в Україну та ще 160+ країн. Промокод WhatIfStack1.",
+       "cta": "Отримати €10",
+       "note": "Партнерське посилання. Умови й мінімальна сума — у застосунку TransferGo."
+      },
+      "ru": {
+       "t": "€10 на первый перевод с TransferGo",
+       "d": "Переводы из Европы в Украину и ещё 160+ стран. Промокод WhatIfStack1.",
+       "cta": "Получить €10",
+       "note": "Партнёрская ссылка. Условия и минимальная сумма — в приложении TransferGo."
+      },
+      "en": {
+       "t": "€10 on your first TransferGo transfer",
+       "d": "Send money from Europe to 160+ countries. Promo code WhatIfStack1.",
+       "cta": "Get €10",
+       "note": "Partner link. Terms and the minimum amount are in the TransferGo app."
+      },
+      "de": {
+       "t": "10 € auf die erste Überweisung mit TransferGo",
+       "d": "Geld aus Deutschland in die Ukraine und 160+ weitere Länder senden. Promo-Code WhatIfStack1.",
+       "cta": "10 € sichern",
+       "note": "Partnerlink. Bedingungen und Mindestbetrag in der TransferGo-App."
+      }
+     }
+    },
+    {
+     "id": "traderepublic-de",
+     "go": null,
+     "url": "https://traderepublic.com/",
+     "kind": "invest",
+     "v": 5,
+     "cur": "€",
+     "until": null,
+     "checked": "2026-11-29",
+     "name": "Trade Republic",
+     "you": {
+      "en": "A fraction of a share or ETF worth €5–200 (picked at random), per Trade Republic's referral terms",
+      "de": "Ein Aktien- oder ETF-Bruchstück im Wert von 5–200 € (zufällig ausgewählt), laut den Empfehlungsbedingungen von Trade Republic"
+     },
+     "friend": {
+      "en": "The friend who invited you gets a share or ETF fraction worth €5–200 too",
+      "de": "Wer dich eingeladen hat, bekommt ebenfalls ein Aktien- oder ETF-Bruchstück im Wert von 5–200 €"
+     },
+     "need": {
+      "en": "Open an account through a friend's invite and meet the bonus conditions shown in the app within 21 days (they can include a deposit and a few investments; savings plans don't count)",
+      "de": "Konto über die Einladung eines Freundes eröffnen und die in der App angezeigten Bonusbedingungen innerhalb von 21 Tagen erfüllen (z. B. Einzahlung und einige Käufe; Sparpläne zählen nicht)"
+     },
+     "cash": {
+      "en": "Needs your own money for the deposit and investments. The bonus share is locked for 90 days and its value can fall",
+      "de": "Du brauchst eigenes Geld für Einzahlung und Käufe. Die Bonus-Aktie ist 90 Tage gesperrt und kann an Wert verlieren"
+     },
+     "src": [
+      [
+       "Trade Republic — Terms and conditions of customer promotions",
+       "https://assets.traderepublic.com/assets/files/T&C_Customer-Promotions-EN.pdf"
+      ]
+     ],
+     "c": "#111111",
+     "a": "TR"
+    }
+   ]
+  },
+  "es": {
+   "flag": "🇪🇸",
+   "name": {
+    "en": "Spain",
+    "es": "España",
+    "uk": "Іспанія",
+    "ru": "Испания"
+   },
+   "tz": [
+    "Europe/Madrid",
+    "Africa/Ceuta",
+    "Atlantic/Canary"
+   ],
+   "feat": "transfergo",
+   "items": [
+    {
+     "id": "transfergo",
+     "go": "transfergo",
+     "kind": "bank",
+     "v": 10,
+     "cur": "€",
+     "until": null,
+     "checked": "2026-11-29",
+     "name": "TransferGo",
+     "you": {
+      "uk": "€10 на перший переказ за промокодом WhatIfStack1",
+      "ru": "€10 на первый перевод по промокоду WhatIfStack1",
+      "en": "€10 on your first transfer with promo code WhatIfStack1",
+      "es": "10 € en tu primera transferencia con el código promocional WhatIfStack1"
+     },
+     "friend": {
+      "uk": "Той, хто запросив, отримує бонус, коли друг протягом 6 місяців надішле за кордон еквівалент £100",
+      "ru": "Пригласивший получает бонус, когда друг в течение 6 месяцев отправит за границу эквивалент £100",
+      "en": "The inviter gets a bonus once the friend sends the equivalent of £100 abroad within 6 months",
+      "es": "Quien invita recibe un bono cuando el amigo envía al extranjero el equivalente a 100 £ en 6 meses"
+     },
+     "need": {
+      "uk": "Зареєструватися за посиланням, ввести промокод WhatIfStack1 і зробити міжнародний переказ. Мінімальну суму показує застосунок",
+      "ru": "Зарегистрироваться по ссылке, ввести промокод WhatIfStack1 и сделать международный перевод. Минимальную сумму показывает приложение",
+      "en": "Sign up through the link, enter promo code WhatIfStack1 and make an international transfer. The app shows the minimum amount",
+      "es": "Regístrate con el enlace, introduce el código WhatIfStack1 y haz una transferencia internacional. La app indica el importe mínimo"
+     },
+     "cash": {
+      "uk": "Потрібні власні гроші на переказ. Перекази в тій самій валюті чи всередині країни не зараховуються, оплата з Revolut чи Apple Pay може не зарахуватись",
+      "ru": "Нужны свои деньги на перевод. Переводы в той же валюте или внутри страны не засчитываются, оплата с Revolut или Apple Pay может не засчитаться",
+      "en": "Needs your own money to send. Same-currency or domestic transfers don't count, and paying from Revolut or Apple Pay may not qualify",
+      "es": "Necesitas tu propio dinero para enviar. Las transferencias en la misma divisa o nacionales no cuentan, y pagar con Revolut o Apple Pay puede no contar"
+     },
+     "src": [
+      [
+       "TransferGo — Refer a Friend terms",
+       "https://www.transfergo.com/en/referral-terms-and-conditions"
+      ],
+      [
+       "TransferGo — запрошення",
+       "https://trgo.co/uk/r/WhatIfStack1"
+      ]
+     ],
+     "c": "#0d1f3c",
+     "a": "T",
+     "banner": {
+      "uk": {
+       "t": "€10 на перший переказ з TransferGo",
+       "d": "Перекази з Європи в Україну та ще 160+ країн. Промокод WhatIfStack1.",
+       "cta": "Отримати €10",
+       "note": "Партнерське посилання. Умови й мінімальна сума — у застосунку TransferGo."
+      },
+      "ru": {
+       "t": "€10 на первый перевод с TransferGo",
+       "d": "Переводы из Европы в Украину и ещё 160+ стран. Промокод WhatIfStack1.",
+       "cta": "Получить €10",
+       "note": "Партнёрская ссылка. Условия и минимальная сумма — в приложении TransferGo."
+      },
+      "en": {
+       "t": "€10 on your first TransferGo transfer",
+       "d": "Send money from Europe to 160+ countries. Promo code WhatIfStack1.",
+       "cta": "Get €10",
+       "note": "Partner link. Terms and the minimum amount are in the TransferGo app."
+      },
+      "es": {
+       "t": "10 € en tu primera transferencia con TransferGo",
+       "d": "Envía dinero desde España a Ucrania y a más de 160 países. Código WhatIfStack1.",
+       "cta": "Conseguir 10 €",
+       "note": "Enlace de socio. Condiciones e importe mínimo en la app de TransferGo."
+      }
+     }
+    },
+    {
+     "id": "traderepublic-es",
+     "go": null,
+     "url": "https://traderepublic.com/",
+     "kind": "invest",
+     "v": 5,
+     "cur": "€",
+     "until": null,
+     "checked": "2026-11-29",
+     "name": "Trade Republic",
+     "you": {
+      "en": "A fraction of a share or ETF worth €5–200 (picked at random), per Trade Republic's referral terms",
+      "es": "Una fracción de acción o ETF de 5 a 200 € (elegida al azar), según las condiciones de referidos de Trade Republic"
+     },
+     "friend": {
+      "en": "The friend who invited you gets a share or ETF fraction worth €5–200 too",
+      "es": "Quien te invitó también recibe una fracción de acción o ETF de 5 a 200 €"
+     },
+     "need": {
+      "en": "Open an account through a friend's invite and meet the bonus conditions shown in the app within 21 days (they can include a deposit and a few investments; savings plans don't count)",
+      "es": "Abre la cuenta con la invitación de un amigo y cumple en 21 días las condiciones del bono que muestra la app (pueden incluir un depósito y algunas inversiones; los planes de ahorro no cuentan)"
+     },
+     "cash": {
+      "en": "Needs your own money for the deposit and investments. The bonus share is locked for 90 days and its value can fall",
+      "es": "Necesitas tu propio dinero para el depósito y las inversiones. La acción del bono queda bloqueada 90 días y su valor puede bajar"
+     },
+     "src": [
+      [
+       "Trade Republic — Terms and conditions of customer promotions",
+       "https://assets.traderepublic.com/assets/files/T&C_Customer-Promotions-EN.pdf"
+      ]
+     ],
+     "c": "#111111",
+     "a": "TR"
     }
    ]
   }

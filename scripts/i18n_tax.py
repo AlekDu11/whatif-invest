@@ -61,4 +61,16 @@ TAX = {
         under='Steuerfrei: Gewinn unter der Freigrenze von {a}', deduct='Nach dem Freibetrag von {a} pro Jahr',
         rules='Regeln', deadline='Wann abgeben', src='Quellen', checked='Geprüft', other='Andere Länder',
         note='Keine Steuerberatung. Regeln ändern sich und dein Fall kann abweichen — prüfe beim Finanzamt oder bei einem Berater. Der Rechner ist vereinfacht: ein Verkauf, ohne andere Einkünfte oder Verluste.'),
+    'es': dict(
+        h1='Impuestos sobre criptomonedas y acciones por países', hub_t='Impuestos sobre criptomonedas y acciones por países {y}: tipos y calculadora',
+        hub_d='Cuánto se paga por las ganancias con criptomonedas y acciones en distintos países: tipos, exenciones, plazos de declaración y calculadora.',
+        hub_lead='Elige un país: verás los tipos, las exenciones y el plazo de declaración, y calcularás el impuesto sobre tu ganancia.',
+        t='Impuestos sobre criptomonedas y acciones en {c} {y}: tipos y calculadora', d='Cuánto se paga por criptomonedas y acciones ({c}): {cr} en cripto, {st} en acciones. Calculadora, exenciones y plazos.',
+        h='Impuestos sobre cripto y acciones: {c}', lead='Reglas breves para inversores particulares ({c}) y una calculadora: introduce lo que pagaste y por cuánto vendiste para ver el impuesto y lo que te queda.',
+        country='País', crypto='Cripto', stock='Acciones', free='Sin impuesto tras', months='meses', never='—', open='Detalles',
+        calc='Calculadora de impuestos', kind='Qué vendes', buy='Comprado por', sell='Vendido por', held='Meses en cartera', rate='Tu tipo impositivo, %',
+        profit='Ganancia', tax='Impuesto', net='Te queda', loss='Pérdida: no hay impuesto', freeby='Sin impuesto: lo mantuviste más de {m} meses',
+        under='Sin impuesto: la ganancia no llega al umbral de {a}', deduct='Tras el mínimo exento de {a} al año',
+        rules='Reglas', deadline='Cuándo declarar', src='Fuentes', checked='Comprobado', other='Otros países',
+        note='Esto no es asesoramiento fiscal. Las normas cambian y tu caso puede ser distinto: compruébalo en la web de la Agencia Tributaria o con un asesor. La calculadora es simplificada: una sola venta, sin otras rentas ni pérdidas.'),
 }
