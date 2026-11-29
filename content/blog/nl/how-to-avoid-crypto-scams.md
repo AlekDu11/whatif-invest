@@ -1,11 +1,13 @@
 ---
-title: Crypto-oplichting herkennen en voorkomen: 12 rode vlaggen
-description: Crypto-oplichting herkennen: 12 rode vlaggen, van nep-giveaways en phishing tot rug pulls en nep-support, met echte zaken en wat je doet als het jou overkomt.
+title: Crypto oplichting herkennen: 12 rode vlaggen en wat je doet als het misgaat
+description: Crypto oplichting herkennen in 2 minuten: 12 rode vlaggen (nep-platform, giveaway, nep-support) en wat je meteen doet en waar je het meldt.
 date: 2026-11-16
 category: guides
 assets: btc, eth
 ---
-**Crypto-oplichting** is inmiddels een van de duurste vormen van fraude ter wereld. In zijn rapport over 2025 telde het Internet Crime Complaint Center van de FBI zo'n **$11 miljard** aan cryptogerelateerde verliezen, alleen al bij Amerikaanse slachtoffers. Blockchain-analisten van Chainalysis schatten dat oplichters wereldwijd in 2025 rond de **$17 miljard** binnenhaalden, waarbij oplichting door imitatie (je voordoen als iemand anders) het snelst groeide.
+**Crypto oplichting** herken je bijna altijd aan dezelfde 12 signalen: gegarandeerd rendement, haast, iemand die jou eerst benadert of een platform waar je niet kunt opnemen. Hieronder staan ze allemaal, plus wat je meteen doet als je toch bent opgelicht en waar je het meldt.
+
+Crypto-oplichting is inmiddels een van de duurste vormen van fraude ter wereld. In zijn rapport over 2025 telde het Internet Crime Complaint Center van de FBI zo'n **$11 miljard** aan cryptogerelateerde verliezen, alleen al bij Amerikaanse slachtoffers. Blockchain-analisten van Chainalysis schatten dat oplichters wereldwijd in 2025 rond de **$17 miljard** binnenhaalden, waarbij oplichting door imitatie (je voordoen als iemand anders) het snelst groeide.
 
 Het goede nieuws: bijna elke vorm van oplichting vertoont dezelfde paar waarschuwingssignalen. Leer ze één keer, en je bent veel moeilijker te misleiden.
 

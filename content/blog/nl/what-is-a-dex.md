@@ -1,11 +1,11 @@
 ---
-title: Wat is een DEX en wat is het verschil met een crypto-exchange?
-description: Wat is een DEX? Uitleg in gewone taal over gedecentraliseerde exchanges: AMM's, liquiditeitspools, wallets, gas fees en de voor- en nadelen tegenover een CEX.
+title: DEX crypto uitgelegd: wat is een DEX en wat is het verschil met een exchange?
+description: DEX crypto in gewone taal: hoe een gedecentraliseerde exchange werkt, wat je nodig hebt, wat het kost (0,05–1% per swap) en de risico's vs. een CEX.
 date: 2026-11-16
 category: guides
 assets: eth, sol, uni
 ---
-**Wat is een DEX?** Een DEX (gedecentraliseerde exchange) is een set smart contracts op een blockchain waarmee je de ene token direct vanuit je eigen wallet voor een andere ruilt. Er is geen bedrijf dat je geld bewaart, geen account en meestal geen identiteitscontrole. Uniswap op Ethereum en Raydium, Orca en Meteora op Solana zijn bekende voorbeelden.
+**Wat is een DEX in crypto?** Een DEX (gedecentraliseerde exchange) is een set smart contracts op een blockchain waarmee je de ene token direct vanuit je eigen wallet voor een andere ruilt. Er is geen bedrijf dat je geld bewaart, geen account en meestal geen identiteitscontrole. Uniswap op Ethereum en Raydium, Orca en Meteora op Solana zijn bekende voorbeelden.
 
 Een gewone crypto-exchange zoals Binance, Coinbase of Kraken is een **CEX** (gecentraliseerde exchange): een bedrijf dat je tegoed bewaart, kopers en verkopers in zijn eigen systeem aan elkaar koppelt en zich aan financiële regels moet houden.
 
