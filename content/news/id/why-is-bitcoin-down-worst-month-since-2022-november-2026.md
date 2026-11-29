@@ -1,0 +1,39 @@
+---
+title: Kenapa bitcoin turun? BTC menuju bulan terburuk sejak Juni 2022, sekitar −24%
+description: Kenapa bitcoin turun? Pada November BTC jatuh dari sekitar $77.400 ke bawah $59.000 — bulan terburuk sejak Juni 2022. Arus keluar ETF, The Fed, dan ketakutan.
+date: 2026-11-29 18:40
+tags: movers, bitcoin, etf
+assets: btc, eth
+---
+Bitcoin turun karena uang terus keluar sepanjang bulan: arus keluar ETF yang memecahkan rekor, taruhan kenaikan suku bunga The Fed, dan ketakutan ekstrem. BTC menutup Oktober di sekitar $77.400 dan pada Minggu, 29 November, diperdagangkan di bawah $59.000 — turun sekitar 24%. Jika bertahan, ini bulan terburuk sejak Juni 2022 dan November terburuk sejak 2018.
+
+## Kenapa bitcoin turun bulan ini?
+
+- **Uang keluar dari ETF.** Sekitar $5,1 miliar keluar dari ETF bitcoin spot AS dalam 30 hari, menurut 24/7 Wall St; Bitfinex memperkirakan arus keluar rekor untuk November.
+- **The Fed bisa menaikkan suku bunga.** CME FedWatch memperkirakan peluang kenaikan sekitar 99% pada rapat 8–9 Desember, menurut Reuters.
+- **Likuiditas kripto menyusut.** Pasokan stablecoin turun sekitar $17 miliar dalam sebulan, menjadi sekitar $283 miliar.
+- **Strategy keluar dari indeks MSCI pada 30 November.** Dana indeks harus menjual pemegang bitcoin korporat terbesar.
+- **Ketakutan ekstrem.** Indeks Fear & Greed berada di 11 dari 100 pada Minggu. Titik terendah bulan ini sekitar $55.100 pada sekitar 21 November.
+
+## Apa selanjutnya
+
+Candle bulanan ditutup pada tengah malam UTC setelah Senin, 30 November. Setelah itu ada data lowongan kerja AS (1 Desember), laporan tenaga kerja November (4 Desember), keputusan The Fed (9 Desember), dan inflasi (10 Desember).
+
+## Angka saat ini
+
+Bitcoin berada di {{price:btc}}, {{chg1y:btc}} dalam 12 bulan. Rekornya {{ath:btc}} ({{athd:btc}}). Lihat seberapa jauh tiap koin besar dari puncaknya di [halaman dari puncak]({lang}/ath/) kami.
+
+{{whales:BTC}}
+Apa yang dilakukan trader terbesar? Posisi long dan short paus di BTC, langsung: [pelacak paus Hyperliquid]({lang}/trading/hyperliquid/).
+
+## Artinya jika Anda membeli rutin
+
+Di bulan yang buruk, $10 yang sama membeli lebih banyak bitcoin. Orang yang menaruh $10 sehari di bitcoin selama 5 tahun telah menginvestasikan {{dcainv:5}} dan kini memegang {{dca:btc:5}} ({{dcaroi:btc:5}}). Kejatuhan sebelumnya pulih, kadang setelah bertahun-tahun, dan tidak ada jaminan hal itu terulang. Ini sejarah, bukan ramalan — bandingkan dengan saham dan emas di [kalkulator DCA]({lang}/compare/).
+
+## Sumber
+- [Opening Bell Daily — Bitcoin on pace for its worst month since 2022](https://www.openingbelldailynews.com/p/bitcoin-price-nov-28-2026)
+- [24/7 Wall St — 5 reasons behind bitcoin's worst month since 2022](https://247wallst.com/investing/cryptocurrency/2026/11/26/why-is-bitcoin-dropping-so-much-5-reasons-behind-its-worst-month-since-2022/)
+- [The Coin Republic — Crypto Fear at 11 as bitcoin faces a key December test](https://thecoinrepublic.com/2026/11/29/crypto-market-fear-at-11-as-bitcoin-faces-key-december-test)
+- [Phemex News — Bitcoin down 22.7% in November](https://phemex.com/news/article/bitcoin-down-227-in-november-poised-for-worst-month-since-june-2022-105105)
+
+*Bukan saran investasi.*

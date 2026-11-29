@@ -1,0 +1,39 @@
+---
+title: ¿Por qué baja bitcoin? BTC va camino de su peor mes desde junio de 2022, cerca de −24%
+description: ¿Por qué baja bitcoin? En noviembre BTC pasó de unos $77.400 a menos de $59.000: su peor mes desde junio de 2022. Salidas de ETF, apuestas de alza de la Fed y miedo.
+date: 2026-11-29 18:40
+tags: movers, bitcoin, etf
+assets: btc, eth
+---
+Bitcoin baja porque el dinero ha salido de él durante todo el mes: salidas récord de los ETF, apuestas a una subida de tipos de la Fed y miedo extremo. Cerró octubre cerca de $77.400 y el domingo 29 de noviembre cotizaba por debajo de $59.000, una caída de alrededor del 24%. Sería su peor mes desde junio de 2022 y su peor noviembre desde 2018.
+
+## ¿Por qué cae bitcoin este mes?
+
+- **Sale dinero de los ETF.** Unos $5.100 millones salieron de los ETF spot de bitcoin en EE. UU. en 30 días, según 24/7 Wall St; Bitfinex prevé salidas récord en noviembre.
+- **La Fed podría subir tipos.** CME FedWatch daba cerca de un 99% de probabilidad de subida en la reunión del 8–9 de diciembre, según Reuters.
+- **Menos liquidez en cripto.** La oferta de stablecoins bajó unos $17.000 millones en un mes, hasta cerca de $283.000 millones.
+- **Strategy sale de los índices MSCI el 30 de noviembre.** Los fondos que replican MSCI deben vender al mayor tenedor corporativo de bitcoin.
+- **Miedo extremo.** El índice Fear & Greed marcaba 11 de 100 el domingo. El mínimo del mes fue de unos $55.100 hacia el 21 de noviembre.
+
+## Qué viene ahora
+
+La vela mensual cierra a medianoche UTC tras el lunes 30 de noviembre. Luego llegan las vacantes de empleo en EE. UU. (1 de diciembre), el informe de empleo de noviembre (4 de diciembre), la decisión de la Fed (9 de diciembre) y la inflación (10 de diciembre).
+
+## Las cifras ahora
+
+Bitcoin cotiza a {{price:btc}}, {{chg1y:btc}} en 12 meses. Su récord es {{ath:btc}} ({{athd:btc}}). Mira cuánto está cada gran moneda por debajo de su máximo en nuestra [página desde el máximo]({lang}/ath/).
+
+{{whales:BTC}}
+¿Qué hacen los grandes traders? Posiciones largas y cortas de las ballenas en BTC, en directo: [rastreador de ballenas de Hyperliquid]({lang}/trading/hyperliquid/).
+
+## Qué significa si compras de forma periódica
+
+En un mal mes, los mismos $10 compran más bitcoin. Quien puso $10 al día en bitcoin durante 5 años ha invertido {{dcainv:5}} y hoy tiene {{dca:btc:5}} ({{dcaroi:btc:5}}). Las caídas pasadas se recuperaron, a veces tras años, y nada garantiza que vuelva a ocurrir. Es historia, no una previsión: compara con acciones y oro en la [calculadora DCA]({lang}/compare/).
+
+## Fuentes
+- [Opening Bell Daily — Bitcoin on pace for its worst month since 2022](https://www.openingbelldailynews.com/p/bitcoin-price-nov-28-2026)
+- [24/7 Wall St — 5 reasons behind bitcoin's worst month since 2022](https://247wallst.com/investing/cryptocurrency/2026/11/26/why-is-bitcoin-dropping-so-much-5-reasons-behind-its-worst-month-since-2022/)
+- [The Coin Republic — Crypto Fear at 11 as bitcoin faces a key December test](https://thecoinrepublic.com/2026/11/29/crypto-market-fear-at-11-as-bitcoin-faces-key-december-test)
+- [Phemex News — Bitcoin down 22.7% in November](https://phemex.com/news/article/bitcoin-down-227-in-november-poised-for-worst-month-since-june-2022-105105)
+
+*No es asesoramiento de inversión.*

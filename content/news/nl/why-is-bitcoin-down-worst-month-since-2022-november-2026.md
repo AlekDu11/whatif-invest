@@ -1,0 +1,39 @@
+---
+title: Waarom daalt bitcoin? BTC op weg naar slechtste maand sinds juni 2022, zo'n −24%
+description: Waarom daalt bitcoin? In november zakte BTC van zo'n $77.400 naar onder $59.000: de slechtste maand sinds juni 2022. ETF-uitstroom, Fed-renteverhoging en angst.
+date: 2026-11-29 18:40
+tags: movers, bitcoin, etf
+assets: btc, eth
+---
+Bitcoin daalt omdat er de hele maand geld uit is gestroomd: recorduitstroom uit ETF's, verwachtingen van een renteverhoging door de Fed en extreme angst. Oktober sloot rond $77.400 en op zondag 29 november stond de koers onder $59.000, een daling van ongeveer 24%. Dat zou de slechtste maand zijn sinds juni 2022 en de slechtste november sinds 2018.
+
+## Waarom daalt bitcoin deze maand?
+
+- **Geld verlaat de ETF's.** Volgens 24/7 Wall St stroomde in 30 dagen zo'n $5,1 miljard uit Amerikaanse spot-bitcoin-ETF's; Bitfinex verwacht een recorduitstroom over november.
+- **De Fed kan de rente verhogen.** CME FedWatch rekende volgens Reuters op zo'n 99% kans op een verhoging tijdens de vergadering van 8–9 december.
+- **Minder cash in crypto.** Het aanbod van stablecoins kromp in een maand met zo'n $17 miljard tot ongeveer $283 miljard.
+- **Strategy verdwijnt op 30 november uit de MSCI-indexen.** Indexfondsen moeten de grootste zakelijke bitcoinbezitter verkopen.
+- **Extreme angst.** De Fear & Greed Index stond zondag op 11 van de 100. Het dieptepunt van de maand lag rond 21 november op zo'n $55.100.
+
+## Wat er nu komt
+
+De maandkaars sluit om middernacht UTC na maandag 30 november. Daarna volgen Amerikaanse vacaturecijfers (1 december), het banenrapport over november (4 december), het Fed-besluit (9 december) en de inflatie (10 december).
+
+## De cijfers nu
+
+Bitcoin staat op {{price:btc}}, {{chg1y:btc}} in 12 maanden. Het record is {{ath:btc}} ({{athd:btc}}). Hoe ver elke grote munt onder zijn top staat, zie je op onze [pagina 'vanaf de top']({lang}/ath/).
+
+{{whales:BTC}}
+Wat doen de grootste traders? Long- en shortposities van walvissen op BTC, live: [Hyperliquid-walvistracker]({lang}/trading/hyperliquid/).
+
+## Wat het betekent als je regelmatig koopt
+
+In een slechte maand koop je voor dezelfde $10 meer bitcoin. Wie 5 jaar lang elke dag $10 in bitcoin stak, heeft {{dcainv:5}} ingelegd en heeft nu {{dca:btc:5}} ({{dcaroi:btc:5}}). Eerdere crashes werden goedgemaakt, soms pas na jaren, en niets garandeert dat het opnieuw gebeurt. Dat is geschiedenis, geen voorspelling – vergelijk met aandelen en goud in de [DCA-calculator]({lang}/compare/).
+
+## Bronnen
+- [Opening Bell Daily — Bitcoin on pace for its worst month since 2022](https://www.openingbelldailynews.com/p/bitcoin-price-nov-28-2026)
+- [24/7 Wall St — 5 reasons behind bitcoin's worst month since 2022](https://247wallst.com/investing/cryptocurrency/2026/11/26/why-is-bitcoin-dropping-so-much-5-reasons-behind-its-worst-month-since-2022/)
+- [The Coin Republic — Crypto Fear at 11 as bitcoin faces a key December test](https://thecoinrepublic.com/2026/11/29/crypto-market-fear-at-11-as-bitcoin-faces-key-december-test)
+- [Phemex News — Bitcoin down 22.7% in November](https://phemex.com/news/article/bitcoin-down-227-in-november-poised-for-worst-month-since-june-2022-105105)
+
+*Geen beleggingsadvies.*
