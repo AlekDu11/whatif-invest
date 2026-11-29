@@ -1,13 +1,21 @@
 ---
-title: Índice de miedo y codicia cripto: qué mide y cómo interpretarlo
-description: Qué mide el índice de miedo y codicia cripto (Fear & Greed), cómo se calcula su nota de 0 a 100 y qué muestra la historia sobre el miedo y la codicia extremos.
+title: Índice de miedo y codicia cripto: qué mide, cómo leer su nota de 0 a 100 y su historia
+description: El índice de miedo y codicia cripto resume el ánimo del mercado de 0 a 100. Sus 6 componentes, dónde verlo hoy, en qué se diferencia del de CNN para el S&P 500.
 date: 2026-11-16
 category: guides
 assets: btc, eth
+stat: 5/100
+stat_label: mínimo histórico del índice de miedo y codicia cripto (feb. 2026)
 ---
-El **índice de miedo y codicia cripto** (*Crypto Fear & Greed Index*) es un único número del 0 al 100 que intenta resumir el estado de ánimo del mercado cripto. Los números bajos indican que la gente tiene miedo; los altos, que hay codicia.
+El **índice de miedo y codicia cripto** (*Crypto Fear & Greed Index*) es un único número del 0 al 100 que resume el estado de ánimo del mercado cripto y se calcula cada día, sobre todo con datos de Bitcoin. De 0 a 24 es miedo extremo y de 75 a 100, codicia extrema: los números bajos indican que la gente tiene miedo; los altos, que hay codicia.
 
 Puedes ver la lectura de hoy en el indicador en vivo de nuestra [página de inicio]({lang}/). Esta guía explica qué entra en el cálculo, cómo leerlo y qué pasó tras lecturas extremas anteriores.
+
+
+> **Claves**
+> - La nota va de 0 a 100; la volatilidad y el impulso/volumen pesan un 25 % cada uno, la mitad del total.
+> - El mínimo histórico fue **5** en febrero de 2026; del 14 al 28 de noviembre de 2026 el índice estuvo entre 10 y 13 durante 15 días seguidos.
+> - Una lectura de 95 precedió a una caída del 16 % (junio de 2019) y a una subida del 190 % (noviembre de 2020): describe el ánimo, no el próximo movimiento.
 
 ## Qué significa la puntuación
 
@@ -64,7 +72,7 @@ Estas son algunas de las lecturas más extremas registradas a lo largo de los a�
 
 Un puñado de fechas es demasiado poco para crear una regla. El resumen honesto: las lecturas extremas te dicen que la gente está emocionada o asustada, y los mercados emocionales se mueven mucho, en cualquier dirección. Compara lo lejos que está Bitcoin de sus máximos en nuestra [página de máximos históricos]({lang}/ath/).
 
-## Por qué lo miran los inversores DCA
+## Qué significa si compras de forma periódica
 
 Para quien compra una cantidad fija cada semana o cada mes, el índice puede tener un papel tranquilo y práctico:
 
@@ -75,6 +83,20 @@ Para quien compra una cantidad fija cada semana o cada mes, el índice puede ten
 Para ver qué habría logrado comprar de forma constante sin importar el sentimiento: 10 $ al día en Bitcoin durante 5 años valdrían hoy {{dca:btc:5}} a partir de {{dcainv:5}} invertidos ({{dcaroi:btc:5}}). El precio actual de Bitcoin es {{price:btc}}.
 
 {{card:btc}}
+
+## Índice de miedo y codicia cripto hoy: dónde verlo y cuánto dura el miedo
+
+El valor de hoy aparece en el indicador de nuestra [página de inicio]({lang}/), junto con el de ayer, la semana pasada y el mes pasado, y en la franja de mercado de la [lista de criptomonedas]({lang}/crypto/). Se actualiza una vez al día.
+
+¿Cuánto puede durar el miedo extremo? Más de lo que muchos creen. Según los datos de Alternative.me, el índice estuvo entre 10 y 13 todos los días del 14 al 28 de noviembre de 2026: 15 días seguidos en miedo extremo. En 2022 también pasó semanas por debajo de 25 tras el colapso de Terra/Luna en mayo y junio.
+
+El sentimiento es una media de la multitud. Lo que hacen de verdad los mayores traders con apalancamiento es otra señal, en vivo: posiciones largas y cortas de las ballenas en BTC — [rastreador de ballenas de Hyperliquid]({lang}/trading/hyperliquid/).
+
+{{whales:BTC}}
+
+## Índice de miedo y codicia del S&P 500 (CNN) vs el cripto: diferencias
+
+Mucha gente busca el «índice de miedo y codicia del S&P 500». Ese es otro indicador: el **Fear & Greed Index de CNN**, que mide la bolsa de EE. UU. con siete datos — impulso del S&P 500, fuerza de los precios (máximos vs mínimos de 52 semanas), amplitud del mercado, ratio de opciones put/call, demanda de bonos basura, volatilidad (VIX) y demanda de activos refugio. También va de 0 a 100, pero no usa redes sociales ni búsquedas, y no tiene nada que ver con Bitcoin. Los dos pueden marcar cosas distintas el mismo día: el ánimo en bolsa y en cripto no siempre coincide. Para seguir el S&P 500 en sí, mira el [precio en vivo de SPY]({lang}/spy/).
 
 ## Límites que conviene recordar
 
@@ -101,12 +123,23 @@ El índice llegó a 5 en febrero de 2026, por debajo del mínimo anterior de 6 e
 
 No. El índice de CNN mide la bolsa de EE. UU. con otros datos. El índice cripto es una medida distinta centrada en Bitcoin.
 
+## Cómo seguirlo en WhatIfStack
+
+- Mira la lectura de hoy del índice de miedo y codicia y su historia de 1 día, 1 semana y 1 mes en el indicador de la [página de inicio]({lang}/).
+- Abre el [precio en vivo y el gráfico de Bitcoin]({lang}/btc/): tiene una calculadora de rentabilidad para cualquier importe y periodo.
+- Comprueba cuánto les falta a Bitcoin y otras monedas para sus récords en [máximos históricos]({lang}/ath/), o compara [Bitcoin vs Ethereum]({lang}/compare/btc-vs-eth/).
+- Añade BTC a una [lista de seguimiento o cartera]({lang}/me/) gratis, sin registro, guardada en tu navegador.
+- Sigue lo que mueve el mercado en nuestras [noticias]({lang}/news/).
+
+Guarda whatifstack.com en favoritos (Ctrl+D, o «Añadir a pantalla de inicio» en el móvil) y sigue [nuestro canal de Telegram](https://t.me/WhatIfStack) para novedades diarias del mercado.
+
 ## Fuentes
 
 - [Alternative.me — Crypto Fear & Greed Index (método y datos)](https://alternative.me/crypto/fear-and-greed-index/)
 - [Cointelegraph — el índice cayó a 6 en junio de 2022](https://cointelegraph.com/markets/bitcoin-crypto-sentiment-tracker-levels-decline-celsius-terra-3ac)
 - [FXStreet — la codicia alcanzó un récord de 95 (noviembre de 2020)](https://www.fxstreet.com/cryptocurrencies/news/greed-among-cryptocurrency-investors-soars-to-the-highest-level-ever-recorded-202011260547)
 - [The Block — mínimo de varios años de 10 (febrero de 2025)](https://www.theblock.co/news/markets/2025-02-27-extreme-fear-crypto-fear-greed-index-hits-multi-year-low-as-bitcoin-sinks-below-86000-343758)
+- [CNN — Fear & Greed Index (S&P 500, método)](https://edition.cnn.com/markets/fear-and-greed)
 - [Catenaa — mínimo histórico de 5 (febrero de 2026)](https://catenaa.com/markets/cryptocurrencies/crypto-fear-index-hits-record-low-at-5)
 - Precios de Bitcoin: datos de mercado de WhatIfStack, cierres mensuales ([página de Bitcoin]({lang}/btc/))
 

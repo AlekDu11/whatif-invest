@@ -1,13 +1,21 @@
 ---
-title: Crypto Fear & Greed Index explained: what it measures and how to read it
-description: What the Crypto Fear & Greed Index measures, how its 0–100 score is built, and what history shows about extreme fear and extreme greed readings.
+title: Crypto Fear and Greed Index explained: the 0–100 score, its 6 inputs and its history
+description: The crypto fear and greed index sums up Bitcoin market mood from 0 to 100. Its 6 inputs, how to read it, where to check it today and what extremes led to.
 date: 2026-11-16
 category: guides
 assets: btc, eth
+stat: 5/100
+stat_label: record low of the crypto fear and greed index (Feb 2026)
 ---
-The **Crypto Fear & Greed Index** is a single number from 0 to 100 that tries to sum up the mood of the crypto market. Low numbers mean people are scared; high numbers mean they are greedy.
+The **crypto fear and greed index** (Crypto Fear & Greed Index) is a single number from 0 to 100 that sums up the mood of the crypto market, calculated daily mostly from Bitcoin data. 0–24 means extreme fear and 75–100 extreme greed: low numbers mean people are scared, high numbers mean they are greedy.
 
 You can see today's reading on the live gauge on our [home page]({lang}/). This guide explains what goes into the number, how to read it, and what happened after past extreme readings.
+
+
+> **Key takeaways**
+> - The score runs from 0 to 100; volatility and momentum/volume make up half of it (25% each).
+> - The record low was **5** in February 2026; from 14 to 28 November 2026 the index sat at 10–13 for 15 days in a row.
+> - A reading of 95 came before a 16% fall (June 2019) and before a 190% rise (November 2020): it describes mood, not the next move.
 
 ## What the score means
 
@@ -64,7 +72,7 @@ What does this show?
 
 A handful of dates is far too small to build a rule on. The honest summary: extreme readings tell you the crowd is emotional, and emotional markets move a lot — in either direction. Compare how far Bitcoin has come from its peaks on our [all-time highs page]({lang}/ath/).
 
-## Why DCA investors watch it
+## What it means if you buy regularly
 
 For someone buying a fixed amount every week or month, the index can play a calm, practical role:
 
@@ -75,6 +83,16 @@ For someone buying a fixed amount every week or month, the index can play a calm
 To see what steady buying would have done regardless of sentiment: $10 a day in Bitcoin over 5 years would now be worth {{dca:btc:5}} from {{dcainv:5}} invested ({{dcaroi:btc:5}}). The current Bitcoin price is {{price:btc}}.
 
 {{card:btc}}
+
+## Crypto fear and greed index today: where to check it and how long fear lasts
+
+Today's value is on the live gauge on our [home page]({lang}/), next to yesterday's, last week's and last month's readings, and in the market strip at the top of the [crypto list]({lang}/crypto/). It updates once a day.
+
+How long can extreme fear last? Longer than most people expect. According to Alternative.me data, the index stayed between 10 and 13 every day from 14 to 28 November 2026 — 15 days in a row in extreme fear. In 2022 it also spent weeks below 25 after the Terra/Luna collapse in May and June.
+
+Sentiment is a crowd average. What the biggest traders are actually doing with leverage is a different, live signal: whales' long and short positions on BTC — [Hyperliquid whale tracker]({lang}/trading/hyperliquid/).
+
+{{whales:BTC}}
 
 ## Limits to keep in mind
 
@@ -100,6 +118,16 @@ The index reached 5 in February 2026, below the earlier low of 6 in June 2022, a
 ### Is it the same as CNN's Fear & Greed Index?
 
 No. CNN's index measures the US stock market using different inputs. The crypto index is a separate measure focused on Bitcoin.
+
+## Track it on WhatIfStack
+
+- Check today's fear and greed reading and its 1-day, 1-week and 1-month history on the [home page]({lang}/) gauge.
+- Open the live [Bitcoin price and chart]({lang}/btc/) — its profit calculator shows what regular buying returned for any amount and period.
+- See how far Bitcoin and other coins are from their records on the [all-time highs page]({lang}/ath/), or put [Bitcoin vs Ethereum]({lang}/compare/btc-vs-eth/) side by side.
+- Add BTC to a free [watchlist or portfolio]({lang}/me/) — no sign-up, stored in your browser.
+- Follow what moves the market in our [news feed]({lang}/news/).
+
+Bookmark whatifstack.com (Ctrl+D, or "Add to Home screen" on your phone) and follow [our Telegram channel](https://t.me/WhatIfStack) for daily market updates.
 
 ## Sources
 
