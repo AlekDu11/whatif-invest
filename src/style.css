@@ -1212,3 +1212,4 @@ h2{font-size:22px}
 .buy{font-size:13px}
 @media (min-width:1701px){.nav a,.dd summary{font-size:15px}}
 @media (max-width:640px){body{font-size:15.5px}.lead{font-size:16px}.mt td{font-size:14.5px;padding:12px 10px}.mt td.num{font-size:14px}.mt th{font-size:12.5px;padding:11px 10px}.mt .ic{width:26px;height:26px}}
+.athbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 10px}.athbar input{flex:1;min-width:200px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font:inherit}

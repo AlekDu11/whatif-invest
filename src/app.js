@@ -2094,3 +2094,26 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
       el.textContent=el.dataset.t.replace('{p}',F.fmtPct(1-a.pr/ath).replace('+','')) }) };
   let t; document.addEventListener('wi:tick',()=>{ clearTimeout(t); t=setTimeout(run,800) }); run();
 })();
+
+// ===== /ath/: every asset with a record + search + tabs (owner 2026-11-29) =====
+(function(){
+  const box=document.getElementById('athx'); if(!box) return;
+  const X=window.WIX, BYID=X.BYID, nm=X.nm, url=X.url, icon=X.icon, esc=X.esc, fmtPrice=X.fmtPrice, fmtPct=X.fmtPct, cls=X.cls, BASE=(window.PAGE||{}).base||'';
+  const tb=box.querySelector('tbody'), q=document.getElementById('athq'), seg=document.getElementById('athk'), info=document.getElementById('athn'), pg=document.getElementById('athp');
+  let D=null, k='crypto', page=0; const N=50;
+  const rows=()=>{ const s=(q.value||'').trim().toLowerCase(); const out=[];
+    for(const id in D){ const a=BYID[id]; if(!a) continue; if(k!=='all'&&a.c!==k) continue;
+      if(s&&!(nm(a).toLowerCase().includes(s)||String(a.t).toLowerCase().includes(s)||id.includes(s))) continue;
+      const pr=a.pr; if(!(pr>0)) continue; out.push([a,D[id][0],D[id][1],pr]) }
+    out.sort((x,y)=>(D[y[0].i][2]||0)-(D[x[0].i][2]||0)); return out };   // biggest market value first
+  const draw=()=>{ if(!D) return; const L=rows(); const p=L.slice(page*N,page*N+N);
+    tb.innerHTML=p.map((r,i)=>{ const [a,ath,d,pr]=r, dd=Math.min(0,pr/ath-1), back=pr<ath?ath/pr-1:0;
+      return `<tr><td class="rank">${page*N+i+1}</td><td class="name"><a href="${url(a.i)}">${icon(a)}<b>${esc(nm(a))}</b> <span class="muted">${esc(a.t)}</span></a></td>`+
+        `<td class="mono" data-p="${a.i}">${fmtPrice(pr)}</td><td class="mono ${cls(dd)}"><b>${fmtPct(dd)}</b></td><td class="mono hide-sm">${fmtPrice(ath)}</td><td class="hide-sm">${esc(d||'')}</td><td class="mono good">${back?fmtPct(back):'🏆'}</td></tr>` }).join('');
+    info.textContent=L.length?info.dataset.shown.replace('{a}',Math.min(L.length,page*N+N)).replace('{b}',L.length):info.dataset.nothing;
+    const P=Math.ceil(L.length/N); pg.innerHTML=P>1?'<div class="pager">'+Array.from({length:P},(_,i)=>i).filter(i=>i<3||i>P-3||Math.abs(i-page)<2).map((i,j,arr)=>(j&&i-arr[j-1]>1?'<span class="pgd">…</span>':'')+`<button type="button" class="pgb${i===page?' on':''}" data-p="${i}">${i+1}</button>`).join('')+'</div>':'' };
+  pg.addEventListener('click',e=>{ const b=e.target.closest('button[data-p]'); if(!b) return; page=+b.dataset.p; draw(); box.scrollIntoView({behavior:'smooth'}) });
+  seg.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b)); k=b.dataset.k; page=0; draw() });
+  let t; q.addEventListener('input',()=>{ clearTimeout(t); t=setTimeout(()=>{ page=0; if(q.value.trim()&&k!=='all'){ k='all'; seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.k==='all')) } draw() },150) });
+  fetch(BASE+'/assets/ath.json').then(r=>r.json()).then(j=>{ D=j; draw() }).catch(()=>{});
+})();

@@ -4073,7 +4073,10 @@ def ath_page(lang, ver):
         lead = (f'<div class="hl"><a class="card" href="{aurl(lang, "btc")}"><div class="t">Bitcoin · {t["a_from"]}</div><div class="v bad">{pct(pr / b["ath"] - 1)}</div>'
                 f'<div class="s">{t["a_ath"]}: {price(b["ath"])} · {esc(b.get("athd") or "")}</div></a>'
                 f'<a class="card" href="{url(lang, "bitcoin-halving")}"><div class="t">{t["v_nav"]}</div><div class="v">⏳</div><div class="s">{t["v_next"]} →</div></a></div>')
-    body = f'<h1>{esc(t["a_h1"])}</h1><p class="lead">{esc(t["a_d"])}</p>{lead}{poly_block(lang)}<section class="section">{table}</section>{hist}'
+    tabs = ''.join(f'<button type="button" data-k="{k}"{" class=on" if k == "crypto" else ""}>{esc(u[k])}</button>' for k in ('crypto', 'stock', 'etf', 'metal', 'all'))
+    bar = (f'<div class="athbar"><div class="seg" id="athk">{tabs}</div><input id="athq" type="search" placeholder="{esc(u["filter"])}" autocomplete="off"></div>'
+           f'<p class="muted" id="athn" data-nothing="{esc(u["nothing"])}" data-shown="{esc(u["shown"])}"></p>')
+    body = f'<h1>{esc(t["a_h1"])}</h1><p class="lead">{esc(t["a_d"])}</p>{lead}{poly_block(lang)}<section class="section" id="athx">{bar}{table}<div id="athp"></div></section>{hist}'
     return shell(lang, 'ath', f'{t["a_h1"]} | {BRAND}', t['a_d'], body, {}, ver)
 
 
@@ -5704,6 +5707,17 @@ def main():
             mk[aid] = [round(mc) if mc else None, round(vol) if vol else None, round(c7, 4) if c7 is not None else None, s7, A[aid].get('rank') if A[aid]['cat'] == 'crypto' else None] + (SPK.get(aid) or [None] * 4)
     st = [dict(t=k, n=v['name'], pr=v['price'], ch=round(v['chg'], 4) if v.get('chg') is not None else None, l=v.get('logo'), mc=round(v['mcap']) if v.get('mcap') else None,
                vo=round(v['vol']) if v.get('vol') else None, w7=v.get('c7'), k7=v.get('s7'), r=v.get('rank'), g=v.get('gold')) for k, v in SB.items()]
+    athj = {}   # owner 2026-11-29: the /ath/ page lists EVERY asset with a search (crypto: CoinGecko record; others: highest monthly close)
+    for aid in ORDERED:
+        a = A[aid]
+        if a['cat'] == 'crypto':
+            if ath_ok(a):
+                athj[aid] = [float(f"{a['ath']:.6g}"), a.get('athd') or '', round(mkt_of(aid)[0] or 0)]
+        elif len(a.get('p') or []) >= 12:
+            v, d = rec_high(aid)
+            if v:
+                athj[aid] = [float(f'{v:.6g}'), d, round(mkt_of(aid)[0] or 0)]
+    write('assets/ath.json', json.dumps(athj, separators=(',', ':')))
     write('assets/mkt.json', json.dumps({'a': mk, 'st': [{x: y for x, y in r.items() if y is not None} for r in st]}, ensure_ascii=False, separators=(',', ':')))
     json.dump(ORDERED[:160], open(os.path.join(ROOT, 'data/sprite_ids.json'), 'w'))   # next data run packs these logos into one sprite
     if SPRITE['ids']:
