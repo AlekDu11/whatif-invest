@@ -12808,5 +12808,11 @@
 "yahoo": "XP",
 "name": "XP",
 "cat": "stock"
+},
+{
+"tk": "ASX",
+"yahoo": "ASX",
+"name": "ASE Technology Holding Co., Ltd",
+"cat": "stock"
 }
 ]
