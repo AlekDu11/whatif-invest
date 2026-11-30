@@ -1,6 +1,6 @@
 ---
 title: "Market wrap Nob 29: Bitcoin −3.6% sa linggo malapit sa $58.7K, Rain sa record low"
-description: Tahimik na Linggo, mahinang linggo: bumaba ang Bitcoin nang 1.4% sa mga $58,800, 6 lang sa 46 malalaking coin ang tumaas, Rain −13% sa record low, OPEC+ nag-antala.
+description: Tahimik na Linggo: bumaba ang Bitcoin nang 1.4% sa mga $58,800, 6 lang sa 46 malalaking coin ang tumaas, Rain −13% sa record low, OPEC+ nag-antala.
 date: 2026-11-30 05:30
 category: analytics
 tags: market-wrap
