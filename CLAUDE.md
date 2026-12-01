@@ -10,6 +10,15 @@ Positioning: "markets in plain language, with real numbers, for the whole world"
 in one place, fast, no ad clutter. Owner (2026-11-17): the essence is what people find interesting and useful
 (price, chart, news, what's happening, tools) — not "$10 a day"/DCA; DCA is one useful tool among many, not the headline.
 
+## SEO FOUNDATION — FROZEN (owner 2026-12-02: «фундамент, який не міняти, а далі лише наповнювати і покращувати»)
+The state of 2026-12-02 is the base. Nobody (no session, no scheduled task) changes these without the owner's explicit «так»:
+1. URLs — never renamed or moved; a removed asset only ever gets a redirect stub.
+2. Indexing — no new noindex, robots.txt, sitemap, canonical or hreflang rules; no pruning of pages in either direction (page_ok quality gate stays exactly as it is; ranking pages 2+ stay indexable).
+3. Page templates — title / H1 / meta-description patterns of asset, ranking, converter, compare, category and news pages stay as they are; structured data (the existing FAQPage, Breadcrumb, Article, etc.) stays — no second FAQPage on a page.
+4. Navigation and internal links — menus, footer and link grids keep their links (adding is fine, removing is not).
+Allowed every day without asking: new articles/news/lessons/analyses, more text and data on existing pages, translations, live numbers, design that keeps the same text and links, speed fixes, bug fixes.
+Judge results only after 4–6 weeks; a Google update (e.g. November 2026 Core Update, 10–24.11) is not a reason to change the base.
+
 ## Current focus (owner 2026-11-22, for ~1 month)
 QUALITY + OPTIMISATION of what exists, then SEO — no new features. Every asset page complete and correct in every language (right chart or none, description, key numbers, analysis for the top assets), all automation lean and verified (daily site check + boss), careful SEO (quality + SEO task). After a month of this, move on.
 
