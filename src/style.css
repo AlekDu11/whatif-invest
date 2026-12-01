@@ -1213,3 +1213,19 @@ h2{font-size:22px}
 @media (min-width:1701px){.nav a,.dd summary{font-size:15px}}
 @media (max-width:640px){body{font-size:15.5px}.lead{font-size:16px}.mt td{font-size:14.5px;padding:12px 10px}.mt td.num{font-size:14px}.mt th{font-size:12.5px;padding:11px 10px}.mt .ic{width:26px;height:26px}}
 .athbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 10px}.athbar input{flex:1;min-width:200px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font:inherit}
+/* whale summary donut (2026-12-02) */
+.hlsum{display:flex;gap:24px;align-items:center;padding:18px 20px;margin-bottom:12px;flex-wrap:wrap}
+.hldon{--p:50;width:150px;height:150px;border-radius:50%;background:conic-gradient(var(--good) calc(var(--p)*1%),var(--bad) 0);display:grid;place-items:center;flex:none}
+.hldon>div{width:104px;height:104px;border-radius:50%;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center}.hldon b{font-size:26px}.hldon small{color:var(--muted);font-size:12px}
+.hlsl{flex:1;min-width:240px;display:flex;flex-direction:column;gap:12px}.hlst2{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}.hlst2 .up{color:var(--good)}.hlst2 .dn{color:var(--bad)}.hlst2 .v{color:var(--text)}
+.hlsbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px 18px}.hlsb{display:grid;grid-template-columns:52px 1fr auto;gap:8px;align-items:center;font-size:13px}
+.hlsbar{height:10px;border-radius:6px;background:var(--bad);overflow:hidden}.hlsbar i{display:block;height:100%;background:var(--good)}
+.pstrip{min-height:44px;padding:6px 14px;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--accent) 8%,transparent),transparent)}
+.pstrip a{display:inline-flex;align-items:center;gap:10px;font-size:14px;max-width:min(900px,100%)}.pstrip a .bav{width:26px;height:26px}
+.pstrip .pbig{font-style:normal;font-weight:800;color:var(--accent);white-space:nowrap}.pstrip .psub{color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.pstrip .pcta{flex:none;padding:5px 12px;border-radius:999px;background:var(--accent);color:#06120d;font-weight:700;font-size:13px}
+@media(max-width:700px){.pstrip .psub{display:none}.pstrip a{font-size:13px;gap:8px}}
+/* 2026-12-02 (owner: «buttons look crooked, worse on MacBook»): every button/link-button centres its text the same way on every browser */
+.btn,a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;line-height:1.2;vertical-align:middle;white-space:nowrap;-webkit-font-smoothing:antialiased}
+.btn.sm{min-height:36px;height:auto;padding:7px 14px}
+.trow{flex-wrap:wrap}.trbtn .btn{min-height:38px}

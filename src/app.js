@@ -1974,14 +1974,15 @@ if(innerWidth<640) $$('.fcols details').forEach(d=>d.open=false);
     P.hidden=false; const c=P.querySelector('.x'); c&&c.focus() }).catch(()=>{ location.href='/'+(l==='uk'?'':l+'/')+'bonuses/' }) }
   if(btn) btn.addEventListener('click',open);
   // «Exclusive offers» strip under posts and on asset pages: top 3 exchanges by «up to» + button that opens the popup
-  document.querySelectorAll('.xoffer').forEach(el=>{ setTimeout(()=>{
+  document.querySelectorAll('.xoffer').forEach((el,i)=>{ if(i){ el.remove(); return }   // never two offer rows on one page (owner 2026-12-02)
+    setTimeout(()=>{
     load().then(d=>{ const s=d.s; const top=d.x.filter(x=>x.m).slice(0,3);
       el.innerHTML=`<span class="xt">🎁 ${E(s.title)}</span>`+top.map(x=>`<a class="xi" href="${E(x.h.replace('from=pop','from=xoffer'))}" target="_blank" rel="sponsored noopener">${AV(x)}<span>${E(x.n)}<small>${E(s.upto)} ${num(x.m)} USDT</small></span></a>`).join('')+`<button class="btn" type="button">${E(s.all)} ›</button>`;
       el.querySelector('button').addEventListener('click',open); el.hidden=false }).catch(()=>{}) },1200) });
-  if(st){ const go=()=>load().then(d=>{ const s=d.s, my=mine(); let list=d.x.map(x=>({h:x.h,v:AV(x),t:s.strip.replace('{n}',x.n).replace('{l}',x.l)}));
-      if(my) list=my.i.slice(0,2).map(i=>({h:i.h,v:AV(i),t:i.n+': '+i.t})).concat(list);
+  if(st){ const go=()=>load().then(d=>{ const s=d.s;   // owner 2026-12-02: exchanges only, nicer layout
+      let list=d.x.map(x=>({h:x.h,v:AV(x),n:x.n,l:x.l,m:x.m}));
       if(!list.length) return; let k=0; st.innerHTML=`<span class="pl">${E(s.partner)}</span><button class="pg" type="button" aria-label="${E(s.title)}">🎁</button><a target="_blank" rel="sponsored noopener"></a>`; st.querySelector('.pg').addEventListener('click',open); const a=st.querySelector('a');
-      const show=()=>{ const it=list[k%list.length]; a.href=it.h; a.innerHTML=`${it.v||''}${E(it.t)} <i>→</i>`; k++ }; show(); st.hidden=false;
+      const show=()=>{ const it=list[k%list.length]; a.href=it.h; a.innerHTML=`${it.v||''}<b>${E(it.n)}</b>${it.m?`<em class="pbig">${E(s.upto)} ${num(it.m)} USDT</em>`:''}<span class="psub">${E(it.l)}</span><span class="pcta">${E(s.open)} ›</span>`; k++ }; show(); st.hidden=false;
       setInterval(()=>{ if(document.hidden) return; a.classList.add('fade'); setTimeout(()=>{ show(); a.classList.remove('fade') },400) },6000) }).catch(()=>{});
     ('requestIdleCallback' in window)?requestIdleCallback(go,{timeout:2500}):setTimeout(go,1200) }
 })();
@@ -2051,6 +2052,9 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
         return `<div class="hlc"><div class="hlch"><b>${esc(c.c)}</b><span>${P(c.p)} <span class="${F.cls(c.ch)}">${PC(c.ch)}</span></span></div><div class="hlbar"><i style="width:${(c.l/t*100).toFixed(1)}%"></i></div>`+
         `<div class="hlcs"><span class="up">${esc(C.longs)} ${U(c.l)} · ${c.nl}</span><span class="dn">${esc(C.shorts)} ${U(c.s)} · ${c.ns}</span></div></div>` }).join('');
       const n=hub?10:25, pt=$('#hlpos tbody'); if(pt) pt.innerHTML=(d.pos||[]).slice(0,n).map((p,i)=>prow(p,i+1)).join('');
+      const sm=$('#hlsum'); if(sm&&(d.coins||[]).length){ const L=d.coins.reduce((a,c)=>a+c.l,0), S=d.coins.reduce((a,c)=>a+c.s,0), pl=L+S?L/(L+S)*100:50;
+        sm.querySelector('.hldon').style.setProperty('--p',pl.toFixed(1)); sm.querySelector('.hldon b').textContent=Math.round(pl)+'%'; const v=sm.querySelectorAll('.hlst2 .v'); if(v.length===2){ v[0].innerHTML=U(L); v[1].innerHTML=U(S) }
+        const bs=sm.querySelector('.hlsbs'); if(bs) bs.innerHTML=d.coins.slice(0,6).map(c=>`<div class="hlsb"><b>${esc(c.c)}</b><span class="hlsbar"><i class="l" style="width:${(c.l/((c.l+c.s)||1)*100).toFixed(1)}%"></i></span><small>${U(c.l+c.s)}</small></div>`).join('') }
       const nt=$('#hlnear tbody'); if(nt) nt.innerHTML=(d.near||[]).slice(0,hub?8:15).map((p,i)=>prow(p,i+1)).join('');
       const ev=$('#hlev'); if(ev) ev.innerHTML=(d.ev||[]).length?(d.ev||[]).slice(0,30).map(e=>{ const v={open:C.m_open,add:C.m_add,close:C.m_close,liq:C.m_liq}[e.k]||'';
         return `<li class="hle ${e.k}"><span class="muted">${ago(e.t)}</span> ${e.k==='liq'?'💥':e.k==='open'?'🟢':e.k==='add'?'➕':'⚪'} ${who(e.a,e.nm)} ${esc(v)} ${side(e.s)} <b>${esc(e.c)}</b> ${U(e.ntl)}${e.px?' @ '+P(e.px):''}</li>` }).join('')

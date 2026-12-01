@@ -817,7 +817,7 @@ def shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
 <nav class="mnav">{mnav}</nav>{msheet}
 <main class="wrap">
 {body}
-<div class="sharebar" data-l="{esc(SHARE[lang])}"></div>{footer_cols(lang)}<footer><span>{BRAND} · {S['by']} <a href="https://mytimebox.app/">Timebox</a> · {S['sources']} · <a href="{url(lang if lang in ABOUT else 'en', 'about')}">{NW[lang]['about']}</a> · <a href="{pol_url(lang)}">{ACT[lang]['pol']}</a> · <a href="https://github.com/jdecked/twemoji" rel="nofollow noopener" target="_blank">Twemoji</a> (CC-BY 4.0)</span><span>{S['disclaimer']}</span></footer>
+<div class="sharebar" data-l="{esc(SHARE[lang])}"></div>{footer_cols(lang)}<footer><span>{BRAND} · {S['sources']} · <a href="{url(lang if lang in ABOUT else 'en', 'about')}">{NW[lang]['about']}</a> · <a href="{pol_url(lang)}">{ACT[lang]['pol']}</a></span><span>{S['disclaimer']}</span></footer>
 <nav class="langs">{' · '.join(f'<a href="{url(lg, p) if has_page(lg, p) else url(lg)}" hreflang="{TR[lg]["loc"]}">{esc(TR[lg]["name"])}</a>' for lg in ORDER)}</nav>
 </main>
 {ai_widget(lang, cfg)}
@@ -2250,6 +2250,18 @@ def hl_tables(lang, d):
     return dict(coins=coins, ph=ph, pos=pos, near=near, best=best, accts=accts)
 
 
+def hl_sum(lang, d):
+    """Big visual summary (owner 2026-12-02: «nice diagrams»): donut of all whale longs vs shorts + per-coin share bars."""
+    t = TRD[lang]
+    L = sum(c['l'] for c in (d.get('coins') or [])); S_ = sum(c['s'] for c in (d.get('coins') or []))
+    pl = L / (L + S_) * 100 if L + S_ else 50
+    bars = ''.join(f'<div class="hlsb"><b>{esc(c["c"])}</b><span class="hlsbar"><i class="l" style="width:{c["l"] / ((c["l"] + c["s"]) or 1) * 100:.1f}%"></i></span><small>{usd_h(c["l"] + c["s"])}</small></div>'
+                   for c in (d.get('coins') or [])[:6])
+    return (f'<div class="card hlsum" id="hlsum"><div class="hldon" style="--p:{pl:.1f}"><div><b class="up">{pl:.0f}%</b><small>{esc(t["longs"])}</small></div></div>'
+            f'<div class="hlsl"><div class="hlst2"><span class="up">● {esc(t["longs"])} <b class="v">{usd_h(L)}</b></span><span class="dn">● {esc(t["shorts"])} <b class="v">{usd_h(S_)}</b></span></div>'
+            f'<div class="hlsbs">{bars}</div></div></div>')
+
+
 def hl_page(lang, ver):
     t, d = TRD[lang], HLD
     T = hl_tables(lang, d)
@@ -2269,14 +2281,13 @@ def hl_page(lang, ver):
             f'<h1>🐋 {esc(t["h1"])}</h1><p class="lead">{esc(t["lead"])}</p>'
             f'<p class="hlmeta"><span id="hlmeta">{meta}</span> · {esc(t["upd"])} <span id="hlupd">{upd}</span></p>'
             f'<p class="hlcta">{cta.replace("{p}", "top")}</p>'
-            f'<section class="section"><h2>{esc(t["s_coins"])}</h2><div class="hlcoins" id="hlcoins">{T["coins"]}</div></section>'
+            f'<section class="section"><h2>{esc(t["s_coins"])}</h2>{hl_sum(lang, d)}<div class="hlcoins" id="hlcoins">{T["coins"]}</div></section>'
             + sec('hlpos', esc(t['s_pos']), T['ph'], T['pos'])
-            + sec('hlnear', '⚠️ ' + esc(t['s_near']), T['ph'], T['near'])
             + f'<section class="section card hlsec"><div class="hlhd"><h2>⚡ {esc(t["s_moves"])}</h2></div><ul class="hlev" id="hlev"><li class="muted">{esc(t["m_none"])}</li></ul></section>'
             + sec('hlbest', '🏆 ' + esc(t['s_best']), f'<tr><th class="l n">#</th><th class="l">{esc(t["trader"])}</th><th id="hlbk">{esc(t["pnl"])}</th><th class="hide-sm">{esc(t["acct"])}</th></tr>', T['best'],
                   seg('hlper', [('d', t['p_d']), ('w', t['p_w']), ('m', t['p_m']), ('t', t['p_t'])]) + seg('hlbw', [('b', t['best']), ('w', t['worst'])]))
             + sec('hlacc', '💼 ' + esc(t['s_top']), f'<tr><th class="l n hide-sm">#</th><th class="l">{esc(t["trader"])}</th><th>{esc(t["acct"])}</th><th>{esc(t["size"])}</th><th class="hide-sm">{esc(t["lev"])}</th><th>{esc(t["pnl"])} · {esc(t["p_m"])}</th><th class="hide-sm">#</th></tr>', T['accts'])
-            + f'<p class="warnbox">⚠️ {esc(t["risk"])}</p><p class="hlcta">{cta.replace("{p}", "bottom")}</p>'
+            + f'<p class="hlcta">{cta.replace("{p}", "bottom")}</p>'
             f'<section class="section"><h2>FAQ</h2>{faq}</section>'
             f'<section class="section"><h2>{esc(t["tools"])}</h2><div class="chips">{tools}</div></section>'
             f'<p class="note">{esc(t["src"])}</p></div>')
@@ -2294,7 +2305,7 @@ def hl_trader_page(lang, ver):
             f'<section class="section card"><h2>{esc(t["tr_fills"])}</h2><div class="tw"><table class="mt hlt"><tbody id="hluf"></tbody></table></div></section>'
             f'<p class="hlcta"><a class="btn ghost" id="hlux" href="https://app.hyperliquid.xyz/" target="_blank" rel="nofollow noopener">{esc(t["ex"])} ↗</a> '
             f'<a class="btn" href="/go/hyperliquid?from=hl-trader&l={lang}" target="_blank" rel="sponsored noopener">{esc(t["cta"])} ↗</a> <small class="muted">{esc(t["aff"])}</small></p>'
-            f'<p class="warnbox">⚠️ {esc(t["risk"])}</p><p class="note">{esc(t["src"])}</p></div>')
+            f'<p class="note">{esc(t["src"])}</p></div>')
     return shell(lang, 'trading/hyperliquid/trader', f'{t["tr_h1"]} | {BRAND}', t['d'], body, {'_sec': 'trading'}, ver).replace(
         '<link rel="canonical"', '<meta name="robots" content="noindex, follow"><link rel="canonical"', 1)
 
@@ -2305,16 +2316,15 @@ def trading_hub(lang, ver):
     hl_url = url(lang, 'trading/hyperliquid')
     cards = [('trading/hyperliquid', '🐋', t['hl_nav'], t['lead']), ('crypto/gainers-losers', '🚀', GL[lang]['nav'], GL[lang]['d']),
              ('crypto-exchanges/derivatives', '📊', XC[lang]['h_der'], ''),
-             ('memes', '🐸', MEM[lang]['nav'], ''), ('learn', '🎓', LRN[lang]['nav'], '')]
+]
     grid = ''.join(f'<a class="card hcard" href="{url(lang, k)}"><span>{ic}</span><b>{esc(h)}</b>{f"<small>{esc(s[:120])}</small>" if s else ""}</a>' for k, ic, h, s in cards if k.startswith('trading/') or has_page(lang, k))
     ph = T['ph']
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(t["nav"])}</nav>'
             f'<h1>{esc(t["hub_h1"])}</h1><p class="lead">{esc(t["hub_lead"])}</p><div class="hgrid">{grid}</div>'
             f'<div id="hl" data-hub="1" data-cfg="{esc(json.dumps({k: t[k] for k in ("long", "short", "longs", "shorts", "tracked", "m_open", "m_add", "m_close", "m_liq", "m_none")}, ensure_ascii=False))}" data-tr="{url(lang, "trading/hyperliquid/trader")}">'
-            f'<section class="section"><h2><a href="{hl_url}">🐋 {esc(t["s_coins"])}</a></h2><div class="hlcoins" id="hlcoins">{T["coins"]}</div></section>'
+            f'<section class="section"><h2><a href="{hl_url}">🐋 {esc(t["s_coins"])}</a></h2>{hl_sum(lang, d)}<div class="hlcoins" id="hlcoins">{T["coins"]}</div></section>'
             f'<section class="section card hlsec" id="hlpos"><div class="hlhd"><h2>{esc(t["s_pos"])}</h2><a href="{hl_url}">{esc(t["all"])} →</a></div><div class="tw"><table class="mt hlt"><thead>{ph}</thead><tbody>{T["pos"]}</tbody></table></div></section>'
-            f'<section class="section card hlsec" id="hlnear"><div class="hlhd"><h2>⚠️ {esc(t["s_near"])}</h2><a href="{hl_url}">{esc(t["all"])} →</a></div><div class="tw"><table class="mt hlt"><thead>{ph}</thead><tbody>{T["near"]}</tbody></table></div></section>'
-            f'<p class="warnbox">⚠️ {esc(t["risk"])}</p></div>')
+            f'</div>')
     return shell(lang, 'trading', f'{t["hub_h1"]} | {BRAND}', t['hub_lead'][:160], body, {'_sec': 'trading'}, ver)
 
 
@@ -2696,9 +2706,8 @@ def lc_page(lang, tab='mcap', mkt=None, ver=None, pg=1):
             f'<p class="note">{esc(t["note"])} {UPDATED[:10]}</p>')
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": h1,
           "itemListElement": [{"@type": "ListItem", "position": k + 1, "name": nm(A[i], 'en'), "url": SITE + aurl(lang, i)} for k, i in enumerate(ids[:20])]}
-    if pg > 1:   # owner 2026-11-28: deeper pages stay open for people and crawl links, but out of the index (near-duplicates)
-        return paged_path(path, pg), shell(lang, paged_path(path, pg), f'{ttl} — {pg} | {BRAND}', desc, body, {}, ver, [ld]).replace(
-            '<link rel="canonical"', '<meta name="robots" content="noindex, follow"><link rel="canonical"', 1)
+    if pg > 1:   # 2026-12-02 (owner): indexable again — pages 2+ had real impressions before 28.11 (the noindex of 28.11 is reverted)
+        return paged_path(path, pg), shell(lang, paged_path(path, pg), f'{ttl} — {pg} | {BRAND}', desc, body, {}, ver, [ld])
     return path, shell(lang, path, f'{ttl} | {BRAND}', desc, body, {}, ver, [ld])
 
 
@@ -3764,7 +3773,7 @@ def asset(aid, lang, ver):
         lead_top = f'<p class="lead" style="margin-top:10px">{ml}{"" if lang in ("ja", "zh") else "."}</p>'
     else:
         lead_top = dca_lead
-    body = (f'{head}{lead_top}{hot_block(lang, aid)}<div class="chartside section">{tv}{side_block(lang, aid)}</div>{qconv(lang, aid)}{(whale_box(lang, hl_coin(aid)) if hl_coin(aid) else '') if cr else ''}{coin_markets_block(lang, aid) if cr else ""}{'' if 'timeline' in tech_news else hot_more(lang, aid)}{stock_block(lang, aid)}{analysis_block(lang, aid)}{offer_card(lang, 'asset-' + aid) if cr else ''}{'' if cr else xoffer_ph(lang)}{tg_card(lang, 'asset-' + a['cat'])}{dca_lead if cr else ""}<div class="stats sfit">{stat_cards}{lump_cards}</div>{long_block(lang, aid)}{seas_block(lang, aid)}{calc_block(lang)}{tech_news}{"" if cr else coin_markets_block(lang, aid)}'
+    body = (f'{head}{lead_top}{hot_block(lang, aid)}<div class="chartside section">{tv}{side_block(lang, aid)}</div>{qconv(lang, aid)}{(whale_box(lang, hl_coin(aid)) if hl_coin(aid) else '') if cr else ''}{coin_markets_block(lang, aid) if cr else ""}{'' if 'timeline' in tech_news else hot_more(lang, aid)}{stock_block(lang, aid)}{analysis_block(lang, aid)}{offer_card(lang, 'asset-' + aid) if cr else ''}{'' if cr or analysis_block(lang, aid) else xoffer_ph(lang)}{tg_card(lang, 'asset-' + a['cat'])}{dca_lead if cr else ""}<div class="stats sfit">{stat_cards}{lump_cards}</div>{long_block(lang, aid)}{seas_block(lang, aid)}{calc_block(lang)}{tech_news}{"" if cr else coin_markets_block(lang, aid)}'
             f'<div class="cols2 section"><section class="card"><h2>{S["a_periods"].format(**fe)}</h2>{ptable}</section>'
             f'<section class="card faq"><h2>{S["faq"]}</h2>' + ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(x)}</p></details>' for q, x in faq) + '</section></div>'
             + (f'<section class="section">{table_block(lang, peers, esc(KS[lang]["peers"]), interactive=False)}</section>' if (peers := stock_peers(aid)) else '') +
@@ -4315,7 +4324,7 @@ ABOUT = {
 
 def about_page(lang, ver):
     h1, secs = ABOUT[lang]
-    body = f'<article class="art"><h1>{esc(h1)}</h1><div class="artbody">' + ''.join(f'<h2>{esc(h)}</h2><p>{esc(t)}</p>' for h, t in secs) + f'<p><a href="{pol_url(lang)}">{esc(ACT[lang]["pol"])} →</a></p></div></article>'
+    body = f'<article class="art"><h1>{esc(h1)}</h1><div class="artbody">' + ''.join(f'<h2>{esc(h)}</h2><p>{esc(t)}</p>' for h, t in secs) + f'<p><a href="{pol_url(lang)}">{esc(ACT[lang]["pol"])} →</a></p><p class="muted" style="font-size:13px">Flags: <a href="https://github.com/jdecked/twemoji" rel="nofollow noopener" target="_blank">Twemoji</a> (CC-BY 4.0)</p></div></article>'
     org = {"@context": "https://schema.org", "@type": "Organization", "name": BRAND, "url": SITE + '/', "logo": SITE + '/assets/icon-512.png', "sameAs": [u for _, u in SOCIAL]}
     return shell(lang, 'about', f'{h1} | {BRAND}', secs[0][1], body, {}, ver, [org])
 
@@ -5964,8 +5973,6 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
         small exchanges in the 18 extra languages."""
         if p in A:
             return not p.isascii() and lang not in ('zh', 'ja', 'ko')
-        if isinstance(p, str) and p.startswith('largest-companies/') and p.rsplit('/', 1)[-1].isdigit():
-            return True   # ranking pages 2+ are noindex (owner 2026-11-28)
         if isinstance(p, str) and p.startswith('crypto-exchanges/') and lang not in ('uk', 'en') and XTOP:
             return p.split('/')[1] not in XTOP
         return False
