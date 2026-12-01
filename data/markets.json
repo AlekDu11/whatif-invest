@@ -12814,5 +12814,23 @@
 "yahoo": "ASX",
 "name": "ASE Technology Holding Co., Ltd",
 "cat": "stock"
+},
+{
+"tk": "CBRS",
+"yahoo": "CBRS",
+"name": "Cerebras Systems",
+"cat": "stock"
+},
+{
+"tk": "PCVX",
+"yahoo": "PCVX",
+"name": "Vaxcyte",
+"cat": "stock"
+},
+{
+"tk": "OSCR",
+"yahoo": "OSCR",
+"name": "Oscar Health",
+"cat": "stock"
 }
 ]
