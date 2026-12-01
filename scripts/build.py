@@ -49,7 +49,7 @@ from i18n_home2 import HM  # noqa: E402
 from i18n_ks import KS, SECT  # noqa: E402
 from i18n_lcx import LCX  # noqa: E402
 from i18n_trd import TRD  # noqa: E402
-from i18n_side import SIDE  # noqa: E402
+from i18n_side import SIDE, ATHX  # noqa: E402
 from i18n_offer import OFFER_TGW  # noqa: E402
 from i18n_lc import LC, LC_CT  # noqa: E402
 from i18n_mem6 import MEM6  # noqa: E402
@@ -1480,8 +1480,11 @@ def best_by(key, ids):
 def hl_card(lang, aid, label, key, sub):
     m = METRICS[aid]
     sub_ = sub if label == nm(A[aid], lang) else f'{esc(nm(A[aid], lang))} · {sub}'   # no name twice (owner 2026-11-28: coin avatars on the movers cards)
-    return (f'<a class="card" href="{aurl(lang, aid)}"><div class="k">{icon(A[aid])}<b>{esc(label)}</b><span>{esc(A[aid]["tk"])}</span></div>'
-            f'<div class="v {cls(m[key])}">{pct(m[key])}</div><div class="s">{sub_}</div>{spark(m["spark"], 220, 40)}</a>')
+    ch = m.get('chg')   # owner 2026-12-02: richer cards — big icon, live price, 24h chip, bigger chart
+    return (f'<a class="card hlc2" href="{aurl(lang, aid)}"><div class="k">{icon(A[aid], True)}<span class="kn"><b>{esc(label)}</b><small>{esc(A[aid]["tk"])}</small></span></div>'
+            f'<div class="hlrow"><div class="v {cls(m[key])}">{pct(m[key])}</div><div class="hlpr"><span data-p="{aid}">{price(m["price"]) if m.get("price") else ""}</span>'
+            + (f'<em class="{cls(ch)}">24h {pct(ch)}</em>' if ch is not None and key != 'chg' else '') + f'</div></div>'
+            f'<div class="s">{sub_}</div><div class="hlsp">{spark(m["spark"], 240, 56)}</div></a>')
 
 
 TEN = '<em>$10</em>'
@@ -1869,8 +1872,9 @@ def side_block(lang, aid):
     if a['cat'] == 'crypto' and a.get('circ') and a.get('maxs') and a['maxs'] >= a['circ']:
         sh = a['circ'] / a['maxs']
         viz += (f'<div class="sviz"><div class="sbar"><i style="width:{sh * 100:.1f}%"></i></div><div class="svl"><span>{esc(X["issued"].format(p=pctu(sh)))}</span></div></div>')
-    if a.get('ath') and pr and pr < a['ath']:
-        viz += f'<p class="storec" data-fa="{aid}" data-ath="{a["ath"]:.8g}" data-t="{esc(X["torec"])}">{esc(X["torec"].format(p=pctu(1 - pr / a["ath"])))}</p>'
+    rh = (a['ath'] if a.get('ath') and (a['cat'] != 'crypto' or ath_ok(a)) else None) if a['cat'] == 'crypto' else rec_high(aid)[0]   # owner 2026-12-02: every asset, linked to /ath/
+    if rh and pr and pr < rh:
+        viz += (f'<a class="storec" href="{url(lang, "ath")}" data-fa="{aid}" data-ath="{rh:.8g}" data-t="{esc(X["torec"])}">{esc(X["torec"].format(p=pctu(1 - pr / rh)))}</a>')
     head = f'<div class="sideh">{icon(a, True)}<div><h2>{esc(nm(a, lang))} <span class="muted">{esc(a["tk"])}</span></h2>' + (f'<span class="badge">#{a["rank"]}</span>' if a.get('rank') else '') + '</div></div>'
     return (f'<aside class="card side">{head}{body}'
             f'<button class="smore" type="button" data-less="{esc(t["less"])}" hidden>{esc(t["more"])}</button>{viz}'
@@ -3696,6 +3700,16 @@ def asset(aid, lang, ver):
     stat_cards = ''.join(
         f'<div class="card stat"><div class="k">{S["stat"].format(p=lab)}</div><div class="v">{usd_h(x["val"])}</div>'
         f'<div class="s {cls(x["roi"])}">{pct(x["roi"])} <span class="muted">· {S["invested_lc"]} {usd_h(x["inv"])}</span></div></div>' for lab, x in show)
+    # owner 2026-12-02: a clear visual scale instead of 8 grey cards — bars «invested» vs «now» per period + $1,000 lump-sum bars
+    mxv = max([x['val'] for _, x in show] + [x['inv'] for _, x in show] + [1])
+    dbars = ''.join(f'<div class="dcol"><div class="dtop"><b>{usd_h(x["val"])}</b><span class="{cls(x["roi"])}">{pct(x["roi"])}</span></div>'
+                    f'<div class="dbars"><i class="inv" style="height:{(x["inv"] / mxv) ** .5 * 100:.1f}%" title="{esc(S["invested_lc"])}"></i><i class="val {cls(x["roi"])}" style="height:{(x["val"] / mxv) ** .5 * 100:.1f}%"></i></div>'
+                    f'<div class="dlab">{esc(lab)}</div></div>' for lab, x in show)
+    mxl = max([v for _, v, _ in lumps] + [1000])
+    lbars = ''.join(f'<div class="lrow"><span class="ll">{esc(X["lump"].format(p=lab))}</span><span class="lbar"><i class="{cls(r)}" style="width:{v / mxl * 100:.1f}%"></i><em class="lbase" style="left:{1000 / mxl * 100:.1f}%"></em></span>'
+                    f'<b>{usd_h(v)}</b><span class="{cls(r)}">{pct(r)}</span></div>' for lab, v, r in lumps)
+    dviz = (f'<section class="card dviz section"><div class="dhd"><h2>{S["stat"].format(p="").strip(" ·")}</h2><span class="dleg"><i class="inv"></i>{esc(S["invested_lc"])} <i class="val good"></i>{esc(S["now"])}</span></div>'
+            f'<div class="dgrid">{dbars}</div>' + (f'<div class="lump">{lbars}</div>' if lbars else '') + '</section>')
     ptable = (f'<table class="rt"><tr><th>{S["period"]}</th><th>{u["invested"]}</th><th>{S["now"]}</th><th>{S["result"]}</th></tr>' +
               ''.join(f'<tr><td class="a">{lab}</td><td>{usd_h(x["inv"])}</td><td>{usd_h(x["val"])}</td><td class="{cls(x["roi"])}">{pct(x["roi"])}</td></tr>' for lab, x in rows) +
               '</table>')
@@ -3773,7 +3787,7 @@ def asset(aid, lang, ver):
         lead_top = f'<p class="lead" style="margin-top:10px">{ml}{"" if lang in ("ja", "zh") else "."}</p>'
     else:
         lead_top = dca_lead
-    body = (f'{head}{lead_top}{hot_block(lang, aid)}<div class="chartside section">{tv}{side_block(lang, aid)}</div>{qconv(lang, aid)}{(whale_box(lang, hl_coin(aid)) if hl_coin(aid) else '') if cr else ''}{coin_markets_block(lang, aid) if cr else ""}{'' if 'timeline' in tech_news else hot_more(lang, aid)}{stock_block(lang, aid)}{analysis_block(lang, aid)}{offer_card(lang, 'asset-' + aid) if cr else ''}{'' if cr or analysis_block(lang, aid) else xoffer_ph(lang)}{tg_card(lang, 'asset-' + a['cat'])}{dca_lead if cr else ""}<div class="stats sfit">{stat_cards}{lump_cards}</div>{long_block(lang, aid)}{seas_block(lang, aid)}{calc_block(lang)}{tech_news}{"" if cr else coin_markets_block(lang, aid)}'
+    body = (f'{head}{lead_top}{hot_block(lang, aid)}<div class="chartside section">{tv}{side_block(lang, aid)}</div>{qconv(lang, aid)}{(whale_box(lang, hl_coin(aid)) if hl_coin(aid) else '') if cr else ''}{coin_markets_block(lang, aid) if cr else ""}{'' if 'timeline' in tech_news else hot_more(lang, aid)}{stock_block(lang, aid)}{analysis_block(lang, aid)}{offer_card(lang, 'asset-' + aid) if cr else ''}{'' if cr or analysis_block(lang, aid) else xoffer_ph(lang)}{tg_card(lang, 'asset-' + a['cat'])}{dca_lead if cr else ""}{dviz}{long_block(lang, aid)}{seas_block(lang, aid)}{calc_block(lang)}{tech_news}{"" if cr else coin_markets_block(lang, aid)}'
             f'<div class="cols2 section"><section class="card"><h2>{S["a_periods"].format(**fe)}</h2>{ptable}</section>'
             f'<section class="card faq"><h2>{S["faq"]}</h2>' + ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(x)}</p></details>' for q, x in faq) + '</section></div>'
             + (f'<section class="section">{table_block(lang, peers, esc(KS[lang]["peers"]), interactive=False)}</section>' if (peers := stock_peers(aid)) else '') +
@@ -4085,8 +4099,9 @@ def ath_page(lang, ver):
     tabs = ''.join(f'<button type="button" data-k="{k}"{" class=on" if k == "crypto" else ""}>{esc(u[k])}</button>' for k in ('crypto', 'stock', 'etf', 'metal', 'all'))
     bar = (f'<div class="athbar"><div class="seg" id="athk">{tabs}</div><input id="athq" type="search" placeholder="{esc(u["filter"])}" autocomplete="off"></div>'
            f'<p class="muted" id="athn" data-nothing="{esc(u["nothing"])}" data-shown="{esc(u["shown"])}"></p>')
-    body = f'<h1>{esc(t["a_h1"])}</h1><p class="lead">{esc(t["a_d"])}</p>{lead}{poly_block(lang)}<section class="section" id="athx">{bar}{table}<div id="athp"></div></section>{hist}'
-    return shell(lang, 'ath', f'{t["a_h1"]} | {BRAND}', t['a_d'], body, {}, ver)
+    ah1, ad = ATHX[lang][0], ATHX[lang][1].format(n=f'{len(ORDERED) - 3:,}'.replace(',', ' '))   # owner 2026-12-02: all assets, not only crypto
+    body = f'<h1>{esc(ah1)}</h1><p class="lead">{esc(ad)}</p>{lead}{poly_block(lang)}<section class="section" id="athx">{bar}{table}<div id="athp"></div></section>{hist}'
+    return shell(lang, 'ath', f'{ah1} | {BRAND}', ad[:158], body, {}, ver)
 
 
 HALVINGS = [(210000, '2012-11-28', 50, 25), (420000, '2016-07-09', 25, 12.5), (630000, '2020-05-11', 12.5, 6.25), (840000, '2024-04-20', 6.25, 3.125)]
