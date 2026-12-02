@@ -12,6 +12,12 @@ Task: twice a day (10:19 and 16:19 Kyiv) turn real Google Search Console queries
 ~~NEXT (2026-11-22): largest UK companies~~ — done 2026-11-23 (largest-uk-companies, en ja ru uk); — top 10 companies in uk 8/19.2, biggest uk companies by market cap 6/19.8, largest uk businesses 5/13.2, large uk companies 5/16.2, largest uk companies 4/12.8, top 10 british companies 4/17, biggest companies in the uk 4/20, richest companies in the uk 4/24.2, イギリス 有名企業 4/8, イギリス 企業ランキング 2/4 (1 click) — ~70 impr (en, ja); check it does not cannibalise /largest-companies/ uk page.
 Other big uncovered groups seen 2026-11-20: how to buy bitcoin in ja/es/fr/pt/tr/vi (many queries, pos 16–70 — check whether the existing how-to-buy-bitcoin posts can be improved on a Sunday); «s p500 etf» 136 / 10 (best-sp500-etf exists — Sunday candidate); «dex crypto» 15 / 19 (what-is-a-dex exists).
 
+- [ ] Bitcoin halving: dates of all halvings + when is the next one (2028), what the price did after each — queries: proximo halving bitcoin 7/76.3; ビットコイン 半減期 一覧 6/76.8 (GSC 28 d, read 2026-12-02) — languages: es, ja, en (Learn PLAN step 15 plans a lesson; this is the dated search article) (added 2026-12-02 by indexing task)
+- [ ] World oil price chart in Thai — Brent vs WTI, analysis, how to trade oil (ราคาน้ำมันโลก กราฟ) — queries: ราคาน้ำมันโลก กราฟ 8/47.4; ราคาน้ำมันดิบ 8/56.4; กราฟ ราคาน้ำมัน โลก 7/67.9; วิเคราะห์ brent 6/62.0; วิเคราะห์ wti 5/47.4; เทรด brent 4/42.8; nền tảng giao dịch dầu 6/33.8 (vi); quotazione petrolio 10/9.1 (it) — languages: th, vi, en (added 2026-12-02 by indexing task)
+- [ ] Copper price today — why copper moves, chart, how to invest in copper (miners, ETFs) — queries: copper 14/51.7; precio del cobre 6/89.2 — languages: en, es (added 2026-12-02 by indexing task)
+- [ ] Apple market cap — history and today, vs Nvidia/Microsoft (капитализация Nvidia) — queries: market capitalization of apple 7/74.0; apple market cap 6/71.7; apple market capitalisation 5/69.8; market cap of apple 5/79.4; nvidia капитализация 7/10.7; капитализация nvidia 7/23.7 — languages: en, ru (added 2026-12-02 by indexing task)
+- [ ] Quanto vale 1 bitcoin in euro — BTC/EUR today, history, how to convert — queries: convertitore bitcoin euro 8/34.1; 1 bitcoin in euro 8/63.4; btc eur 8/73.9; bitcoin euro 7/87.0; btc / eur 6/69.8; convertitore euro bitcoin 5/54.6; valore bitcoin euro 5/86.4 — languages: it, en, de (added 2026-12-02 by indexing task)
+
 ## Log
 date | topic | queries (impr / pos) | languages | slugs | status
 ---|---|---|---|---|---
