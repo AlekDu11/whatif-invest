@@ -42,7 +42,7 @@ The hub /learn/ lists them by track and step; each lesson links to the next one.
 ## stocks — Stocks and ETFs
 1. ✅ 2026-11-28 (what-is-a-stock, all 20 languages) What a stock is, in plain words
 2. ✅ 2026-11-28 (etfs-and-index-funds, all 20 languages) ETFs and index funds: the simplest way to own hundreds of companies
-3. How to buy your first stock or ETF (brokers by country: link {lang}/stocks-<country>/ and our broker pages)
+3. ✅ 2026-12-02 (how-to-buy-your-first-stock-or-etf, all 20 languages) How to buy your first stock or ETF (brokers by country: link {lang}/stocks-<country>/ and our broker pages)
 4. Dividends: how companies pay you
 5. What the S&P 500 is and why everyone compares to it ({lang}/spy/)
 6. How a stock exchange works: NYSE, Nasdaq and your local exchange, trading hours, tickers
@@ -126,7 +126,7 @@ The hub /learn/ lists them by track and step; each lesson links to the next one.
 ## memes — recurring (owner 2026-11-23)
 - GLOSSARY: data/glossary/en.json is the memecoin glossary (/memes/glossary/). Every run, translate it into 2 languages that do not have data/glossary/<lang>.json yet (same ids and order; natural native phrasing; keep terms like «rug pull» in Latin script where locals use them, explain them). Done: uk ru es pt (2026-11-23), de fr (2026-11-24), it pl (2026-11-24), tr nl (2026-11-24), id vi (2026-11-24), th hi (2026-11-25), ja ko (2026-11-25), zh ar (2026-11-26), fil (2026-11-26) — all 20 languages done. A language without its own file shows English with noindex, so each translation makes a new indexable page.
 - GUIDE (owner 2026-11-24): content/guide/<lang>.md is the beginner's guide in all 20 languages (done). When a feature is added or removed, update en.md and the other 19 in the same run.
-- MONTHLY (first run on or after the 2nd of each month): «Memecoin hall of fame and graveyard — <Month YYYY>»: the 5 memecoins that rose most and the 5 loudest collapses/rug pulls of the past month, dated facts with sources, «what beginners can learn», links to {lang}/memes/; category learn, track memes, in all 20 languages.
+- MONTHLY (first run on or after the 2nd of each month): «Memecoin hall of fame and graveyard — <Month YYYY>»: the 5 memecoins that rose most and the 5 loudest collapses/rug pulls of the past month, dated facts with sources, «what beginners can learn», links to {lang}/memes/; category learn, track memes, in all 20 languages. Done: November 2026 ✅ 2026-12-02 (memecoin-hall-of-fame-graveyard-november-2026, all 20 languages; step: 21 so monthly reports sort after the 20 lessons and do not count toward 20).
 
 
 ## Trading folder (owner 2026-11-23: new folder, track: trading — fill it after the current queue, plain language, risks first)
