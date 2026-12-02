@@ -4,8 +4,10 @@ description: Pumanaw si Warren Buffett noong Disyembre 1, 2026 sa edad na 96, ay
 date: 2026-12-02 00:30
 tags: stocks, investors
 assets: brk-b, aapl, ko
-updated: 2026-12-02 01:15
+updated: 2026-12-02 06:55
 ---
+**Update, Disyembre 2, 06:55 UTC:** Bumaba nang mga 1% ang class B shares ng Berkshire Hathaway sa after-hours trading noong Martes, sa humigit-kumulang $569 mula sa closing price na $574.13, ayon sa Yahoo Finance — mas maliit nang husto kaysa sa 4.9% na pagbagsak sa isang araw noong Mayo 2025, nang sabihin ni Buffett na bababa siya bilang CEO. Ang unang tunay na pagsubok ay ang pagbubukas ng merkado ng US sa Miyerkules (14:30 UTC). Sa katapusan ng Setyembre, may hawak ang Berkshire na mahigit $350 bilyon na cash at short-term US Treasuries, at bumili ito pabalik ng sarili nitong stock na nagkakahalaga ng $9.6 bilyon noong Hulyo–Setyembre. Matapos ibigay ang mga 9.2 milyong class B shares sa apat na family foundation noong Nobyembre 16, may hawak pa si Buffett na 182,140 class A at 1,162 class B shares; mapupunta ang mga ito sa mga foundation pagsapit ng 2034.
+
 **Update, Disyembre 2, 01:15 UTC:** Dumarating ang mga pagpupugay mula sa iba't ibang panig ng mundo. Isinulat ni Greg Abel, kapalit ni Buffett bilang CEO, na itatala ng kasaysayan si Warren bilang pinakadakilang investor sa lahat ng panahon. Tinawag siya ni Bill Gates na mahal na kaibigan, mentor at parang ama, at sinasabi ng mga investor, mula kay Michael Burry hanggang kay Liz Ann Sonders ng Schwab, na ipinakita niyang hindi kailangang maging komplikado ang pag-iinvest. Wala pang inihahayag ang Berkshire na plano para sa burol, libing o memorial, at hindi rin nito binanggit ang sanhi ng pagkamatay. Lumabas ang balita pagkatapos magsara ang merkado ng US, kaya ang Miyerkules, Disyembre 2, ang unang araw ng kalakalan para sa shares ng Berkshire mula nang pumanaw siya.
 
 Pumanaw noong Martes, Disyembre 1, 2026, sa edad na 96, si Warren Buffett, ang nagpalago sa isang bumabagsak na textile mill hanggang maging Berkshire Hathaway, isa sa pinakamahahalagang kompanya sa mundo. Sinabi ng Berkshire Hathaway na payapa siyang pumanaw at hindi nito binanggit ang sanhi.
@@ -30,6 +32,8 @@ Ang Berkshire Hathaway (class B) ay nagte-trade sa {{price:brk-b}}, na may marke
 Simple ang pinakakilalang payo ni Buffett sa mga ordinaryong tao: bumili ng murang S&P 500 index fund at ipagpatuloy ang pagbili sa loob ng maraming taon. Ang ganitong balita ay maaaring magpagalaw-galaw sa presyo ng stock sa loob ng ilang araw, pero hindi nagbabago nang magdamag ang mga negosyo ng Berkshire — mga insurer, ang BNSF railroad, at mga kompanya ng enerhiya. Hindi hula sa hinaharap ang nakaraang resulta.
 
 ## Mga pinagmulan
+- [Startup Fortune — Halos hindi gumalaw ang shares ng Berkshire Hathaway matapos pumanaw si Buffett](https://startupfortune.com/berkshire-hathaway-shares-barely-move-after-warren-buffetts-death-at-96/)
+- [Longbridge — Pumanaw si Buffett, bumaba nang 1% ang Berkshire sa after-hours](https://longbridge.com/en/news/307431637)
 - [Yahoo Finance — Mga pagpupugay at reaksyon mula kina Greg Abel, Tim Cook at iba pa (live)](https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html)
 
 - [ABC News — Pumanaw sa edad na 96 si Warren Buffett, alamat na investor at philanthropist](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)

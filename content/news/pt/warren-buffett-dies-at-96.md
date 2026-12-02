@@ -4,8 +4,10 @@ description: Warren Buffett morreu em 1º de dezembro de 2026, aos 96 anos. Greg
 date: 2026-12-02 00:30
 tags: stocks, investors
 assets: brk-b, aapl, ko
-updated: 2026-12-02 01:15
+updated: 2026-12-02 06:55
 ---
+**Atualização, 2 de dezembro, 06:55 UTC:** As ações classe B da Berkshire Hathaway recuaram cerca de 1% no after-market de terça-feira, para aproximadamente US$ 569, ante um fechamento de US$ 574,13, segundo o Yahoo Finance — bem menos que a queda de 4,9% em um único dia em maio de 2025, quando Buffett anunciou que deixaria o cargo de CEO. A abertura do mercado americano na quarta-feira (14:30 UTC) é o primeiro teste de verdade. No fim de setembro, a Berkshire tinha mais de US$ 350 bilhões em caixa e títulos do Tesouro de curto prazo e recomprou US$ 9,6 bilhões em ações próprias entre julho e setembro. Depois de doar cerca de 9,2 milhões de ações classe B a quatro fundações da família em 16 de novembro, Buffett ainda tinha 182.140 ações classe A e 1.162 classe B, que vão para essas fundações até 2034.
+
 **Atualização, 2 de dezembro, 01:15 UTC:** As homenagens chegam de todos os lados. Greg Abel, sucessor de Buffett como CEO, escreveu que a história vai lembrar Warren como o maior investidor de todos os tempos. Bill Gates o chamou de amigo querido, mentor e figura paterna, e investidores, de Michael Burry a Liz Ann Sonders, da Schwab, dizem que ele mostrou que investir não precisa ser complicado. A Berkshire não anunciou cerimônia fúnebre ou memorial nem a causa da morte. A notícia saiu depois do fechamento do mercado americano, então quarta-feira, 2 de dezembro, é o primeiro pregão das ações da Berkshire desde a morte dele.
 
 Warren Buffett, que transformou uma tecelagem falida na Berkshire Hathaway, uma das empresas mais valiosas do mundo, morreu na terça-feira, 1º de dezembro de 2026, aos 96 anos. A Berkshire Hathaway disse que ele faleceu em paz e não informou a causa.
@@ -30,6 +32,8 @@ A Berkshire Hathaway (classe B) está em {{price:brk-b}}, com valor de mercado d
 O conselho mais famoso dele para pessoas comuns era simples: comprar um fundo de índice barato do S&P 500 e continuar comprando por anos. Uma notícia assim pode mexer com a ação por alguns dias, mas os negócios da Berkshire — seguradoras, a ferrovia BNSF, energia — não mudam da noite para o dia. Resultados passados não são previsão.
 
 ## Fontes
+- [Startup Fortune — Ações da Berkshire Hathaway quase não se mexem após a morte de Buffett](https://startupfortune.com/berkshire-hathaway-shares-barely-move-after-warren-buffetts-death-at-96/)
+- [Longbridge — Buffett morre e Berkshire cai 1% no after-market](https://longbridge.com/en/news/307431637)
 - [Yahoo Finance — Homenagens e reações de Greg Abel, Tim Cook e outros (ao vivo)](https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html)
 
 - [ABC News — Warren Buffett dies at 96](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)
