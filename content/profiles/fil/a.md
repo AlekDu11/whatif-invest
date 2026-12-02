@@ -40,7 +40,7 @@ Ang mga pangunahing karibal ng Agilent ay Thermo Fisher Scientific, Waters, Dana
 
 ## Ano ang ibig sabihin nito kung regular kang bumibili
 
-Ipinapakita ng Agilent ang dalawang mukha ng paghawak ng iisang stock nang matagal. Ang bumili sa tuktok noong 2000 ay naghintay ng mga dalawang dekada para lang makabawi sa presyo, habang ang patuloy na bumili sa mga masasamang taon ay nagbayad ng mas mababang average na presyo. Ngayon ay malapit na naman sa rekord ang stock. Hindi garantiya ng mga nakaraang resulta ang kita sa hinaharap.
+Ipinapakita ng Agilent ang dalawang mukha ng paghawak ng iisang stock nang matagal. Ang bumili sa tuktok noong 2000 ay naghintay ng mga dalawang dekada para lang makabawi sa presyo, habang ang patuloy na bumili sa mga masasamang taon ay nagbayad ng mas mababang average na presyo. Hindi garantiya ng mga nakaraang resulta ang kita sa hinaharap.
 
 *Hindi ito payo sa pamumuhunan.*
 

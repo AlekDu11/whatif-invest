@@ -40,7 +40,7 @@ Les principaux rivaux d'Agilent sont Thermo Fisher Scientific, Waters, Danaher, 
 
 ## Ce que cela signifie si vous achetez régulièrement
 
-Agilent montre les deux faces de la détention d'une seule action sur le long terme. Celui qui a acheté au sommet de 2000 a attendu une vingtaine d'années rien que pour revenir à son prix d'achat, tandis que celui qui a acheté régulièrement pendant les mauvaises années a payé des prix moyens bien plus bas. Aujourd'hui, l'action est de nouveau proche d'un record. Les performances passées ne préjugent pas des performances futures.
+Agilent montre les deux faces de la détention d'une seule action sur le long terme. Celui qui a acheté au sommet de 2000 a attendu une vingtaine d'années rien que pour revenir à son prix d'achat, tandis que celui qui a acheté régulièrement pendant les mauvaises années a payé des prix moyens bien plus bas. Les performances passées ne préjugent pas des performances futures.
 
 *Ceci n'est pas un conseil en investissement.*
 

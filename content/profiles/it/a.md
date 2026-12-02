@@ -40,7 +40,7 @@ I principali rivali di Agilent sono Thermo Fisher Scientific, Waters, Danaher, S
 
 ## Cosa significa se compri con regolarità
 
-Agilent mostra entrambe le facce del tenere un singolo titolo a lungo. Chi ha comprato al picco del 2000 ha aspettato circa vent'anni solo per tornare in pari sul prezzo, mentre chi ha comprato con costanza durante gli anni difficili ha pagato prezzi medi molto più bassi. Oggi il titolo è di nuovo vicino a un record. I risultati passati non garantiscono rendimenti futuri.
+Agilent mostra entrambe le facce del tenere un singolo titolo a lungo. Chi ha comprato al picco del 2000 ha aspettato circa vent'anni solo per tornare in pari sul prezzo, mentre chi ha comprato con costanza durante gli anni difficili ha pagato prezzi medi molto più bassi. I risultati passati non garantiscono rendimenti futuri.
 
 *Non è una consulenza finanziaria.*
 

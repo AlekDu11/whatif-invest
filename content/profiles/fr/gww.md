@@ -10,7 +10,7 @@ kind: analysis
 > - Ventes : 5,18 milliards $ au T3 2026, +11,3 % sur un an (+14,9 % à nombre de jours comparable).
 > - Le bénéfice ajusté par action a progressé de 22,8 % à 12,54 $ ; la prévision 2026 a été relevée à 47–48 $.
 > - Le dividende a été relevé de 10 % à 2,49 $ par trimestre — la 55e année de hausse consécutive.
-> - L'action a atteint un record d'environ 1 521 $ le 4 novembre 2026 et a clôturé à 1 359 $ le 20 novembre, environ 11 % plus bas.
+> - Record : {{ath:gww}} ({{athd:gww}}), {{fromath:gww}} depuis
 
 ## Comment elle gagne de l'argent
 

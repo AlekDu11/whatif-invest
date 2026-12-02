@@ -10,7 +10,7 @@ kind: analysis
 > - Vendite: 5,18 miliardi $ nel 3° trimestre 2026, +11,3% su base annua (+14,9% a giorni lavorativi comparabili).
 > - L'utile rettificato per azione è salito del 22,8% a 12,54 $; la previsione 2026 è stata alzata a 47–48 $.
 > - Il dividendo è stato aumentato del 10% a 2,49 $ a trimestre — il 55° anno consecutivo di aumenti.
-> - Il titolo ha toccato un record di circa 1.521 $ il 4 novembre 2026 e il 20 novembre ha chiuso a 1.359 $, circa l'11% più in basso.
+> - Massimo storico: {{ath:gww}} ({{athd:gww}}), {{fromath:gww}} da lì
 
 ## Come guadagna
 

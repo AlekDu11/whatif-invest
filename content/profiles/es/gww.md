@@ -10,7 +10,7 @@ kind: analysis
 > - Ventas: 5.181 millones de dólares en el 3T 2026, un 11,3% más que hace un año (+14,9% en términos comparables por día hábil).
 > - El beneficio ajustado por acción subió un 22,8%, hasta 12,54 $; la previsión para 2026 se elevó a 47–48 $.
 > - El dividendo subió un 10%, a 2,49 $ por trimestre: el 55.º año seguido de aumentos.
-> - La acción marcó un récord de unos 1.521 $ el 4 de noviembre de 2026 y cerró a 1.359 $ el 20 de noviembre, alrededor de un 11% menos.
+> - Máximo histórico: {{ath:gww}} ({{athd:gww}}), {{fromath:gww}} desde él
 
 ## Cómo gana dinero
 

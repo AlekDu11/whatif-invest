@@ -40,7 +40,7 @@ De belangrijkste rivalen van Agilent zijn Thermo Fisher Scientific, Waters, Dana
 
 ## Wat het betekent als je regelmatig koopt
 
-Agilent laat beide kanten zien van lang één aandeel aanhouden. Wie op de top van 2000 kocht, wachtte zo'n twintig jaar om alleen al op de koers quitte te spelen, terwijl wie gestaag doorkocht in de slechte jaren veel lagere gemiddelde prijzen betaalde. Vandaag staat het aandeel weer dicht bij een record. Resultaten uit het verleden bieden geen garantie voor de toekomst.
+Agilent laat beide kanten zien van lang één aandeel aanhouden. Wie op de top van 2000 kocht, wachtte zo'n twintig jaar om alleen al op de koers quitte te spelen, terwijl wie gestaag doorkocht in de slechte jaren veel lagere gemiddelde prijzen betaalde. Resultaten uit het verleden bieden geen garantie voor de toekomst.
 
 *Geen beleggingsadvies.*
 

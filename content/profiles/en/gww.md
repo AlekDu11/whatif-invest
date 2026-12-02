@@ -10,7 +10,7 @@ kind: analysis
 > - Sales: $5.18 billion in Q3 2026, +11.3% a year (+14.9% on a comparable daily basis).
 > - Adjusted earnings per share rose 22.8% to $12.54; the 2026 forecast was raised to $47–48.
 > - The dividend was raised 10% to $2.49 a quarter — the 55th year in a row of increases.
-> - The stock hit a record of about $1,521 on 4 November 2026 and closed at $1,359 on 20 November, about 11% lower.
+> - Record high: {{ath:gww}} ({{athd:gww}}), {{fromath:gww}} from it
 
 ## How it makes money
 

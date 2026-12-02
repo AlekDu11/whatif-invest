@@ -10,7 +10,7 @@ Ibinebenta ng **W. W. Grainger** ang mga simpleng bagay na kailangan ng mga nego
 > - Benta: $5.18 bilyon sa Q3 2026, +11.3% kada taon (+14.9% sa maihahambing na daily basis).
 > - Tumaas nang 22.8% sa $12.54 ang adjusted earnings per share; itinaas sa $47–48 ang forecast para sa 2026.
 > - Itinaas nang 10% ang dividend sa $2.49 kada quarter — ika-55 sunod na taon ng pagtaas.
-> - Umabot ang stock sa record na mga $1,521 noong 4 Nobyembre 2026 at nagsara sa $1,359 noong 20 Nobyembre, mga 11% na mas mababa.
+> - Pinakamataas na presyo: {{ath:gww}} ({{athd:gww}}), {{fromath:gww}} mula roon
 
 ## Paano ito kumikita
 

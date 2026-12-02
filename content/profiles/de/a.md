@@ -40,7 +40,7 @@ Die wichtigsten Rivalen von Agilent sind Thermo Fisher Scientific, Waters, Danah
 
 ## Was das bedeutet, wenn du regelmäßig kaufst
 
-Agilent zeigt beide Seiten, wenn man eine einzelne Aktie lange hält. Wer auf dem Hoch von 2000 kaufte, wartete rund zwei Jahrzehnte, nur um beim Kurs wieder auf null zu kommen – wer dagegen in den schlechten Jahren stetig kaufte, zahlte deutlich niedrigere Durchschnittspreise. Heute liegt die Aktie wieder nahe einem Rekord. Vergangene Ergebnisse garantieren keine zukünftigen Renditen.
+Agilent zeigt beide Seiten, wenn man eine einzelne Aktie lange hält. Wer auf dem Hoch von 2000 kaufte, wartete rund zwei Jahrzehnte, nur um beim Kurs wieder auf null zu kommen – wer dagegen in den schlechten Jahren stetig kaufte, zahlte deutlich niedrigere Durchschnittspreise. Vergangene Ergebnisse garantieren keine zukünftigen Renditen.
 
 *Keine Anlageberatung.*
 

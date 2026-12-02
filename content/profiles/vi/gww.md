@@ -10,7 +10,7 @@ kind: analysis
 > - Doanh số: 5,18 tỷ USD trong quý 3/2026, tăng 11,3% so với cùng kỳ (+14,9% theo số ngày bán hàng tương đương).
 > - Lợi nhuận điều chỉnh mỗi cổ phiếu tăng 22,8% lên 12,54 USD; dự báo năm 2026 được nâng lên 47–48 USD.
 > - Cổ tức tăng 10% lên 2,49 USD mỗi quý — năm thứ 55 liên tiếp tăng.
-> - Cổ phiếu lập kỷ lục khoảng 1.521 USD ngày 4/11/2026 và đóng cửa ở 1.359 USD ngày 20/11, thấp hơn khoảng 11%.
+> - Đỉnh kỷ lục: {{ath:gww}} ({{athd:gww}}), cách đỉnh {{fromath:gww}}
 
 ## Grainger kiếm tiền thế nào
 

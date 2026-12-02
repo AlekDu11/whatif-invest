@@ -10,7 +10,7 @@ kind: analysis
 > - Penjualan: $5,18 miliar di Q3 2026, naik 11,3% per tahun (+14,9% dengan basis harian yang sebanding).
 > - Laba per saham yang disesuaikan naik 22,8% menjadi $12,54; proyeksi 2026 dinaikkan menjadi $47–48.
 > - Dividen dinaikkan 10% menjadi $2,49 per kuartal — kenaikan selama 55 tahun berturut-turut.
-> - Saham mencetak rekor sekitar $1.521 pada 4 November 2026 dan ditutup di $1.359 pada 20 November, sekitar 11% lebih rendah.
+> - Rekor tertinggi: {{ath:gww}} ({{athd:gww}}), {{fromath:gww}} dari rekor itu
 
 ## Cara menghasilkan uang
 

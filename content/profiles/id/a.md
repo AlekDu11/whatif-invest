@@ -40,7 +40,7 @@ Pesaing utama Agilent adalah Thermo Fisher Scientific, Waters, Danaher, Shimadzu
 
 ## Artinya jika Anda membeli secara rutin
 
-Agilent menunjukkan dua sisi dari memegang satu saham dalam waktu lama. Orang yang membeli di puncak tahun 2000 harus menunggu sekitar dua dekade hanya untuk balik modal dari sisi harga, sedangkan orang yang membeli secara rutin selama tahun-tahun buruk membayar harga rata-rata yang jauh lebih rendah. Saat ini sahamnya kembali mendekati rekor. Hasil masa lalu tidak menjamin hasil di masa depan.
+Agilent menunjukkan dua sisi dari memegang satu saham dalam waktu lama. Orang yang membeli di puncak tahun 2000 harus menunggu sekitar dua dekade hanya untuk balik modal dari sisi harga, sedangkan orang yang membeli secara rutin selama tahun-tahun buruk membayar harga rata-rata yang jauh lebih rendah. Hasil masa lalu tidak menjamin hasil di masa depan.
 
 *Bukan nasihat investasi.*
 

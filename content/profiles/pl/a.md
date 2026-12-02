@@ -40,7 +40,7 @@ Głównymi rywalami Agilent są Thermo Fisher Scientific, Waters, Danaher, Shima
 
 ## Co to oznacza, jeśli kupujesz regularnie
 
-Agilent pokazuje obie strony długiego trzymania jednej akcji. Kto kupił na szczycie w 2000 roku, czekał około dwóch dekad, by samą ceną wyjść na zero, a kto kupował systematycznie przez złe lata, płacił znacznie niższe średnie ceny. Dziś akcje znów są blisko rekordu. Wyniki z przeszłości nie gwarantują przyszłych zysków.
+Agilent pokazuje obie strony długiego trzymania jednej akcji. Kto kupił na szczycie w 2000 roku, czekał około dwóch dekad, by samą ceną wyjść na zero, a kto kupował systematycznie przez złe lata, płacił znacznie niższe średnie ceny. Wyniki z przeszłości nie gwarantują przyszłych zysków.
 
 *To nie jest porada inwestycyjna.*
 

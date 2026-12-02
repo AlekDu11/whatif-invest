@@ -40,7 +40,7 @@ Agilent'in başlıca rakipleri Thermo Fisher Scientific, Waters, Danaher, Shimad
 
 ## Düzenli alım yapıyorsanız bu ne anlama geliyor
 
-Agilent, tek bir hisseyi uzun süre tutmanın iki yüzünü de gösteriyor. 2000 zirvesinde alan biri yalnızca fiyat bazında başa baş gelmek için yaklaşık yirmi yıl bekledi; kötü yıllar boyunca düzenli alan biri ise çok daha düşük ortalama fiyatlar ödedi. Bugün hisse yine rekora yakın. Geçmiş sonuçlar gelecekteki getirileri garanti etmez.
+Agilent, tek bir hisseyi uzun süre tutmanın iki yüzünü de gösteriyor. 2000 zirvesinde alan biri yalnızca fiyat bazında başa baş gelmek için yaklaşık yirmi yıl bekledi; kötü yıllar boyunca düzenli alan biri ise çok daha düşük ortalama fiyatlar ödedi. Geçmiş sonuçlar gelecekteki getirileri garanti etmez.
 
 *Yatırım tavsiyesi değildir.*
 

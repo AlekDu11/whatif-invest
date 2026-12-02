@@ -40,7 +40,7 @@ Agilent's main rivals are Thermo Fisher Scientific, Waters, Danaher, Shimadzu an
 
 ## What it means if you buy regularly
 
-Agilent shows both sides of holding one stock for a long time. Someone who bought at the 2000 peak waited about two decades to break even on the price alone, while someone buying steadily through the bad years paid far lower average prices. Today the stock is near a record again. Past results do not guarantee future returns.
+Agilent shows both sides of holding one stock for a long time. Someone who bought at the 2000 peak waited about two decades to break even on the price alone, while someone buying steadily through the bad years paid far lower average prices. Past results do not guarantee future returns.
 
 *Not investment advice.*
 

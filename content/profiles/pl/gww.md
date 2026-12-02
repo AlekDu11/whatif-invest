@@ -10,7 +10,7 @@ kind: analysis
 > - Sprzedaż: 5,18 mld $ w III kw. 2026, +11,3% rok do roku (+14,9% w porównywalnym ujęciu dziennym).
 > - Skorygowany zysk na akcję wzrósł o 22,8% do 12,54 $; prognozę na 2026 rok podniesiono do 47–48 $.
 > - Dywidendę podniesiono o 10% do 2,49 $ kwartalnie — to 55. rok podwyżek z rzędu.
-> - Kurs osiągnął rekord ok. 1521 $ 4 listopada 2026 roku, a 20 listopada zamknął się na 1359 $, ok. 11% niżej.
+> - Rekord: {{ath:gww}} ({{athd:gww}}), {{fromath:gww}} od niego
 
 ## Jak zarabia
 

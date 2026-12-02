@@ -10,7 +10,7 @@ kind: analysis
 > - Omzet: $5,18 miljard in Q3 2026, +11,3% op jaarbasis (+14,9% op vergelijkbare dagbasis).
 > - De aangepaste winst per aandeel steeg 22,8% naar $12,54; de prognose voor 2026 ging omhoog naar $47–48.
 > - Het dividend ging 10% omhoog naar $2,49 per kwartaal — het 55e jaar op rij met een verhoging.
-> - Het aandeel bereikte op 4 november 2026 een record van ongeveer $1.521 en sloot op 20 november op $1.359, zo'n 11% lager.
+> - Recordkoers: {{ath:gww}} ({{athd:gww}}), {{fromath:gww}} daarvan af
 
 ## Hoe het geld verdient
 

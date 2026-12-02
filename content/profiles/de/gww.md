@@ -10,7 +10,7 @@ kind: analysis
 > - Umsatz: 5,18 Mrd. $ im 3. Quartal 2026, +11,3 % zum Vorjahr (+14,9 % vergleichbar pro Arbeitstag).
 > - Der bereinigte Gewinn je Aktie stieg um 22,8 % auf 12,54 $; die Prognose für 2026 wurde auf 47–48 $ angehoben.
 > - Die Dividende stieg um 10 % auf 2,49 $ pro Quartal – die 55. Erhöhung in Folge.
-> - Die Aktie erreichte am 4. November 2026 ein Rekordhoch von rund 1.521 $ und schloss am 20. November bei 1.359 $, etwa 11 % tiefer.
+> - Rekordhoch: {{ath:gww}} ({{athd:gww}}), {{fromath:gww}} davon entfernt
 
 ## Womit das Unternehmen Geld verdient
 

@@ -10,7 +10,7 @@ A **W. W. Grainger** vende as coisas sem glamour de que uma empresa precisa todo
 > - Vendas: US$ 5,18 bilhões no 3º trimestre de 2026, alta de 11,3% em um ano (+14,9% em base comparável por dia útil).
 > - O lucro ajustado por ação subiu 22,8%, para US$ 12,54; a projeção para 2026 foi elevada para US$ 47–48.
 > - O dividendo subiu 10%, para US$ 2,49 por trimestre — o 55º ano seguido de aumento.
-> - A ação bateu recorde de cerca de US$ 1.521 em 4 de novembro de 2026 e fechou a US$ 1.359 em 20 de novembro, uns 11% abaixo.
+> - Máxima histórica: {{ath:gww}} ({{athd:gww}}), {{fromath:gww}} desde ela
 
 ## Como ganha dinheiro
 

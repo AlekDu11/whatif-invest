@@ -40,7 +40,7 @@ Các đối thủ chính của Agilent là Thermo Fisher Scientific, Waters, Dan
 
 ## Ý nghĩa nếu bạn mua định kỳ
 
-Agilent cho thấy cả hai mặt của việc nắm giữ một cổ phiếu trong thời gian dài. Người mua ở đỉnh năm 2000 phải chờ khoảng hai thập kỷ chỉ để hòa vốn về giá, trong khi người mua đều đặn qua những năm tồi tệ trả mức giá trung bình thấp hơn nhiều. Hiện cổ phiếu lại đang gần mức kỷ lục. Kết quả trong quá khứ không đảm bảo lợi nhuận trong tương lai.
+Agilent cho thấy cả hai mặt của việc nắm giữ một cổ phiếu trong thời gian dài. Người mua ở đỉnh năm 2000 phải chờ khoảng hai thập kỷ chỉ để hòa vốn về giá, trong khi người mua đều đặn qua những năm tồi tệ trả mức giá trung bình thấp hơn nhiều. Kết quả trong quá khứ không đảm bảo lợi nhuận trong tương lai.
 
 *Không phải lời khuyên đầu tư.*
 

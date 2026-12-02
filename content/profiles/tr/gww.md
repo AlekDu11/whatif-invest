@@ -10,7 +10,7 @@ kind: analysis
 > - Satışlar: 2026 3. çeyrekte 5,18 milyar $, yıllık +%11,3 (karşılaştırılabilir günlük bazda +%14,9).
 > - Düzeltilmiş hisse başına kâr %22,8 artışla 12,54 $; 2026 tahmini 47–48 $'a yükseltildi.
 > - Temettü %10 artışla çeyreklik 2,49 $ oldu — üst üste 55. yıl artış.
-> - Hisse 4 Kasım 2026'da yaklaşık 1.521 $ ile rekor kırdı, 20 Kasım'da ise yaklaşık %11 aşağıda, 1.359 $'dan kapandı.
+> - Rekor: {{ath:gww}} ({{athd:gww}}), ondan {{fromath:gww}}
 
 ## Nasıl para kazanıyor
 
