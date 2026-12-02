@@ -12856,5 +12856,23 @@
 "yahoo": "RKT",
 "name": "Rocket Companies",
 "cat": "stock"
+},
+{
+"tk": "NTSK",
+"yahoo": "NTSK",
+"name": "Netskope",
+"cat": "stock"
+},
+{
+"tk": "MAAS",
+"yahoo": "MAAS",
+"name": "Maase",
+"cat": "stock"
+},
+{
+"tk": "QNT",
+"yahoo": "QNT",
+"name": "Quantinuum",
+"cat": "stock"
 }
 ]
