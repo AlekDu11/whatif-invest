@@ -1,13 +1,13 @@
 ---
 title: Warren Buffett
-date: 2026-11-23
+date: 2026-12-02
 ---
 **Warren Buffett** is the best-known investor of our time. Born in Omaha in 1930, he took control of a struggling textile company, Berkshire Hathaway, in 1965 and turned it into one of the largest companies in the world: it owns insurers, the BNSF railroad, energy companies and big stakes in listed firms. The table above shows the US stocks Berkshire reported in its latest 13F filing.
 
 > **Key takeaways**
 > - From 1965 to 2024 Berkshire's share price grew about 19.9% a year on average, almost double the S&P 500 with dividends (about 10.4% a year), according to Buffett's 2024 letter.
 > - He buys good businesses at sensible prices and holds them for years — often decades.
-> - Buffett handed the CEO job to Greg Abel at the start of 2026 and stayed on as chairman.
+> - Greg Abel became CEO at the start of 2026; Buffett stepped down as chairman on 18 September 2026 and died on 1 December 2026, aged 96.
 > - He has said that for most people a low-cost S&P 500 index fund is the best choice.
 
 ## How he invests

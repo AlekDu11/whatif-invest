@@ -1,13 +1,13 @@
 ---
 title: Warren Buffett
-date: 2026-11-23
+date: 2026-12-02
 ---
 **Warren Buffett** es el inversor más conocido de nuestro tiempo. Nació en Omaha en 1930, tomó el control de una empresa textil en apuros, Berkshire Hathaway, en 1965 y la convirtió en una de las mayores compañías del mundo: es dueña de aseguradoras, del ferrocarril BNSF, de empresas de energía y de grandes participaciones en compañías cotizadas. La tabla de arriba muestra las acciones estadounidenses que Berkshire declaró en su último informe 13F.
 
 > **Claves**
 > - De 1965 a 2024 el precio de la acción de Berkshire creció de media un 19,9% al año, casi el doble que el S&P 500 con dividendos (alrededor del 10,4% anual), según la carta de Buffett de 2024.
 > - Compra buenos negocios a precios razonables y los mantiene durante años, a menudo décadas.
-> - A principios de 2026 Buffett cedió el cargo de CEO a Greg Abel y siguió como presidente del consejo.
+> - Greg Abel pasó a ser CEO a principios de 2026; Buffett dejó la presidencia el 18 de septiembre de 2026 y murió el 1 de diciembre de 2026, a los 96 años.
 > - Ha dicho que, para la mayoría de la gente, un fondo indexado al S&P 500 de bajo coste es la mejor opción.
 
 ## Cómo invierte

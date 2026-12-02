@@ -1,13 +1,13 @@
 ---
 title: Warren Buffett
-date: 2026-11-23
+date: 2026-12-02
 ---
 Si **Warren Buffett** ang pinakakilalang investor sa ating panahon. Ipinanganak sa Omaha noong 1930, hinawakan niya noong 1965 ang isang naghihirap na kompanya ng tela, ang Berkshire Hathaway, at ginawa itong isa sa pinakamalalaking kompanya sa mundo: may-ari ito ng mga insurer, ng BNSF railroad, ng mga kompanya ng enerhiya, at ng malalaking bahagi sa mga nakalistang kompanya. Makikita sa talahanayan sa itaas ang mga US stock na iniulat ng Berkshire sa pinakabago nitong 13F filing.
 
 > **Mahahalagang punto**
 > - Mula 1965 hanggang 2024, lumago ang presyo ng share ng Berkshire nang mga 19.9% kada taon sa karaniwan, halos doble ng S&P 500 kasama ang dividend (mga 10.4% kada taon), ayon sa sulat ni Buffett para sa 2024.
 > - Bumibili siya ng magagandang negosyo sa makatwirang presyo at hinahawakan ang mga ito nang maraming taon — madalas ay dekada.
-> - Ipinasa ni Buffett ang puwesto ng CEO kay Greg Abel sa simula ng 2026 at nanatili siyang chairman.
+> - Naging CEO si Greg Abel sa simula ng 2026; bumaba si Buffett bilang chairman noong Setyembre 18, 2026 at pumanaw noong Disyembre 1, 2026, sa edad na 96.
 > - Sinabi niya na para sa karamihan ng tao, ang murang S&P 500 index fund ang pinakamahusay na pagpipilian.
 
 ## Paano siya mag-invest

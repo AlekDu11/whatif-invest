@@ -1,13 +1,13 @@
 ---
 title: Warren Buffett
-date: 2026-11-23
+date: 2026-12-02
 ---
 **Warren Buffett** là nhà đầu tư nổi tiếng nhất thời đại chúng ta. Sinh năm 1930 tại Omaha, năm 1965 ông nắm quyền kiểm soát Berkshire Hathaway, một công ty dệt đang gặp khó khăn, và biến nó thành một trong những công ty lớn nhất thế giới: Berkshire sở hữu các công ty bảo hiểm, công ty đường sắt BNSF, các công ty năng lượng và nắm cổ phần lớn tại nhiều doanh nghiệp niêm yết. Bảng ở trên cho thấy các cổ phiếu Mỹ mà Berkshire kê khai trong báo cáo 13F gần nhất.
 
 > **Điểm chính**
 > - Từ 1965 đến 2024, giá cổ phiếu Berkshire tăng trung bình khoảng 19,9% mỗi năm, gần gấp đôi S&P 500 tính cả cổ tức (khoảng 10,4% mỗi năm), theo thư gửi cổ đông năm 2024 của Buffett.
 > - Ông mua những doanh nghiệp tốt với giá hợp lý và nắm giữ trong nhiều năm — thường là hàng chục năm.
-> - Đầu năm 2026, Buffett trao vị trí CEO cho Greg Abel và vẫn giữ vai trò chủ tịch.
+> - Greg Abel trở thành CEO từ đầu năm 2026; Buffett rời ghế chủ tịch ngày 18/9/2026 và qua đời ngày 1/12/2026, hưởng thọ 96 tuổi.
 > - Ông từng nói rằng với hầu hết mọi người, một quỹ chỉ số S&P 500 chi phí thấp là lựa chọn tốt nhất.
 
 ## Cách ông đầu tư

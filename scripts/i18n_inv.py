@@ -93,9 +93,9 @@ INV2 = {l: dict(zip('follow done open y1 y1n about'.split(), v)) for l, v in {
 
 # «who is it» in plain words (en, uk, ru); other languages use the data sentence only
 INV_BIO = {
- 'buffett': ('The best-known investor alive: since 1965 he has turned Berkshire Hathaway from a textile mill into a giant that owns insurers, railroads and big stakes in companies like Apple and Coca-Cola. He buys businesses he understands and holds them for decades.',
-             'Найвідоміший живий інвестор: з 1965 року перетворив текстильну фабрику Berkshire Hathaway на гіганта зі страховими компаніями, залізницями та великими частками в Apple і Coca-Cola. Купує зрозумілий бізнес і тримає його десятиліттями.',
-             'Самый известный из ныне живущих инвесторов: с 1965 года превратил текстильную фабрику Berkshire Hathaway в гиганта со страховыми компаниями, железными дорогами и крупными долями в Apple и Coca-Cola. Покупает понятный бизнес и держит его десятилетиями.'),
+ 'buffett': ('The best-known investor of our time (1930–2026): from 1965 he turned Berkshire Hathaway from a textile mill into a giant that owns insurers, railroads and big stakes in companies like Apple and Coca-Cola. He buys businesses he understands and holds them for decades.',
+             'Найвідоміший інвестор нашого часу (1930–2026): з 1965 року перетворив текстильну фабрику Berkshire Hathaway на гіганта зі страховими компаніями, залізницями та великими частками в Apple і Coca-Cola. Купує зрозумілий бізнес і тримає його десятиліттями.',
+             'Самый известный инвестор нашего времени (1930–2026): с 1965 года превратил текстильную фабрику Berkshire Hathaway в гиганта со страховыми компаниями, железными дорогами и крупными долями в Apple и Coca-Cola. Покупает понятный бизнес и держит его десятилетиями.'),
  'ackman': ('Bill Ackman runs Pershing Square: a small number of large, concentrated bets on quality companies, often with a push for changes at the top. Known for loud public campaigns and a big 2020 hedge that paid off in the market crash.',
             'Білл Екман керує Pershing Square: кілька великих концентрованих ставок на якісні компанії, часто з тиском на керівництво. Відомий гучними публічними кампаніями й великим хеджем 2020 року, який спрацював під час обвалу.',
             'Билл Экман управляет Pershing Square: несколько крупных концентрированных ставок на качественные компании, часто с давлением на руководство. Известен громкими публичными кампаниями и крупным хеджем 2020 года, сработавшим во время обвала.'),

@@ -1,13 +1,13 @@
 ---
 title: Warren Buffett
-date: 2026-11-23
+date: 2026-12-02
 ---
 **Warren Buffett** zamanımızın en tanınmış yatırımcısıdır. 1930'da Omaha'da doğdu, 1965'te zor günler geçiren tekstil şirketi Berkshire Hathaway'in kontrolünü ele aldı ve onu dünyanın en büyük şirketlerinden birine dönüştürdü: Şirketin sigorta şirketleri, BNSF demiryolu, enerji şirketleri ve borsada işlem gören firmalarda büyük hisseleri var. Yukarıdaki tabloda Berkshire'ın son 13F bildiriminde açıkladığı ABD hisseleri yer alıyor.
 
 > **Öne çıkanlar**
 > - Buffett'ın 2024 mektubuna göre Berkshire'ın hisse fiyatı 1965–2024 arasında yılda ortalama yaklaşık %19,9 büyüdü; bu, temettüler dahil S&P 500'ün (yılda yaklaşık %10,4) neredeyse iki katı.
 > - İyi şirketleri makul fiyatlarla alır ve yıllarca, çoğu zaman on yıllarca elinde tutar.
-> - Buffett 2026 başında CEO'luğu Greg Abel'a devretti ve yönetim kurulu başkanı olarak kaldı.
+> - Greg Abel 2026 başında CEO oldu; Buffett 18 Eylül 2026'da yönetim kurulu başkanlığını bıraktı ve 1 Aralık 2026'da 96 yaşında hayatını kaybetti.
 > - Çoğu insan için en iyi seçeneğin düşük maliyetli bir S&P 500 endeks fonu olduğunu söyledi.
 
 ## Nasıl yatırım yapıyor
