@@ -4,7 +4,10 @@ description: 比特币为什么跌？11月BTC从约77,400美元跌破59,000美�
 date: 2026-11-29 18:40
 tags: movers, bitcoin, etf
 assets: btc, eth
+updated: 2026-12-02 00:55
 ---
+**12月2日 00:55 UTC更新：**11月已经结束，据CoinDesk报道，这是比特币自2022年6月以来最差的月份，跌幅约23%。12月以反弹开局：夜间触及约57,800美元的低点后，BTC在12月1日（周二）重新站上61,000美元。上涨主要来自交易员重新开仓杠杆多单（期货未平仓合约24小时增加5.4%）以及押注跌破58,000美元的空单平仓，而不是ETF的新增资金：美国现货比特币ETF周一又流出4.235亿美元，连续第九天净流出，11月净流出约62亿美元，创下纪录。恐慌情绪只是略有缓解：恐惧与贪婪指数从9升至12，仍处于“极度恐慌”。接下来的考验：12月4日（周五）的美国就业报告，以及12月8至9日的美联储会议，加息25个基点已基本被市场计价。
+
 比特币下跌，是因为整个月资金都在流出：ETF资金创纪录流出、市场押注美联储加息，以及极度恐慌情绪。比特币10月收于约77,400美元，11月29日（周日）跌破59,000美元，跌幅约24%。若月底维持在这一水平，这将是2022年6月以来最差的月份，也是2018年以来最差的11月。
 
 ## 比特币这个月为什么跌？
@@ -31,6 +34,7 @@ assets: btc, eth
 在糟糕的月份，同样的10美元能买到更多比特币。过去5年每天定投10美元比特币的人，共投入{{dcainv:5}}，现在持有{{dca:btc:5}}（{{dcaroi:btc:5}}）。过去的暴跌都已收复，但有时需要数年，也不能保证会再次如此。这是历史数据，不是预测——可在[定投计算器]({lang}/compare/)中与股票和黄金比较。
 
 ## 来源
+- [CoinDesk — 比特币在2022年以来最差月份后反弹至61,000美元上方，ETF资金流出已达第九天](https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day)
 - [Opening Bell Daily — Bitcoin on pace for its worst month since 2022](https://www.openingbelldailynews.com/p/bitcoin-price-nov-28-2026)
 - [24/7 Wall St — 5 reasons behind bitcoin's worst month since 2022](https://247wallst.com/investing/cryptocurrency/2026/11/26/why-is-bitcoin-dropping-so-much-5-reasons-behind-its-worst-month-since-2022/)
 - [The Coin Republic — Crypto Fear at 11 as bitcoin faces a key December test](https://thecoinrepublic.com/2026/11/29/crypto-market-fear-at-11-as-bitcoin-faces-key-december-test)

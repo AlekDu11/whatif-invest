@@ -4,7 +4,10 @@ description: ビットコイン下落の理由：11月、BTCは約7万7400ドル
 date: 2026-11-29 18:40
 tags: movers, bitcoin, etf
 assets: btc, eth
+updated: 2026-12-02 00:55
 ---
+**12月2日 00:55 UTCの更新：** 11月が終わり、CoinDeskによると、ビットコインにとって2022年6月以来の最悪の月となりました（下落率は約23%）。12月は反発で始まりました。深夜に約5万7800ドルの安値をつけたあと、BTCは12月1日（火）に6万1000ドルを回復しています。上昇の主因は、トレーダーがレバレッジをかけた買いを再開したこと（先物の建玉が24時間で5.4%増）と、5万8000ドル割れを見込んだ売りの買い戻しで、ETFへの新たな資金ではありません。米国の現物ビットコインETFは月曜日にさらに4億2350万ドルが流出し、9営業日連続の流出となりました。11月の純流出額は約62億ドルで過去最大です。恐怖は少し和らいだだけで、恐怖・強欲指数は9から12に上昇しましたが、依然として「極度の恐怖」です。次の注目点は、12月4日（金）の米雇用統計と、12月8〜9日のFOMCで、0.25ポイントの利上げはほぼ織り込み済みです。
+
 ビットコインが下がっているのは、1カ月を通じて資金が流出し続けたためです。ETFからの記録的な資金流出、FRBの利上げ観測、そして極度の恐怖が重なりました。10月末は約7万7400ドルでしたが、11月29日（日）には5万9000ドルを下回り、下落率は約24%。このまま月末を迎えれば、2022年6月以来の最悪の月、2018年以来の最悪の11月となります。
 
 ## ビットコインは今月なぜ下がっている？
@@ -31,6 +34,7 @@ assets: btc, eth
 悪い月には、同じ10ドルでより多くのビットコインが買えます。5年間毎日10ドルずつビットコインを買った人の投資額は{{dcainv:5}}、現在の評価額は{{dca:btc:5}}（{{dcaroi:btc:5}}）です。過去の暴落は回復しましたが、数年かかったこともあり、再び回復する保証はありません。これは過去の実績で、予測ではありません。株や金との比較は[積立計算機]({lang}/compare/)で。
 
 ## 出典
+- [CoinDesk — ビットコイン、2022年以来の最悪の月の後に6万1000ドル台を回復、ETF流出は9日連続](https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day)
 - [Opening Bell Daily — Bitcoin on pace for its worst month since 2022](https://www.openingbelldailynews.com/p/bitcoin-price-nov-28-2026)
 - [24/7 Wall St — 5 reasons behind bitcoin's worst month since 2022](https://247wallst.com/investing/cryptocurrency/2026/11/26/why-is-bitcoin-dropping-so-much-5-reasons-behind-its-worst-month-since-2022/)
 - [The Coin Republic — Crypto Fear at 11 as bitcoin faces a key December test](https://thecoinrepublic.com/2026/11/29/crypto-market-fear-at-11-as-bitcoin-faces-key-december-test)

@@ -4,7 +4,10 @@ description: Bakit bumababa ang bitcoin? Noong Nobyembre bumagsak ang BTC mula m
 date: 2026-11-29 18:40
 tags: movers, bitcoin, etf
 assets: btc, eth
+updated: 2026-12-02 00:55
 ---
+**Update Disyembre 2, 00:55 UTC:** Tapos na ang Nobyembre, at ito ang pinakamasamang buwan ng bitcoin mula Hunyo 2022 — bumaba ng mga 23%, ayon sa CoinDesk. Nagsimula ang Disyembre sa pagbawi: matapos ang pinakamababa sa magdamag na malapit sa $57,800, umakyat muli ang BTC sa ibabaw ng $61,000 noong Martes, Disyembre 1. Ang pag-akyat ay galing higit sa lahat sa mga trader na muling nagbukas ng leveraged na taya (open interest ng futures +5.4% sa loob ng 24 oras) at sa pagsasara ng mga taya sa pagbagsak sa ibaba ng $58,000, hindi sa bagong pera mula sa ETF: nawalan pa ng $423.5 milyon ang mga US spot bitcoin ETF noong Lunes, ikasiyam na sunod na araw ng paglabas ng pondo, at ang net outflow ng Nobyembre ay rekord na mga $6.2 bilyon. Bahagya lang humupa ang takot: umakyat sa 12 mula 9 ang Fear & Greed Index, na «matinding takot» pa rin. Mga susunod na pagsubok: ang US jobs report sa Biyernes, Disyembre 4, at ang pulong ng Fed sa Disyembre 8–9, kung saan halos ganap nang nakapresyo ang pagtaas ng interes ng isang-kapat na punto.
+
 Bumababa ang bitcoin dahil buong buwan na lumalabas ang pera rito: rekord na paglabas ng pondo sa mga ETF, taya na magtataas ng interes ang Fed, at matinding takot. Nagsara ang Oktubre sa mga $77,400, at noong Linggo, Nobyembre 29, nasa ibaba na ito ng $59,000 — bagsak na mga 24%. Kung ganito magsasara, ito ang pinakamasamang buwan mula Hunyo 2022 at pinakamasamang Nobyembre mula 2018.
 
 ## Bakit bumababa ang bitcoin ngayong buwan?
@@ -31,6 +34,7 @@ Ano ang ginagawa ng pinakamalalaking trader? Long at short na posisyon ng mga wh
 Sa masamang buwan, mas maraming bitcoin ang nabibili ng parehong $10. Ang naglagay ng $10 araw-araw sa bitcoin sa loob ng 5 taon ay nag-invest ng {{dcainv:5}} at may hawak ngayon na {{dca:btc:5}} ({{dcaroi:btc:5}}). Nakabawi ang mga nakaraang pagbagsak, minsan pagkalipas ng ilang taon, at walang garantiyang mangyayari ulit. Kasaysayan ito, hindi hula — ihambing sa stocks at ginto sa [DCA calculator]({lang}/compare/).
 
 ## Mga pinagmulan
+- [CoinDesk — Bumawi ang bitcoin sa ibabaw ng $61,000 matapos ang pinakamasamang buwan mula 2022 habang umabot sa ikasiyam na araw ang paglabas ng pondo sa ETF](https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day)
 - [Opening Bell Daily — Bitcoin on pace for its worst month since 2022](https://www.openingbelldailynews.com/p/bitcoin-price-nov-28-2026)
 - [24/7 Wall St — 5 reasons behind bitcoin's worst month since 2022](https://247wallst.com/investing/cryptocurrency/2026/11/26/why-is-bitcoin-dropping-so-much-5-reasons-behind-its-worst-month-since-2022/)
 - [The Coin Republic — Crypto Fear at 11 as bitcoin faces a key December test](https://thecoinrepublic.com/2026/11/29/crypto-market-fear-at-11-as-bitcoin-faces-key-december-test)

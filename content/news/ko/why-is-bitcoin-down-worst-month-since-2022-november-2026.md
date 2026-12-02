@@ -4,7 +4,10 @@ description: 비트코인 하락 이유: 11월 BTC는 약 7만 7400달러에서 
 date: 2026-11-29 18:40
 tags: movers, bitcoin, etf
 assets: btc, eth
+updated: 2026-12-02 00:55
 ---
+**12월 2일 00:55 UTC 업데이트:** 11월이 끝났고, CoinDesk에 따르면 비트코인에게 2022년 6월 이후 최악의 달이었습니다(약 23% 하락). 12월은 반등으로 시작했습니다. 밤사이 약 5만 7800달러까지 내렸다가 12월 1일(화) BTC는 6만 1000달러 위로 올라섰습니다. 상승은 새로운 ETF 자금이 아니라 주로 트레이더들이 레버리지 베팅을 다시 열고(선물 미결제약정 24시간 +5.4%) 5만 8000달러 아래로의 하락에 건 베팅을 정리한 데서 나왔습니다. 미국 현물 비트코인 ETF는 월요일 4억 2350만 달러가 추가로 빠져나가 9일 연속 순유출을 기록했고, 11월 순유출은 약 62억 달러로 사상 최대였습니다. 공포는 조금만 누그러졌습니다. 공포·탐욕 지수는 9에서 12로 올랐지만 여전히 '극단적 공포'입니다. 다음 시험대는 12월 4일(금) 미국 고용 보고서와 12월 8~9일 연준 회의로, 0.25%포인트 금리 인상은 거의 완전히 반영돼 있습니다.
+
 비트코인이 하락하는 이유는 한 달 내내 자금이 빠져나갔기 때문입니다. ETF에서의 기록적인 자금 유출, 연준의 금리 인상 전망, 극단적인 공포가 겹쳤습니다. 10월을 약 7만 7400달러로 마감한 비트코인은 11월 29일(일) 5만 9000달러 아래에서 거래돼 약 24% 하락했습니다. 이대로 마감하면 2022년 6월 이후 최악의 달이자 2018년 이후 최악의 11월이 됩니다.
 
 ## 이번 달 비트코인은 왜 떨어지나
@@ -31,6 +34,7 @@ assets: btc, eth
 나쁜 달에는 같은 10달러로 비트코인을 더 많이 살 수 있습니다. 5년 동안 매일 10달러씩 비트코인에 넣은 사람은 {{dcainv:5}}를 투자해 지금 {{dca:btc:5}}({{dcaroi:btc:5}})를 갖고 있습니다. 과거의 폭락은 회복됐지만 몇 년이 걸리기도 했고, 다시 그렇게 된다는 보장은 없습니다. 과거 기록일 뿐 예측이 아닙니다. 주식·금과의 비교는 [적립식 계산기]({lang}/compare/)에서.
 
 ## 출처
+- [CoinDesk — 비트코인, 2022년 이후 최악의 달 뒤 6만 1000달러 위로 반등… ETF 유출 9일째](https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day)
 - [Opening Bell Daily — Bitcoin on pace for its worst month since 2022](https://www.openingbelldailynews.com/p/bitcoin-price-nov-28-2026)
 - [24/7 Wall St — 5 reasons behind bitcoin's worst month since 2022](https://247wallst.com/investing/cryptocurrency/2026/11/26/why-is-bitcoin-dropping-so-much-5-reasons-behind-its-worst-month-since-2022/)
 - [The Coin Republic — Crypto Fear at 11 as bitcoin faces a key December test](https://thecoinrepublic.com/2026/11/29/crypto-market-fear-at-11-as-bitcoin-faces-key-december-test)

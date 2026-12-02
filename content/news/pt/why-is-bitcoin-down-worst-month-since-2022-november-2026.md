@@ -4,7 +4,10 @@ description: Por que o bitcoin está caindo? Em novembro o BTC foi de cerca de U
 date: 2026-11-29 18:40
 tags: movers, bitcoin, etf
 assets: btc, eth
+updated: 2026-12-02 00:55
 ---
+**Atualização 2 de dezembro, 00:55 UTC:** novembro terminou e foi o pior mês do bitcoin desde junho de 2022, com queda de cerca de 23%, segundo a CoinDesk. Dezembro começou com um repique: depois de uma mínima na madrugada perto de US$ 57.800, o BTC voltou a superar US$ 61.000 na terça-feira, 1º de dezembro. A alta veio principalmente de traders reabrindo apostas alavancadas (o interesse em aberto dos futuros subiu 5,4% em 24 horas) e do encerramento de apostas em queda abaixo de US$ 58.000, não de dinheiro novo dos ETFs: os ETFs de bitcoin à vista dos EUA perderam mais US$ 423,5 milhões na segunda-feira, o nono dia seguido de saídas, e a saída líquida de novembro foi recorde, cerca de US$ 6,2 bilhões. O medo diminuiu só um pouco: o índice Fear & Greed subiu para 12 (era 9), ainda em «medo extremo». Próximos testes: o relatório de empregos dos EUA na sexta-feira, 4 de dezembro, e a reunião do Fed em 8 e 9 de dezembro, na qual uma alta de um quarto de ponto já está quase totalmente precificada.
+
 O bitcoin está caindo porque o dinheiro saiu dele o mês inteiro: saídas recordes dos ETFs, apostas em alta de juros pelo Fed e medo extremo. Ele fechou outubro perto de US$ 77.400 e era negociado abaixo de US$ 59.000 no domingo, 29 de novembro — queda de cerca de 24%. Seria o pior mês desde junho de 2022 e o pior novembro desde 2018.
 
 ## Por que o bitcoin cai este mês?
@@ -31,6 +34,7 @@ O que os grandes traders estão fazendo? Posições compradas e vendidas das bal
 Num mês ruim, os mesmos US$ 10 compram mais bitcoin. Quem aplicou US$ 10 por dia em bitcoin por 5 anos investiu {{dcainv:5}} e hoje tem {{dca:btc:5}} ({{dcaroi:btc:5}}). Quedas passadas foram recuperadas, às vezes depois de anos, e nada garante que se repita. É histórico, não previsão — compare com ações e ouro na [calculadora DCA]({lang}/compare/).
 
 ## Fontes
+- [CoinDesk — Bitcoin sobe acima de US$ 61.000 após o pior mês desde 2022, com saídas de ETFs chegando ao nono dia](https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day)
 - [Opening Bell Daily — Bitcoin on pace for its worst month since 2022](https://www.openingbelldailynews.com/p/bitcoin-price-nov-28-2026)
 - [24/7 Wall St — 5 reasons behind bitcoin's worst month since 2022](https://247wallst.com/investing/cryptocurrency/2026/11/26/why-is-bitcoin-dropping-so-much-5-reasons-behind-its-worst-month-since-2022/)
 - [The Coin Republic — Crypto Fear at 11 as bitcoin faces a key December test](https://thecoinrepublic.com/2026/11/29/crypto-market-fear-at-11-as-bitcoin-faces-key-december-test)
