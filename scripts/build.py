@@ -51,6 +51,7 @@ from i18n_lcx import LCX  # noqa: E402
 from i18n_trd import TRDW, TRD  # noqa: E402
 from i18n_side import SIDE, ATHX  # noqa: E402
 from i18n_memcx import MEMCX  # noqa: E402
+from i18n_mco import MCO, MCO_LANGS  # noqa: E402
 from i18n_offer import OFFER_TGW  # noqa: E402
 from i18n_lc import LC, LC_CT  # noqa: E402
 from i18n_mem6 import MEM6  # noqa: E402
@@ -98,7 +99,7 @@ OG_LANGS = {f[:-4] for f in os.listdir(os.path.join(ROOT, 'src', 'og')) if f.end
 END = UPDATED[:7]
 END_DAY = int(UPDATED[8:10])
 PIN_ORDER = {a['id']: k for k, a in enumerate(pinned)}
-RESERVED = set(ORDER) | {'assets', 'blog', 'compare', 'crypto', 'stocks', 'etfs', 'metals', 'converter', 'calendar', 'heatmap', 'news', 'bubbles', 'screener', 'habits', 'millionaire', 'compound-interest', 'inflation', 'ath', 'bitcoin-halving', 'exchanges', 'ai', 'me', 'memes', 'stocks-ukraine', 'stocks-poland', 'stocks-germany', 'world-assets', 'guide', 'commodities', 'widgets', 'embed', 'dividends', 'average-price', 'ovdp', 'largest-companies', 'crypto-exchanges', 'partners', 'buy-stocks-ukraine', 'calculators', 'investors', 'watchlist', 'read', 'deposits-ukraine', 'bonuses', 'taxes', 'trading'}
+RESERVED = set(ORDER) | {'assets', 'blog', 'compare', 'crypto', 'stocks', 'etfs', 'metals', 'converter', 'calendar', 'heatmap', 'news', 'bubbles', 'screener', 'habits', 'millionaire', 'compound-interest', 'inflation', 'ath', 'bitcoin-halving', 'exchanges', 'ai', 'me', 'memes', 'stocks-ukraine', 'stocks-poland', 'stocks-germany', 'world-assets', 'guide', 'commodities', 'widgets', 'embed', 'dividends', 'average-price', 'ovdp', 'largest-companies', 'crypto-exchanges', 'partners', 'buy-stocks-ukraine', 'calculators', 'investors', 'watchlist', 'read', 'deposits-ukraine', 'bonuses', 'taxes', 'trading', 'market-cap-of'}
 RESERVED |= {v[0] for v in MKTS.values()} | {'learn', 'earnings-calendar', 'world-assets', 'activities', 'editorial-policy', 'about', 'portfolios', 'privacy', 'terms', 'categories'}
 # asset ids that clash with a language folder or a section get a suffix (ko -> ko-stock, fil -> fil-crypto)
 _END_I0 = (lambda s: int(s[:4]) * 12 + int(s[5:7]) - 1)(market['updated'][:7])
@@ -252,8 +253,10 @@ def has_page(lang, aid):
         return True
     if aid in ('ai', 'me', 'memes', 'world-assets', 'activities', 'portfolios', 'largest-companies', 'calculators', 'memes/token') or (aid or '').startswith(('portfolios/', 'largest-companies/')):
         return True
-    if aid in ('trading', 'trading/hyperliquid', 'trading/hyperliquid/trader'):
+    if aid in ('trading', 'trading/hyperliquid', 'trading/hyperliquid/trader', 'market-cap-of'):
         return True
+    if (aid or '').startswith('market-cap-of/'):
+        return lang in MCO_LANGS
     if aid == 'memes/glossary':
         return lang in GLOSS
     if aid == 'partners':
@@ -2416,6 +2419,86 @@ def vs_page(lang, a, b, ver):
 VS_OK = [(x, y) for x, y in VS_PAIRS if x in A and y in A]
 
 
+# ===== «Price of A at the market cap of B» (owner 2026-12-02, marketcapof-style; only adds pages) =====
+def mco_sup(i):
+    """circulating supply / shares outstanding = market cap ÷ price (current)."""
+    m, pr = _mc(i), METRICS[i]['price'] if i in METRICS else None
+    return m / pr if m and pr else None
+
+
+def mco_peak(i):
+    """record market cap ≈ record price × today's supply (approximation, said on the page)."""
+    sp = mco_sup(i)
+    if not sp:
+        return None
+    rh = (A[i].get('ath') if ath_ok(A[i]) else None) if A[i]['cat'] == 'crypto' else rec_high(i)[0]
+    return rh * sp if rh else None
+
+
+def _mco_pairs():
+    cr = [i for i in ORDERED if A[i]['cat'] == 'crypto' and not A[i].get('stable') and mco_sup(i)][:25]
+    st = sorted([i for i in A if A[i]['cat'] == 'stock' and mco_sup(i)], key=lambda i: -_mc(i))[:15]
+    out = []
+    for grp, bs in ((cr, ('btc', 'eth', 'nvda', 'gold')), (st, ('nvda', 'aapl', 'msft', 'btc'))):
+        for x in grp:
+            for y in bs:
+                if y in A and y != x and mco_sup(y) and _mc(y) > _mc(x):
+                    out.append((x, y))
+    return out
+
+
+MCO_PAIRS = _mco_pairs()
+
+
+def mco_box(lang, a, b):
+    """result card; live: app.js recalculates price_if = live price of B × supply B ÷ supply A."""
+    M = MCO[lang]
+    sa, sb = mco_sup(a), mco_sup(b)
+    pa, pif = METRICS[a]['price'], METRICS[b]['price'] * sb / sa
+    pk = mco_peak(b)
+    rows = ''.join(f'<tr><td class="l">{esc(lab)}</td><td class="num">{x}</td><td class="num">{y}</td></tr>' for lab, x, y in (
+        (M['price'], f'<b data-p="{a}">{price(pa)}</b>', f'<b data-p="{b}">{price(METRICS[b]["price"])}</b>'),
+        (M['mc'], usd_h(_mc(a)), usd_h(_mc(b))),
+        (M['sup'], _num(sa, 0), _num(sb, 0))))
+    th = f'<tr><th></th><th><a href="{aurl(lang, a)}">{icon(A[a])} {esc(nm(A[a], lang))}</a></th><th><a href="{aurl(lang, b)}">{icon(A[b])} {esc(nm(A[b], lang))}</a></th></tr>'
+    peak = (f'<div class="mcopk"><small class="muted">{esc(M["peak"].format(b=nm(A[b], lang)))}</small><b>{price(pk / sa)}</b>'
+            f'<span class="good">×{_num(pk / sa / pa, 1)}</span></div>') if pk and pk > _mc(b) * 1.01 else ''
+    return (f'<div class="card mcobox" data-mco="{a}" data-b="{b}" data-sa="{sa:.6g}" data-sb="{sb:.6g}">'
+            f'<div class="mcoh"><div><small class="muted">{esc(M["h1"].format(a=nm(A[a], lang), b=nm(A[b], lang)))}</small>'
+            f'<div class="mcov good" data-mcov>{price(pif)}</div></div><div class="mcox"><small class="muted">{esc(M["x"])}</small><b data-mcox>×{_num(pif / pa, 2)}</b></div></div>'
+            f'{peak}<div class="tw"><table class="rt"><thead>{th}</thead><tbody>{rows}</tbody></table></div>'
+            f'<p class="muted mcon" data-nt="{esc(M["note"])}">{esc(M["note"].format(a=nm(A[a], lang)))}</p></div>')
+
+
+def mco_pair_page(lang, a, b, ver):
+    M = MCO[lang]
+    na, nb, ta = nm(A[a], lang), nm(A[b], lang), A[a]['tk']
+    sa, sb = mco_sup(a), mco_sup(b)
+    pif = METRICS[b]['price'] * sb / sa
+    x = pif / METRICS[a]['price']
+    lead = M['lead'].format(a=na, b=nb, ta=ta, p=price(pif), x='×' + _num(x, 1))
+    near = [p_ for p_ in MCO_PAIRS if p_ != (a, b) and (p_[0] == a or p_[1] == b)][:10]
+    chips = ''.join(f'<a class="chip" href="{url(lang, f"market-cap-of/{x_}/{y_}")}">{esc(nm(A[x_], lang))} → {esc(nm(A[y_], lang))}</a>' for x_, y_ in near)
+    body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / <a href="{url(lang, "market-cap-of")}">{esc(M["hub_h1"])}</a> / {esc(na)} → {esc(nb)}</nav>'
+            f'<h1>{esc(M["h1"].format(a=na, b=nb))}</h1><p class="lead">{esc(lead)}</p>{mco_box(lang, a, b)}'
+            f'<p><a class="btn" href="{aurl(lang, a)}">{icon(A[a])} {esc(na)} →</a> <a class="btn ghost" href="{url(lang, "market-cap-of")}">🧮 {esc(M["hub_h1"])}</a></p>'
+            f'<section class="section"><h2>{esc(M["more"])}</h2><div class="chips">{chips}</div></section>')
+    return shell(lang, f'market-cap-of/{a}/{b}', M['title'].format(a=na, ta=ta, b=nb) + f' | {BRAND}', M['d'].format(a=na, ta=ta, b=nb), body, {}, ver)
+
+
+def mco_hub(lang, ver):
+    M = MCO[lang]
+    a0, b0 = ('xrp' if 'xrp' in A else 'eth'), 'btc'
+    chips = ''.join(f'<a class="chip" href="{url(lang, f"market-cap-of/{x}/{y}")}">{esc(nm(A[x], lang))} → {esc(nm(A[y], lang))}</a>'
+                    for x, y in MCO_PAIRS[:40]) if lang in MCO_LANGS else ''
+    body = (f'<h1>{esc(M["hub_h1"])}</h1><p class="lead">{esc(M["hub_lead"])}</p>'
+            f'<div class="card mcopick"><label class="f">{esc(M["a"])}<div class="inp"><input id="mcoa" list="mcol" autocomplete="off" value="{esc(nm(A[a0], lang))} ({A[a0]["tk"]})"></div></label>'
+            f'<label class="f">{esc(M["b"])}<div class="inp"><input id="mcob" list="mcol" autocomplete="off" value="{esc(nm(A[b0], lang))} ({A[b0]["tk"]})"></div></label><datalist id="mcol"></datalist></div>'
+            f'<div id="mcohub">{mco_box(lang, a0, b0)}</div>'
+            + (f'<section class="section"><h2>{esc(M["more"])}</h2><div class="chips">{chips}</div></section>' if chips else ''))
+    return shell(lang, 'market-cap-of', M['hub_h1'] + f' | {BRAND}', M['hub_lead'], body, {}, ver)
+
+
 def stock_ctry(lang, a, st):
     mk = a.get('mkt') or ('us' if (st.get('cty') or 'United States') == 'United States' else None)
     try:
@@ -3895,6 +3978,7 @@ def tools_menu(lang):
     if INVD:
         items.insert(3, ('investors', INV[lang]['nav']))
     items.insert(1, ('trading', '🐋 ' + TRD[lang]['nav']))
+    items.insert(3, ('market-cap-of', '⚖️ ' + MCO[lang]['hub_h1'].rstrip('…. ')))
     if lang == 'uk':
         items.append(('ovdp', '🇺🇦 ОВДП і акції з України'))
     return items
@@ -5802,6 +5886,7 @@ def main():
             if v:
                 athj[aid] = [float(f'{v:.6g}'), d, round(mkt_of(aid)[0] or 0)]
     write('assets/ath.json', json.dumps(athj, separators=(',', ':')))
+    write('assets/mco.json', json.dumps({i: float(f'{v:.5g}') for i in A for v in [mco_sup(i)] if v}, separators=(',', ':')))   # supplies for /market-cap-of/
     write('assets/mkt.json', json.dumps({'a': mk, 'st': [{x: y for x, y in r.items() if y is not None} for r in st]}, ensure_ascii=False, separators=(',', ':')))
     json.dump(ORDERED[:160], open(os.path.join(ROOT, 'data/sprite_ids.json'), 'w'))   # next data run packs these logos into one sprite
     if SPRITE['ids']:
@@ -5998,6 +6083,12 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
         for x, y in VS_OK:
             write(pre + vs_slug(x, y) + '/index.html', vs_page(lang, x, y, ver))
             extra_pages.append(vs_slug(x, y))
+        write(pre + 'market-cap-of/index.html', mco_hub(lang, ver))
+        extra_pages.append('market-cap-of')
+        if lang in MCO_LANGS:
+            for x, y in MCO_PAIRS:
+                write(pre + f'market-cap-of/{x}/{y}/index.html', mco_pair_page(lang, x, y, ver))
+                extra_pages.append(f'market-cap-of/{x}/{y}')
         for kind in ('privacy', 'terms'):
             if lang in LEGAL[kind]:
                 write(pre + kind + '/index.html', legal_page(lang, kind, ver))

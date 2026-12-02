@@ -1022,11 +1022,11 @@ const DEXW={ key:'wi_dexw',
   function show(r){ shown=true; const inf=r.info||{}; if(inf.img&&!r.img) r.img=inf.img;
     try{ const k=JSON.parse(sessionStorage.getItem('wi_dexrow')||'null'); if(k&&k.a===r.a){ ['h','t10','dev','ins','hb'].forEach(f=>{ if(r[f]==null&&k[f]!=null) r[f]=k[f] }); if(!r.at&&k.at) r.at=k.at } }catch(e){}
     document.title=`${r.nm||r.s} (${r.s}) — ${fmtPrice(r.pr)} | WhatIfStack`;
-    box.innerHTML=`<div class="dph">${U.ic(r,48)}<div><h1>${esc(r.nm||r.s)} <span class="muted">${esc(r.s)}</span></h1><span class="dexnet">${esc(U.NETN[r.n]||r.n)}</span>${r.q?` <span class="muted" style="font-size:13px">${esc(r.s)}/${esc(r.q)}</span>`:''}</div><span class="dpact">${M6.watch?`<button type="button" class="btn ghost dpw${DEXW.has(r)?' on':''}" id="dpw">${esc(DEXW.has(r)?M6.watching:M6.watch)}</button>`:''}${L.al&&{solana:1,bsc:1,base:1,eth:1}[r.n]?`<button type="button" class="btn ghost" id="dpal">${esc(L.al.t.btn)}</button>`:''}</span></div>
+    box.innerHTML=`<div class="card dphero"><div class="dph">${U.ic(r,56)}<div><h1>${esc(r.nm||r.s)} <span class="muted">${esc(r.s)}</span></h1><span class="dexnet">${esc(U.NETN[r.n]||r.n)}</span>${r.q?` <span class="muted" style="font-size:13px">${esc(r.s)}/${esc(r.q)}</span>`:''}</div><span class="dpact">${M6.watch?`<button type="button" class="btn ghost dpw${DEXW.has(r)?' on':''}" id="dpw">${esc(DEXW.has(r)?M6.watching:M6.watch)}</button>`:''}${L.al&&{solana:1,bsc:1,base:1,eth:1}[r.n]?`<button type="button" class="btn ghost" id="dpal">${esc(L.al.t.btn)}</button>`:''}</span></div>
       <div class="dpp"><b class="dpprice">${fmtPrice(r.pr)}</b><span class="${cls(U.pc(r.c24))}">${fmtPct(U.pc(r.c24))} · 24h</span></div>
-      ${[['5m',r.c5],['1h',r.c1],['6h',r.c6],['24h',r.c24]].some(x=>x[1]!=null)?`<div class="dpchg" aria-label="${esc(M6.chg||'')}">${[['5m',r.c5],['1h',r.c1],['6h',r.c6],['24h',r.c24]].filter(x=>x[1]!=null).map(([k,v])=>chg(k,v)).join('')}</div>`:''}
+      ${[['5m',r.c5],['1h',r.c1],['6h',r.c6],['24h',r.c24]].some(x=>x[1]!=null)?`<div class="dpchg" aria-label="${esc(M6.chg||'')}">${[['5m',r.c5],['1h',r.c1],['6h',r.c6],['24h',r.c24]].filter(x=>x[1]!=null).map(([k,v])=>chg(k,v)).join('')}</div>`:''}</div>
       <div class="dpgrid"><div class="dpl">
-      ${U.BW.has(r.n)&&r.a?`<div class="card dpch"><div class="dpchh"><b>${esc(L.chart)}</b><span class="dpiv">${['1m','5m','15m','1h','4h','1d'].map(i=>`<button type="button" data-i="${i}"${i==='15m'?' class=on':''}>${i}</button>`).join('')}</span></div><div id="dpchart" style="height:320px"><div class="bload"><i></i></div></div><small class="muted">Binance Web3</small></div>`:''}
+      ${U.BW.has(r.n)&&r.a?`<div class="card dpch"><div class="dpchh"><b>${esc(L.chart)}</b><span class="dpiv">${['1m','5m','15m','1h','4h','1d'].map(i=>`<button type="button" data-i="${i}"${i==='15m'?' class=on':''}>${i}</button>`).join('')}</span></div><div id="dpchart" style="height:380px"><div class="bload"><i></i></div></div><small class="muted">Binance Web3</small></div>`:''}
       </div><div class="dpr"><div class="dpbtn">${U.BW.has(r.n)?`<a class="btn bnw" href="${U.go(r,'binance-web3','token')}" target="_blank" rel="sponsored nofollow noopener">${esc(L.trade)} · Binance Wallet</a>`:''}${['solana','base','bsc','eth','tron'].includes(r.n)?`<a class="btn" href="/go/gmgn?from=memes-token:${encodeURIComponent(r.n)}&l=${lang}&c=${encodeURIComponent(r.n)}&a=${encodeURIComponent(r.a)}" target="_blank" rel="sponsored nofollow noopener">${esc(L.trade)} · GMGN</a>`:''}<a class="btn ghost" href="/go/okx-wallet?from=memes-token:${encodeURIComponent(r.n)}&l=${lang}" target="_blank" rel="sponsored nofollow noopener">${esc(L.trade)} · OKX Wallet</a></div>
       <div class="dpstats">${stat(L.mc,r.mc?U.big(r.mc):'—')}${stat(L.liq,U.big(r.liq))}${stat(L.vol,U.big(r.vol))}${r.h?stat(L.hold,Math.round(r.h).toLocaleString(T.intl||'en')):stat(L.tx,(r.tx||0).toLocaleString(T.intl||'en'))}${stat(L.age,U.age(r.at))}</div>
       ${F5.g?`<div class="card dpsafe"><b class="dpsafeh">🛡 ${esc(M6.safe_h||'')}</b>${U.lightHtml(r,F5)}</div>`:''}</div></div>
@@ -2152,4 +2152,34 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     el.querySelector('.wtv').innerHTML=tot?`<span class="up">▲ ${Math.round(pl)}% · ${U(x.l)}</span> <span class="dn">▼ ${Math.round(100-pl)}% · ${U(x.s)}</span>`:'—';
     el.querySelector('.wtc').textContent=x.n+' '+box.dataset.w }) };
   try{ window.wiTiers(JSON.parse(box.dataset.t||'[]')) }catch(e){}
+})();
+
+// ===== /market-cap-of/: price of A at the market cap of B — live (owner 2026-12-02) =====
+(function(){
+  const X=window.WIX, F=window.WIF||{}; if(!X||!document.querySelector('[data-mco]')) return;
+  const BASE=(window.PAGE||{}).base||'';
+  const nf=(v,d)=>new Intl.NumberFormat(document.documentElement.lang||'en',{maximumFractionDigits:d}).format(v);
+  const calc=box=>{ const a=X.BYID[box.dataset.mco], b=X.BYID[box.dataset.b], sa=+box.dataset.sa, sb=+box.dataset.sb; if(!a||!b||!(a.pr>0)||!(b.pr>0)||!sa||!sb) return;
+    const pif=b.pr*sb/sa, v=box.querySelector('[data-mcov]'), x=box.querySelector('[data-mcox]');
+    if(v) v.textContent=X.fmtPrice(pif); if(x) x.textContent='×'+nf(pif/a.pr, pif/a.pr<10?2:1) };
+  const all=()=>document.querySelectorAll('[data-mco]').forEach(calc);
+  all(); document.addEventListener('wi:tick',all);
+  const hub=document.getElementById('mcohub'), ia=document.getElementById('mcoa'), ib=document.getElementById('mcob'); if(!hub||!ia||!ib) return;
+  fetch(BASE+'/assets/mco.json').then(r=>r.json()).then(S=>{
+    const L=X.IDX.filter(a=>S[a.i]), lab=a=>`${a.n} (${a.t})`, dl=document.getElementById('mcol');
+    dl.innerHTML=L.slice(0,4000).map(a=>`<option value="${X.esc(lab(a))}">`).join('');
+    const find=v=>{ v=v.trim().toLowerCase(); if(!v) return null; return L.find(a=>lab(a).toLowerCase()===v)||L.find(a=>a.t.toLowerCase()===v)||L.find(a=>a.n.toLowerCase().startsWith(v))||L.find(a=>lab(a).toLowerCase().includes(v)) };
+    const box=hub.querySelector('[data-mco]'), th=box.querySelectorAll('thead th');
+    const go=()=>{ const a=find(ia.value), b=find(ib.value); if(!a||!b||a.i===b.i) return; ia.value=lab(a); ib.value=lab(b);
+      box.dataset.mco=a.i; box.dataset.b=b.i; box.dataset.sa=S[a.i]; box.dataset.sb=S[b.i];
+      const A1=X.BYID[a.i], B1=X.BYID[b.i];
+      if(th[1]) th[1].innerHTML=`<a href="${X.url(a.i)}">${X.icon(A1)} ${X.esc(a.n)}</a>`; if(th[2]) th[2].innerHTML=`<a href="${X.url(b.i)}">${X.icon(B1)} ${X.esc(b.n)}</a>`;
+      const r=box.querySelectorAll('tbody tr'), mc=(i,s)=>X.fmtUsd?X.fmtUsd(X.BYID[i].pr*s):'';
+      if(r[0]){ r[0].children[1].innerHTML=`<b data-p="${a.i}">${X.fmtPrice(A1.pr)}</b>`; r[0].children[2].innerHTML=`<b data-p="${b.i}">${X.fmtPrice(B1.pr)}</b>` }
+      if(r[1]){ r[1].children[1].textContent=mc(a.i,S[a.i]); r[1].children[2].textContent=mc(b.i,S[b.i]) }
+      if(r[2]){ r[2].children[1].textContent=nf(S[a.i],0); r[2].children[2].textContent=nf(S[b.i],0) }
+      const pk=box.querySelector('.mcopk'); if(pk) pk.remove(); const t=box.querySelector('.mcoh small'); if(t) t.textContent=`${a.n} → ${b.n}`; const no=box.querySelector('.mcon'); if(no&&no.dataset.nt) no.textContent=no.dataset.nt.replace('{a}',a.n);
+      calc(box) };
+    [ia,ib].forEach(el=>{ el.addEventListener('change',go); el.addEventListener('keydown',e=>{ if(e.key==='Enter'){ e.preventDefault(); go() } }); el.addEventListener('focus',()=>el.select()) });
+  }).catch(()=>{});
 })();
