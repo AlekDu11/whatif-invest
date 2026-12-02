@@ -43,7 +43,7 @@ The hub /learn/ lists them by track and step; each lesson links to the next one.
 1. ✅ 2026-11-28 (what-is-a-stock, all 20 languages) What a stock is, in plain words
 2. ✅ 2026-11-28 (etfs-and-index-funds, all 20 languages) ETFs and index funds: the simplest way to own hundreds of companies
 3. ✅ 2026-12-02 (how-to-buy-your-first-stock-or-etf, all 20 languages) How to buy your first stock or ETF (brokers by country: link {lang}/stocks-<country>/ and our broker pages)
-4. Dividends: how companies pay you
+4. ✅ 2026-12-02 (dividends-how-companies-pay-you, all 20 languages) Dividends: how companies pay you
 5. What the S&P 500 is and why everyone compares to it ({lang}/spy/)
 6. How a stock exchange works: NYSE, Nasdaq and your local exchange, trading hours, tickers
 7. Market capitalisation in plain words (link {lang}/largest-companies/)
@@ -64,7 +64,7 @@ The hub /learn/ lists them by track and step; each lesson links to the next one.
 ## trading — Trading (owner 2026-11-28: honest, plain, most retail traders lose; link {lang}/trading/ and {lang}/trading/hyperliquid/)
 1. ✅ 2026-11-28 (trading-vs-investing, all 20 languages) Trading vs investing: the difference and why most beginners should start with investing
 2. ✅ 2026-11-28 (order-types-market-limit-stop, all 20 languages) Order types: market, limit, stop — what each button does
-3. The order book and the spread in plain words
+3. ✅ 2026-12-02 (order-book-and-spread, all 20 languages) The order book and the spread in plain words
 4. Candlestick charts: how to read one candle and a chart
 5. Support and resistance: the simplest chart idea
 6. Trend and moving averages (MA 50/200) without jargon
