@@ -513,14 +513,23 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
 (function(){
   const box=$('.pm'); if(!box) return;
   const VIA='?via=alek-du', pc=v=>v<.01?'<1%':v>.99?'>99%':Math.round(v*100)+'%';
-  const go=()=>fetch(`https://gamma-api.polymarket.com/events?closed=false&tag_slug=${box.dataset.tag||'crypto'}&order=volume24hr&ascending=false&limit=12`).then(r=>r.json()).then(ev=>{
-    const out=[];
+  // owner 2026-12-02: Polymarket-style cards — event picture, volume, outcomes sorted by odds with bars, one clear button; varied events (not 4× «Bitcoin price»)
+  const vol=v=>v>=1e6?'$'+(v/1e6).toFixed(v>=1e7?0:1)+'M':v>=1e3?'$'+Math.round(v/1e3)+'K':'$'+Math.round(v||0);
+  const goTxt=(box.querySelector('.charthead a')||{}).textContent||'Polymarket';
+  const go=()=>fetch(`https://gamma-api.polymarket.com/events?closed=false&tag_slug=${box.dataset.tag||'crypto'}&order=volume24hr&ascending=false&limit=30`).then(r=>r.json()).then(ev=>{
+    const out=[], seen=new Set();
     for(const e of ev){ if(out.length>=4) break;
+      const key=(e.title||'').toLowerCase().replace(/[0-9]/g,'').split(/\s+/).slice(0,4).join(' '); if(seen.has(key)) continue;
       const ms=(e.markets||[]).filter(m=>m.active&&!m.closed&&m.outcomePrices).map(m=>{ let p; try{p=+JSON.parse(m.outcomePrices)[0]}catch(x){} return {t:m.groupItemTitle||m.question,p} })
-        .filter(m=>m.p>=.04&&m.p<=.96).slice(0,4);
-      if(!ms.length) continue;
-      out.push(`<a class="pmi" href="${goUrl('/go/polymarket','&e='+encodeURIComponent(e.slug))}" target="_blank" rel="sponsored nofollow noopener"><b>${esc(e.title)}</b>`+
-        ms.map(m=>`<span class="pmr"><em>${esc(m.t)}</em><i><s style="width:${Math.round(m.p*100)}%"></s></i><strong>${pc(m.p)}</strong></span>`).join('')+'</a>') }
+        .filter(m=>m.p>=.03&&m.p<=.97).sort((a,b)=>b.p-a.p).slice(0,3);
+      if(!ms.length) continue; seen.add(key);
+      const top=ms[0], img=e.image||e.icon||'';
+      out.push(`<a class="pmi" href="${goUrl('/go/polymarket','&e='+encodeURIComponent(e.slug))}" target="_blank" rel="sponsored nofollow noopener">`+
+        `<span class="pmh">${img?`<img src="${esc(img)}" alt="" loading="lazy" onerror="this.remove()">`:''}<b>${esc(e.title)}</b></span>`+
+        `<span class="pmtop"><strong>${pc(top.p)}</strong><em>${esc(ms.length>1?top.t:'Yes')}</em></span>`+
+        (ms.length===1?`<span class="pmyn"><i style="width:${Math.round(top.p*100)}%">Yes ${pc(top.p)}</i><i class="no" style="width:${100-Math.round(top.p*100)}%">No ${pc(1-top.p)}</i></span>`
+          :ms.map((m,k)=>`<span class="pmr${k?'':' lead'}"><em>${esc(m.t)}</em><i><s style="width:${Math.max(3,Math.round(m.p*100))}%"></s></i><strong>${pc(m.p)}</strong></span>`).join(''))+
+        `<span class="pmf"><span class="muted">📊 ${vol(+e.volume24hr||+e.volume||0)} 24h</span><span class="pmb">${esc(goTxt.replace(/\s*[→›]\s*$/,''))} →</span></span></a>`) }
     if(out.length){ box.querySelector('.pml').innerHTML=out.join(''); box.hidden=false } }).catch(()=>{});
   setTimeout(go,1200);
 })();

@@ -4167,6 +4167,26 @@ def btc_crashes():
     return out
 
 
+def ath_fallers(lang):
+    """two cards: the large coin and the large company furthest below their record (top 50 by market value each)."""
+    t = TT[lang]
+    out = ''
+    cr = [i for i in ORDERED if A[i]['cat'] == 'crypto' and not A[i].get('stable') and ath_ok(A[i])][:50]
+    st = sorted([i for i in A if A[i]['cat'] == 'stock' and _mc(i)], key=lambda i: -_mc(i))[:50]
+    for grp in (cr, st):
+        best = None
+        for i in grp:
+            pr = METRICS[i]['price'] if i in METRICS else None
+            rh, rd = ((A[i]['ath'], A[i].get('athd') or '') if A[i]['cat'] == 'crypto' else rec_high(i))
+            if pr and rh and pr < rh and (best is None or pr / rh < best[1]):
+                best = (i, pr / rh, rh, rd)
+        if best:
+            i, r, rh, rd = best
+            out += (f'<a class="card" href="{aurl(lang, i)}"><div class="t">{icon(A[i])} {esc(nm(A[i], lang))} · {t["a_from"]}</div><div class="v bad">{pct(r - 1)}</div>'
+                    f'<div class="s">{t["a_back"]}: <b class="good">{pct(1 / r - 1)}</b> · {t["a_ath"]} {price(rh)}</div></a>')
+    return out
+
+
 def ath_page(lang, ver):
     t, u = TT[lang], TR[lang]['ui']
     ids = [i for i in ORDERED if A[i]['cat'] == 'crypto' and A[i].get('rank') and ath_ok(A[i])]
@@ -4194,12 +4214,14 @@ def ath_page(lang, ver):
         pr = b.get('price', b['p'][-1])
         lead = (f'<div class="hl"><a class="card" href="{aurl(lang, "btc")}"><div class="t">Bitcoin · {t["a_from"]}</div><div class="v bad">{pct(pr / b["ath"] - 1)}</div>'
                 f'<div class="s">{t["a_ath"]}: {price(b["ath"])} · {esc(b.get("athd") or "")}</div></a>'
+                + ath_fallers(lang) +
                 f'<a class="card" href="{url(lang, "bitcoin-halving")}"><div class="t">{t["v_nav"]}</div><div class="v">⏳</div><div class="s">{t["v_next"]} →</div></a></div>')
     tabs = ''.join(f'<button type="button" data-k="{k}"{" class=on" if k == "crypto" else ""}>{esc(u[k])}</button>' for k in ('crypto', 'stock', 'etf', 'metal', 'all'))
     bar = (f'<div class="athbar"><div class="seg" id="athk">{tabs}</div><input id="athq" type="search" placeholder="{esc(u["filter"])}" autocomplete="off"></div>'
            f'<p class="muted" id="athn" data-nothing="{esc(u["nothing"])}" data-shown="{esc(u["shown"])}"></p>')
     ah1, ad = ATHX[lang][0], ATHX[lang][1].format(n=f'{len(ORDERED) - 3:,}'.replace(',', ' '))   # owner 2026-12-02: all assets, not only crypto
-    body = f'<h1>{esc(ah1)}</h1><p class="lead">{esc(ad)}</p>{lead}{poly_block(lang)}<section class="section" id="athx">{bar}{table}<div id="athp"></div></section>{hist}'
+    # owner 2026-12-02: no Polymarket block on top — the biggest fallers instead (in the lead cards), Polymarket at the bottom
+    body = f'<h1>{esc(ah1)}</h1><p class="lead">{esc(ad)}</p>{lead}<section class="section" id="athx">{bar}{table}<div id="athp"></div></section>{hist}{poly_block(lang)}'
     return shell(lang, 'ath', f'{ah1} | {BRAND}', ad[:158], body, {}, ver)
 
 
