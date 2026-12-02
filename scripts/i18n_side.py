@@ -60,3 +60,27 @@ ATHX = {
     'ar': ('كم يبعد كل أصل عن قمته القياسية؟ الكريبتو والأسهم وصناديق ETF والذهب', 'بيتكوين وApple والذهب و{n} أصلًا آخر: كم ينخفض كل منها عن أعلى مستوى تاريخي، ومتى سُجّلت القمة، وكم يجب أن يرتفع ليعود إليها. ابحث عن أي عملة أو سهم. إضافة إلى كل الانهيارات الكبرى للبيتكوين ومدة التعافي.'),
     'fil': ('Gaano kalayo ang bawat asset sa record nito? Crypto, stocks, ETF at ginto', 'Bitcoin, Apple, ginto at {n} pang asset: gaano kababa ang bawat isa sa all-time high nito, kailan naitala ang record at gaano kalaki dapat ang itaas para makabalik. Hanapin ang anumang coin o stock. Kasama ang lahat ng malalaking pagbagsak ng Bitcoin at gaano katagal bago nakabawi.'),
 }
+
+# /ath/ bottom (owner 2026-12-02): «at or near the record now» instead of the bitcoin-crashes table — (heading, note)
+ATHN = {
+ 'en': ('Near the record right now', 'Assets trading within 3% of their all-time high (stocks: highest daily price, splits included), biggest first.'),
+ 'uk': ('Зараз біля рекорду', 'Активи, які торгуються не далі ніж за 3% від історичного максимуму (акції — найвища денна ціна з урахуванням поділу акцій), найбільші першими.'),
+ 'ru': ('Сейчас у рекорда', 'Активы, которые торгуются не дальше 3% от исторического максимума (акции — самая высокая дневная цена с учётом сплитов), крупнейшие первыми.'),
+ 'es': ('Cerca del récord ahora', 'Activos a menos de un 3% de su máximo histórico (acciones: precio diario más alto, con splits), los más grandes primero.'),
+ 'pt': ('Perto do recorde agora', 'Ativos a menos de 3% da máxima histórica (ações: maior preço diário, com desdobramentos), os maiores primeiro.'),
+ 'de': ('Gerade nahe am Rekord', 'Werte, die weniger als 3 % unter ihrem Allzeithoch notieren (Aktien: höchster Tageskurs, Splits berücksichtigt), die größten zuerst.'),
+ 'fr': ('Près du record en ce moment', 'Actifs à moins de 3 % de leur plus haut historique (actions : plus haut journalier, divisions comprises), les plus gros d\'abord.'),
+ 'it': ('Vicino al record ora', 'Asset entro il 3% dal massimo storico (azioni: prezzo giornaliero più alto, frazionamenti inclusi), prima i più grandi.'),
+ 'pl': ('Teraz blisko rekordu', 'Aktywa notowane nie dalej niż 3% od rekordu (akcje: najwyższa cena dzienna z uwzględnieniem splitów), od największych.'),
+ 'tr': ('Şu an rekora yakın', 'Tüm zamanların zirvesine %3\'ten yakın işlem gören varlıklar (hisseler: bölünmeler dahil en yüksek günlük fiyat), en büyükler önce.'),
+ 'nl': ('Nu dicht bij het record', 'Assets binnen 3% van hun all-time high (aandelen: hoogste dagkoers, splitsingen meegerekend), grootste eerst.'),
+ 'id': ('Dekat rekor saat ini', 'Aset yang diperdagangkan dalam 3% dari harga tertinggi sepanjang masa (saham: harga harian tertinggi, termasuk stock split), terbesar dulu.'),
+ 'vi': ('Đang sát kỷ lục', 'Tài sản cách đỉnh mọi thời đại dưới 3% (cổ phiếu: giá cao nhất trong ngày, đã tính chia tách), lớn nhất trước.'),
+ 'th': ('ใกล้สถิติสูงสุดตอนนี้', 'สินทรัพย์ที่ห่างจากจุดสูงสุดตลอดกาลไม่เกิน 3% (หุ้น: ราคาสูงสุดรายวัน รวมการแตกหุ้น) เรียงจากใหญ่สุด'),
+ 'hi': ('अभी रिकॉर्ड के पास', 'जो एसेट अपने ऑल-टाइम हाई से 3% के भीतर हैं (शेयर: स्प्लिट सहित सबसे ऊँची दैनिक कीमत), सबसे बड़े पहले।'),
+ 'ja': ('いま最高値に近い銘柄', '過去最高値から3%以内で取引されている銘柄（株式は分割を考慮した日中最高値）、規模の大きい順。'),
+ 'ko': ('지금 최고가 근처', '역대 최고가에서 3% 이내에 거래되는 자산(주식: 액면분할 반영 일중 최고가), 큰 순서.'),
+ 'zh': ('目前接近历史新高', '距历史最高价不到 3% 的资产（股票按拆股调整后的日内最高价），按规模排序。'),
+ 'ar': ('قريبة من القمة الآن', 'أصول تتداول على بعد أقل من 3% من أعلى مستوى تاريخي (الأسهم: أعلى سعر يومي مع احتساب التجزئة)، الأكبر أولًا.'),
+ 'fil': ('Malapit sa record ngayon', 'Mga asset na nasa loob ng 3% ng all-time high (stocks: pinakamataas na presyo sa isang araw, kasama ang split), pinakamalaki muna.'),
+}

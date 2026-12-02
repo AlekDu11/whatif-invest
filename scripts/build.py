@@ -49,7 +49,7 @@ from i18n_home2 import HM  # noqa: E402
 from i18n_ks import KS, SECT  # noqa: E402
 from i18n_lcx import LCX  # noqa: E402
 from i18n_trd import TRDW, TRD  # noqa: E402
-from i18n_side import SIDE, ATHX  # noqa: E402
+from i18n_side import SIDE, ATHX, ATHN  # noqa: E402
 from i18n_memcx import MEMCX  # noqa: E402
 from i18n_mco import MCO, MCO_LANGS  # noqa: E402
 from i18n_offer import OFFER_TGW  # noqa: E402
@@ -2470,6 +2470,34 @@ def mco_box(lang, a, b):
             f'<p class="muted mcon" data-nt="{esc(M["note"])}">{esc(M["note"].format(a=nm(A[a], lang)))}</p></div>')
 
 
+def mco_picker(lang, a, b):
+    """two asset pickers (button → panel with search, Crypto/Stocks tabs, icon list) and a swap button; filled by app.js from WIX.IDX + mco.json."""
+    M, u = MCO[lang], TR[lang]['ui']
+    def one(k, i, lab):
+        return (f'<div class="mcos" data-k="{k}"><small class="muted">{esc(lab)}</small><button type="button" class="mcob {k}">{icon(A[i])}<b>{esc(nm(A[i], lang))}</b>'
+                f'<span class="muted">{esc(A[i]["tk"])}</span><i class="car">▾</i></button>'
+                f'<div class="mcod" hidden><input type="search" placeholder="{esc(u["filter"])}" autocomplete="off"><div class="seg mcot"><button type="button" data-c="crypto" class="on">{esc(u["crypto"])}</button>'
+                f'<button type="button" data-c="stock">{esc(u["stock"])}</button></div><div class="mcol"></div></div></div>')
+    return (f'<div class="mcopk2" data-a="{a}" data-b="{b}">{one("a", a, M["a"])}<button type="button" class="mcosw" aria-label="swap">⇄</button>{one("b", b, M["b"])}</div>')
+
+
+def mco_cards(lang, pairs):
+    M = MCO[lang]
+    out = ''
+    for x, y in pairs:
+        sa, sb = mco_sup(x), mco_sup(y)
+        pif = METRICS[y]['price'] * sb / sa
+        out += (f'<a class="card mcoc" href="{url(lang, f"market-cap-of/{x}/{y}")}"><span class="mcoi">{icon(A[x])}{icon(A[y])}</span>'
+                f'<b>{esc(nm(A[x], lang))} <span class="muted">→</span> {esc(nm(A[y], lang))}</b>'
+                f'<span class="mcocv"><strong class="good">{price(pif)}</strong><em>×{_num(pif / METRICS[x]["price"], 1)}</em></span></a>')
+    return f'<div class="mcogrid">{out}</div>'
+
+
+def mco_h1(M, a, b):
+    t = esc(M['h1'])
+    return t.replace('{a}', f'<span class="ca">{a}</span>').replace('{b}', f'<span class="cb">{b}</span>')
+
+
 def mco_pair_page(lang, a, b, ver):
     M = MCO[lang]
     na, nb, ta = nm(A[a], lang), nm(A[b], lang), A[a]['tk']
@@ -2477,25 +2505,22 @@ def mco_pair_page(lang, a, b, ver):
     pif = METRICS[b]['price'] * sb / sa
     x = pif / METRICS[a]['price']
     lead = M['lead'].format(a=na, b=nb, ta=ta, p=price(pif), x='×' + _num(x, 1))
-    near = [p_ for p_ in MCO_PAIRS if p_ != (a, b) and (p_[0] == a or p_[1] == b)][:10]
-    chips = ''.join(f'<a class="chip" href="{url(lang, f"market-cap-of/{x_}/{y_}")}">{esc(nm(A[x_], lang))} → {esc(nm(A[y_], lang))}</a>' for x_, y_ in near)
+    near = [p_ for p_ in MCO_PAIRS if p_ != (a, b) and (p_[0] == a or p_[1] == b)][:9]
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / <a href="{url(lang, "market-cap-of")}">{esc(M["hub_h1"])}</a> / {esc(na)} → {esc(nb)}</nav>'
-            f'<h1>{esc(M["h1"].format(a=na, b=nb))}</h1><p class="lead">{esc(lead)}</p>{mco_box(lang, a, b)}'
-            f'<p><a class="btn" href="{aurl(lang, a)}">{icon(A[a])} {esc(na)} →</a> <a class="btn ghost" href="{url(lang, "market-cap-of")}">🧮 {esc(M["hub_h1"])}</a></p>'
-            f'<section class="section"><h2>{esc(M["more"])}</h2><div class="chips">{chips}</div></section>')
+            f'<div class="mcohero"><h1>{mco_h1(M, esc(na), esc(nb))}</h1><p class="lead">{esc(lead)}</p>{mco_picker(lang, a, b)}</div>'
+            f'<div id="mcohub">{mco_box(lang, a, b)}</div>'
+            f'<p><a class="btn" href="{aurl(lang, a)}">{icon(A[a])} {esc(na)} →</a></p>'
+            f'<section class="section"><h2>{esc(M["more"])}</h2>{mco_cards(lang, near)}</section>')
     return shell(lang, f'market-cap-of/{a}/{b}', M['title'].format(a=na, ta=ta, b=nb) + f' | {BRAND}', M['d'].format(a=na, ta=ta, b=nb), body, {}, ver)
 
 
 def mco_hub(lang, ver):
     M = MCO[lang]
     a0, b0 = ('xrp' if 'xrp' in A else 'eth'), 'btc'
-    chips = ''.join(f'<a class="chip" href="{url(lang, f"market-cap-of/{x}/{y}")}">{esc(nm(A[x], lang))} → {esc(nm(A[y], lang))}</a>'
-                    for x, y in MCO_PAIRS[:40]) if lang in MCO_LANGS else ''
-    body = (f'<h1>{esc(M["hub_h1"])}</h1><p class="lead">{esc(M["hub_lead"])}</p>'
-            f'<div class="card mcopick"><label class="f">{esc(M["a"])}<div class="inp"><input id="mcoa" list="mcol" autocomplete="off" value="{esc(nm(A[a0], lang))} ({A[a0]["tk"]})"></div></label>'
-            f'<label class="f">{esc(M["b"])}<div class="inp"><input id="mcob" list="mcol" autocomplete="off" value="{esc(nm(A[b0], lang))} ({A[b0]["tk"]})"></div></label><datalist id="mcol"></datalist></div>'
+    cards = mco_cards(lang, MCO_PAIRS[:24]) if lang in MCO_LANGS else ''
+    body = (f'<div class="mcohero"><h1>{mco_h1(M, "A", "B") if lang in MCO_LANGS else esc(M["hub_h1"])}</h1><p class="lead">{esc(M["hub_lead"])}</p>{mco_picker(lang, a0, b0)}</div>'
             f'<div id="mcohub">{mco_box(lang, a0, b0)}</div>'
-            + (f'<section class="section"><h2>{esc(M["more"])}</h2><div class="chips">{chips}</div></section>' if chips else ''))
+            + (f'<section class="section"><h2>{esc(M["more"])}</h2>{cards}</section>' if cards else ''))
     return shell(lang, 'market-cap-of', M['hub_h1'] + f' | {BRAND}', M['hub_lead'], body, {}, ver)
 
 
@@ -4221,6 +4246,22 @@ def ath_page(lang, ver):
            f'<p class="muted" id="athn" data-nothing="{esc(u["nothing"])}" data-shown="{esc(u["shown"])}"></p>')
     ah1, ad = ATHX[lang][0], ATHX[lang][1].format(n=f'{len(ORDERED) - 3:,}'.replace(',', ' '))   # owner 2026-12-02: all assets, not only crypto
     # owner 2026-12-02: no Polymarket block on top — the biggest fallers instead (in the lead cards), Polymarket at the bottom
+    # owner 2026-12-02: at the bottom the assets AT their record now (not the bitcoin-crashes table)
+    near = []
+    for i in A:
+        if A[i]['cat'] not in ('crypto', 'stock', 'etf', 'metal') or i not in METRICS or A[i].get('stable'):
+            continue
+        pr = METRICS[i]['price']
+        rh, rd = ((A[i].get('ath'), A[i].get('athd') or '') if A[i]['cat'] == 'crypto' and ath_ok(A[i]) else (None, '')) if A[i]['cat'] == 'crypto' else rec_high(i)
+        if pr and rh and pr >= rh * 0.97:
+            near.append((_mc(i) or 0, i, pr, max(rh, pr), rd))
+    near.sort(reverse=True)
+    nrows = ''.join(f'<tr><td class="name"><a href="{aurl(lang, i)}">{icon(A[i])}<b>{esc(nm(A[i], lang))}</b> <span class="muted">{esc(A[i]["tk"])}</span></a></td>'
+                    f'<td class="mono" data-p="{i}">{price(pr)}</td><td class="mono hide-sm">{price(rh)}</td><td class="hide-sm">{esc(rd)}</td>'
+                    f'<td class="mono {"good" if pr >= rh else ""}"><b>{"🏆" if pr >= rh else pct(pr / rh - 1)}</b></td></tr>' for _, i, pr, rh, rd in near[:25])
+    hist = (f'<section class="card section"><h2>🏆 {esc(ATHN[lang][0])}</h2><p class="muted" style="font-size:13px">{esc(ATHN[lang][1])}</p>'
+            f'<div class="tw"><table class="mt"><thead><tr><th style="text-align:left">{u["name"]}</th><th>{u["price"]}</th><th class="hide-sm">{t["a_ath"]}</th><th class="hide-sm">{t["a_date"]}</th><th>{t["a_from"]}</th></tr></thead>'
+            f'<tbody>{nrows}</tbody></table></div></section>') if nrows else hist
     body = f'<h1>{esc(ah1)}</h1><p class="lead">{esc(ad)}</p>{lead}<section class="section" id="athx">{bar}{table}<div id="athp"></div></section>{hist}{poly_block(lang)}'
     return shell(lang, 'ath', f'{ah1} | {BRAND}', ad[:158], body, {}, ver)
 

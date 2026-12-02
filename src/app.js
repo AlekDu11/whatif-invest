@@ -2173,22 +2173,34 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     if(v) v.textContent=X.fmtPrice(pif); if(x) x.textContent='×'+nf(pif/a.pr, pif/a.pr<10?2:1) };
   const all=()=>document.querySelectorAll('[data-mco]').forEach(calc);
   all(); document.addEventListener('wi:tick',all);
-  const hub=document.getElementById('mcohub'), ia=document.getElementById('mcoa'), ib=document.getElementById('mcob'); if(!hub||!ia||!ib) return;
+  // owner 2026-12-02 (2nd pass, marketcapof-style): two pickers with search + Crypto/Stocks tabs + icons, swap button; the box below updates live
+  const hub=document.getElementById('mcohub'), pk=document.querySelector('.mcopk2'); if(!hub||!pk) return;
   fetch(BASE+'/assets/mco.json').then(r=>r.json()).then(S=>{
-    const L=X.IDX.filter(a=>S[a.i]), lab=a=>`${a.n} (${a.t})`, dl=document.getElementById('mcol');
-    dl.innerHTML=L.slice(0,4000).map(a=>`<option value="${X.esc(lab(a))}">`).join('');
-    const find=v=>{ v=v.trim().toLowerCase(); if(!v) return null; return L.find(a=>lab(a).toLowerCase()===v)||L.find(a=>a.t.toLowerCase()===v)||L.find(a=>a.n.toLowerCase().startsWith(v))||L.find(a=>lab(a).toLowerCase().includes(v)) };
-    const box=hub.querySelector('[data-mco]'), th=box.querySelectorAll('thead th');
-    const go=()=>{ const a=find(ia.value), b=find(ib.value); if(!a||!b||a.i===b.i) return; ia.value=lab(a); ib.value=lab(b);
+    const L=X.IDX.filter(a=>S[a.i]&&X.BYID[a.i]), box=hub.querySelector('[data-mco]'), th=box.querySelectorAll('thead th');
+    const sel={a:pk.dataset.a, b:pk.dataset.b};
+    const cat=a=>(X.BYID[a.i]||{}).c||a.c;
+    const isCr=a=>cat(a)==='crypto';
+    const btn=(k)=>{ const a=X.BYID[sel[k]]; const b=pk.querySelector(`.mcos[data-k="${k}"] .mcob`); b.innerHTML=`${X.icon(a)}<b>${X.esc(a.n)}</b><span class="muted">${X.esc(a.t)}</span><i class="car">▾</i>` };
+    const draw=()=>{ const a=L.find(x=>x.i===sel.a), b=L.find(x=>x.i===sel.b); if(!a||!b) return; const A1=X.BYID[a.i], B1=X.BYID[b.i];
       box.dataset.mco=a.i; box.dataset.b=b.i; box.dataset.sa=S[a.i]; box.dataset.sb=S[b.i];
-      const A1=X.BYID[a.i], B1=X.BYID[b.i];
       if(th[1]) th[1].innerHTML=`<a href="${X.url(a.i)}">${X.icon(A1)} ${X.esc(a.n)}</a>`; if(th[2]) th[2].innerHTML=`<a href="${X.url(b.i)}">${X.icon(B1)} ${X.esc(b.n)}</a>`;
       const r=box.querySelectorAll('tbody tr'), mc=(i,s)=>X.fmtUsd?X.fmtUsd(X.BYID[i].pr*s):'';
       if(r[0]){ r[0].children[1].innerHTML=`<b data-p="${a.i}">${X.fmtPrice(A1.pr)}</b>`; r[0].children[2].innerHTML=`<b data-p="${b.i}">${X.fmtPrice(B1.pr)}</b>` }
       if(r[1]){ r[1].children[1].textContent=mc(a.i,S[a.i]); r[1].children[2].textContent=mc(b.i,S[b.i]) }
       if(r[2]){ r[2].children[1].textContent=nf(S[a.i],0); r[2].children[2].textContent=nf(S[b.i],0) }
-      const pk=box.querySelector('.mcopk'); if(pk) pk.remove(); const t=box.querySelector('.mcoh small'); if(t) t.textContent=`${a.n} → ${b.n}`; const no=box.querySelector('.mcon'); if(no&&no.dataset.nt) no.textContent=no.dataset.nt.replace('{a}',a.n);
+      const pkk=box.querySelector('.mcopk'); if(pkk) pkk.remove(); const t=box.querySelector('.mcoh small'); if(t) t.textContent=`${a.n} → ${b.n}`;
+      const no=box.querySelector('.mcon'); if(no&&no.dataset.nt) no.textContent=no.dataset.nt.replace('{a}',a.n);
+      const h=document.querySelector('.mcohero h1'); if(h&&h.querySelector('.ca')&&pk.dataset.moved){ h.querySelector('.ca').textContent=a.n; h.querySelector('.cb').textContent=b.n }
       calc(box) };
-    [ia,ib].forEach(el=>{ el.addEventListener('change',go); el.addEventListener('keydown',e=>{ if(e.key==='Enter'){ e.preventDefault(); go() } }); el.addEventListener('focus',()=>el.select()) });
+    pk.querySelectorAll('.mcos').forEach(el=>{ const k=el.dataset.k, dd=el.querySelector('.mcod'), q=dd.querySelector('input'), list=dd.querySelector('.mcol'); let c='crypto';
+      const fill=()=>{ const v=q.value.trim().toLowerCase(); const R=L.filter(a=>(v?true:(c==='crypto'?isCr(a):!isCr(a)))&&(!v||a.n.toLowerCase().includes(v)||a.t.toLowerCase().startsWith(v))).slice(0,60);
+        list.innerHTML=R.map(a=>`<button type="button" data-i="${a.i}" class="${a.i===sel[k]?'on':''}">${X.icon(X.BYID[a.i])}<b>${X.esc(a.n)}</b><span>${X.esc(a.t)}</span></button>`).join('')||'<p class="muted">—</p>' };
+      el.querySelector('.mcob').onclick=e=>{ e.stopPropagation(); const open=dd.hidden; pk.querySelectorAll('.mcod').forEach(x=>x.hidden=true); pk.querySelectorAll('.mcos').forEach(x=>x.classList.remove('open')); dd.hidden=!open; el.classList.toggle('open',open); if(open){ q.value=''; c=isCr(L.find(x=>x.i===sel[k])||{c:'crypto'})?'crypto':'stock'; dd.querySelectorAll('.mcot button').forEach(b=>b.classList.toggle('on',b.dataset.c===c)); fill(); setTimeout(()=>q.focus(),30) } };
+      dd.addEventListener('click',e=>e.stopPropagation());
+      dd.querySelectorAll('.mcot button').forEach(b=>b.onclick=()=>{ c=b.dataset.c; dd.querySelectorAll('.mcot button').forEach(x=>x.classList.toggle('on',x===b)); fill() });
+      q.oninput=fill; q.onkeydown=e=>{ if(e.key==='Enter'){ const f=list.querySelector('button'); if(f) f.click() } else if(e.key==='Escape'){ dd.hidden=true; el.classList.remove('open') } };
+      list.onclick=e=>{ const b=e.target.closest('button[data-i]'); if(!b) return; sel[k]=b.dataset.i; if(sel.a===sel.b){ const o=k==='a'?'b':'a'; sel[o]=L.find(x=>x.i!==sel[k]).i; btn(o) } btn(k); dd.hidden=true; el.classList.remove('open'); pk.dataset.moved=1; draw() } });
+    pk.querySelector('.mcosw').onclick=()=>{ [sel.a,sel.b]=[sel.b,sel.a]; btn('a'); btn('b'); pk.dataset.moved=1; draw() };
+    document.addEventListener('click',()=>{ pk.querySelectorAll('.mcod').forEach(x=>x.hidden=true); pk.querySelectorAll('.mcos').forEach(x=>x.classList.remove('open')) });
   }).catch(()=>{});
 })();
