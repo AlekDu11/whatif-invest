@@ -112,9 +112,13 @@ async function snapshot() {
     const res = await kv(cmds);
     ev = ((res || [])[res ? res.length - 1 : 0] || []).map(x => { try { return JSON.parse(x) } catch (e) { return null } }).filter(Boolean);
   }
+  // owner 2026-12-02: «who is who» — tracked wallets by account size (whales / sharks / dolphins / fish), longs vs shorts per group
+  const TB = [1e7, 1e6, 1e5, 0], tiers = TB.map(() => ({ n: 0, l: 0, s: 0 })), avOf = {};
+  for (const t of tr) { const k = TB.findIndex(b => (t.av || 0) >= b); avOf[t.a] = k; if (t.np) tiers[k].n++ }
+  for (const p of pos) { const k = avOf[p.a]; if (k == null) continue; if (p.s === 'L') tiers[k].l += p.ntl; else tiers[k].s += p.ntl }
   const near = pos.filter(p => p.dist != null && p.dist < 0.15 && p.ntl >= 100000).sort((a, b) => a.dist - b.dist).slice(0, 40);
   const top = [...tr].sort((a, b) => b.av - a.av).slice(0, 100);
-  return { at: now, n: rows.length, nw: tr.filter(t => t.np).length, tot: pos.reduce((s, p) => s + p.ntl, 0), coins, pos: pos.slice(0, 200), near, tr: top, ev,
+  return { at: now, n: rows.length, nw: tr.filter(t => t.np).length, tiers, tot: pos.reduce((s, p) => s + p.ntl, 0), coins, pos: pos.slice(0, 200), near, tr: top, ev,
     best: { d: [...lb].sort((a, b) => (b.d || 0) - (a.d || 0)).slice(0, 15), w: [...lb].sort((a, b) => (b.w || 0) - (a.w || 0)).slice(0, 15),
             m: [...lb].sort((a, b) => (b.m || 0) - (a.m || 0)).slice(0, 15), t: [...lb].sort((a, b) => (b.t || 0) - (a.t || 0)).slice(0, 15) },
     worst: { d: [...lb].sort((a, b) => (a.d || 0) - (b.d || 0)).slice(0, 10), w: [...lb].sort((a, b) => (a.w || 0) - (b.w || 0)).slice(0, 10) } };

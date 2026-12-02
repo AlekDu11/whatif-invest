@@ -48,7 +48,7 @@ from i18n_ap import AP  # noqa: E402
 from i18n_home2 import HM  # noqa: E402
 from i18n_ks import KS, SECT  # noqa: E402
 from i18n_lcx import LCX  # noqa: E402
-from i18n_trd import TRD  # noqa: E402
+from i18n_trd import TRDW, TRD  # noqa: E402
 from i18n_side import SIDE, ATHX  # noqa: E402
 from i18n_memcx import MEMCX  # noqa: E402
 from i18n_offer import OFFER_TGW  # noqa: E402
@@ -1876,7 +1876,7 @@ def side_block(lang, aid):
         viz += (f'<div class="sviz"><div class="sbar"><i style="width:{sh * 100:.1f}%"></i></div><div class="svl"><span>{esc(X["issued"].format(p=pctu(sh)))}</span></div></div>')
     rh = (a['ath'] if a.get('ath') and (a['cat'] != 'crypto' or ath_ok(a)) else None) if a['cat'] == 'crypto' else rec_high(aid)[0]   # owner 2026-12-02: every asset, linked to /ath/
     if rh and pr and pr < rh:
-        viz += (f'<a class="storec" href="{url(lang, "ath")}" data-fa="{aid}" data-ath="{rh:.8g}" data-t="{esc(X["torec"])}">{esc(X["torec"].format(p=pctu(1 - pr / rh)))}</a>')
+        viz += (f'<a class="storec" href="{url(lang, "ath")}" data-fa="{aid}" data-ath="{rh:.8g}" data-t="{esc(X["torec"])}"><span class="frt">{esc(X["torec"].format(p=pctu(1 - pr / rh)))}</span><span class="frn"><small>{esc(TT[lang]["a_back"])}</small> <b class="good frb">{pct(rh / pr - 1)}</b></span></a>')   # owner 2026-12-02: also «+642% to get back»
     head = f'<div class="sideh">{icon(a, True)}<div><h2>{esc(nm(a, lang))} <span class="muted">{esc(a["tk"])}</span></h2>' + (f'<span class="badge">#{a["rank"]}</span>' if a.get('rank') else '') + '</div></div>'
     return (f'<aside class="card side">{head}{body}'
             f'<button class="smore" type="button" data-less="{esc(t["less"])}" hidden>{esc(t["more"])}</button>{viz}'
@@ -2320,13 +2320,17 @@ def trading_hub(lang, ver):
     t, d = TRD[lang], HLD
     T = hl_tables(lang, d)
     hl_url = url(lang, 'trading/hyperliquid')
-    cards = [('trading/hyperliquid', '🐋', t['hl_nav'], t['lead']), ('crypto/gainers-losers', '🚀', GL[lang]['nav'], GL[lang]['d']),
-             ('crypto-exchanges/derivatives', '📊', XC[lang]['h_der'], ''),
-]
-    grid = ''.join(f'<a class="card hcard" href="{url(lang, k)}"><span>{ic}</span><b>{esc(h)}</b>{f"<small>{esc(s[:120])}</small>" if s else ""}</a>' for k, ic, h, s in cards if k.startswith('trading/') or has_page(lang, k))
+    # owner 2026-12-02: no «gainers» / «derivatives exchanges» cards here — instead the «who is who» whale groups (wtiers)
+    W = TRDW[lang]
+    tiers = (d.get('tiers') or [])
+    grp = ''.join(f'<div class="wt" data-k="{k}"><span class="we">{ic}</span><div class="wtn"><b>{esc(W[2][k])}</b><small class="muted">{rg}</small></div>'
+                  f'<div class="wtb"><div class="hlbar"><i class="l" style="width:50%"></i><i class="s" style="width:50%"></i></div><small class="wtv muted">—</small></div>'
+                  f'<b class="wtc">—</b></div>' for k, (ic, rg) in enumerate((('🐋', '≥ $10M'), ('🦈', '$1M – 10M'), ('🐬', '$100K – 1M'), ('🐟', '< $100K'))))
+    grid = (f'<section class="section card wtiers" id="wtiers" data-w="{esc(W[3])}" data-t="{esc(json.dumps(tiers))}"><h2>{esc(W[0])}</h2><p class="muted">{esc(W[1])}</p>{grp}'
+            f'<a class="btn" href="{url(lang, "trading/hyperliquid")}">🐋 {esc(t["hl_nav"])} →</a></section>')
     ph = T['ph']
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(t["nav"])}</nav>'
-            f'<h1>{esc(t["hub_h1"])}</h1><p class="lead">{esc(t["hub_lead"])}</p><div class="hgrid">{grid}</div>'
+            f'<h1>{esc(t["hub_h1"])}</h1><p class="lead">{esc(t["hub_lead"])}</p>{grid}'
             f'<div id="hl" data-hub="1" data-cfg="{esc(json.dumps({k: t[k] for k in ("long", "short", "longs", "shorts", "tracked", "m_open", "m_add", "m_close", "m_liq", "m_none")}, ensure_ascii=False))}" data-tr="{url(lang, "trading/hyperliquid/trader")}">'
             f'<section class="section"><h2><a href="{hl_url}">🐋 {esc(t["s_coins"])}</a></h2>{hl_sum(lang, d)}<div class="hlcoins" id="hlcoins">{T["coins"]}</div></section>'
             f'<section class="section card hlsec" id="hlpos"><div class="hlhd"><h2>{esc(t["s_pos"])}</h2><a href="{hl_url}">{esc(t["all"])} →</a></div><div class="tw"><table class="mt hlt"><thead>{ph}</thead><tbody>{T["pos"]}</tbody></table></div></section>'
@@ -3707,11 +3711,20 @@ def asset(aid, lang, ver):
     dbars = ''.join(f'<div class="dcol"><div class="dtop"><b>{usd_h(x["val"])}</b><span class="{cls(x["roi"])}">{pct(x["roi"])}</span></div>'
                     f'<div class="dbars"><i class="inv" style="height:{(x["inv"] / mxv) ** .5 * 100:.1f}%" title="{esc(S["invested_lc"])}"></i><i class="val {cls(x["roi"])}" style="height:{(x["val"] / mxv) ** .5 * 100:.1f}%"></i></div>'
                     f'<div class="dlab">{esc(lab)}</div></div>' for lab, x in show)
-    mxl = max([v for _, v, _ in lumps] + [1000])
-    lbars = ''.join(f'<div class="lrow"><span class="ll">{esc(X["lump"].format(p=lab))}</span><span class="lbar"><i class="{cls(r)}" style="width:{v / mxl * 100:.1f}%"></i><em class="lbase" style="left:{1000 / mxl * 100:.1f}%"></em></span>'
-                    f'<b>{usd_h(v)}</b><span class="{cls(r)}">{pct(r)}</span></div>' for lab, v, r in lumps)
-    dviz = (f'<section class="card dviz section"><div class="dhd"><h2>{S["stat"].format(p="").strip(" ·")}</h2><span class="dleg"><i class="inv"></i>{esc(S["invested_lc"])} <i class="val good"></i>{esc(S["now"])}</span></div>'
-            f'<div class="dgrid">{dbars}</div>' + (f'<div class="lump">{lbars}</div>' if lbars else '') + '</section>')
+    # owner 2026-12-02 (2nd pass): the column chart only when there are 4 full periods (10+ years); younger assets get plain cards
+    #   «put in → have now» with one bar each; the $1,000 lump sums are simple chips (the marker bars confused people)
+    if len(show) == 4:
+        dmain = f'<div class="dgrid">{dbars}</div>'
+    else:
+        dmain = '<div class="dcards">' + ''.join(
+            f'<div class="dcard"><div class="dcl">{esc(lab)}</div><div class="dcv {cls(x["roi"])}">{usd_h(x["val"])}</div>'
+            f'<div class="dci muted">{esc(S["invested_lc"])} {usd_h(x["inv"])}</div>'
+            f'<div class="dcb"><i class="{cls(x["roi"])}" style="width:{min(100, x["val"] / max(x["val"], x["inv"]) * 100):.1f}%"></i></div>'
+            f'<span class="dcp {cls(x["roi"])}">{pct(x["roi"])}</span></div>' for lab, x in show) + '</div>'
+    lchips = ''.join(f'<div class="lchip"><small class="muted">{esc(X["lump"].format(p=lab))}</small><b>{usd_h(v)}</b><span class="{cls(r)}">{pct(r)}</span></div>' for lab, v, r in lumps)
+    dviz = (f'<section class="card dviz section"><div class="dhd"><h2>{S["stat"].format(p="").strip(" ·")}</h2>'
+            + (f'<span class="dleg"><i class="inv"></i>{esc(S["invested_lc"])} <i class="val good"></i>{esc(S["now"])}</span>' if len(show) == 4 else '') + '</div>'
+            f'{dmain}' + (f'<div class="lchips">{lchips}</div>' if lchips else '') + '</section>')
     ptable = (f'<table class="rt"><tr><th>{S["period"]}</th><th>{u["invested"]}</th><th>{S["now"]}</th><th>{S["result"]}</th></tr>' +
               ''.join(f'<tr><td class="a">{lab}</td><td>{usd_h(x["inv"])}</td><td>{usd_h(x["val"])}</td><td class="{cls(x["roi"])}">{pct(x["roi"])}</td></tr>' for lab, x in rows) +
               '</table>')
@@ -5158,8 +5171,11 @@ def rec_high(aid):
     cur = METRICS[aid]['price'] if aid in METRICS else None
     sa = STOCKATH.get(aid)   # owner 2026-12-02: real daily high, splits included; USD at today's rate (high / last close × price now)
     if sa and cur and sa[0] > 0 and sa[2] > 0:
-        r = cur * sa[0] / sa[2]
-        return (cur, END + '-01') if cur > r else (r, sa[1])
+        y = a.get('yahoo') or ''
+        r = to_usd(sa[0], (STOCKSTATS.get(y) or {}).get('ccy') or sym_ccy(y)) or cur * sa[0] / sa[2]
+        pm = max(a.get('p') or [0])
+        if not pm or r <= pm * 1.5:   # guard against broken early Yahoo data (e.g. a 1997 spike): far above every monthly close → keep the monthly record
+            return (cur, END + '-01') if cur > r else (r, sa[1])
     P = a.get('p') or []
     if not P:
         return None, ''

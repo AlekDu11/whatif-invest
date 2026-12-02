@@ -290,9 +290,13 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
     dl.id='qal'; dl.innerHTML=IDX.map(a=>`<option value="${esc(lab(a))}">`).join('');
     const cur=BYID[sel.value]; inp.value=cur?lab(cur):''; sel.hidden=true; sel.after(inp,dl);
     const pick=()=>{ const v=inp.value.trim().toLowerCase(); if(!v) return;
-      const a=IDX.find(x=>lab(x).toLowerCase()===v)||IDX.find(x=>x.t.toLowerCase()===v)||IDX.find(x=>x.n.toLowerCase()===v||(x.ne||'').toLowerCase()===v);
+      // owner 2026-12-02: «I type an asset and it doesn't count» — partial names / tickers pick the best match instead of silently keeping the old one
+      const a=IDX.find(x=>lab(x).toLowerCase()===v)||IDX.find(x=>x.t.toLowerCase()===v)||IDX.find(x=>x.n.toLowerCase()===v||(x.ne||'').toLowerCase()===v)
+        ||IDX.find(x=>x.t.toLowerCase().startsWith(v))||IDX.find(x=>x.n.toLowerCase().startsWith(v)||(x.ne||'').toLowerCase().startsWith(v))
+        ||IDX.find(x=>lab(x).toLowerCase().includes(v)||(x.ne||'').toLowerCase().includes(v));
       if(!a) return; if(![...sel.options].some(o=>o.value===a.i)) sel.add(new Option(lab(a),a.i)); sel.value=a.i; inp.value=lab(a); inp.blur(); run() };
     inp.addEventListener('change',pick); inp.addEventListener('input',()=>{ if(IDX.some(x=>lab(x)===inp.value)) pick() });
+    inp.addEventListener('keydown',e=>{ if(e.key==='Enter'){ e.preventDefault(); pick() } });
     inp.addEventListener('focus',()=>inp.select()) })();
   run();
 })();
@@ -2061,6 +2065,7 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
       const sm=$('#hlsum'); if(sm&&(d.coins||[]).length){ const L=d.coins.reduce((a,c)=>a+c.l,0), S=d.coins.reduce((a,c)=>a+c.s,0), pl=L+S?L/(L+S)*100:50;
         sm.querySelector('.hldon').style.setProperty('--p',pl.toFixed(1)); sm.querySelector('.hldon b').textContent=Math.round(pl)+'%'; const v=sm.querySelectorAll('.hlst2 .v'); if(v.length===2){ v[0].innerHTML=U(L); v[1].innerHTML=U(S) }
         const bs=sm.querySelector('.hlsbs'); if(bs) bs.innerHTML=d.coins.slice(0,6).map(c=>`<div class="hlsb"><b>${esc(c.c)}</b><span class="hlsbar"><i class="l" style="width:${(c.l/((c.l+c.s)||1)*100).toFixed(1)}%"></i></span><small>${U(c.l+c.s)}</small></div>`).join('') }
+      if(window.wiTiers) window.wiTiers(d.tiers);
       const nt=$('#hlnear tbody'); if(nt) nt.innerHTML=(d.near||[]).slice(0,hub?8:15).map((p,i)=>prow(p,i+1)).join('');
       const ev=$('#hlev'); if(ev) ev.innerHTML=(d.ev||[]).length?(d.ev||[]).slice(0,30).map(e=>{ const v={open:C.m_open,add:C.m_add,close:C.m_close,liq:C.m_liq}[e.k]||'';
         return `<li class="hle ${e.k}"><span class="muted">${ago(e.t)}</span> ${e.k==='liq'?'💥':e.k==='open'?'🟢':e.k==='add'?'➕':'⚪'} ${who(e.a,e.nm)} ${esc(v)} ${side(e.s)} <b>${esc(e.c)}</b> ${U(e.ntl)}${e.px?' @ '+P(e.px):''}</li>` }).join('')
@@ -2101,7 +2106,8 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     rg.forEach(el=>{ const a=B[el.dataset.rg]; if(!a||!(a.pr>0)) return; const lo=+el.dataset.lo, hi=+el.dataset.hi, i=el.querySelector('i');
       if(i&&hi>lo) i.style.left=Math.max(0,Math.min(100,(a.pr-lo)/(hi-lo)*100)).toFixed(1)+'%' });
     fa.forEach(el=>{ const a=B[el.dataset.fa]; if(!a||!(a.pr>0)) return; const ath=+el.dataset.ath; if(a.pr>=ath) { el.hidden=true; return }
-      el.textContent=el.dataset.t.replace('{p}',F.fmtPct(1-a.pr/ath).replace('+','')) }) };
+      const t=el.querySelector('.frt'), b=el.querySelector('.frb');
+      if(t) t.textContent=el.dataset.t.replace('{p}',F.fmtPct(1-a.pr/ath).replace('+','')); if(b) b.textContent=F.fmtPct(ath/a.pr-1) }) };
   let t; document.addEventListener('wi:tick',()=>{ clearTimeout(t); t=setTimeout(run,800) }); run();
 })();
 
@@ -2115,7 +2121,16 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     for(const id in D){ const a=BYID[id]; if(!a) continue; if(k!=='all'&&a.c!==k) continue;
       if(s&&!(nm(a).toLowerCase().includes(s)||String(a.t).toLowerCase().includes(s)||id.includes(s))) continue;
       const pr=a.pr; if(!(pr>0)) continue; out.push([a,D[id][0],D[id][1],pr]) }
-    out.sort((x,y)=>(D[y[0].i][2]||0)-(D[x[0].i][2]||0)); return out };   // biggest market value first
+    // owner 2026-12-02: column sort over ALL assets (the generic table sorter only sorted the 50 rows on screen — OSMO never showed up)
+    const K={2:r=>r[3],3:r=>Math.min(0,r[3]/r[1]-1),4:r=>r[1],5:r=>Date.parse(r[2])||0,6:r=>r[3]<r[1]?r[1]/r[3]-1:0};
+    if(sc&&K[sc]){ const f=K[sc]; out.sort((x,y)=>sd*(f(x)-f(y))) } else out.sort((x,y)=>(D[y[0].i][2]||0)-(D[x[0].i][2]||0)); return out };   // default: biggest market value first
+  let sc=0, sd=-1;
+  const th=box.querySelectorAll('thead th');
+  box.querySelector('thead').addEventListener('click',e=>{ const h=e.target.closest('th'); if(!h) return; e.stopPropagation(); e.preventDefault();
+    const ci=[...th].indexOf(h); if(ci<2&&ci!==0) return; if(ci===0){ sc=0 } else if(sc===ci) sd=-sd; else { sc=ci; sd=ci===3?1:-1 }
+    th.forEach((x,i)=>{ x.style.cursor='pointer'; const ar=x.querySelector('.ar'); if(ar) ar.remove(); if(i===sc&&sc) x.insertAdjacentHTML('beforeend',`<span class="ar">${sd>0?'↑':'↓'}</span>`) });
+    page=0; draw() },true);
+  th.forEach(x=>x.style.cursor='pointer');
   const draw=()=>{ if(!D) return; const L=rows(); const p=L.slice(page*N,page*N+N);
     tb.innerHTML=p.map((r,i)=>{ const [a,ath,d,pr]=r, dd=Math.min(0,pr/ath-1), back=pr<ath?ath/pr-1:0;
       return `<tr><td class="rank">${page*N+i+1}</td><td class="name"><a href="${url(a.i)}">${icon(a)}<b>${esc(nm(a))}</b> <span class="muted">${esc(a.t)}</span></a></td>`+
@@ -2126,4 +2141,15 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   seg.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b)); k=b.dataset.k; page=0; draw() });
   let t; q.addEventListener('input',()=>{ clearTimeout(t); t=setTimeout(()=>{ page=0; if(q.value.trim()&&k!=='all'){ k='all'; seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.k==='all')) } draw() },150) });
   fetch(BASE+'/assets/ath.json').then(r=>r.json()).then(j=>{ D=j; draw() }).catch(()=>{});
+})();
+
+// ===== /trading/: «who is who» — whales / sharks / dolphins / fish (owner 2026-12-02) =====
+(function(){
+  const box=document.getElementById('wtiers'); if(!box) return; const F=window.WIF||{};
+  const U=v=>v>=1e9?'$'+(v/1e9).toFixed(2)+'B':v>=1e6?'$'+(v/1e6).toFixed(1)+'M':v>=1e3?'$'+Math.round(v/1e3)+'K':'$'+Math.round(v||0);
+  window.wiTiers=t=>{ if(!t||!t.length) return; box.querySelectorAll('.wt').forEach(el=>{ const x=t[+el.dataset.k]; if(!x) return; const tot=x.l+x.s, pl=tot?x.l/tot*100:50;
+    el.querySelector('.l').style.width=pl.toFixed(1)+'%'; el.querySelector('.s').style.width=(100-pl).toFixed(1)+'%';
+    el.querySelector('.wtv').innerHTML=tot?`<span class="up">▲ ${Math.round(pl)}% · ${U(x.l)}</span> <span class="dn">▼ ${Math.round(100-pl)}% · ${U(x.s)}</span>`:'—';
+    el.querySelector('.wtc').textContent=x.n+' '+box.dataset.w }) };
+  try{ window.wiTiers(JSON.parse(box.dataset.t||'[]')) }catch(e){}
 })();

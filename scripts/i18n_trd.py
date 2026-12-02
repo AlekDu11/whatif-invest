@@ -337,3 +337,28 @@ _W = {
 }
 for _lg, (_a, _b, _c, _d) in _W.items():
     TRD[_lg].update(w_h=_a, w_big=_b, w_near=_c, w_go=_d)
+
+# «Who is who» on /trading/ (owner 2026-12-02): tracked wallets by account size, longs vs shorts per group
+# (heading, sub, [whales, sharks, dolphins, fish], wallets word)
+TRDW = {
+ 'en': ('Who is who among the big traders', 'Tracked Hyperliquid wallets by account size: how many hold positions and which way they bet.', ['Whales', 'Sharks', 'Dolphins', 'Fish'], 'wallets'),
+ 'uk': ('Хто є хто серед великих трейдерів', 'Гаманці Hyperliquid, за якими ми стежимо, за розміром рахунку: скільки з них у позиціях і на що вони ставлять.', ['Кити', 'Акули', 'Дельфіни', 'Рибки'], 'гаманців'),
+ 'ru': ('Кто есть кто среди крупных трейдеров', 'Кошельки Hyperliquid, за которыми мы следим, по размеру счёта: сколько из них в позициях и на что они ставят.', ['Киты', 'Акулы', 'Дельфины', 'Рыбки'], 'кошельков'),
+ 'es': ('Quién es quién entre los grandes traders', 'Carteras de Hyperliquid que seguimos, por tamaño de cuenta: cuántas tienen posiciones y hacia dónde apuestan.', ['Ballenas', 'Tiburones', 'Delfines', 'Peces'], 'carteras'),
+ 'pt': ('Quem é quem entre os grandes traders', 'Carteiras da Hyperliquid que acompanhamos, por tamanho da conta: quantas têm posições e para que lado apostam.', ['Baleias', 'Tubarões', 'Golfinhos', 'Peixes'], 'carteiras'),
+ 'de': ('Wer ist wer unter den großen Tradern', 'Beobachtete Hyperliquid-Wallets nach Kontogröße: wie viele Positionen halten und in welche Richtung sie setzen.', ['Wale', 'Haie', 'Delfine', 'Fische'], 'Wallets'),
+ 'fr': ('Qui est qui parmi les gros traders', 'Portefeuilles Hyperliquid suivis, par taille de compte : combien ont des positions et dans quel sens ils parient.', ['Baleines', 'Requins', 'Dauphins', 'Poissons'], 'portefeuilles'),
+ 'it': ('Chi è chi tra i grandi trader', 'Wallet Hyperliquid che seguiamo, per dimensione del conto: quanti hanno posizioni e in che direzione scommettono.', ['Balene', 'Squali', 'Delfini', 'Pesci'], 'wallet'),
+ 'pl': ('Kto jest kim wśród dużych traderów', 'Śledzone portfele Hyperliquid według wielkości konta: ile ma otwarte pozycje i na co stawiają.', ['Wieloryby', 'Rekiny', 'Delfiny', 'Rybki'], 'portfeli'),
+ 'tr': ('Büyük trader’lar arasında kim kimdir', 'Takip ettiğimiz Hyperliquid cüzdanları hesap büyüklüğüne göre: kaçının pozisyonu var ve hangi yöne oynuyorlar.', ['Balinalar', 'Köpekbalıkları', 'Yunuslar', 'Balıklar'], 'cüzdan'),
+ 'nl': ('Wie is wie onder de grote traders', 'Gevolgde Hyperliquid-wallets naar accountgrootte: hoeveel posities hebben en welke kant ze op gokken.', ['Walvissen', 'Haaien', 'Dolfijnen', 'Vissen'], 'wallets'),
+ 'id': ('Siapa saja trader besarnya', 'Dompet Hyperliquid yang kami pantau berdasarkan ukuran akun: berapa yang punya posisi dan ke arah mana mereka bertaruh.', ['Paus', 'Hiu', 'Lumba-lumba', 'Ikan'], 'dompet'),
+ 'vi': ('Ai là ai trong giới trader lớn', 'Các ví Hyperliquid chúng tôi theo dõi theo quy mô tài khoản: bao nhiêu ví đang có vị thế và họ đặt cược theo hướng nào.', ['Cá voi', 'Cá mập', 'Cá heo', 'Cá nhỏ'], 'ví'),
+ 'th': ('ใครเป็นใครในหมู่เทรดเดอร์รายใหญ่', 'กระเป๋า Hyperliquid ที่เราติดตาม แบ่งตามขนาดบัญชี: มีกี่กระเป๋าที่เปิดสถานะและเดิมพันไปทางไหน', ['วาฬ', 'ฉลาม', 'โลมา', 'ปลาเล็ก'], 'กระเป๋า'),
+ 'hi': ('बड़े ट्रेडरों में कौन क्या है', 'हम जिन Hyperliquid वॉलेट पर नज़र रखते हैं, खाते के आकार के हिसाब से: कितनों की पोज़िशन खुली है और वे किस तरफ़ दांव लगा रहे हैं।', ['व्हेल', 'शार्क', 'डॉल्फ़िन', 'मछलियाँ'], 'वॉलेट'),
+ 'ja': ('大口トレーダーの顔ぶれ', '追跡しているHyperliquidウォレットを口座規模別に表示：何人がポジションを持ち、どちらに賭けているか。', ['クジラ', 'サメ', 'イルカ', '小魚'], 'ウォレット'),
+ 'ko': ('큰손 트레이더 한눈에 보기', '추적 중인 Hyperliquid 지갑을 계좌 규모별로: 몇 개가 포지션을 들고 있고 어느 쪽에 베팅하는지.', ['고래', '상어', '돌고래', '물고기'], '지갑'),
+ 'zh': ('大户交易者谁是谁', '按账户规模划分我们跟踪的 Hyperliquid 钱包：有多少持仓、押注哪个方向。', ['巨鲸', '鲨鱼', '海豚', '小鱼'], '个钱包'),
+ 'ar': ('من هم كبار المتداولين', 'محافظ Hyperliquid التي نتابعها حسب حجم الحساب: كم منها لديه مراكز وفي أي اتجاه تراهن.', ['الحيتان', 'أسماك القرش', 'الدلافين', 'الأسماك'], 'محفظة'),
+ 'fil': ('Sino-sino ang malalaking trader', 'Mga sinusubaybayang wallet sa Hyperliquid ayon sa laki ng account: ilan ang may posisyon at saan sila pumupusta.', ['Balyena', 'Pating', 'Dolphin', 'Isda'], 'wallet'),
+}
