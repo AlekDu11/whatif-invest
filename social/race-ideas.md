@@ -57,7 +57,7 @@ If the computer is offline, the SendUserFile card in the run is the copy.
 - xom cvx shel | oil majors (2026-12-02: rendered, but SHEL shows a wrong logo (black «F» hexagon) — skipped until the Shell logo is fixed)
 - ✅ 2026-12-02 nvda tsm asml (since Jan 2000; --secs 14) | AI chip supply chain
 - ✅ 2026-12-02 wmt cost tgt (since Jan 2000; --secs 14) | big-box retail
-- sui apt sei | new L1s
+- ✅ 2026-12-02 sui apt sei (since Aug 2023; all three negative) | new L1s
 - arb op pol | Ethereum L2s
 - mcd sbux cmg | fast food
 - voo gld --since 2005-01 | stocks vs gold ETF
@@ -84,13 +84,14 @@ If the computer is offline, the SendUserFile card in the run is the copy.
 | 2026-11-24 18:30 | schd spy (since 2014-01) | https://x.com/WhatIfStack/status/2125250410118361290 | msg 1504 | X 24 (2026-12-02 02:25) · TG 418 (2026-11-27 18:45) |
 | 2026-11-25 11:36 | xrp xlm hbar (since 2019-09) | https://x.com/WhatIfStack/status/2125522302678815122 | — | X 22 (2026-12-02 02:25) |
 | 2026-11-25 18:33 | meta nflx amzn (since May 2012) | https://x.com/WhatIfStack/status/2125612912735920536 | msg 1508 | X 14 (2026-12-02 02:25) · TG 267 (2026-11-27 18:45) |
-| 2026-11-26 11:30 | btc spy wti (since 2014-09) | https://x.com/WhatIfStack/status/2125884916575748434 | — | X 21 (2026-12-02 02:25) |
-| 2026-11-26 18:33 | jpm bac gs (since 2000-01) | https://x.com/WhatIfStack/status/2125975547045896350 | msg 1511 | X 23 (2026-12-02 02:25) · TG 122 (2026-11-29 17:40) |
-| 2026-11-27 11:29 | sol avax near (since 2020-10) | https://x.com/WhatIfStack/status/2126247126342500665 | — | X 12 (2026-12-02 02:25) |
-| 2026-11-27 18:38 | ko pep (since 2000-01) | https://x.com/WhatIfStack/status/2126337965001707852 | msg 1514 | X 20 (2026-12-02 02:25) · TG 66 (2026-11-29 17:40) |
-| 2026-11-28 11:31 | btc eth (since 2017-08) | https://x.com/WhatIfStack/status/2126609507136540678 | — | X 23 (2026-12-02 02:25) |
-| 2026-11-28 18:30 | pltr crwd orcl (since 2020-09) | https://x.com/WhatIfStack/status/2126700303562977735 | msg 1517 | X 26 (2026-12-02 11:35) · TG 30 (2026-11-29 17:40) |
-| 2026-11-29 11:30 | ltc bch etc (since 2019-11) | https://x.com/WhatIfStack/status/2126971935573614703 | — | X 23 (2026-12-02 11:35) |
-| 2026-11-29 17:31 | ma v axp (since 2008-03) | https://x.com/WhatIfStack/status/2127062575724548276 | msg 1520 | X 18 (2026-12-02 11:35) |
-| 2026-12-02 02:23 | nvda tsm asml (since 2000-01) | https://x.com/WhatIfStack/status/2127921547281383427 | — | X 16 (2026-12-02 11:35) |
-| 2026-12-02 11:30 | wmt cost tgt (since 2000-01) | https://x.com/WhatIfStack/status/2128059283073868112 | — | |
+| 2026-11-26 11:30 | btc spy wti (since 2014-09) | https://x.com/WhatIfStack/status/2125884916575748434 | — | X 22 (2026-12-02 17:35) |
+| 2026-11-26 18:33 | jpm bac gs (since 2000-01) | https://x.com/WhatIfStack/status/2125975547045896350 | msg 1511 | X 25 (2026-12-02 17:35) |
+| 2026-11-27 11:29 | sol avax near (since 2020-10) | https://x.com/WhatIfStack/status/2126247126342500665 | — | X 13 (2026-12-02 17:35) |
+| 2026-11-27 18:38 | ko pep (since 2000-01) | https://x.com/WhatIfStack/status/2126337965001707852 | msg 1514 | X 21 (2026-12-02 17:35) |
+| 2026-11-28 11:31 | btc eth (since 2017-08) | https://x.com/WhatIfStack/status/2126609507136540678 | — | X 24 (2026-12-02 17:35) |
+| 2026-11-28 18:30 | pltr crwd orcl (since 2020-09) | https://x.com/WhatIfStack/status/2126700303562977735 | msg 1517 | X 26 (2026-12-02 17:35) · TG 43 |
+| 2026-11-29 11:30 | ltc bch etc (since 2019-11) | https://x.com/WhatIfStack/status/2126971935573614703 | — | X 24 (2026-12-02 17:35) |
+| 2026-11-29 17:31 | ma v axp (since 2008-03) | https://x.com/WhatIfStack/status/2127062575724548276 | msg 1520 | X 20 (2026-12-02 17:35) · TG 31 |
+| 2026-12-02 02:23 | nvda tsm asml (since 2000-01) | https://x.com/WhatIfStack/status/2127921547281383427 | — | X 16 (2026-12-02 17:35) |
+| 2026-12-02 11:30 | wmt cost tgt (since 2000-01) | https://x.com/WhatIfStack/status/2128059283073868112 | — | X 1 (2026-12-02 17:35) |
+| 2026-12-02 17:30 | sui apt sei (since 2023-08) | https://x.com/WhatIfStack/status/2128149728965632374 | msg 1524 | |
