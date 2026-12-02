@@ -4,7 +4,10 @@ description: Pumanaw si Warren Buffett noong Disyembre 1, 2026 sa edad na 96, ay
 date: 2026-12-02 00:30
 tags: stocks, investors
 assets: brk-b, aapl, ko
+updated: 2026-12-02 01:15
 ---
+**Update, Disyembre 2, 01:15 UTC:** Dumarating ang mga pagpupugay mula sa iba't ibang panig ng mundo. Isinulat ni Greg Abel, kapalit ni Buffett bilang CEO, na itatala ng kasaysayan si Warren bilang pinakadakilang investor sa lahat ng panahon. Tinawag siya ni Bill Gates na mahal na kaibigan, mentor at parang ama, at sinasabi ng mga investor, mula kay Michael Burry hanggang kay Liz Ann Sonders ng Schwab, na ipinakita niyang hindi kailangang maging komplikado ang pag-iinvest. Wala pang inihahayag ang Berkshire na plano para sa burol, libing o memorial, at hindi rin nito binanggit ang sanhi ng pagkamatay. Lumabas ang balita pagkatapos magsara ang merkado ng US, kaya ang Miyerkules, Disyembre 2, ang unang araw ng kalakalan para sa shares ng Berkshire mula nang pumanaw siya.
+
 Pumanaw noong Martes, Disyembre 1, 2026, sa edad na 96, si Warren Buffett, ang nagpalago sa isang bumabagsak na textile mill hanggang maging Berkshire Hathaway, isa sa pinakamahahalagang kompanya sa mundo. Sinabi ng Berkshire Hathaway na payapa siyang pumanaw at hindi nito binanggit ang sanhi.
 
 > **Mahahalagang punto**
@@ -27,6 +30,7 @@ Ang Berkshire Hathaway (class B) ay nagte-trade sa {{price:brk-b}}, na may marke
 Simple ang pinakakilalang payo ni Buffett sa mga ordinaryong tao: bumili ng murang S&P 500 index fund at ipagpatuloy ang pagbili sa loob ng maraming taon. Ang ganitong balita ay maaaring magpagalaw-galaw sa presyo ng stock sa loob ng ilang araw, pero hindi nagbabago nang magdamag ang mga negosyo ng Berkshire — mga insurer, ang BNSF railroad, at mga kompanya ng enerhiya. Hindi hula sa hinaharap ang nakaraang resulta.
 
 ## Mga pinagmulan
+- [Yahoo Finance — Mga pagpupugay at reaksyon mula kina Greg Abel, Tim Cook at iba pa (live)](https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html)
 
 - [ABC News — Pumanaw sa edad na 96 si Warren Buffett, alamat na investor at philanthropist](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)
 - [WOWT — Pumanaw si Warren Buffett, matagal nang chairman at CEO ng Berkshire Hathaway](https://www.wowt.com/2026/12/01/warren-buffett-longtime-berkshire-hathaway-chairman-ceo-dies/)

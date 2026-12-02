@@ -4,7 +4,10 @@ description: Warren Buffett starb am 1. Dezember 2026 mit 96 Jahren. Greg Abel f
 date: 2026-12-02 00:30
 tags: stocks, investors
 assets: brk-b, aapl, ko
+updated: 2026-12-02 01:15
 ---
+**Update, 2. Dezember, 01:15 UTC:** Aus aller Welt kommen Nachrufe. Greg Abel, Buffetts Nachfolger als CEO, schrieb, die Geschichte werde Warren als den größten Investor aller Zeiten in Erinnerung behalten. Bill Gates nannte ihn einen geschätzten Freund, Mentor und Vaterfigur, und Anleger von Michael Burry bis Liz Ann Sonders von Schwab sagen, er habe gezeigt, dass Investieren nicht kompliziert sein muss. Berkshire hat weder Pläne für eine Trauer- oder Gedenkfeier noch eine Todesursache bekanntgegeben. Die Nachricht kam nach Handelsschluss in den USA, deshalb ist Mittwoch, der 2. Dezember, der erste Handelstag für die Berkshire-Aktie seit seinem Tod.
+
 Warren Buffett, der aus einer maroden Textilfirma Berkshire Hathaway machte, eines der wertvollsten Unternehmen der Welt, ist am Dienstag, dem 1. Dezember 2026, im Alter von 96 Jahren gestorben. Berkshire Hathaway teilte mit, er sei friedlich eingeschlafen; eine Ursache wurde nicht genannt.
 
 > **Das Wichtigste**
@@ -27,6 +30,7 @@ Berkshire Hathaway (B-Aktie) kostet {{price:brk-b}}, der Börsenwert liegt bei {
 Sein bekanntester Rat für normale Anleger war einfach: einen günstigen S&P-500-Indexfonds kaufen und jahrelang nachkaufen. Eine solche Nachricht kann die Aktie ein paar Tage bewegen, aber Berkshires Geschäfte — Versicherer, die Bahn BNSF, Energie — ändern sich nicht über Nacht. Vergangene Ergebnisse sind keine Prognose.
 
 ## Quellen
+- [Yahoo Finance — Nachrufe und Reaktionen von Greg Abel, Tim Cook und anderen (live)](https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html)
 
 - [ABC News — Warren Buffett dies at 96](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)
 - [WOWT — Warren Buffett, longtime Berkshire Hathaway chairman and CEO, dies](https://www.wowt.com/2026/12/01/warren-buffett-longtime-berkshire-hathaway-chairman-ceo-dies/)

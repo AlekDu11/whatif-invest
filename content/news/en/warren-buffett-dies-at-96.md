@@ -4,7 +4,10 @@ description: Warren Buffett died on 1 December 2026 at 96, Berkshire Hathaway sa
 date: 2026-12-02 00:30
 tags: stocks, investors
 assets: brk-b, aapl, ko
+updated: 2026-12-02 01:15
 ---
+**Update December 2, 01:15 UTC:** Tributes are pouring in. Greg Abel, Buffett's successor as CEO, wrote that history will record Warren as the greatest investor of all time. Bill Gates called him a cherished friend, mentor and father figure, and investors from Michael Burry to Schwab's Liz Ann Sonders said he showed that investing does not have to be complicated. Berkshire has not announced funeral or memorial plans or a cause of death. The news came out after the US market closed, so Wednesday, December 2, is the first trading day for Berkshire shares since his death.
+
 Warren Buffett, who turned a failing textile mill into Berkshire Hathaway, one of the world's most valuable companies, died on Tuesday, 1 December 2026, at the age of 96. Berkshire Hathaway said he passed away peacefully and did not give a cause.
 
 > **Key takeaways**
@@ -27,6 +30,7 @@ Berkshire Hathaway (class B) trades at {{price:brk-b}}, a market value of {{mcap
 Buffett's best-known advice for ordinary people was simple: buy a low-cost S&P 500 index fund and keep buying it for years. A death like this can make the stock jumpy for a few days, but Berkshire's businesses — insurers, the BNSF railroad, energy companies — do not change overnight. Past results are not a forecast.
 
 ## Sources
+- [Yahoo Finance — Tributes and reactions from Greg Abel, Tim Cook and others (live)](https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html)
 
 - [ABC News — Warren Buffett, legendary investor and philanthropist, dies at 96](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)
 - [WOWT — Warren Buffett, longtime Berkshire Hathaway chairman and CEO, dies](https://www.wowt.com/2026/12/01/warren-buffett-longtime-berkshire-hathaway-chairman-ceo-dies/)

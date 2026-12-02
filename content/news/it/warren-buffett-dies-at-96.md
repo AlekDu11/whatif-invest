@@ -4,7 +4,10 @@ description: Warren Buffett è morto il 1° dicembre 2026 a 96 anni, dice Berksh
 date: 2026-12-02 00:30
 tags: stocks, investors
 assets: brk-b, aapl, ko
+updated: 2026-12-02 01:15
 ---
+**Aggiornamento, 2 dicembre, 01:15 UTC:** Arrivano omaggi da ogni parte. Greg Abel, successore di Buffett come CEO, ha scritto che la storia ricorderà Warren come il più grande investitore di tutti i tempi. Bill Gates lo ha definito un caro amico, un mentore e una figura paterna, e gli investitori, da Michael Burry a Liz Ann Sonders di Schwab, dicono che ha dimostrato che investire non deve essere complicato. Berkshire non ha comunicato né funerali o cerimonie commemorative né la causa del decesso. La notizia è uscita dopo la chiusura del mercato USA, quindi mercoledì 2 dicembre è la prima seduta per le azioni Berkshire dopo la sua morte.
+
 Warren Buffett, che ha trasformato un lanificio in crisi in Berkshire Hathaway, una delle società di maggior valore al mondo, è morto martedì 1° dicembre 2026 all'età di 96 anni. Berkshire Hathaway ha comunicato che si è spento serenamente, senza indicare la causa.
 
 > **In breve**
@@ -27,6 +30,7 @@ Berkshire Hathaway (classe B) quota {{price:brk-b}}, con una capitalizzazione di
 Il consiglio più noto di Buffett ai piccoli risparmiatori era semplice: comprare un fondo indicizzato sull'S&P 500 a basso costo e continuare a farlo per anni. Una notizia così può rendere il titolo nervoso per qualche giorno, ma le attività di Berkshire — assicurazioni, la ferrovia BNSF, energia — non cambiano dall'oggi al domani. I risultati passati non sono una previsione.
 
 ## Fonti
+- [Yahoo Finance — Omaggi e reazioni di Greg Abel, Tim Cook e altri (in diretta)](https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html)
 
 - [ABC News — Warren Buffett, leggendario investitore e filantropo, muore a 96 anni](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)
 - [WOWT — Warren Buffett, storico presidente e CEO di Berkshire Hathaway, è morto](https://www.wowt.com/2026/12/01/warren-buffett-longtime-berkshire-hathaway-chairman-ceo-dies/)

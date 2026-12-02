@@ -4,7 +4,10 @@ description: Уоррен Баффет умер 1 декабря 2026 года �
 date: 2026-12-02 00:30
 tags: stocks, investors
 assets: brk-b, aapl, ko
+updated: 2026-12-02 01:15
 ---
+**Обновление, 2 декабря, 01:15 UTC:** Соболезнования идут со всего мира. Преемник Баффета на посту CEO Greg Abel написал, что история запомнит Уоррена как величайшего инвестора всех времён. Билл Гейтс назвал его дорогим другом, наставником и почти отцом, а инвесторы — от Майкла Бёрри до Лиз Энн Сондерс из Schwab — говорят, что он доказал: инвестировать не обязательно сложно. Berkshire не объявила ни о церемонии прощания или памятных мероприятиях, ни о причине смерти. Новость вышла после закрытия американского рынка, поэтому среда, 2 декабря, — первый торговый день для акций Berkshire после его смерти.
+
 Уоррен Баффет, превративший убыточную текстильную фабрику в Berkshire Hathaway — одну из самых дорогих компаний мира, умер во вторник, 1 декабря 2026 года, в возрасте 96 лет. В Berkshire Hathaway сообщили, что он ушёл спокойно; причину смерти не назвали.
 
 > **Главное**
@@ -27,6 +30,7 @@ assets: brk-b, aapl, ko
 Самый известный совет Баффета для обычных людей был простым: покупать недорогой индексный фонд на S&P 500 и докупать годами. Такая новость может несколько дней раскачивать акции, но бизнесы Berkshire — страховые компании, железная дорога BNSF, энергетика — за ночь не меняются. Прошлые результаты — не прогноз.
 
 ## Источники
+- [Yahoo Finance — Слова памяти от Greg Abel, Тима Кука и других (онлайн)](https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html)
 
 - [ABC News — Warren Buffett dies at 96](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)
 - [WOWT — Warren Buffett, longtime Berkshire Hathaway chairman and CEO, dies](https://www.wowt.com/2026/12/01/warren-buffett-longtime-berkshire-hathaway-chairman-ceo-dies/)

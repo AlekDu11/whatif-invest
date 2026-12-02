@@ -4,7 +4,10 @@ description: Warren Buffett qua đời ngày 1/12/2026 ở tuổi 96, theo Berks
 date: 2026-12-02 00:30
 tags: stocks, investors
 assets: brk-b, aapl, ko
+updated: 2026-12-02 01:15
 ---
+**Cập nhật ngày 2/12, 01:15 UTC:** Lời tưởng nhớ đang đổ về từ khắp nơi. Greg Abel, người kế nhiệm Buffett ở vị trí CEO, viết rằng lịch sử sẽ ghi nhận Warren là nhà đầu tư vĩ đại nhất mọi thời đại. Bill Gates gọi ông là người bạn thân thiết, người thầy và hình bóng người cha, còn các nhà đầu tư, từ Michael Burry đến Liz Ann Sonders của Schwab, cho rằng ông đã cho thấy đầu tư không nhất thiết phải phức tạp. Berkshire chưa công bố kế hoạch tang lễ hay lễ tưởng niệm, cũng như nguyên nhân qua đời. Tin này ra sau khi thị trường Mỹ đóng cửa, nên thứ Tư, ngày 2/12, là phiên giao dịch đầu tiên của cổ phiếu Berkshire kể từ khi ông mất.
+
 Warren Buffett, người biến một nhà máy dệt đang thua lỗ thành Berkshire Hathaway, một trong những công ty giá trị nhất thế giới, đã qua đời vào thứ Ba, ngày 1/12/2026, ở tuổi 96. Berkshire Hathaway cho biết ông ra đi thanh thản và không nêu nguyên nhân.
 
 > **Điểm chính**
@@ -27,6 +30,7 @@ Berkshire Hathaway (hạng B) đang giao dịch ở mức {{price:brk-b}}, vốn
 Lời khuyên nổi tiếng nhất của Buffett cho người bình thường rất đơn giản: mua một quỹ chỉ số S&P 500 phí thấp và tiếp tục mua trong nhiều năm. Tin như vậy có thể khiến cổ phiếu biến động vài ngày, nhưng các mảng kinh doanh của Berkshire — bảo hiểm, đường sắt BNSF, năng lượng — không thay đổi chỉ sau một đêm. Kết quả trong quá khứ không phải là dự báo.
 
 ## Nguồn
+- [Yahoo Finance — Lời tưởng nhớ và phản ứng từ Greg Abel, Tim Cook và những người khác (trực tiếp)](https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html)
 
 - [ABC News — Warren Buffett, nhà đầu tư huyền thoại và nhà từ thiện, qua đời ở tuổi 96](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)
 - [WOWT — Warren Buffett, chủ tịch kiêm CEO lâu năm của Berkshire Hathaway, qua đời](https://www.wowt.com/2026/12/01/warren-buffett-longtime-berkshire-hathaway-chairman-ceo-dies/)

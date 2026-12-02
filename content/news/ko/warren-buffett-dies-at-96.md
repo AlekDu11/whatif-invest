@@ -4,7 +4,10 @@ description: 버크셔 해서웨이에 따르면 워런 버핏이 2026년 12월 
 date: 2026-12-02 00:30
 tags: stocks, investors
 assets: brk-b, aapl, ko
+updated: 2026-12-02 01:15
 ---
+**12월 2일 01:15 UTC 업데이트:** 전 세계에서 추모가 이어지고 있습니다. 버핏의 후임 CEO인 그레그 아벨은 역사가 워런을 역대 최고의 투자자로 기록할 것이라고 썼습니다. 빌 게이츠는 그를 소중한 친구이자 멘토, 아버지 같은 존재라고 불렀고, 마이클 버리부터 슈왑의 리즈 앤 손더스까지 투자자들은 그가 투자가 복잡할 필요가 없음을 보여 줬다고 말합니다. 버크셔는 장례나 추모 계획도, 사망 원인도 발표하지 않았습니다. 소식은 미국 증시 마감 후 나왔기 때문에 12월 2일 수요일이 그의 사망 이후 버크셔 주식의 첫 거래일입니다.
+
 부실한 섬유 공장을 세계에서 가장 가치 있는 기업 중 하나인 버크셔 해서웨이로 키워 낸 워런 버핏이 2026년 12월 1일 화요일 96세의 나이로 세상을 떠났습니다. 버크셔 해서웨이는 그가 평온하게 눈을 감았다고 밝혔으며, 사인은 공개하지 않았습니다.
 
 > **핵심 요약**
@@ -27,6 +30,7 @@ assets: brk-b, aapl, ko
 일반 투자자를 위한 버핏의 가장 유명한 조언은 간단했습니다. 저비용 S&P 500 인덱스 펀드를 사서 수년간 계속 사 모으라는 것입니다. 이런 소식은 며칠간 주가를 출렁이게 할 수 있지만, 보험사, BNSF 철도, 에너지 기업 등 버크셔의 사업이 하룻밤 사이에 달라지지는 않습니다. 과거 성과가 미래를 보장하지는 않습니다.
 
 ## 출처
+- [Yahoo Finance — 그레그 아벨, 팀 쿡 등의 추모와 반응 (실시간)](https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html)
 
 - [ABC News — 전설적인 투자자이자 자선가 워런 버핏, 96세로 별세](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)
 - [WOWT — 버크셔 해서웨이 오랜 회장 겸 CEO 워런 버핏 별세](https://www.wowt.com/2026/12/01/warren-buffett-longtime-berkshire-hathaway-chairman-ceo-dies/)

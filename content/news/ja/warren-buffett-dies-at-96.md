@@ -4,7 +4,10 @@ description: バークシャー・ハサウェイによると、ウォーレン�
 date: 2026-12-02 00:30
 tags: stocks, investors
 assets: brk-b, aapl, ko
+updated: 2026-12-02 01:15
 ---
+**12月2日 01:15 UTC更新：** 追悼の声が相次いでいる。バフェット氏の後任CEOであるグレッグ・アベル氏は、歴史はウォーレンを史上最高の投資家として記録するだろうと書いた。ビル・ゲイツ氏は「大切な友人であり、師であり、父のような存在」と語り、マイケル・バーリ氏からシュワブのリズ・アン・ソンダース氏まで、投資家たちは、投資は難しくある必要がないことを彼が示したと述べている。バークシャーは葬儀や追悼行事の予定も死因も発表していない。ニュースは米国市場の終了後に出たため、12月2日（水）が死去後初めてのバークシャー株の取引日となる。
+
 経営難の繊維工場をバークシャー・ハサウェイという世界有数の企業に育て上げたウォーレン・バフェット氏が、2026年12月1日（火）、96歳で死去した。バークシャー・ハサウェイは、安らかに亡くなったと発表したが、死因は明らかにしていない。
 
 > **ポイント**
@@ -27,6 +30,7 @@ assets: brk-b, aapl, ko
 バフェット氏が一般の人に最も勧めたのは、低コストのS&P 500インデックスファンドを買い、何年も買い続けるというシンプルな方法だった。こうした訃報で株価が数日間荒れることはあっても、保険、BNSF鉄道、エネルギーといったバークシャーの事業が一夜で変わることはない。過去の実績は将来を保証するものではない。
 
 ## 出典
+- [Yahoo Finance — グレッグ・アベル氏、ティム・クック氏らの追悼と反応（ライブ）](https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html)
 
 - [ABC News — 伝説の投資家で慈善家のウォーレン・バフェット氏が96歳で死去](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)
 - [WOWT — バークシャー・ハサウェイの長年の会長兼CEO、ウォーレン・バフェット氏が死去](https://www.wowt.com/2026/12/01/warren-buffett-longtime-berkshire-hathaway-chairman-ceo-dies/)

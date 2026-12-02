@@ -4,7 +4,10 @@ description: Warren Buffett overleed op 1 december 2026 op 96-jarige leeftijd, m
 date: 2026-12-02 00:30
 tags: stocks, investors
 assets: brk-b, aapl, ko
+updated: 2026-12-02 01:15
 ---
+**Update 2 december, 01:15 UTC:** Er komen eerbetonen uit de hele wereld binnen. Greg Abel, Buffetts opvolger als CEO, schreef dat de geschiedenis Warren zal herinneren als de grootste belegger aller tijden. Bill Gates noemde hem een dierbare vriend, mentor en vaderfiguur, en beleggers van Michael Burry tot Liz Ann Sonders van Schwab zeggen dat hij liet zien dat beleggen niet ingewikkeld hoeft te zijn. Berkshire heeft geen plannen voor een uitvaart of herdenking bekendgemaakt en ook geen doodsoorzaak genoemd. Het nieuws kwam na sluiting van de Amerikaanse beurs, dus woensdag 2 december is de eerste handelsdag voor het Berkshire-aandeel sinds zijn overlijden.
+
 Warren Buffett, die van een noodlijdende textielfabriek Berkshire Hathaway maakte, een van de meest waardevolle bedrijven ter wereld, is dinsdag 1 december 2026 overleden op 96-jarige leeftijd. Berkshire Hathaway meldt dat hij rustig is heengegaan en noemde geen doodsoorzaak.
 
 > **Kort samengevat**
@@ -27,6 +30,7 @@ Berkshire Hathaway (klasse B) staat op {{price:brk-b}}, een beurswaarde van {{mc
 Buffetts bekendste advies voor gewone beleggers was eenvoudig: koop een goedkoop S&P 500-indexfonds en blijf jarenlang bijkopen. Zo'n nieuwsbericht kan het aandeel een paar dagen onrustig maken, maar de bedrijven van Berkshire — verzekeraars, spoorbedrijf BNSF, energie — veranderen niet van de ene dag op de andere. In het verleden behaalde resultaten bieden geen garantie voor de toekomst.
 
 ## Bronnen
+- [Yahoo Finance — Eerbetonen en reacties van Greg Abel, Tim Cook en anderen (live)](https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html)
 
 - [ABC News — Warren Buffett, legendarische belegger en filantroop, overleden op 96-jarige leeftijd](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)
 - [WOWT — Warren Buffett, jarenlang voorzitter en CEO van Berkshire Hathaway, overleden](https://www.wowt.com/2026/12/01/warren-buffett-longtime-berkshire-hathaway-chairman-ceo-dies/)
