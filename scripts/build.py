@@ -50,6 +50,7 @@ from i18n_ks import KS, SECT  # noqa: E402
 from i18n_lcx import LCX  # noqa: E402
 from i18n_trd import TRD  # noqa: E402
 from i18n_side import SIDE, ATHX  # noqa: E402
+from i18n_memcx import MEMCX  # noqa: E402
 from i18n_offer import OFFER_TGW  # noqa: E402
 from i18n_lc import LC, LC_CT  # noqa: E402
 from i18n_mem6 import MEM6  # noqa: E402
@@ -1709,6 +1710,7 @@ NOMEME = sorted({a['tk'].upper() for a in A.values() if a.get('cat') == 'crypto'
                  and not any('meme' in c.lower() for c in COININFO[a['cgid']]['cat'])})
 VENUES = _jload('coin_venues.json')   # scripts/fetch_coin_venues.py: KuCoin/Bitget/HTX/BingX pair or DEX pool for coins outside our main exchanges
 TV_EX = {'kucoin': 'KUCOIN', 'bitget': 'BITGET', 'htx': 'HTX', 'bingx': 'BINGX'}
+STOCKATH = _jload('stock_ath.json')   # real record highs from daily Yahoo highs (split-aware): scripts/stock_ath.py
 STOCKSTATS = _jload('stockstats.json')   # key stats from scripts/stock_stats.py (rotating daily refresh)
 
 
@@ -4606,7 +4608,7 @@ def memes_page(lang, ver):
     # v5 (owner 2026-11-22: «chaos, nothing is clear, too many warnings») — one simple Fomo-style list: tabs + rows, one line of fine print
     M6 = MEM6[lang]
     # owner 2026-11-23: no fresh-launch tabs — only tokens older than 24 h that pass the quality filter (most scams die on day one)
-    tl5 = dict(trend=('🔥', t['t_trend']), gain=('🚀', t['t_gain']), most=('👥', MOST[lang]), fav=('★', M6['fav']))
+    tl5 = dict(trend=('🔥', t['t_trend']), gain=('🚀', t['t_gain']), most=('👥', MOST[lang]), cex=('🏦', MEMCX[lang][0]), fav=('★', M6['fav']))
     tabs5 = ''.join(f'<button data-v="{k}"{" class=on" if k == "trend" else ""}>{ic} {esc(lb)}</button>' for k, (ic, lb) in tl5.items())
     nets5 = ''.join(f'<button data-n="{k}"{" class=on" if k == "all" else ""}>{esc(v)}</button>' for k, v in (('all', t['all']), ('solana', 'Solana'), ('bsc', 'BNB Chain'), ('base', 'Base')))
     M7 = MEM7[lang]
@@ -4619,7 +4621,7 @@ def memes_page(lang, ver):
             + ''.join(f'<option value="{k}">{esc(v)}</option>' for k, v in (('v', t['vol']), ('c', '24h'), ('m', t['mc']), ('l', t['liq']), ('h', M4['hold']), ('a', t['age'])))
             + f'</select></label></div>'
             f'<div class="mfilt"><span class="mfi">🛡</span><div><b>{esc(M7.get("filt_h", ""))}</b><p>{esc(M7["filt"].lstrip("🛡 ").strip())}</p></div></div>'
-            f'<div class="mrows card" id="mrows"><div class="empty">…</div></div>'
+            f'<div class="mrows card" id="mrows"><div class="empty">…</div></div>{meme_cex_block(lang)}'
             f'<p class="muted mfine">{esc(t["disc"])} · Binance Web3</p></section>'
             f'{learn_blk}'
             f'<a class="card mgl" href="{url(lang if lang in GLOSS else "en", "memes/glossary")}"><span>📚</span><div><b>{esc(M7["gloss_h"])}</b><small class="muted">{esc(M7["gloss_d"])}</small></div><span class="calc">→</span></a>'
@@ -4627,6 +4629,44 @@ def memes_page(lang, ver):
     cfg = dict(memes5=1, memes=dict(m6=M6, m7=M7, nm=NOMEME, tok=url(lang, 'memes/token'), h=dict(name=u['name'], price=u['price'], mc=t['mc'], vol=t['vol'], liq=t['liq'], hold=M4['hold'], age=t['age']), t=dict(trade=t['trade'], new=t['new'], lowliq=t['lowliq'], hot=t['hot'], net=t['net'], hold=M4['hold'], top10=M4['top10'], curve=M4['curve'], mcs=t['mc'], vols=t['vol']), l5=MEM5[lang]))
     return shell(lang, 'memes', f'{t["h1"]} | {BRAND}', t['d'], body, cfg, ver)
 
+
+
+EXN = {'binance': 'Binance', 'gate': 'Gate', 'mexc': 'MEXC', 'okx': 'OKX', 'kraken': 'Kraken', 'bybit': 'Bybit', 'yahoo': 'Binance'}
+
+
+
+def mbig(v):
+    if not v:
+        return '—'
+    if v >= 1e9:
+        return big_usd(v)
+    w = NUMFMT[CUR_FMT[0]][3]
+    return _money(_num(v / 1e6, 1) + NBSP + w[1]) if v >= 1e6 else _money(_num(v / 1e3, 0) + NBSP + w[0])
+
+
+def meme_cex_block(lang):
+    """Tab «🏦 On exchanges» on /memes/ (owner 2026-12-02): memecoins that trade on a centralized exchange we read — live price + 24h
+    from the exchange stream (data-p / data-c), 7-day chart, market value, volume, Hyperliquid futures badge; row opens the coin page."""
+    ids = [i for i in ORDERED if A[i]['cat'] == 'crypto' and A[i].get('src') in EXN
+           and any('meme' in c.lower() for c in (COININFO.get(A[i].get('cgid')) or {}).get('cat', []))][:80]
+    if not ids:
+        return ''
+    L = MEMCX[lang]
+    rows = ''
+    for k, i in enumerate(ids):
+        a, m = A[i], METRICS[i]
+        mc, vol, c7, s7 = mkt_of(i)
+        pp = f' <span class="mcxp">{esc(L[3])}</span>' if hl_coin(i) else ''
+        rows += (f'<a class="dxr mcx" href="{url(lang, i)}" data-q="{esc((a["tk"] + " " + nm(a, lang)).lower())}"><span class="mrk"><em>{k + 1}</em></span>'
+                 f'<span class="mrn">{icon(a)}<span class="mrt"><b>{esc(a["tk"])}{pp}</b><small class="muted">{esc(nm(a, lang))} · {EXN[a["src"]]}</small></span></span>'
+                 f'<span class="mc-p"><b data-p="{i}">{price(m["price"])}</b></span>'
+                 f'<span class="mc-c {cls(m.get("chg"))}" data-c="{i}">{pct(m.get("chg"))}</span>'
+                 f'<span class="mc-m">{mbig(mc)}</span><span class="mc-v">{mbig(vol)}</span>'
+                 f'<span class="mc-s">{spark(s7, 120, 34) if s7 else ""}</span></a>')
+    u, t = TR[lang]['ui'], MEM[lang]
+    head = (f'<div class="dxr dxh"><span class="mrk">#</span><span class="mrn">{esc(u["name"])}</span><span class="mc-p">{esc(u["price"])}</span>'
+            f'<span class="mc-c">24h</span><span class="mc-m">{esc(t["mc"])}</span><span class="mc-v">{esc(t["vol"])}</span><span class="mc-s">7d</span></div>')
+    return f'<div id="mcex" hidden><p class="muted mcxn">{esc(L[1])}</p><div class="mrows card">{head}{rows}</div></div>'
 
 def glossary_page(lang, ver):
     """/memes/glossary/: memecoin words in plain language (data/glossary/<lang>.json). Languages without their own file show the English
@@ -5115,11 +5155,15 @@ def rec_high(aid):
     a = A[aid]
     if a.get('ath'):
         return a['ath'], a.get('athd') or ''
+    cur = METRICS[aid]['price'] if aid in METRICS else None
+    sa = STOCKATH.get(aid)   # owner 2026-12-02: real daily high, splits included; USD at today's rate (high / last close × price now)
+    if sa and cur and sa[0] > 0 and sa[2] > 0:
+        r = cur * sa[0] / sa[2]
+        return (cur, END + '-01') if cur > r else (r, sa[1])
     P = a.get('p') or []
     if not P:
         return None, ''
     i = max(range(len(P)), key=lambda k: P[k] or 0)
-    cur = METRICS[aid]['price'] if aid in METRICS else None
     if cur and cur > P[i]:
         return cur, END + '-01'
     return P[i], i2ym(ym2i(a['start']) + i) + '-01'

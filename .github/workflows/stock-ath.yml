@@ -1,0 +1,35 @@
+name: Stock record highs (daily highs, split-aware)
+
+on:
+  schedule:
+    - cron: '23 5 * * *'    # daily 05:23 UTC, after the price run
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stock-ath
+  cancel-in-progress: false
+
+jobs:
+  ath:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install yfinance pandas
+      - name: Fetch daily highs
+        run: python scripts/stock_ath.py
+      - name: Commit
+        run: |
+          git config user.name "whatif-bot"
+          git config user.email "whatif-bot@users.noreply.github.com"
+          git add data/stock_ath.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Stock record highs $(date -u +%F)"
+          git pull --rebase -X theirs || (git rebase --abort; git pull --rebase -X theirs)
+          git push

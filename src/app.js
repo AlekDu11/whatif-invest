@@ -1074,8 +1074,10 @@ const DEXW={ key:'wi_dexw',
   // owner 2026-11-23: «fewer but better» — only tokens with real money and real holders; obvious junk is hidden silently
   const okRush=r=>(r.t10==null||r.t10<=35)&&(r.ins==null||r.ins<=15)&&(r.dev==null||r.dev<=10)&&(r.liq||0)>=5000&&(r.h==null||r.h>=50);
   const riskHi=r=>{ const v=r.risk; return v&&(v.lvl==='HIGH'||v==='HIGH'||+v>=4) };
+  // owner 2026-12-02 («quq was dead»): a token is alive only with real 24h trading vs its size and no collapse
+  const alive=r=>{ const v=r.vol||0, c=U.pc(r.c24); if(v<50000) return false; if(r.liq&&v<r.liq*0.15) return false; if(r.mc&&v<r.mc*0.005) return false; if(c!=null&&c<-0.6) return false; return true };
   const old24=r=>!r.at||Date.now()-Date.parse(r.at)>=864e5;   // owner 2026-11-23: only tokens older than 24 h
-  const okTop=r=>!NM.has(String(r.s||'').toUpperCase())&&old24(r)&&!riskHi(r)&&(r.liq||0)>=50000&&(r.mc==null||r.mc>=100000)&&(r.h==null||r.h>=300)&&(r.t10==null||r.t10<=60)&&(r.vol==null||r.vol>=20000)&&(!F.g||U.light(r,F).c!=='r');
+  const okTop=r=>!NM.has(String(r.s||'').toUpperCase())&&old24(r)&&!riskHi(r)&&(r.liq||0)>=50000&&(r.mc==null||r.mc>=100000)&&(r.h==null||r.h>=300)&&(r.t10==null||r.t10<=60)&&(r.vol==null||r.vol>=20000)&&alive(r)&&(!F.g||U.light(r,F).c!=='r');
   const link=r=>`${P.tok}?n=${encodeURIComponent(r.n)}&a=${encodeURIComponent(r.a)}`;
   const H=P.h||{}, num=v=>v==null?'—':Math.round(v).toLocaleString(T.intl||'en');
   let sk=null, sd=-1;   // sort by any column (click the header; click again = reverse); phones: the «Sort by» select
@@ -1106,16 +1108,20 @@ const DEXW={ key:'wi_dexw',
       for(const r of rows.slice(0,20)){ U.api(`dex=pool&n=${encodeURIComponent(r.n)}&a=${encodeURIComponent(r.a)}`).then(x=>{ if(t!==tok||!x) return; Object.assign(r,{pr:x.pr??r.pr,mc:x.mc??r.mc,c24:x.c24??r.c24,liq:x.liq??r.liq,vol:x.vol??r.vol,h:x.h??r.h}); draw() }).catch(()=>{}) }
       return }
     try{ const j=await U.api(`dex=${RUSH[view]||'trend'}&n=${net}`); if(t!==tok) return; rows=j.d||[]; draw() }catch(e){ if(t===tok&&!rows.length) box.innerHTML='<div class="empty">—</div>' } }
-  $$('#mtab button').forEach(b=>b.onclick=()=>{ $$('#mtab button').forEach(x=>x.classList.toggle('on',x===b)); const was=view==='fav'?'fav':(RUSH[view]||'trend'); view=b.dataset.v; const now=view==='fav'?'fav':(RUSH[view]||'trend'); if(now===was) draw(); else { box.innerHTML='<div class="empty">…</div>'; load() } });
+  // owner 2026-12-02: tab «🏦 On exchanges» = server-rendered list of CEX-listed memecoins (#mcex) with live exchange prices
+  const cx=$('#mcex'), cxf=()=>{ if(!cx) return; const s=q.toLowerCase(); $$('#mcex .mcx').forEach(r=>{ r.hidden=!!s&&!r.dataset.q.includes(s) }) };
+  const cxShow=on=>{ if(!cx) return; cx.hidden=!on; box.hidden=on; const nb=$('#mnet'), sb=$('.msort'), fb=$('.mfilt'); [nb,sb,fb].forEach(e=>{ if(e) e.style.display=on?'none':'' }); if(on) cxf() };
+  $$('#mtab button').forEach(b=>b.addEventListener('click',()=>cxShow(b.dataset.v==='cex'),true));
+  $$('#mtab button').forEach(b=>b.onclick=()=>{ $$('#mtab button').forEach(x=>x.classList.toggle('on',x===b)); if(b.dataset.v==='cex'){ view='cex'; return } const was=view==='fav'?'fav':(RUSH[view]||'trend'); view=b.dataset.v; const now=view==='fav'?'fav':(RUSH[view]||'trend'); if(now===was) draw(); else { box.innerHTML='<div class="empty">…</div>'; load() } });
   $$('#mnet button').forEach(b=>b.onclick=()=>{ $$('#mnet button').forEach(x=>x.classList.toggle('on',x===b)); net=b.dataset.n; box.innerHTML='<div class="empty">…</div>'; load() });
-  const mq=$('#mq'); if(mq){ let qt; mq.addEventListener('input',()=>{ clearTimeout(qt); qt=setTimeout(()=>{ q=mq.value.trim(); draw() },150) }) }
+  const mq=$('#mq'); if(mq){ let qt; mq.addEventListener('input',()=>{ clearTimeout(qt); qt=setTimeout(()=>{ q=mq.value.trim(); if(view==='cex') cxf(); else draw() },150) }) }
   const ms=$('#msort'); if(ms) ms.onchange=()=>{ sk=ms.value||null; sd=-1; draw() };
   const sortBy=k=>{ if(sk===k) sd=-sd; else { sk=k; sd=-1 } if(ms) ms.value=sk||''; draw() };
   box.addEventListener('keydown',e=>{ const h=e.target.closest('.dxs'); if(h&&(e.key==='Enter'||e.key===' ')){ e.preventDefault(); sortBy(h.dataset.k) } });
   box.addEventListener('click',e=>{ const h=e.target.closest('.dxs'); if(h){ e.preventDefault(); sortBy(h.dataset.k); return }
     const w=e.target.closest('.dxw'); if(w){ e.preventDefault(); e.stopPropagation(); const [n,a]=w.dataset.w.split('|'); const r=rows.find(x=>x.a===a&&x.n===n)||DEXW.all().find(x=>x.a===a&&x.n===n); if(r){ DEXW.toggle(r); if(view==='fav') rows=DEXW.all(); draw() } return }
     const a=e.target.closest('.dxr'); if(!a) return; const r=rows.find(x=>x.a===a.dataset.a); if(r) U.keep(r) });
-  load(); setInterval(()=>{ if(!wiAway()&&view!=='fav') load() },60000);
+  load(); setInterval(()=>{ if(!wiAway()&&view!=='fav'&&view!=='cex') load() },60000);
 })();
 /* ---------- memes extras (owner 2026-11-23): launch pulse, fresh exchange listings, meme narratives ---------- */
 (function(){
