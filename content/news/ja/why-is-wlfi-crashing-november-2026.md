@@ -2,10 +2,12 @@
 title: WLFIはなぜ暴落？World Libertyのトークンが50%下落、USD1も0.94ドルに
 description: WLFIが暴落した理由：World Libertyのトークンが11月28日、2000万ドル分のETH売却後に50%超下落。ステーブルコインUSD1は0.94ドルに下がり、Justin Sunは詐欺を主張。
 date: 2026-11-28 06:30
-updated: 2026-11-28 18:30
+updated: 2026-12-02 12:45
 tags: movers, defi, markets
 assets: wlfi, eth, btc
 ---
+**更新 12月2日 12:45 UTC：** WLFIが反発しています。World Liberty Financialは12月1日（火）、レンディングプラットフォームDolomiteでWLFIを担保にした残りの借り入れを全額返済し、担保をすべて引き出したと発表しました。同社は4月に約50億WLFIを担保に、USD1とUSDCで7500万ドルを借りていました。USDCを担保にした約740万ドルのUSD1建ての小さな借り入れはまだ残っています。The Blockによると、WLFIはこの発表後に30%超上昇し、水曜日も24時間で約16%高でしたが、CoinDeskは1週間で約70%下げた後の回復だと指摘しています。焦点は規制当局に移っています。米通貨監督庁（OCC）のジョナサン・グールド長官は12月1日の下院公聴会で、週末に1ドルを割り込んだUSD1の発行体を調べる方針を示しました。World Libertyの国法信託銀行の認可はまだ予備承認にすぎません。
+
 **更新 11月28日 18:30 UTC：** World Liberty Financialがようやく声明を出し、Binanceを名指ししました。BinanceのADL（自動ポジション縮小）が夜間にWLFI先物のロングとショートの両方を強制的に決済し、含み益のあったトレーダーの一部が損失を被ったと説明。同プロジェクトはBinanceの先物市場には一切関与していないとして、影響を受けた人にはBinanceのサポートへの問い合わせを求めました。Binance側の反応は見つかっていません。WLFIは16:00 UTCごろも約0.0176ドルと24時間で約54%安く、WLFI先物の建玉は約58%減りました。トランプ氏関連のミームコインTRUMPも24時間で約12%下落しています。
 
 **更新 11月28日 12:20 UTC：** 最初の記事の後、売りはさらに強まりました。WLFIは06:00 UTC前にBinanceで約0.0158ドルの過去最安値をつけ、午前遅くには約0.0196ドルで取引され、24時間で約52〜53%下落しました（crypto.news経由のCoinGlass）。1ドルを維持するはずのWorld Libertyのドル建てステーブルコインUSD1は、07:00 UTC過ぎに約0.94ドルまで下がり、その後0.99ドル超に戻りました。2025年からトークンを凍結され、プロジェクトを提訴しているWLFIの初期投資家Justin Sunは、Xで内部関係者による循環的な借り入れと詐欺を非難し、取引所にWLFIとUSD1の取引停止を求めました。ただしウォレットアドレスや取引データは示しておらず、昼までに対応した取引所はありません。WLFIの先物は約1700万ドル分が強制決済され、その約90%が値上がりに賭けたポジションでした。World Liberty Financialからの反応は確認できていません。
@@ -32,6 +34,8 @@ WLFIは{{price:wlfi}}（12カ月で{{chg1y:wlfi}}）。最高値は{{ath:wlfi}}�
 
 ## 出典
 
+- [The Block — OCC will examine World Liberty's USD1 stablecoin after depegging and Dolomite concerns](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
+- [CoinDesk — Crypto Markets Today, December 2](https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades)
 - [crypto.news — Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%](https://crypto.news/justin-sun-wlfi-usd1-delisting/)
 - [The Coin Republic — WLFI price plunges over 50% amid USD1 depeg](https://www.thecoinrepublic.com/2026/11/28/wlfi-price-plunges-over-50-amid-usd1-depeg-and-20m-ether-sale/)
 - [The Crypto Desk — Saturday, 28 November 2026](https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-28-november)

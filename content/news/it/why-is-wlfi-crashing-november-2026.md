@@ -2,10 +2,12 @@
 title: Perché WLFI crolla? Il token di World Liberty perde il 50% e USD1 scende a 0,94 $
 description: Perché WLFI crolla: il token di World Liberty ha perso oltre il 50% il 28 novembre dopo una vendita di ETH, USD1 è sceso a 0,94 $ e Justin Sun parla di frode.
 date: 2026-11-28 06:30
-updated: 2026-11-28 18:30
+updated: 2026-12-02 12:45
 tags: movers, defi, markets
 assets: wlfi, eth, btc
 ---
+**Aggiornamento 2 dicembre, 12:45 UTC:** WLFI rimbalza. Martedì 1° dicembre World Liberty Financial ha comunicato di aver rimborsato per intero il prestito residuo garantito da WLFI sulla piattaforma di lending Dolomite e di aver ritirato tutto il collaterale: ad aprile aveva impegnato circa 5 miliardi di WLFI per prendere in prestito 75 milioni di dollari in USD1 e USDC. Resta aperto un debito più piccolo, circa 7,4 milioni di dollari in USD1 garantiti da USDC. Dopo la notizia WLFI è salito di oltre il 30%, secondo The Block, e mercoledì era ancora in rialzo di circa il 16% in 24 ore, anche se CoinDesk ricorda che sta recuperando da un crollo di quasi il 70% in una settimana. Ora la pressione arriva dai regolatori: il Comptroller of the Currency statunitense Jonathan Gould ha detto in un'audizione alla Camera il 1° dicembre che l'OCC intende esaminare l'emittente di USD1 dopo che nel fine settimana è sceso sotto 1 $. L'approvazione di World Liberty per una banca fiduciaria nazionale è ancora solo preliminare.
+
 **Aggiornamento 28 novembre, 18:30 UTC:** World Liberty Financial ha finalmente risposto, puntando il dito contro Binance. In una nota il progetto afferma che il sistema di riduzione automatica della leva di Binance ha chiuso nella notte posizioni sia long sia short sui futures WLFI, così alcuni trader in guadagno sono finiti in perdita; WLF dice di non avere alcun ruolo nei mercati futures di Binance e invita gli utenti colpiti a contattare l'assistenza dell'exchange. Non abbiamo trovato una risposta di Binance. Verso le 16:00 UTC WLFI restava vicino a 0,0176 $, circa il 54% in meno in 24 ore, e l'open interest sui futures WLFI era sceso di circa il 58%. Anche la memecoin TRUMP, legata a Trump, ha perso circa il 12% in 24 ore.
 
 **Aggiornamento 28 novembre, 12:20 UTC:** Dopo il nostro primo articolo il calo si è aggravato. WLFI ha toccato un minimo storico vicino a 0,0158 $ su Binance prima delle 06:00 UTC e a fine mattinata scambiava intorno a 0,0196 $, circa il 52–53% in meno rispetto a 24 ore prima (CoinGlass via crypto.news). La stablecoin in dollari di World Liberty, USD1, che dovrebbe restare a 1 $, è scesa a circa 0,94 $ poco dopo le 07:00 UTC per poi tornare sopra 0,99 $. Justin Sun, uno dei primi investitori di WLFI, i cui token sono congelati dal 2025 e che ha fatto causa al progetto, ha accusato su X alcuni insider di prestiti circolari e frode e ha chiesto agli exchange di sospendere le negoziazioni di WLFI e USD1; non ha fornito indirizzi di wallet né dati sulle transazioni, e a mezzogiorno nessun exchange si era mosso. Sono stati liquidati circa 17 milioni di dollari di futures su WLFI, per circa il 90% scommesse al rialzo. Non abbiamo trovato alcuna risposta di World Liberty Financial.
@@ -32,6 +34,8 @@ Chi ha messo 10 $ al giorno in WLFI nell'ultimo anno ha investito {{dcainv:1}} e
 
 ## Fonti
 
+- [The Block — OCC will examine World Liberty's USD1 stablecoin after depegging and Dolomite concerns](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
+- [CoinDesk — Crypto Markets Today, December 2](https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades)
 - [crypto.news — Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%](https://crypto.news/justin-sun-wlfi-usd1-delisting/)
 - [The Coin Republic — WLFI price plunges over 50% amid USD1 depeg](https://www.thecoinrepublic.com/2026/11/28/wlfi-price-plunges-over-50-amid-usd1-depeg-and-20m-ether-sale/)
 - [The Crypto Desk — Saturday, 28 November 2026](https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-28-november)

@@ -2,10 +2,12 @@
 title: ทำไม WLFI ร่วง? โทเคน World Liberty ดิ่ง 50% ขณะ USD1 หลุดไปที่ 0.94 ดอลลาร์
 description: ทำไม WLFI ร่วง: โทเคน World Liberty ดิ่งกว่า 50% เมื่อ 28 พ.ย. หลังขาย ETH มูลค่า 20 ล้านดอลลาร์ USD1 หลุดไปที่ 0.94 ดอลลาร์ และ Justin Sun กล่าวหาว่าฉ้อโกง
 date: 2026-11-28 06:30
-updated: 2026-11-28 18:30
+updated: 2026-12-02 12:45
 tags: movers, defi, markets
 assets: wlfi, eth, btc
 ---
+**อัปเดต 2 ธ.ค. 12:45 UTC:** WLFI กำลังฟื้นตัว เมื่อวันอังคารที่ 1 ธันวาคม World Liberty Financial ระบุว่าได้ชำระเงินกู้ที่เหลือซึ่งใช้ WLFI ค้ำประกันบนแพลตฟอร์มปล่อยกู้ Dolomite ครบแล้ว และถอนหลักประกันทั้งหมดออกมา โดยในเดือนเมษายนโครงการเคยวาง WLFI ราว 5,000 ล้านเหรียญ เพื่อกู้ USD1 และ USDC รวม 75 ล้านดอลลาร์ ยังเหลือหนี้ก้อนเล็กราว 7.4 ล้านดอลลาร์ใน USD1 ที่ค้ำด้วย USDC ตามรายงานของ The Block WLFI พุ่งขึ้นกว่า 30% หลังข่าวนี้ และวันพุธยังบวกราว 16% ใน 24 ชั่วโมง แต่ CoinDesk ชี้ว่าเป็นการฟื้นตัวหลังร่วงเกือบ 70% ในหนึ่งสัปดาห์ แรงกดดันย้ายไปที่หน่วยงานกำกับดูแล: Jonathan Gould ผู้ตรวจการเงินตรา (OCC) ของสหรัฐฯ กล่าวต่อการไต่สวนของสภาผู้แทนราษฎรเมื่อ 1 ธันวาคมว่า OCC มีแผนตรวจสอบผู้ออก USD1 หลังเหรียญหลุดต่ำกว่า 1 ดอลลาร์ช่วงสุดสัปดาห์ ส่วนการอนุมัติใบอนุญาตธนาคารทรัสต์แห่งชาติของ World Liberty ยังเป็นเพียงการอนุมัติเบื้องต้น
+
 **อัปเดต 28 พ.ย. 18:30 UTC:** World Liberty Financial ออกมาชี้แจงแล้ว และโยนไปที่ Binance โดยระบุว่าระบบลดเลเวอเรจอัตโนมัติของ Binance ปิดสถานะฟิวเจอร์ส WLFI ทั้งฝั่ง long และ short ในช่วงกลางคืน ทำให้เทรดเดอร์บางรายที่กำลังมีกำไรกลับขาดทุน WLF ยืนยันว่าไม่มีบทบาทใดในตลาดฟิวเจอร์สของ Binance และแนะนำให้ผู้ได้รับผลกระทบติดต่อฝ่ายบริการของกระดาน เรายังไม่พบคำตอบจาก Binance ราว 16:00 UTC WLFI ยังอยู่แถว 0.0176 ดอลลาร์ ลดลงราว 54% ใน 24 ชั่วโมง และ open interest ของฟิวเจอร์ส WLFI หดตัวราว 58% ขณะที่เหรียญมีม TRUMP ที่เชื่อมโยงกับทรัมป์ก็ร่วงราว 12% ใน 24 ชั่วโมงเช่นกัน
 
 **อัปเดต 28 พฤศจิกายน 12:20 UTC:** แรงขายรุนแรงขึ้นหลังรายงานแรกของเรา WLFI ร่วงลงไปทำจุดต่ำสุดเป็นประวัติการณ์ราว 0.0158 ดอลลาร์บน Binance ก่อนเวลา 06:00 UTC และซื้อขายอยู่ราว 0.0196 ดอลลาร์ในช่วงสาย ลดลงราว 52–53% ใน 24 ชั่วโมง (CoinGlass ผ่าน crypto.news) ส่วน USD1 สเตเบิลคอยน์ดอลลาร์ของ World Liberty ซึ่งควรอยู่ที่ 1 ดอลลาร์ หลุดลงไปราว 0.94 ดอลลาร์ไม่นานหลัง 07:00 UTC ก่อนฟื้นกลับขึ้นเหนือ 0.99 ดอลลาร์ Justin Sun นักลงทุนยุคแรกของ WLFI ที่โทเคนถูกแช่แข็งมาตั้งแต่ปี 2025 และกำลังฟ้องร้องโปรเจกต์ กล่าวหาบน X ว่าคนวงในกู้ยืมแบบวนลูปและฉ้อโกง พร้อมเรียกร้องให้กระดานเทรดระงับการซื้อขาย WLFI และ USD1 แต่ไม่ได้ให้ที่อยู่กระเป๋าหรือข้อมูลธุรกรรมใด ๆ และจนถึงเที่ยงยังไม่มีกระดานเทรดใดดำเนินการ สัญญาฟิวเจอร์ส WLFI ถูกบังคับปิดราว 17 ล้านดอลลาร์ ราว 90% เป็นการเดิมพันขาขึ้น เรายังไม่พบคำชี้แจงจาก World Liberty Financial
@@ -32,6 +34,8 @@ WLFI ซื้อขายที่ {{price:wlfi}} ({{chg1y:wlfi}} ใน 12 เ
 
 ## แหล่งข้อมูล
 
+- [The Block — OCC will examine World Liberty's USD1 stablecoin after depegging and Dolomite concerns](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
+- [CoinDesk — Crypto Markets Today, December 2](https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades)
 - [crypto.news — Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%](https://crypto.news/justin-sun-wlfi-usd1-delisting/)
 - [The Coin Republic — WLFI price plunges over 50% amid USD1 depeg](https://www.thecoinrepublic.com/2026/11/28/wlfi-price-plunges-over-50-amid-usd1-depeg-and-20m-ether-sale/)
 - [The Crypto Desk — Saturday, 28 November 2026](https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-28-november)

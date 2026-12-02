@@ -2,10 +2,12 @@
 title: Kenapa WLFI anjlok? Token World Liberty −50%, stablecoin USD1 turun ke $0,94
 description: Kenapa WLFI anjlok? Token World Liberty jatuh lebih dari 50% pada 28 November usai penjualan ETH $20 juta, USD1 turun ke $0,94, Justin Sun menuding penipuan.
 date: 2026-11-28 06:30
-updated: 2026-11-28 18:30
+updated: 2026-12-02 12:45
 tags: movers, defi, markets
 assets: wlfi, eth, btc
 ---
+**Pembaruan 2 Desember, 12:45 UTC:** WLFI mulai pulih. Pada Selasa, 1 Desember, World Liberty Financial menyatakan telah melunasi seluruh sisa pinjaman berjaminan WLFI di platform pinjaman Dolomite dan menarik semua jaminannya — pada April proyek ini menjaminkan sekitar 5 miliar WLFI untuk meminjam $75 juta dalam USD1 dan USDC. Utang yang lebih kecil, sekitar $7,4 juta dalam USD1 berjaminan USDC, masih terbuka. WLFI melonjak lebih dari 30% setelah kabar itu, menurut The Block, dan pada Rabu masih naik sekitar 16% dalam 24 jam, meski CoinDesk mencatat token ini baru pulih dari kejatuhan hampir 70% dalam sepekan. Tekanan kini datang dari regulator: Comptroller of the Currency AS, Jonathan Gould, mengatakan dalam sidang DPR AS pada 1 Desember bahwa OCC berencana memeriksa penerbit USD1 setelah stablecoin itu sempat turun di bawah $1 akhir pekan lalu. Persetujuan izin bank trust nasional untuk World Liberty masih bersifat awal.
+
 **Pembaruan 28 November, 18:30 UTC:** World Liberty Financial akhirnya buka suara — dan menunjuk Binance. Dalam pernyataannya, proyek itu menyebut sistem auto-deleveraging Binance menutup posisi long maupun short futures WLFI pada malam hari, sehingga sebagian trader yang sedang untung justru berakhir rugi; WLF menegaskan tidak berperan dalam pasar futures Binance dan meminta pengguna yang terdampak menghubungi layanan pelanggan Binance. Kami tidak menemukan tanggapan Binance. Sekitar pukul 16:00 UTC WLFI masih di kisaran $0,0176, turun sekitar 54% dalam 24 jam, dan open interest futures WLFI anjlok sekitar 58%. Memecoin TRUMP yang terkait Trump juga turun sekitar 12% dalam 24 jam.
 
 **Pembaruan 28 November, 12.20 UTC:** Aksi jual makin dalam setelah laporan pertama kami. WLFI menyentuh rekor terendah sekitar $0,0158 di Binance sebelum 06.00 UTC dan diperdagangkan di kisaran $0,0196 menjelang siang, turun sekitar 52–53% dalam 24 jam (CoinGlass via crypto.news). Stablecoin dolar milik World Liberty, USD1, yang seharusnya tetap $1, sempat turun ke sekitar $0,94 tak lama setelah 07.00 UTC sebelum pulih ke atas $0,99. Justin Sun, investor awal WLFI yang tokennya dibekukan sejak 2025 dan sedang menggugat proyek ini, menuduh orang dalam melakukan pinjaman berputar dan penipuan lewat X serta mendesak bursa menghentikan perdagangan WLFI dan USD1; ia tidak menyertakan alamat dompet maupun data transaksi, dan hingga siang belum ada bursa yang bertindak. Sekitar $17 juta posisi futures WLFI terlikuidasi, sekitar 90% di antaranya taruhan harga naik. Kami tidak menemukan tanggapan dari World Liberty Financial.
@@ -32,6 +34,8 @@ Orang yang menaruh $10 per hari di WLFI selama setahun terakhir sudah menginvest
 
 ## Sumber
 
+- [The Block — OCC will examine World Liberty's USD1 stablecoin after depegging and Dolomite concerns](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
+- [CoinDesk — Crypto Markets Today, December 2](https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades)
 - [crypto.news — Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%](https://crypto.news/justin-sun-wlfi-usd1-delisting/)
 - [The Coin Republic — WLFI price plunges over 50% amid USD1 depeg](https://www.thecoinrepublic.com/2026/11/28/wlfi-price-plunges-over-50-amid-usd1-depeg-and-20m-ether-sale/)
 - [The Crypto Desk — Saturday, 28 November 2026](https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-28-november)

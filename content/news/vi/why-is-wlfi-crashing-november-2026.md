@@ -2,10 +2,12 @@
 title: Vì sao WLFI lao dốc? Token World Liberty giảm 50%, stablecoin USD1 trượt về 0,94 USD
 description: Vì sao WLFI lao dốc: token World Liberty giảm hơn 50% ngày 28/11 sau vụ bán 20 triệu USD ETH, USD1 trượt về 0,94 USD và Justin Sun cáo buộc có gian lận.
 date: 2026-11-28 06:30
-updated: 2026-11-28 18:30
+updated: 2026-12-02 12:45
 tags: movers, defi, markets
 assets: wlfi, eth, btc
 ---
+**Cập nhật 2/12, 12:45 UTC:** WLFI đang hồi phục. Thứ Ba 1/12, World Liberty Financial cho biết đã trả hết khoản vay còn lại được thế chấp bằng WLFI trên nền tảng cho vay Dolomite và rút toàn bộ tài sản thế chấp — hồi tháng 4, dự án đã cầm cố khoảng 5 tỷ WLFI để vay 75 triệu USD bằng USD1 và USDC. Một khoản nợ nhỏ hơn, khoảng 7,4 triệu USD bằng USD1 được đảm bảo bằng USDC, vẫn còn. WLFI tăng hơn 30% sau tin này, theo The Block, và hôm thứ Tư vẫn cao hơn khoảng 16% trong 24 giờ, dù CoinDesk lưu ý token này đang hồi lại sau cú giảm gần 70% trong một tuần. Áp lực giờ chuyển sang phía cơ quan quản lý: Cơ quan Kiểm soát Tiền tệ Mỹ (OCC), theo người đứng đầu cơ quan này, ông Jonathan Gould, tại phiên điều trần Hạ viện ngày 1/12, dự định xem xét đơn vị phát hành USD1 sau khi stablecoin này rơi dưới 1 USD cuối tuần qua. Việc World Liberty được chấp thuận lập ngân hàng ủy thác quốc gia vẫn chỉ là sơ bộ.
+
 **Cập nhật 28/11, 18:30 UTC:** World Liberty Financial cuối cùng đã lên tiếng — và chỉ vào Binance. Trong thông báo, dự án cho biết hệ thống tự động giảm đòn bẩy của Binance đã đóng cả vị thế long lẫn short hợp đồng tương lai WLFI trong đêm, khiến một số trader đang có lãi chuyển sang lỗ; WLF khẳng định không tham gia vào thị trường phái sinh của Binance và đề nghị người bị ảnh hưởng liên hệ bộ phận hỗ trợ của sàn. Chúng tôi chưa thấy Binance phản hồi. Khoảng 16:00 UTC, WLFI vẫn quanh mức 0,0176 USD, thấp hơn khoảng 54% so với 24 giờ trước, còn khối lượng hợp đồng mở WLFI giảm khoảng 58%. Memecoin TRUMP gắn với ông Trump cũng mất khoảng 12% trong 24 giờ.
 
 **Cập nhật 28/11, 12:20 UTC:** Đà bán tháo sâu thêm sau bài đầu tiên của chúng tôi. WLFI chạm đáy kỷ lục khoảng 0,0158 USD trên Binance trước 06:00 UTC và giao dịch quanh 0,0196 USD vào cuối buổi sáng, giảm khoảng 52–53% trong 24 giờ (CoinGlass qua crypto.news). Stablecoin đồng đô la của World Liberty là USD1, vốn phải giữ ở mức 1 USD, đã trượt về khoảng 0,94 USD ngay sau 07:00 UTC rồi hồi lại trên 0,99 USD. Justin Sun, nhà đầu tư sớm của WLFI có token bị đóng băng từ năm 2025 và đang kiện dự án, đã cáo buộc người trong cuộc vay vòng tròn và gian lận trên X, đồng thời kêu gọi các sàn dừng giao dịch WLFI và USD1; ông không đưa ra địa chỉ ví hay dữ liệu giao dịch nào, và đến trưa chưa sàn nào hành động. Khoảng 17 triệu USD hợp đồng tương lai WLFI bị thanh lý, khoảng 90% trong đó là lệnh đặt cược giá tăng. Chúng tôi chưa thấy phản hồi nào từ World Liberty Financial.
@@ -32,6 +34,8 @@ Ai bỏ 10 USD mỗi ngày vào WLFI trong một năm qua đã đầu tư {{dcai
 
 ## Nguồn
 
+- [The Block — OCC will examine World Liberty's USD1 stablecoin after depegging and Dolomite concerns](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
+- [CoinDesk — Crypto Markets Today, December 2](https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades)
 - [crypto.news — Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%](https://crypto.news/justin-sun-wlfi-usd1-delisting/)
 - [The Coin Republic — WLFI price plunges over 50% amid USD1 depeg](https://www.thecoinrepublic.com/2026/11/28/wlfi-price-plunges-over-50-amid-usd1-depeg-and-20m-ether-sale/)
 - [The Crypto Desk — Saturday, 28 November 2026](https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-28-november)

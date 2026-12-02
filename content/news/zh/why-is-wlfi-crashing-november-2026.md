@@ -2,10 +2,12 @@
 title: WLFI为什么暴跌？World Liberty代币跌50%，稳定币USD1一度跌至0.94美元
 description: WLFI为什么暴跌：World Liberty代币11月28日在抛售2000万美元ETH后跌超50%，稳定币USD1一度跌至0.94美元，Justin Sun指控项目欺诈。
 date: 2026-11-28 06:30
-updated: 2026-11-28 18:30
+updated: 2026-12-02 12:45
 tags: movers, defi, markets
 assets: wlfi, eth, btc
 ---
+**更新 12月2日 12:45 UTC：** WLFI正在反弹。World Liberty Financial于12月1日（周二）表示，已全额偿还在借贷平台Dolomite上以WLFI为抵押的剩余贷款，并取回全部抵押品——该项目4月曾抵押约50亿枚WLFI，借入7500万美元的USD1和USDC。一笔约740万美元、以USDC为抵押的USD1小额债务仍未结清。据The Block，消息公布后WLFI上涨逾30%，周三24小时仍上涨约16%，但CoinDesk指出，这是在一周内暴跌近70%之后的回升。压力已转向监管机构：美国货币监理署（OCC）署长Jonathan Gould在12月1日的众议院听证会上表示，OCC计划调查USD1的发行方，此前该稳定币周末一度跌破1美元。World Liberty的国家信托银行牌照目前仍只是初步批准。
+
 **更新 11月28日 18:30 UTC：** World Liberty Financial 终于回应，并把矛头指向币安。声明称，币安的自动减仓（ADL）系统在夜间同时平掉了 WLFI 合约的多头和空头仓位，导致部分原本盈利的交易者最终亏损；项目方表示与币安的合约市场毫无关系，并请受影响用户联系币安客服。我们未找到币安的回应。约 16:00 UTC，WLFI 仍在 0.0176 美元附近，24 小时跌约 54%，WLFI 合约未平仓量减少约 58%。与特朗普相关的 TRUMP 迷因币 24 小时也下跌约 12%。
 
 **更新：11月28日 12:20 UTC：** 在我们首篇报道之后，抛售进一步加剧。WLFI在06:00 UTC前于Binance跌至约0.0158美元的历史低点，上午晚些时候在约0.0196美元附近交易，24小时内下跌约52–53%（CoinGlass，经crypto.news）。World Liberty的美元稳定币USD1本应维持在1美元，却在07:00 UTC后不久跌至约0.94美元，随后回升至0.99美元以上。WLFI早期投资者Justin Sun的代币自2025年起被冻结，目前正在起诉该项目。他在X上指控内部人士循环借贷和欺诈，并呼吁交易所暂停WLFI和USD1交易；但他没有给出钱包地址或交易数据，截至中午也没有交易所采取行动。约1,700万美元的WLFI期货被强制平仓，其中约90%是看涨押注。我们未找到World Liberty Financial的回应。
@@ -32,6 +34,8 @@ WLFI现报{{price:wlfi}}（12个月{{chg1y:wlfi}}）。历史最高价为{{ath:w
 
 ## 来源
 
+- [The Block — OCC will examine World Liberty's USD1 stablecoin after depegging and Dolomite concerns](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
+- [CoinDesk — Crypto Markets Today, December 2](https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades)
 - [crypto.news — Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%](https://crypto.news/justin-sun-wlfi-usd1-delisting/)
 - [The Coin Republic — WLFI price plunges over 50% amid USD1 depeg](https://www.thecoinrepublic.com/2026/11/28/wlfi-price-plunges-over-50-amid-usd1-depeg-and-20m-ether-sale/)
 - [The Crypto Desk — Saturday, 28 November 2026](https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-28-november)
