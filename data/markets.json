@@ -12832,5 +12832,29 @@
 "yahoo": "OSCR",
 "name": "Oscar Health",
 "cat": "stock"
+},
+{
+"tk": "BRK-A",
+"yahoo": "BRK-A",
+"name": "Berkshire Hathaway",
+"cat": "stock"
+},
+{
+"tk": "M",
+"yahoo": "M",
+"name": "Macy's Inc",
+"cat": "stock"
+},
+{
+"tk": "ARGX",
+"yahoo": "ARGX",
+"name": "argenx SE",
+"cat": "stock"
+},
+{
+"tk": "RKT",
+"yahoo": "RKT",
+"name": "Rocket Companies",
+"cat": "stock"
 }
 ]
