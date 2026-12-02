@@ -86,12 +86,17 @@ Note (2026-11-26 run): Threads still redirects to /accounts/suspended/ (phone nu
 
 Note (2026-11-27 run): Threads still redirects to /accounts/suspended/ (phone number + SMS/WhatsApp code) — owner must verify the phone himself; skipped. Bluesky: video from GitHub raw by commit SHA (1974347) via the x-relay hash hand-off; generic «Новий пост» ref opened the composer first try; one synthetic paste on the [contenteditable] attached the video once; language «англійська». Bluesky likes/reposts, posts of the last 7 days: all 0.
 
-| 2026-11-28 12:49 | Bluesky | Race video: $100/mo since Aug 2017 Bitcoin vs Ethereum (Bitcoin $43.4K +288%, Ethereum $34.1K +204%, $11,200 in each; same as X 11:31) + link /en/btc/ (langs en) | https://bsky.app/profile/whatifstack.bsky.social/post/3n3egg4rltk2b | 1 like (2026-11-29 11:5x) |
+| 2026-11-28 12:49 | Bluesky | Race video: $100/mo since Aug 2017 Bitcoin vs Ethereum (Bitcoin $43.4K +288%, Ethereum $34.1K +204%, $11,200 in each; same as X 11:31) + link /en/btc/ (langs en) | https://bsky.app/profile/whatifstack.bsky.social/post/3n3egg4rltk2b | 1 like (2026-12-02 02:2x) |
 | 2026-11-28 12:4x | Threads | NOT POSTED — account checkpoint (5th day) | — | |
 
 Note (2026-11-28 run): Threads still redirects to /accounts/suspended/ (phone number + SMS/WhatsApp code) — owner must verify the phone himself; skipped. Bluesky: video from GitHub raw by commit SHA (3af0cd8) via the x-relay hash hand-off; generic «Новий пост» ref opened the composer first try; one synthetic paste on the [contenteditable] attached the video once; language «англійська». Bluesky likes/reposts, posts of the last 7 days: 11-27 Solana/NEAR/Avalanche video 1 like, all others 0.
 
-| 2026-11-29 11:49 | Bluesky | Race video: $100/mo since Nov 2019 Bitcoin Cash vs Litecoin vs Ethereum Classic (BCH $6.6K −22%, LTC $5.0K −41%, ETC $3.8K −55%, $8,500 in each; same as X 11:30) + link /en/bch/ (langs en) | https://bsky.app/profile/whatifstack.bsky.social/post/3n3gwvivaps2w | 0 likes (2026-11-29 11:5x) |
+| 2026-11-29 11:49 | Bluesky | Race video: $100/mo since Nov 2019 Bitcoin Cash vs Litecoin vs Ethereum Classic (BCH $6.6K −22%, LTC $5.0K −41%, ETC $3.8K −55%, $8,500 in each; same as X 11:30) + link /en/bch/ (langs en) | https://bsky.app/profile/whatifstack.bsky.social/post/3n3gwvivaps2w | 1 like (2026-12-02 02:2x) |
 | 2026-11-29 11:4x | Threads | NOT POSTED — account checkpoint (6th day) | — | |
 
 Note (2026-11-29 run): Threads still redirects to /accounts/suspended/ (phone number + SMS/WhatsApp code) — owner must verify the phone himself; skipped. Bluesky: same route (raw by commit SHA dc512911 → x-relay hash hand-off; generic «Новий пост» ref; one synthetic paste attached the video once; language «англійська»). Bluesky likes, posts of the last 7 days: 11-27 and 11-28 videos 1 like each, all others 0; reposts 0.
+
+| 2026-12-02 02:21 | Bluesky | $10 a day for 5 years in Big Tech (Meta +97.2% → $36,004, Alphabet +77.1% → $32,331, Amazon +57.3% → $28,718, $18,260 in each; same as Telegram msg 1522, 2026-12-01 17:51) + card tg-2026-12-01-1751.jpg + link /en/compare/ (langs en) | https://bsky.app/profile/whatifstack.bsky.social/post/3n3nik6tmh22w | 0 likes (2026-12-02 02:2x) |
+| 2026-12-02 02:2x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
+
+Note (2026-12-02 run): no race video since 11-29 17:31 (X/race tasks paused by the weekly limit), so today's item = the newest Telegram post (backup bot «$10 a day», msg 1522). Image from GitHub raw by commit SHA (745f743) → x-relay hash hand-off (#wisf=name:b64) → bsky.app; one synthetic paste attached it twice → removed one via a «Видалити зображення» ref; text typed with computer `type` + `shift+Enter` between lines; language «англійська». Bluesky likes, posts of the last 7 days: 11-27, 11-28, 11-29 videos 1 like each, all others 0; reposts 0.
