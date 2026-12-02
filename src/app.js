@@ -195,10 +195,14 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
     $('#chips').innerHTML=selected.map(id=>{const a=BYID[id];return `<button class="chip" style="--c:${colorOf[id]}" data-id="${id}"><i></i>${esc(nm(a))} <span class="muted">${esc(a.t)}</span><span class="x">×</span></button>`}).join('')+`<button class="chip add" id="addBtn">${T.add}</button>`;
     $$('#chips .chip[data-id]').forEach(b=>b.onclick=()=>toggle(b.dataset.id));
     $('#addBtn').onclick=()=>{ $('#picker').classList.toggle('open'); $('#pq').focus(); pool() } }
+  let pcat='crypto';   // owner 2026-12-02: the same picker look everywhere — tabs + icons
   function pool(){ const q=$('#pq').value.trim().toLowerCase();
-    const list=IDX.filter(a=>!selected.includes(a.i)&&(!q||a.t.toLowerCase().includes(q)||nm(a).toLowerCase().includes(q))).sort((x,y)=>x.o-y.o).slice(0,40);
-    $('#pool').innerHTML=list.map(a=>`<button data-id="${a.i}">${esc(nm(a))} <span class="muted">${esc(a.t)}</span></button>`).join('')||`<span class="muted">${T.nothing}</span>`;
-    $$('#pool button').forEach(b=>b.onclick=()=>{toggle(b.dataset.id); $('#pq').value=''; pool()}) }
+    const inCat=a=>pcat==='metal'?(a.c==='metal'||a.c==='cmd'):a.c===pcat;
+    const list=IDX.filter(a=>!a.st&&!selected.includes(a.i)&&(q?(a.t.toLowerCase().includes(q)||nm(a).toLowerCase().includes(q)):inCat(a))).sort((x,y)=>x.o-y.o).slice(0,40);
+    const tabs=q?'':`<div class="seg apt">${[['crypto',T.crypto],['stock',T.stock],['etf',T.etf],['metal',T.metal]].map(([c,t])=>`<button type="button" data-c="${c}" class="${c===pcat?'on':''}">${esc(t||c)}</button>`).join('')}</div>`;
+    $('#pool').innerHTML=tabs+'<div class="apl">'+(list.map(a=>`<button data-id="${a.i}">${icon(a)}<b>${esc(nm(a))}</b><span>${esc(a.t)}</span></button>`).join('')||`<span class="muted">${T.nothing}</span>`)+'</div>';
+    $$('#pool .apt button').forEach(b=>b.onclick=()=>{ pcat=b.dataset.c; pool() });
+    $$('#pool .apl button').forEach(b=>b.onclick=()=>{toggle(b.dataset.id); $('#pq').value=''; pool()}) }
   $('#pq').placeholder=T.filter; $('#pq').oninput=pool;
   $$('#mode button').forEach(b=>b.onclick=()=>{ mode=b.dataset.v; $$('#mode button').forEach(x=>x.classList.toggle('on',x===b));
     const am=$('#amt'); if(mode==='lump'&&+am.value<100) am.value=1000; if(mode==='dca'&&+am.value>=1000) am.value=10;
@@ -2203,4 +2207,36 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     pk.querySelector('.mcosw').onclick=()=>{ [sel.a,sel.b]=[sel.b,sel.a]; btn('a'); btn('b'); pk.dataset.moved=1; draw() };
     document.addEventListener('click',()=>{ pk.querySelectorAll('.mcod').forEach(x=>x.hidden=true); pk.querySelectorAll('.mcos').forEach(x=>x.classList.remove('open')) });
   }).catch(()=>{});
+})();
+
+// ===== one asset picker everywhere (owner 2026-12-02: «such a search everywhere — calculator, other pages») =====
+// Any <input list="palist|…"> (home calculator, portfolio, watchlist, plans…) gets our panel instead of the browser's datalist:
+// search as you type, tabs Crypto / Stocks / ETF / Metals, icons and tickers; choosing fills the input the same way the datalist did.
+(function(){
+  const X=window.WIX; if(!X) return; const T=window.I18N||{};
+  const CATS=[['crypto',T.crypto||'Crypto'],['stock',T.stock||'Stocks'],['etf',T.etf||'ETF'],['metal',T.metal||'Metals']];
+  const lab=a=>`${X.nm(a)} (${a.t})`;
+  let P=null, cur=null, cat='crypto';
+  const list=(q)=>{ q=(q||'').trim().toLowerCase();
+    const inCat=a=>cat==='metal'?(a.c==='metal'||a.c==='cmd'):a.c===cat;
+    return X.IDX.filter(a=>!a.st&&(q?(X.nm(a).toLowerCase().includes(q)||a.t.toLowerCase().startsWith(q)||(a.n||'').toLowerCase().includes(q)):inCat(a))).sort((x,y)=>(x.o??9e9)-(y.o??9e9)).slice(0,60) };
+  const draw=()=>{ if(!P||!cur) return; const q=cur.value&&!/\)\s*$/.test(cur.value)?cur.value:'';
+    P.querySelector('.apt').style.display=q?'none':'';
+    P.querySelectorAll('.apt button').forEach(b=>b.classList.toggle('on',b.dataset.c===cat));
+    const L=list(q); P.querySelector('.apl').innerHTML=L.map(a=>`<button type="button" data-i="${a.i}">${X.icon(a)}<b>${X.esc(X.nm(a))}</b><span>${X.esc(a.t)}</span></button>`).join('')||`<p class="muted">${X.esc(T.nothing||'—')}</p>` };
+  const close=()=>{ if(P){ P.remove(); P=null } cur=null };
+  const open=inp=>{ close(); cur=inp; const host=inp.closest('.inp')||inp.parentElement; host.classList.add('aph');
+    P=document.createElement('div'); P.className='apk';
+    P.innerHTML=`<div class="seg apt">${CATS.map(([c,t])=>`<button type="button" data-c="${c}">${X.esc(t)}</button>`).join('')}</div><div class="apl"></div>`;
+    host.appendChild(P);
+    P.addEventListener('mousedown',e=>e.preventDefault());   // keep focus in the input
+    P.onclick=e=>{ const t=e.target.closest('.apt button'); if(t){ cat=t.dataset.c; draw(); return }
+      const b=e.target.closest('.apl button[data-i]'); if(!b) return; const a=X.BYID[b.dataset.i]; const inp2=cur;
+      inp2.value=lab(a); close(); inp2.dispatchEvent(new Event('input',{bubbles:true})); inp2.dispatchEvent(new Event('change',{bubbles:true})); inp2.blur() };
+    draw() };
+  const ok=el=>el&&el.tagName==='INPUT'&&(el.hasAttribute('data-wl')||(el.getAttribute('list')&&el.getAttribute('list')!=='emblist'));
+  document.addEventListener('focusin',e=>{ const el=e.target; if(!ok(el)) return; if(el.getAttribute('list')){ el.dataset.wl=el.getAttribute('list'); el.removeAttribute('list') } open(el) });
+  document.addEventListener('input',e=>{ if(e.target===cur) draw() });
+  document.addEventListener('keydown',e=>{ if(!P||e.target!==cur) return; if(e.key==='Escape') close(); else if(e.key==='Enter'){ const f=P.querySelector('.apl button'); if(f&&cur.value&&!/\)\s*$/.test(cur.value)){ e.preventDefault(); f.click() } } });
+  document.addEventListener('focusout',e=>{ if(e.target===cur) setTimeout(()=>{ if(cur&&document.activeElement!==cur) close() },150) });
 })();

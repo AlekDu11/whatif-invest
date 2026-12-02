@@ -4192,11 +4192,23 @@ def btc_crashes():
     return out
 
 
-def ath_fallers(lang):
-    """two cards: the large coin and the large company furthest below their record (top 50 by market value each)."""
+def ath_card(lang, i, pr, rh, rd, kind=''):
     t = TT[lang]
+    a = A[i]
+    fill = max(2, min(100, pr / rh * 100))
+    return (f'<a class="athc {kind}" href="{aurl(lang, i)}"><div class="athh">{icon(a, True)}<div><b>{esc(nm(a, lang))}</b><small class="muted">{esc(a["tk"])} · {t["a_from"]}</small></div></div>'
+            f'<div class="athv bad">{pct(pr / rh - 1)}</div>'
+            f'<div class="athbarx"><i style="width:{fill:.1f}%"></i><em>🏆</em></div>'
+            f'<div class="athf"><span class="athb">{t["a_back"]} <b>{pct(rh / pr - 1)}</b></span><small class="muted">{t["a_ath"]} {price(rh)}{" · " + esc(rd) if rd else ""}</small></div></a>')
+
+
+def ath_fallers(lang):
+    """lead cards on /ath/ (owner 2026-12-02 v2: logos, record bar, glow): bitcoin + the large coin and the large company furthest below their record."""
     out = ''
-    cr = [i for i in ORDERED if A[i]['cat'] == 'crypto' and not A[i].get('stable') and ath_ok(A[i])][:50]
+    b = A.get('btc')
+    if b and ath_ok(b) and 'btc' in METRICS:
+        out += ath_card(lang, 'btc', METRICS['btc']['price'], b['ath'], b.get('athd') or '', 'btc')
+    cr = [i for i in ORDERED if A[i]['cat'] == 'crypto' and not A[i].get('stable') and ath_ok(A[i]) and i != 'btc'][:50]
     st = sorted([i for i in A if A[i]['cat'] == 'stock' and _mc(i)], key=lambda i: -_mc(i))[:50]
     for grp in (cr, st):
         best = None
@@ -4204,11 +4216,9 @@ def ath_fallers(lang):
             pr = METRICS[i]['price'] if i in METRICS else None
             rh, rd = ((A[i]['ath'], A[i].get('athd') or '') if A[i]['cat'] == 'crypto' else rec_high(i))
             if pr and rh and pr < rh and (best is None or pr / rh < best[1]):
-                best = (i, pr / rh, rh, rd)
+                best = (i, pr / rh, rh, rd, pr)
         if best:
-            i, r, rh, rd = best
-            out += (f'<a class="card" href="{aurl(lang, i)}"><div class="t">{icon(A[i])} {esc(nm(A[i], lang))} · {t["a_from"]}</div><div class="v bad">{pct(r - 1)}</div>'
-                    f'<div class="s">{t["a_back"]}: <b class="good">{pct(1 / r - 1)}</b> · {t["a_ath"]} {price(rh)}</div></a>')
+            out += ath_card(lang, best[0], best[4], best[2], best[3], 'fall')
     return out
 
 
@@ -4233,14 +4243,10 @@ def ath_page(lang, ver):
     hist = (f'<section class="card section"><h2>{t["h_hist"]}</h2><div class="tw"><table class="mt"><thead><tr><th style="text-align:left">{t["h_peak"]}</th><th></th>'
             f'<th style="text-align:left">{t["h_bottom"]}</th><th></th><th>{t["h_drop"]}</th><th>{t["h_rec"]}</th></tr></thead><tbody>{cr}</tbody></table></div>'
             f'<p class="muted" style="font-size:13px">{t["h_note"]}</p></section>')
-    b = A.get('btc')
-    lead = ''
-    if b and ath_ok(b):
-        pr = b.get('price', b['p'][-1])
-        lead = (f'<div class="hl"><a class="card" href="{aurl(lang, "btc")}"><div class="t">Bitcoin · {t["a_from"]}</div><div class="v bad">{pct(pr / b["ath"] - 1)}</div>'
-                f'<div class="s">{t["a_ath"]}: {price(b["ath"])} · {esc(b.get("athd") or "")}</div></a>'
-                + ath_fallers(lang) +
-                f'<a class="card" href="{url(lang, "bitcoin-halving")}"><div class="t">{t["v_nav"]}</div><div class="v">⏳</div><div class="s">{t["v_next"]} →</div></a></div>')
+    t2 = TT[lang]
+    lead = (f'<div class="athlead">{ath_fallers(lang)}'
+            f'<a class="athc halv" href="{url(lang, "bitcoin-halving")}"><div class="athh"><span class="hv">⏳</span><div><b>{t2["v_nav"]}</b><small class="muted">Bitcoin</small></div></div>'
+            f'<div class="athv">⛏️ ×½</div><div class="athf"><span class="athb">{t2["v_next"]} →</span></div></a></div>')
     tabs = ''.join(f'<button type="button" data-k="{k}"{" class=on" if k == "crypto" else ""}>{esc(u[k])}</button>' for k in ('crypto', 'stock', 'etf', 'metal', 'all'))
     bar = (f'<div class="athbar"><div class="seg" id="athk">{tabs}</div><input id="athq" type="search" placeholder="{esc(u["filter"])}" autocomplete="off"></div>'
            f'<p class="muted" id="athn" data-nothing="{esc(u["nothing"])}" data-shown="{esc(u["shown"])}"></p>')
