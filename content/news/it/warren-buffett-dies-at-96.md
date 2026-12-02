@@ -1,0 +1,36 @@
+---
+title: Warren Buffett è morto a 96 anni — cosa succede ora a Berkshire Hathaway
+description: Warren Buffett è morto il 1° dicembre 2026 a 96 anni, dice Berkshire Hathaway. Greg Abel guida il gruppo; le sue azioni vanno a una fondazione di famiglia.
+date: 2026-12-02 00:30
+tags: stocks, investors
+assets: brk-b, aapl, ko
+---
+Warren Buffett, che ha trasformato un lanificio in crisi in Berkshire Hathaway, una delle società di maggior valore al mondo, è morto martedì 1° dicembre 2026 all'età di 96 anni. Berkshire Hathaway ha comunicato che si è spento serenamente, senza indicare la causa.
+
+> **In breve**
+> - Buffett ha guidato Berkshire per sei decenni; Greg Abel è amministratore delegato da inizio 2026 e Buffett aveva lasciato la presidenza il 18 settembre 2026. Ora il presidente è il figlio Howard.
+> - Quasi tutto il suo patrimonio è in azioni Berkshire. Aveva promesso di donarne il 99%; i suoi tre figli le distribuiranno tramite una fondazione benefica.
+> - Dal 1965 al 2024 il titolo Berkshire è cresciuto di circa il 19,9% l'anno, quasi il doppio dell'S&P 500 con i dividendi (circa il 10,4%), secondo la sua lettera del 2024.
+
+## Cosa è successo
+
+- **L'annuncio.** Berkshire Hathaway ha confermato il decesso martedì sera con un comunicato di Howard Buffett, presidente del consiglio di amministrazione.
+- **Nessun cambio al vertice.** Il passaggio di consegne era già avvenuto: Greg Abel, in Berkshire dal 2000, è CEO da gennaio 2026 e ha condotto la sua prima assemblea degli azionisti a maggio 2026.
+- **Il suo patrimonio.** Buffett diceva che non avrebbe mai venduto un'azione Berkshire. Nel 2024 ha scritto che i figli Susie, Howard e Peter distribuiranno le sue azioni Berkshire — circa il 99,5% del suo patrimonio — in beneficenza, e che la Fondazione Gates non riceverà nulla dopo la sua morte.
+
+## I numeri di oggi
+
+Berkshire Hathaway (classe B) quota {{price:brk-b}}, con una capitalizzazione di {{mcap:brk-b}}. Chi avesse investito 10 $ al giorno in Berkshire per 10 anni avrebbe {{dca:brk-b:10}} su {{dcainv:10}} investiti ({{dcaroi:brk-b:10}}); lo stesso piano sull'S&P 500 darebbe {{dca:spy:10}} ({{dcaroi:spy:10}}). Scopri cosa possiede Berkshire nella nostra [pagina sul portafoglio di Warren Buffett]({lang}/investors/buffett/) — Apple, Coca-Cola, American Express e altro.
+
+## Cosa significa se compri con regolarità
+
+Il consiglio più noto di Buffett ai piccoli risparmiatori era semplice: comprare un fondo indicizzato sull'S&P 500 a basso costo e continuare a farlo per anni. Una notizia così può rendere il titolo nervoso per qualche giorno, ma le attività di Berkshire — assicurazioni, la ferrovia BNSF, energia — non cambiano dall'oggi al domani. I risultati passati non sono una previsione.
+
+## Fonti
+
+- [ABC News — Warren Buffett, leggendario investitore e filantropo, muore a 96 anni](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)
+- [WOWT — Warren Buffett, storico presidente e CEO di Berkshire Hathaway, è morto](https://www.wowt.com/2026/12/01/warren-buffett-longtime-berkshire-hathaway-chairman-ceo-dies/)
+- [Yahoo Finance — Warren Buffett muore a 96 anni](https://finance.yahoo.com/markets/article/legendary-investor-warren-buffett-dies-at-age-96-231642599.html)
+- [Berkshire Hathaway — lettera agli azionisti 2024](https://www.berkshirehathaway.com/letters/2024ltr.pdf)
+
+*Non è un consiglio di investimento. Gli articoli di WhatIfStack sono preparati con l'aiuto di strumenti di IA, tra cui Claude di Anthropic.*

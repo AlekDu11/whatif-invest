@@ -1,0 +1,36 @@
+---
+title: Warren Buffett 96 yaşında hayatını kaybetti — Berkshire Hathaway'i neler bekliyor
+description: Berkshire Hathaway'e göre Warren Buffett 1 Aralık 2026'da 96 yaşında öldü. Şirketi Greg Abel yönetiyor; hisseleri aile yönetimindeki bir hayır vakfına gidecek.
+date: 2026-12-02 00:30
+tags: stocks, investors
+assets: brk-b, aapl, ko
+---
+Batmak üzere olan bir tekstil fabrikasını dünyanın en değerli şirketlerinden Berkshire Hathaway'e dönüştüren Warren Buffett, 1 Aralık 2026 Salı günü 96 yaşında hayatını kaybetti. Berkshire Hathaway, Buffett'ın huzur içinde öldüğünü açıkladı; ölüm nedeni belirtilmedi.
+
+> **Öne çıkanlar**
+> - Buffett, Berkshire'ı altı on yıl yönetti; Greg Abel 2026 başında CEO oldu, Buffett ise 18 Eylül 2026'da yönetim kurulu başkanlığını bıraktı. Başkan şimdi oğlu Howard.
+> - Servetinin neredeyse tamamı Berkshire hissesi. %99'unu bağışlayacağını söylemişti; üç çocuğu bunu bir hayır vakfı aracılığıyla dağıtacak.
+> - 1965–2024 arasında Berkshire hissesi yılda yaklaşık %19,9 değer kazandı; bu, temettüler dahil S&P 500'ün (yaklaşık %10,4) neredeyse iki katı — 2024 mektubuna göre.
+
+## Ne oldu
+
+- **Duyuru.** Berkshire Hathaway, ölümü Salı akşamı yönetim kurulu başkanı Howard Buffett'ın açıklamasıyla doğruladı.
+- **Zirvede değişiklik yok.** Devir önceden yapılmıştı: 2000'den beri Berkshire'da olan Greg Abel, Ocak 2026'dan beri CEO ve Mayıs 2026'da ilk genel kurul toplantısını yönetti.
+- **Serveti.** Buffett hiçbir Berkshire hissesini satmayacağını söylemişti. 2024'te çocukları Susie, Howard ve Peter'ın Berkshire hisselerini — servetinin yaklaşık %99,5'ini — hayır işlerine dağıtacağını, ölümünden sonra Gates Vakfı'na para verilmeyeceğini yazdı.
+
+## Şu anki rakamlar
+
+Berkshire Hathaway (B sınıfı) {{price:brk-b}} seviyesinde işlem görüyor, piyasa değeri {{mcap:brk-b}}. 10 yıl boyunca her gün Berkshire'a $10 yatıran biri, yatırılan {{dcainv:10}} karşılığında {{dca:brk-b:10}} elde ederdi ({{dcaroi:brk-b:10}}); aynı plan S&P 500'de {{dca:spy:10}} ederdi ({{dcaroi:spy:10}}). Berkshire'ın neye sahip olduğunu [Warren Buffett portföy sayfamızda]({lang}/investors/buffett/) görebilirsiniz — Apple, Coca-Cola, American Express ve daha fazlası.
+
+## Düzenli alım yapıyorsanız bu ne anlama geliyor
+
+Buffett'ın sıradan yatırımcılara en bilinen tavsiyesi basitti: düşük maliyetli bir S&P 500 endeks fonu alın ve yıllarca almaya devam edin. Böyle bir haber hisseyi birkaç gün dalgalandırabilir, ama Berkshire'ın işleri — sigorta şirketleri, BNSF demiryolu, enerji — bir gecede değişmez. Geçmiş performans geleceğin garantisi değildir.
+
+## Kaynaklar
+
+- [ABC News — Efsanevi yatırımcı ve hayırsever Warren Buffett 96 yaşında öldü](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)
+- [WOWT — Berkshire Hathaway'in uzun yıllar başkanı ve CEO'su Warren Buffett öldü](https://www.wowt.com/2026/12/01/warren-buffett-longtime-berkshire-hathaway-chairman-ceo-dies/)
+- [Yahoo Finance — Warren Buffett 96 yaşında öldü](https://finance.yahoo.com/markets/article/legendary-investor-warren-buffett-dies-at-age-96-231642599.html)
+- [Berkshire Hathaway — 2024 hissedar mektubu](https://www.berkshirehathaway.com/letters/2024ltr.pdf)
+
+*Yatırım tavsiyesi değildir. WhatIfStack yazıları, Anthropic'in Claude'u dahil yapay zekâ araçlarının yardımıyla hazırlanır.*
