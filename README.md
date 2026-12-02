@@ -1,51 +1,44 @@
 # WhatIfStack — [whatifstack.com](https://whatifstack.com/en/)
 
-**Markets in plain language, for the whole world.** [WhatIfStack](https://whatifstack.com/en/) is a free markets site in 20 languages: prices, charts and plain-language news for 600+ cryptocurrencies and 1,200+ stocks from 27 markets, plus gold. No sign-up, no ad clutter, source and date next to every number.
+**Markets in plain language, for the whole world.** [WhatIfStack](https://whatifstack.com/en/) is a free markets site in 20 languages: live prices, charts and plain-language news for 1,100+ cryptocurrencies, 2,300+ stocks from 49 markets, ETFs, gold and commodities. No sign-up, no ad clutter, source and date next to every number.
 
-- [Markets today](https://whatifstack.com/en/) — "Market in 60 seconds" and a home page that opens with your own watchlist and portfolio
-- [Bitcoin](https://whatifstack.com/en/btc/) · [Nvidia](https://whatifstack.com/en/nvda/) — price, chart, "what's happening", where it trades, history and calculators
-- [Crypto exchange ranking](https://whatifstack.com/en/crypto-exchanges/) — 100 exchanges with volume, pairs and proof of reserves
-- [Famous investors' portfolios](https://whatifstack.com/en/investors/) — Warren Buffett, Ray Dalio, Cathie Wood and others from SEC 13F filings
-- [Largest companies in the world](https://whatifstack.com/en/largest-companies/) · [Converter](https://whatifstack.com/en/converter/) · [Calculators](https://whatifstack.com/en/calculators/) · [News](https://whatifstack.com/en/news/)
-- [Guide to every tool](https://whatifstack.com/en/guide/) · [X @WhatIfStack](https://x.com/WhatIfStack) · [Telegram](https://t.me/WhatIfStack)
+**What you can do there**
+
+- [Markets today](https://whatifstack.com/en/) — live prices, gainers and losers, news, and a «what if I invested $10 a day» calculator
+- [Bitcoin](https://whatifstack.com/en/btc/) · [Nvidia](https://whatifstack.com/en/nvda/) — price, live chart, plain-language analysis, where it trades, record high, calculators
+- [How far below the record?](https://whatifstack.com/en/ath/) — every asset vs its all-time high (stocks: daily highs, splits included) and what is at its record right now
+- [Price at the market cap of…](https://whatifstack.com/en/market-cap-of/) — what a coin or stock would cost if it were as big as another one
+- [Hyperliquid whale tracker](https://whatifstack.com/en/trading/hyperliquid/) — what the biggest traders hold, longs vs shorts, live
+- [Memecoins](https://whatifstack.com/en/memes/) — trending DEX tokens with a safety check, plus memecoins listed on big exchanges
+- [Famous investors](https://whatifstack.com/en/investors/) — Warren Buffett, Ray Dalio, Cathie Wood and others from SEC 13F filings
+- [Largest companies](https://whatifstack.com/en/largest-companies/) · [Crypto exchanges](https://whatifstack.com/en/crypto-exchanges/) · [Earnings calendar](https://whatifstack.com/en/earnings-calendar/) · [Converter](https://whatifstack.com/en/converter/) · [Calculators](https://whatifstack.com/en/calculators/)
+- [Portfolio and watchlists](https://whatifstack.com/en/me/) (free, stored in your browser) · [Learn](https://whatifstack.com/en/learn/) — step-by-step lessons for beginners
+- [News](https://whatifstack.com/en/news/) · [Guide to every tool](https://whatifstack.com/en/guide/) · [X @WhatIfStack](https://x.com/WhatIfStack) · [Telegram](https://t.me/WhatIfStack)
 
 Not investment advice: history and data, not forecasts.
 
-Ukrainian is at the root, other languages at /en/, /es/, /pl/ …
+Ukrainian is at the root, other languages at /en/, /es/, /de/, /ja/ … (20 in total).
 
 ## How it works
 
 ```
-data/assets.json         curated assets (Ukrainian names, Yahoo tickers)
-data/market.json         all prices — written daily by the GitHub Action
-scripts/fetch_data.py    Binance (top-200 crypto), Yahoo Finance (S&P 500, ETFs, metals), CoinGecko (names, logos)
-scripts/build.py         generates dist/whatif/ — Vercel runs it on every deploy (stdlib only)
-src/app.js, style.css    front-end: ranking table, search, calculator
-src/ref.js               ← YOUR REFERRAL LINKS go here
+data/market.json         prices and history — refreshed daily by GitHub Actions (scripts/fetch_data.py:
+                         Binance, Gate, MEXC, OKX, Kraken, Yahoo Finance, CoinGecko, alternative.me)
+data/*.json              key stats, exchanges, investors (SEC 13F), record highs, taxes, bonuses …
+scripts/build.py         generates the static site into dist/ (Python stdlib only); Vercel runs it on deploy
+scripts/i18n*.py         every UI/SEO string in 20 languages
+api/*.js, api/page.py    Vercel functions: live quotes, charts, Hyperliquid data, Telegram bot, on-demand pages
+src/app.js, style.css    front-end: live prices, tables, calculators, pickers, portfolio
+content/                 news, articles, lessons and analyses (Markdown, 20 languages)
 ```
 
-Daily: Action fetches data → commits `data/market.json` → Vercel rebuilds all pages.
-Locally: `python3 scripts/build.py && cd dist && python3 -m http.server` → http://localhost:8000/whatif/
+Locally: `python3 scripts/build.py && cd dist && python3 -m http.server` → http://localhost:8000/
 
-## Deploy (one time)
-
-1. **Vercel → Add New → Project →** import this repo. Settings come from `vercel.json` (build: `python3 scripts/build.py`, output: `dist`).
-   It deploys to `whatif-invest.vercel.app`.
-2. **In the mytimebox.app project**, add these rewrites to its `vercel.json`
-   (above any catch-all SPA rewrite):
-   ```json
-   { "source": "/whatif", "destination": "https://whatif-invest.vercel.app/whatif/" },
-   { "source": "/whatif/:path*", "destination": "https://whatif-invest.vercel.app/whatif/:path*" }
-   ```
-3. Add `Sitemap: https://mytimebox.app/whatif/sitemap.xml` to mytimebox.app's `robots.txt`,
-   and submit the sitemap in Google Search Console.
-4. GitHub → Actions → "Fetch market data" → **Run workflow** to refresh data any time.
-
-Not investment advice. Calculations use monthly closes and ignore fees, taxes and dividends.
+Calculations use monthly closes and ignore fees and taxes; ETF and stock prices include reinvested dividends.
 
 ## Blog
 
-Posts live in `content/blog/<lang>/<slug>.md` (uk and en; use the same slug in both languages so they link to each other).
+Posts live in `content/blog/<lang>/<slug>.md` (use the same English slug in every language so they link to each other).
 
 ```
 ---
@@ -59,8 +52,8 @@ Markdown text: ## headings, - lists, **bold**, [links]({lang}/btc/), > quotes.
 
 Numbers stay current — shortcodes are recalculated on every build:
 `{{dca:btc:5}}` value of $10/day over 5 years · `{{dcaroi:btc:5}}` its return · `{{dcainv:5}}` amount invested ·
-`{{lump:btc:5}}` $1,000 invested 5 years ago · `{{lumproi:btc:5}}` · `{{price:btc}}` · `{{date}}`.
-On their own line: `{{card:btc}}` asset card, `{{table:btc,eth,spy,gold:5}}` comparison table.
+`{{lump:btc:5}}` $1,000 invested 5 years ago · `{{lumproi:btc:5}}` · `{{price:btc}}` (live) · `{{chg1y:btc}}` · `{{ath:btc}}` `{{athd:btc}}` `{{fromath:btc}}` · `{{mcap:btc}}` `{{rank:btc}}` · `{{date}}`.
+On their own line: `{{card:btc}}` asset card, `{{table:btc,eth,spy,gold:5}}` comparison table, `{{whales:BTC}}` live Hyperliquid whale box.
 
 
 ## Own news briefs
