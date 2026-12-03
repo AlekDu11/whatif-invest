@@ -1,7 +1,7 @@
 ---
 title: Azioni W. W. Grainger (GWW) spiegate semplice: il fornitore di tutto ciò che fa girare le fabbriche, 5,2 miliardi $ a trimestre
 description: W. W. Grainger spiegata semplice: 5,18 miliardi $ di vendite nel 3° trimestre 2026, 55 anni di aumenti del dividendo, fondata nel 1927, e i rischi principali.
-date: 2026-11-23
+date: 2026-12-04
 kind: analysis
 ---
 **W. W. Grainger** vende le cose poco affascinanti di cui le aziende hanno bisogno ogni giorno per funzionare: guanti di sicurezza, lampadine, motori, pompe, attrezzi, prodotti per la pulizia e ricambi. I suoi clienti sono fabbriche, imprese edili, ospedali, scuole ed enti pubblici, non privati. La società è stata costituita in Illinois nel 1928 e ha sede a Lake Forest, vicino a Chicago.
@@ -30,9 +30,10 @@ Il management ha detto che la domanda è migliorata in tutti i principali mercat
 
 Il periodo peggiore è arrivato nel 2017: temendo Amazon Business, ha tagliato molto i prezzi, gli utili sono calati e il titolo è sceso a circa 155 $ ad agosto 2017. I prezzi più bassi hanno portato più ordini, gli utili si sono ripresi e il titolo è salito per anni.
 
-Nel 2025 ha perso circa il 3% e il 21 novembre 2025 ha toccato un minimo a 52 settimane di circa 916 $. Poi la crescita ha accelerato: il 4 novembre 2026, dopo il terzo trimestre di fila sopra le attese e con previsioni alzate, ha raggiunto un record di circa 1.521 $. Da allora ha restituito parte del guadagno.
+Nel 2025 ha perso circa il 3% e il 21 novembre 2025 ha toccato un minimo a 52 settimane di circa 916 $. Poi la crescita ha accelerato: il 4 novembre 2026, dopo il terzo trimestre di fila sopra le attese e con previsioni alzate, ha raggiunto un record di circa 1.521 $.
 
 - Prezzo oggi: {{price:gww}}
+- Valore di mercato: {{mcap:gww}} ({{rank:gww}} tra le più grandi aziende del mondo su WhatIfStack)
 - 10 $ al giorno per 10 anni: {{dca:gww:10}} con {{dcainv:10}} investiti ({{dcaroi:gww:10}})
 
 ## Concorrenti

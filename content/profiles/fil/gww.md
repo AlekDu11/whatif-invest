@@ -1,7 +1,7 @@
 ---
 title: W. W. Grainger (GWW) stock sa simpleng paliwanag: ang supplier ng lahat ng nagpapatakbo sa mga pabrika, $5.2 bilyon kada quarter
 description: W. W. Grainger sa simpleng paliwanag: $5.18 bilyong benta noong Q3 2026, 55 taon ng pagtaas ng dividend, itinatag noong 1927 at mga panganib.
-date: 2026-11-23
+date: 2026-12-04
 kind: analysis
 ---
 Ibinebenta ng **W. W. Grainger** ang mga simpleng bagay na kailangan ng mga negosyo araw-araw para patuloy na tumakbo: safety gloves, bombilya, motor, pump, kagamitan, panlinis at piyesa. Ang mga customer nito ay mga pabrika, contractor, ospital, paaralan at ahensya ng gobyerno, hindi ordinaryong mamimili. Itinatag ang kompanya sa Illinois noong 1928 at nakabase sa Lake Forest, malapit sa Chicago.
@@ -30,9 +30,10 @@ Sabi ng management, gumanda ang demand sa lahat ng pangunahing merkado, sa tulon
 
 Ang pinakamasamang panahon nito ay noong 2017: sa takot sa Amazon Business, matindi nitong ibinaba ang mga presyo, bumagsak ang kita at lumubog ang stock sa mga $155 noong Agosto 2017. Nagdala ng mas maraming order ang mas murang presyo, nakabawi ang kita, at ilang taong umakyat ang stock.
 
-Noong 2025 bumaba ito nang mga 3% at tumama sa 52-week low na mga $916 noong 21 Nobyembre 2025. Pagkatapos ay bumilis ang paglago: noong 4 Nobyembre 2026, matapos ang ikatlong sunod na quarter na lumampas sa inaasahan at nagtaas ng forecast, umabot ito sa record na mga $1,521. Mula noon ay naibalik nito ang bahagi ng pagtaas na iyon.
+Noong 2025 bumaba ito nang mga 3% at tumama sa 52-week low na mga $916 noong 21 Nobyembre 2025. Pagkatapos ay bumilis ang paglago: noong 4 Nobyembre 2026, matapos ang ikatlong sunod na quarter na lumampas sa inaasahan at nagtaas ng forecast, umabot ito sa record na mga $1,521.
 
 - Presyo ngayon: {{price:gww}}
+- Halaga sa merkado: {{mcap:gww}} ({{rank:gww}} sa pinakamalalaking kumpanya sa mundo sa WhatIfStack)
 - $10 kada araw sa loob ng 10 taon: {{dca:gww:10}} mula sa {{dcainv:10}} na inilagay ({{dcaroi:gww:10}})
 
 ## Mga kakumpitensya

@@ -1,7 +1,7 @@
 ---
 title: Acciones de W. W. Grainger (GWW): el proveedor de todo lo que mantiene las fábricas en marcha
 description: W. W. Grainger en lenguaje claro: 5.181 millones de dólares de ventas en el 3T de 2026, 55 años subiendo el dividendo, fundada en 1927, y sus riesgos.
-date: 2026-11-21
+date: 2026-12-04
 kind: analysis
 ---
 **W. W. Grainger** vende las cosas poco vistosas que una empresa necesita cada día para no pararse: guantes de seguridad, bombillas, motores, bombas, herramientas, productos de limpieza y repuestos. Sus clientes son fábricas, contratistas, hospitales, escuelas y organismos públicos, no consumidores. Se constituyó en Illinois en 1928 y tiene su sede en Lake Forest, cerca de Chicago.
@@ -33,6 +33,7 @@ Su peor racha llegó en 2017: por miedo a Amazon Business bajó mucho sus precio
 En 2025 cedió cerca de un 3% y tocó un mínimo anual de unos 916 $ el 21 de noviembre de 2025. Después el crecimiento se aceleró: el 4 de noviembre de 2026, tras el tercer trimestre seguido superando previsiones y subiendo objetivos, llegó a un récord de unos 1.521 $.
 
 - Precio actual: {{price:gww}}
+- Valor de mercado: {{mcap:gww}} ({{rank:gww}} entre las mayores empresas del mundo en WhatIfStack)
 - 10 $ al día durante 10 años: {{dca:gww:10}} con {{dcainv:10}} invertidos ({{dcaroi:gww:10}})
 
 ## Competidores

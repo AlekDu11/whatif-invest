@@ -1,7 +1,7 @@
 ---
 title: Action W. W. Grainger (GWW) expliquée simplement : le fournisseur de tout ce qui fait tourner les usines, 5,2 Md$ par trimestre
 description: W. W. Grainger expliqué simplement : 5,18 Md$ de ventes au 3e trimestre 2026, 55 ans de hausses du dividende, une entreprise fondée en 1927 et ses risques.
-date: 2026-11-23
+date: 2026-12-04
 kind: analysis
 ---
 **W. W. Grainger** vend les produits peu glamour dont les entreprises ont besoin chaque jour pour fonctionner : gants de sécurité, ampoules, moteurs, pompes, outils, produits d'entretien et pièces détachées. Ses clients sont des usines, des entrepreneurs, des hôpitaux, des écoles et des administrations, pas des particuliers. La société a été constituée dans l'Illinois en 1928 et son siège est à Lake Forest, près de Chicago.
@@ -30,9 +30,10 @@ La direction indique que la demande s'est améliorée sur tous les grands march�
 
 Sa pire période date de 2017 : craignant Amazon Business, Grainger a fortement baissé ses prix, ses bénéfices ont chuté et l'action est tombée à environ 155 $ en août 2017. Les prix plus bas ont apporté davantage de commandes, les bénéfices sont repartis et le titre a monté pendant des années.
 
-En 2025, il a reculé d'environ 3 % et touché un plus bas sur 52 semaines d'environ 916 $ le 21 novembre 2025. Puis la croissance a accéléré : le 4 novembre 2026, après un troisième trimestre d'affilée au-dessus des attentes avec prévisions relevées, il a atteint un record d'environ 1 521 $. Il a depuis rendu une partie de ce gain.
+En 2025, il a reculé d'environ 3 % et touché un plus bas sur 52 semaines d'environ 916 $ le 21 novembre 2025. Puis la croissance a accéléré : le 4 novembre 2026, après un troisième trimestre d'affilée au-dessus des attentes avec prévisions relevées, il a atteint un record d'environ 1 521 $.
 
 - Cours actuel : {{price:gww}}
+- Valeur de marché : {{mcap:gww}} ({{rank:gww}} parmi les plus grandes entreprises du monde sur WhatIfStack)
 - 10 $ par jour pendant 10 ans : {{dca:gww:10}} pour {{dcainv:10}} investis ({{dcaroi:gww:10}})
 
 ## Concurrents

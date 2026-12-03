@@ -1,7 +1,7 @@
 ---
 title: W. W. Grainger (GWW) hissesi sade dille: fabrikaları ayakta tutan her şeyin çeyrekte 5,2 milyar $'lık tedarikçisi
 description: W. W. Grainger sade dille: 2026'nın 3. çeyreğinde 5,18 milyar $ satış, 55 yıl üst üste temettü artışı, 1927'de kurulan şirket ve başlıca riskler.
-date: 2026-11-23
+date: 2026-12-04
 kind: analysis
 ---
 **W. W. Grainger**, işletmelerin çalışmaya devam etmek için her gün ihtiyaç duyduğu gösterişsiz şeyleri satar: iş eldivenleri, ampuller, motorlar, pompalar, aletler, temizlik malzemeleri ve yedek parçalar. Müşterileri bireysel alıcılar değil; fabrikalar, müteahhitler, hastaneler, okullar ve kamu kurumlarıdır. Şirket 1928'de Illinois'de kuruldu ve merkezi Chicago yakınlarındaki Lake Forest'tadır.
@@ -30,9 +30,10 @@ Yönetim, veri merkezi ve santral inşaatlarının da desteğiyle talebin tüm a
 
 En kötü dönemi 2017'de yaşandı: Amazon Business'tan korkan şirket fiyatları sert biçimde indirdi, kâr düştü ve hisse Ağustos 2017'de yaklaşık 155 $'a geriledi. Daha düşük fiyatlar daha fazla sipariş getirdi, kâr toparlandı ve hisse yıllarca yükseldi.
 
-2025'te yaklaşık %3 değer kaybetti ve 21 Kasım 2025'te yaklaşık 916 $ ile 52 haftanın en düşüğünü gördü. Sonra büyüme hızlandı: beklentileri aşıp tahminini yükselttiği üst üste üçüncü çeyreğin ardından 4 Kasım 2026'da yaklaşık 1.521 $ ile rekora ulaştı. O zamandan beri kazancın bir kısmını geri verdi.
+2025'te yaklaşık %3 değer kaybetti ve 21 Kasım 2025'te yaklaşık 916 $ ile 52 haftanın en düşüğünü gördü. Sonra büyüme hızlandı: beklentileri aşıp tahminini yükselttiği üst üste üçüncü çeyreğin ardından 4 Kasım 2026'da yaklaşık 1.521 $ ile rekora ulaştı.
 
 - Bugünkü fiyat: {{price:gww}}
+- Piyasa değeri: {{mcap:gww}} (WhatIfStack'teki dünyanın en büyük şirketleri arasında {{rank:gww}})
 - 10 yıl boyunca günde 10 $: {{dca:gww:10}}, yatırılan {{dcainv:10}} ({{dcaroi:gww:10}})
 
 ## Rakipler

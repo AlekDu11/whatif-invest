@@ -1,7 +1,7 @@
 ---
 title: Saham W. W. Grainger (GWW) dijelaskan sederhana: pemasok segala kebutuhan pabrik senilai $5,2 miliar per kuartal
 description: W. W. Grainger dijelaskan sederhana: penjualan $5,18 miliar pada kuartal III 2026, 55 tahun kenaikan dividen, berdiri sejak 1927, dan risiko utamanya.
-date: 2026-11-23
+date: 2026-12-04
 kind: analysis
 ---
 **W. W. Grainger** menjual barang-barang yang tidak mencolok tetapi dibutuhkan bisnis setiap hari agar tetap berjalan: sarung tangan keselamatan, lampu, motor, pompa, perkakas, perlengkapan kebersihan, dan suku cadang. Pelanggannya adalah pabrik, kontraktor, rumah sakit, sekolah, dan instansi pemerintah, bukan konsumen perorangan. Perusahaan ini didirikan di Illinois pada 1928 dan berkantor pusat di Lake Forest, dekat Chicago.
@@ -30,9 +30,10 @@ Manajemen menyebut permintaan membaik di semua pasar utama, terbantu pembangunan
 
 Masa terburuknya terjadi pada 2017: khawatir dengan Amazon Business, Grainger memangkas harga tajam, laba turun, dan saham anjlok ke sekitar $155 pada Agustus 2017. Harga yang lebih murah mendatangkan lebih banyak pesanan, laba pulih, dan saham naik selama bertahun-tahun.
 
-Pada 2025 saham turun sekitar 3% dan menyentuh titik terendah 52 minggu sekitar $916 pada 21 November 2025. Lalu pertumbuhan melaju: pada 4 November 2026, setelah kuartal ketiga berturut-turut melampaui ekspektasi sekaligus menaikkan proyeksi, saham mencapai rekor sekitar $1.521. Sejak itu sebagian kenaikannya terkikis.
+Pada 2025 saham turun sekitar 3% dan menyentuh titik terendah 52 minggu sekitar $916 pada 21 November 2025. Lalu pertumbuhan melaju: pada 4 November 2026, setelah kuartal ketiga berturut-turut melampaui ekspektasi sekaligus menaikkan proyeksi, saham mencapai rekor sekitar $1.521.
 
 - Harga hari ini: {{price:gww}}
+- Nilai pasar: {{mcap:gww}} ({{rank:gww}} di antara perusahaan terbesar dunia di WhatIfStack)
 - $10 per hari selama 10 tahun: {{dca:gww:10}} dari {{dcainv:10}} yang diinvestasikan ({{dcaroi:gww:10}})
 
 ## Pesaing

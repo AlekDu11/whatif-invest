@@ -1,7 +1,7 @@
 ---
 title: Aandeel W. W. Grainger (GWW) eenvoudig uitgelegd: de leverancier van alles wat fabrieken draaiende houdt, $5,2 miljard per kwartaal
 description: W. W. Grainger eenvoudig uitgelegd: $5,18 miljard omzet in het 3e kwartaal van 2026, 55 jaar dividendverhogingen, opgericht in 1927, en de risico's.
-date: 2026-11-23
+date: 2026-12-04
 kind: analysis
 ---
 **W. W. Grainger** verkoopt de weinig spannende spullen die bedrijven elke dag nodig hebben om te blijven draaien: werkhandschoenen, lampen, motoren, pompen, gereedschap, schoonmaakmiddelen en reserveonderdelen. De klanten zijn fabrieken, aannemers, ziekenhuizen, scholen en overheden, geen consumenten. Het bedrijf werd in 1928 in Illinois opgericht en zit in Lake Forest, bij Chicago.
@@ -30,9 +30,10 @@ Volgens het management verbeterde de vraag in alle grote eindmarkten, mede door 
 
 De slechtste periode was 2017: uit angst voor Amazon Business verlaagde Grainger fors de prijzen, de winst daalde en het aandeel zakte in augustus 2017 naar ongeveer $155. De lagere prijzen leverden meer orders op, de winst herstelde en het aandeel steeg jarenlang.
 
-In 2025 daalde het zo'n 3% en raakte het op 21 november 2025 een 52-weeksdieptepunt van ongeveer $916. Daarna versnelde de groei: op 4 november 2026, na het derde kwartaal op rij boven verwachting met een verhoogde prognose, bereikte het een record van ongeveer $1.521. Sindsdien heeft het een deel van die winst weer ingeleverd.
+In 2025 daalde het zo'n 3% en raakte het op 21 november 2025 een 52-weeksdieptepunt van ongeveer $916. Daarna versnelde de groei: op 4 november 2026, na het derde kwartaal op rij boven verwachting met een verhoogde prognose, bereikte het een record van ongeveer $1.521.
 
 - Koers nu: {{price:gww}}
+- Marktwaarde: {{mcap:gww}} ({{rank:gww}} onder de grootste bedrijven ter wereld op WhatIfStack)
 - $10 per dag gedurende 10 jaar: {{dca:gww:10}} bij {{dcainv:10}} ingelegd ({{dcaroi:gww:10}})
 
 ## Concurrenten

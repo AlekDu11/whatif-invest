@@ -1,7 +1,7 @@
 ---
 title: Grainger-Aktie (GWW): der Lieferant für alles, was Fabriken am Laufen hält – 5,2 Mrd. $ pro Quartal
 description: W. W. Grainger einfach erklärt: 5,18 Mrd. $ Umsatz im 3. Quartal 2026, 55 Jahre steigende Dividende, gegründet 1927, und die Risiken.
-date: 2026-11-21
+date: 2026-12-04
 kind: analysis
 ---
 **W. W. Grainger** verkauft die unscheinbaren Dinge, ohne die kein Betrieb einen Tag läuft: Schutzhandschuhe, Leuchtmittel, Motoren, Pumpen, Werkzeug, Reinigungsmittel und Ersatzteile. Kunden sind Fabriken, Handwerksbetriebe, Krankenhäuser, Schulen und Behörden – keine Privatleute. Das Unternehmen wurde 1928 in Illinois gegründet und sitzt in Lake Forest bei Chicago.
@@ -30,9 +30,10 @@ Laut Management hat sich die Nachfrage in allen wichtigen Branchen verbessert, g
 
 Die schwerste Phase kam 2017: Aus Angst vor Amazon Business senkte das Unternehmen kräftig die Preise, der Gewinn fiel, und im August 2017 rutschte die Aktie auf rund 155 $. Die niedrigeren Preise brachten mehr Bestellungen, der Gewinn erholte sich, und die Aktie stieg über Jahre.
 
-2025 verlor sie rund 3 % und markierte am 21. November 2025 ein Jahrestief von etwa 916 $. Dann zog das Wachstum an: Am 4. November 2026, nach dem dritten Quartal in Folge mit besseren Zahlen als erwartet und angehobener Prognose, erreichte sie ein Rekordhoch von rund 1.521 $. Seitdem hat sie einen Teil des Anstiegs wieder abgegeben.
+2025 verlor sie rund 3 % und markierte am 21. November 2025 ein Jahrestief von etwa 916 $. Dann zog das Wachstum an: Am 4. November 2026, nach dem dritten Quartal in Folge mit besseren Zahlen als erwartet und angehobener Prognose, erreichte sie ein Rekordhoch von rund 1.521 $.
 
 - Kurs aktuell: {{price:gww}}
+- Marktwert: {{mcap:gww}} ({{rank:gww}} unter den größten Unternehmen der Welt auf WhatIfStack)
 - 10 $ pro Tag über 10 Jahre: {{dca:gww:10}} bei {{dcainv:10}} Einsatz ({{dcaroi:gww:10}})
 
 ## Konkurrenten

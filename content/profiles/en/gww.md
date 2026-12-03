@@ -1,7 +1,7 @@
 ---
 title: W. W. Grainger (GWW) stock: the $5.2 billion-a-quarter supplier of everything that keeps factories running
 description: W. W. Grainger in plain language: $5.18 billion of sales in Q3 2026, 55 years of dividend raises, a business founded in 1927 and the main risks.
-date: 2026-11-21
+date: 2026-12-04
 kind: analysis
 ---
 **W. W. Grainger** sells the unglamorous things businesses need every day to keep running: safety gloves, light bulbs, motors, pumps, tools, cleaning supplies and spare parts. Its customers are factories, contractors, hospitals, schools and government agencies, not shoppers. The company was incorporated in Illinois in 1928 and is based in Lake Forest, near Chicago.
@@ -30,9 +30,10 @@ Management said demand improved across all major end markets, helped by data-cen
 
 Its worst stretch came in 2017: fearing Amazon Business, it cut prices sharply, profits fell and the stock sank to about $155 in August 2017. The cheaper prices won more orders, profits recovered, and the stock climbed for years.
 
-In 2025 it slipped about 3% and hit a 52-week low of about $916 on 21 November 2025. Then growth sped up: on 4 November 2026, after the third beat-and-raise quarter in a row, it reached a record of about $1,521. It has since given back part of that gain.
+In 2025 it slipped about 3% and hit a 52-week low of about $916 on 21 November 2025. Then growth sped up: on 4 November 2026, after the third beat-and-raise quarter in a row, it reached a record of about $1,521.
 
 - Price today: {{price:gww}}
+- Market value: {{mcap:gww}} ({{rank:gww}} among the world's largest companies on WhatIfStack)
 - $10 a day for 10 years: {{dca:gww:10}} from {{dcainv:10}} invested ({{dcaroi:gww:10}})
 
 ## Competitors

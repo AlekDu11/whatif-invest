@@ -1,7 +1,7 @@
 ---
 title: Cổ phiếu W. W. Grainger (GWW) giải thích dễ hiểu: nhà cung cấp mọi thứ giữ cho nhà máy chạy, 5,2 tỷ USD mỗi quý
 description: W. W. Grainger dễ hiểu: doanh số 5,18 tỷ USD trong quý III/2026, 55 năm liên tiếp tăng cổ tức, thành lập năm 1927 và các rủi ro chính.
-date: 2026-11-23
+date: 2026-12-04
 kind: analysis
 ---
 **W. W. Grainger** bán những thứ không mấy hào nhoáng mà doanh nghiệp cần mỗi ngày để vận hành: găng tay bảo hộ, bóng đèn, động cơ, máy bơm, dụng cụ, đồ vệ sinh và phụ tùng thay thế. Khách hàng là nhà máy, nhà thầu, bệnh viện, trường học và cơ quan nhà nước, không phải người mua lẻ. Công ty được thành lập ở Illinois năm 1928 và đặt trụ sở tại Lake Forest, gần Chicago.
@@ -30,9 +30,10 @@ Ban lãnh đạo cho biết nhu cầu cải thiện ở mọi thị trường ch
 
 Giai đoạn tệ nhất là năm 2017: lo ngại Amazon Business, Grainger giảm giá mạnh, lợi nhuận đi xuống và cổ phiếu rơi về khoảng 155 USD vào tháng 8/2017. Giá rẻ hơn mang về nhiều đơn hàng hơn, lợi nhuận phục hồi và cổ phiếu tăng suốt nhiều năm.
 
-Năm 2025 cổ phiếu giảm khoảng 3% và chạm đáy 52 tuần khoảng 916 USD ngày 21/11/2025. Sau đó tăng trưởng tăng tốc: ngày 4/11/2026, sau quý thứ ba liên tiếp vượt kỳ vọng và nâng dự báo, cổ phiếu đạt kỷ lục khoảng 1.521 USD. Từ đó đến nay đã trả lại một phần mức tăng.
+Năm 2025 cổ phiếu giảm khoảng 3% và chạm đáy 52 tuần khoảng 916 USD ngày 21/11/2025. Sau đó tăng trưởng tăng tốc: ngày 4/11/2026, sau quý thứ ba liên tiếp vượt kỳ vọng và nâng dự báo, cổ phiếu đạt kỷ lục khoảng 1.521 USD.
 
 - Giá hôm nay: {{price:gww}}
+- Vốn hóa thị trường: {{mcap:gww}} ({{rank:gww}} trong số các công ty lớn nhất thế giới trên WhatIfStack)
 - 10 USD mỗi ngày trong 10 năm: {{dca:gww:10}} từ {{dcainv:10}} đã đầu tư ({{dcaroi:gww:10}})
 
 ## Đối thủ

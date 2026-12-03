@@ -1,7 +1,7 @@
 ---
 title: Akcje W. W. Grainger (GWW) prostym językiem: dostawca wszystkiego, co utrzymuje fabryki w ruchu, za 5,2 mld $ na kwartał
 description: W. W. Grainger prostym językiem: 5,18 mld $ sprzedaży w III kw. 2026, 55 lat podwyżek dywidendy, firma założona w 1927 roku i główne ryzyka.
-date: 2026-11-23
+date: 2026-12-04
 kind: analysis
 ---
 **W. W. Grainger** sprzedaje mało efektowne rzeczy, których firmy potrzebują codziennie, żeby działać: rękawice ochronne, żarówki, silniki, pompy, narzędzia, środki czystości i części zamienne. Jego klientami są fabryki, wykonawcy, szpitale, szkoły i urzędy, a nie konsumenci. Spółka powstała w Illinois w 1928 roku i ma siedzibę w Lake Forest pod Chicago.
@@ -30,9 +30,10 @@ Zarząd mówi, że popyt poprawił się na wszystkich głównych rynkach, m.in. 
 
 Najgorszy okres przyszedł w 2017 roku: w obawie przed Amazon Business Grainger mocno obniżył ceny, zyski spadły, a kurs zjechał w sierpniu 2017 roku do ok. 155 $. Niższe ceny przyniosły jednak więcej zamówień, zyski wróciły i akcje rosły przez lata.
 
-W 2025 roku kurs spadł o ok. 3% i 21 listopada 2025 roku dotknął 52-tygodniowego minimum ok. 916 $. Potem wzrost przyspieszył: 4 listopada 2026 roku, po trzecim z rzędu kwartale lepszym od oczekiwań z podniesioną prognozą, osiągnął rekord ok. 1521 $. Od tego czasu oddał część zysków.
+W 2025 roku kurs spadł o ok. 3% i 21 listopada 2025 roku dotknął 52-tygodniowego minimum ok. 916 $. Potem wzrost przyspieszył: 4 listopada 2026 roku, po trzecim z rzędu kwartale lepszym od oczekiwań z podniesioną prognozą, osiągnął rekord ok. 1521 $.
 
 - Cena teraz: {{price:gww}}
+- Wartość rynkowa: {{mcap:gww}} ({{rank:gww}} wśród największych firm świata na WhatIfStack)
 - 10 $ dziennie przez 10 lat: {{dca:gww:10}} przy wpłaconych {{dcainv:10}} ({{dcaroi:gww:10}})
 
 ## Konkurenci
