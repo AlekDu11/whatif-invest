@@ -2,9 +2,12 @@
 title: Bakit tumataas ang ginto ngayon? Ginto +2.7%, silver +8% mula 14-buwang low
 description: Bakit tumataas ang ginto ngayon? Umakyat nang 2.7% ang gold futures sa mga $3,662 at 8% ang silver noong Nobyembre 27 sa bargain buying pagkatapos ng Thanksgiving.
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**Update Disyembre 3, 18:30 UTC:** tumataas muli ang ginto ngayon. Umakyat ang spot gold nang mga 2.3% sa humigit-kumulang $3,743 kada onsa pagsapit ng 16:46 UTC — mahigit 3% pa ito kanina — pinakamataas mula Nobyembre 18; nasa mga $3,769 ang February futures. Tumaas nang mga 3% ang pilak sa humigit-kumulang $46. Dalawang dahilan: ang pagbagsak ng crypto (umabot ang bitcoin sa pinakamababa sa dalawang taon dahil sa takot sa encryption) ay nagtulak sa ilang pera papunta sa mga tradisyonal na ligtas na kanlungan, at ang mas mahinang datos sa trabaho sa pribadong sektor ng US kasama ang mas murang langis ay nagpahupa sa takot na mananatiling mataas ang interes — bagaman inaasahan pa rin ng merkado ang quarter-point na pagtaas ng Fed sa susunod na linggo. Mga 14% pa ring mas mababa ang ginto sa 2026.
+
 Tumataas ang ginto ngayon dahil bumalik ang mga mamimili matapos ang matarik na pagbagsak: umakyat nang mga 2.7% ang COMEX gold futures sa humigit-kumulang $3,662 kada onsa nang maaga noong Biyernes, Nobyembre 27, at lumundag nang halos 8% ang silver sa mga $43.7. Ayon sa mga analyst, dahilan nito ang bargain buying matapos tumama ang mga metal sa halos 14-buwang low, ang pagkalma ng mga tech stock, at ang manipis na trading pagkatapos ng Thanksgiving holiday sa US. Walang iisang balita ang nagpasimula ng galaw.
 
 ## Ano ang nangyari
@@ -32,5 +35,7 @@ Hindi nabubura ng isang magandang araw ang 30% na pagbagsak, at ang rebound sa m
 - [Upstox — Gold price tracker, Nobyembre 27](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — Tumaas nang halos 2% ang ginto, 4% ang silver](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — Tumaas ang US futures sa pagtatapos ng holiday week](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *Hindi ito payo sa pamumuhunan.*

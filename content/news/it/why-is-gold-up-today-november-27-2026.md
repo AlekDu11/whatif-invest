@@ -2,9 +2,12 @@
 title: Perché l'oro sale oggi? Oro +2,7%, argento +8% dopo i minimi di 14 mesi
 description: Perché l'oro sale oggi? Il 27 novembre i future sull'oro salgono del 2,7% a circa 3.662 $ e l'argento dell'8%, acquisti sui minimi dopo il Ringraziamento.
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**Aggiornamento 3 dicembre, 18:30 UTC:** l'oro sale di nuovo oggi. L'oro spot guadagnava circa il 2,3%, a circa 3.743 $ l'oncia, alle 16:46 UTC — in precedenza era salito di oltre il 3% —, il livello più alto dal 18 novembre; i future di febbraio trattavano vicino a 3.769 $. L'argento saliva di circa il 3%, intorno a 46 $. Due motivi: il crollo delle criptovalute (il bitcoin ai minimi da due anni per i timori sulla crittografia) ha spinto parte del denaro verso i beni rifugio tradizionali, e dati più deboli sull'occupazione privata negli USA insieme al petrolio più economico hanno ridotto il timore di tassi alti a lungo, anche se il mercato si aspetta ancora un rialzo Fed di un quarto di punto la prossima settimana. Nel 2026 l'oro resta in calo di circa il 14%.
+
 L'oro sale oggi perché, dopo una discesa pesante, i compratori sono tornati: venerdì 27 novembre, nelle prime ore, i future sull'oro COMEX guadagnavano circa il 2,7% a quota 3.662 dollari l'oncia, mentre l'argento balzava di quasi l'8% a circa 43,7 dollari. Gli analisti parlano di acquisti a buon mercato dopo che i metalli avevano toccato i minimi da circa 14 mesi, di un clima più disteso sui titoli tecnologici e di scambi ridotti dopo la festa del Ringraziamento negli Stati Uniti. Nessuna notizia specifica ha innescato il movimento.
 
 ## Cosa è successo
@@ -32,5 +35,7 @@ Una buona giornata non cancella un calo del 30%, e un rimbalzo in un mercato fes
 - [Upstox — Prezzo dell'oro in diretta, 27 novembre](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — L'oro sale di quasi il 2%, l'argento del 4%](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — I future USA salgono a fine settimana festiva](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *Non è un consiglio di investimento.*

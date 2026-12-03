@@ -2,9 +2,12 @@
 title: Altın neden yükseliyor? Altın %2,7, gümüş %8 arttı: 14 ayın dibinden tepki
 description: Altın neden yükseliyor? 27 Kasım'da altın vadelileri %2,7 artışla yaklaşık 3.662 dolara, gümüş %8 yükseldi; Şükran Günü sonrası sığ piyasada dipten alım geldi.
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**Güncelleme 3 Aralık, 18:30 UTC:** altın bugün yine yükseliyor. Spot altın 16:46 UTC itibarıyla yaklaşık %2,3 artışla ons başına 3.743 dolar civarına çıktı — gün içinde %3'ün üzerinde yükselmişti — bu 18 Kasım'dan beri en yüksek seviye; şubat vadeli kontratlar 3.769 dolar civarındaydı. Gümüş yaklaşık %3 artışla 46 dolar civarına çıktı. İki neden var: kripto çöküşü (bitcoin şifreleme endişeleriyle iki yılın en düşüğünü gördü) paranın bir kısmını geleneksel güvenli limanlara itti; ABD'de daha zayıf özel sektör istihdam verisi ve ucuzlayan petrol, faizlerin uzun süre yüksek kalacağı endişesini hafifletti — yine de piyasa Fed'in gelecek hafta 25 baz puan artırım yapmasını bekliyor. Altın 2026'da hâlâ yaklaşık %14 ekside.
+
 Altın bugün yükseliyor, çünkü sert düşüşün ardından alıcılar piyasaya geri döndü: COMEX altın vadelileri 27 Kasım Cuma sabahı yaklaşık %2,7 artışla ons başına 3.662 dolar civarına çıktı, gümüş ise yaklaşık %8 sıçrayarak 43,7 dolar civarına ulaştı. Analistler bunu metallerin yaklaşık 14 ayın en düşük seviyelerine inmesinin ardından gelen dipten alımlara, teknoloji hisselerinde sakinleşen havaya ve ABD'deki Şükran Günü tatili sonrası sığ işlemlere bağlıyor. Hareketi tetikleyen tek bir haber yok.
 
 ## Ne oldu?
@@ -32,5 +35,7 @@ Tek bir iyi gün %30'luk bir düşüşü silmez ve tatil döneminin sığ piyasa
 - [Upstox — Altın fiyatı takibi, 27 Kasım](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — Altın yaklaşık %2, gümüş %4 yükseldi](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — ABD vadelileri tatil haftasını yükselişle kapatıyor](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *Yatırım tavsiyesi değildir.*

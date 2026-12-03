@@ -2,9 +2,12 @@
 title: لماذا يرتفع الذهب اليوم؟ الذهب يقفز 2.7% والفضة 8% بعد أدنى مستوى في 14 شهرًا
 description: لماذا يرتفع الذهب اليوم؟ صعدت عقود الذهب الآجلة 2.7% إلى نحو 3,662 دولارًا وقفزت الفضة 8% في 27 نوفمبر، في ارتداد بشراء عند القاع وسط تداول ضعيف بعد عيد الشكر.
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**تحديث 3 ديسمبر، 18:30 بتوقيت UTC:** الذهب يرتفع مجددًا اليوم. صعد الذهب الفوري بنحو 2.3% إلى قرابة 3,743 دولارًا للأونصة بحلول 16:46 بتوقيت UTC، بعد أن كان مرتفعًا بأكثر من 3% في وقت سابق، وهو أعلى مستوى منذ 18 نوفمبر؛ وجرى تداول عقود فبراير الآجلة قرب 3,769 دولارًا. وارتفعت الفضة بنحو 3% إلى حوالي 46 دولارًا. هناك سببان: انهيار العملات المشفرة (هبط البيتكوين إلى أدنى مستوى في عامين بسبب مخاوف التشفير) دفع جزءًا من الأموال إلى الملاذات الآمنة التقليدية، كما خففت بيانات أضعف للتوظيف في القطاع الخاص الأمريكي وتراجع النفط من القلق من بقاء الفائدة مرتفعة طويلًا، رغم أن السوق لا تزال تتوقع رفع الفيدرالي للفائدة ربع نقطة الأسبوع المقبل. ولا يزال الذهب منخفضًا بنحو 14% منذ بداية 2026.
+
 يرتفع الذهب اليوم لأن المشترين عادوا إلى السوق بعد هبوط حاد: صعدت عقود الذهب الآجلة في COMEX بنحو 2.7% إلى قرابة 3,662 دولارًا للأونصة في وقت مبكر من يوم الجمعة 27 نوفمبر، وقفزت الفضة بنحو 8% إلى حوالي 43.7 دولارًا. ويرجع المحللون ذلك إلى الشراء عند المستويات المنخفضة بعد أن لامست المعادن أدنى مستوياتها في نحو 14 شهرًا، وهدوء المزاج في أسهم التكنولوجيا، وضعف التداول بعد عطلة عيد الشكر الأمريكية. لم يكن هناك خبر واحد بعينه وراء هذه الحركة.
 
 ## ماذا حدث
@@ -32,5 +35,7 @@ assets: gold, silver, btc
 - [Upstox — متتبع سعر الذهب، 27 نوفمبر](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — الذهب يرتفع نحو 2% والفضة تقفز 4%](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — العقود الأمريكية الآجلة ترتفع مع نهاية أسبوع العطلة](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *ليست نصيحة استثمارية.*

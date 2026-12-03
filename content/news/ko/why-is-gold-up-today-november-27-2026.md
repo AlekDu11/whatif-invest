@@ -2,9 +2,12 @@
 title: 금값 오르는 이유는? 14개월 만의 저점에서 금 2.7%, 은 8% 급등
 description: 오늘 금값 오르는 이유는? 11월 27일 금 선물은 2.7% 올라 약 3,662달러, 은은 8% 급등했다. 추수감사절 이후 얇은 거래 속 저가 매수세가 유입됐다.
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**12월 3일 18:30 UTC 업데이트:** 금값이 오늘 다시 오르고 있습니다. 현물 금은 16:46 UTC 기준 약 2.3% 오른 온스당 약 3,743달러로(장중 한때 3% 넘게 상승), 11월 18일 이후 최고치입니다. 2월물 선물은 약 3,769달러에 거래됐습니다. 은은 약 3% 올라 약 46달러를 기록했습니다. 이유는 두 가지입니다. 암호화폐 폭락(암호 기술 우려로 비트코인이 2년 만의 최저치)으로 일부 자금이 전통적인 안전자산으로 옮겨 갔고, 미국 민간 고용 지표 둔화와 유가 하락으로 고금리 장기화 우려가 다소 줄었습니다. 다만 시장은 여전히 다음 주 연준의 0.25%포인트 인상을 예상하고 있습니다. 금은 2026년 들어 아직 약 14% 하락한 상태입니다.
+
 오늘 금값이 오르는 이유는 가파른 하락 뒤 매수세가 다시 들어왔기 때문이다. 11월 27일(금) 이른 시간 COMEX 금 선물은 약 2.7% 올라 온스당 약 3,662달러를 기록했고, 은은 8% 가까이 급등해 약 43.7달러가 됐다. 애널리스트들은 귀금속이 약 14개월 만의 저점을 찍은 뒤 나온 저가 매수, 기술주의 안정, 미국 추수감사절 연휴 이후의 얇은 거래를 원인으로 꼽는다. 이번 상승을 촉발한 단일 뉴스는 없었다.
 
 ## 무슨 일이 있었나
@@ -32,5 +35,7 @@ assets: gold, silver, btc
 - [Upstox — 금 시세 트래커, 11월 27일](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — 금 2% 가까이 상승, 은 4% 급등](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — 연휴 주간 마무리하며 미국 선물 상승](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *투자 조언이 아닙니다.*

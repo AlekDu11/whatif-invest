@@ -2,9 +2,12 @@
 title: Чому дорожчає золото сьогодні? Золото +2,7%, срібло +8% після 14-місячних мінімумів
 description: Чому дорожчає золото сьогодні? 27 листопада ф'ючерси на золото зросли на 2,7% до ~$3 662, срібло — на 8%: покупки на просіданні після Дня подяки.
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**Оновлення 3 грудня, 18:30 UTC:** золото сьогодні знову дорожчає. Спотове золото до 16:46 UTC зросло приблизно на 2,3% — до близько $3 743 за унцію (раніше зростання перевищувало 3%), це найвищий рівень із 18 листопада; лютневі ф'ючерси торгувалися біля $3 769. Срібло додало близько 3%, до приблизно $46. Дві причини: обвал крипти (біткоїн упав до дворічного мінімуму через страхи щодо шифрування) штовхнув частину грошей у класичні «тихі гавані», а слабші дані про приватну зайнятість у США та дешевша нафта зменшили страх, що ставки довго лишатимуться високими, — хоча ринок усе ще чекає підвищення ставки ФРС на 0,25 п. п. наступного тижня. З початку 2026 року золото все ще приблизно на 14% нижче.
+
 Золото сьогодні дорожчає, бо після різкого падіння покупці повернулися на ринок: у п'ятницю, 27 листопада, ф'ючерси на золото на COMEX уранці зросли приблизно на 2,7% — до близько $3 662 за унцію, а срібло підскочило майже на 8%, до близько $43,7. Аналітики пояснюють це покупками на просіданні після того, як метали опустилися до приблизно 14-місячних мінімумів, спокійнішими настроями в акціях техкомпаній і тонкими торгами після Дня подяки в США. Якоїсь однієї новини, що запустила б цей рух, не було.
 
 ## Що сталося
@@ -32,5 +35,7 @@ assets: gold, silver, btc
 - [Upstox — ціни на золото 27 листопада](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — золото зросло майже на 2%, срібло — на 4%](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — ф'ючерси США ростуть наприкінці святкового тижня](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *Не є інвестиційною порадою.*

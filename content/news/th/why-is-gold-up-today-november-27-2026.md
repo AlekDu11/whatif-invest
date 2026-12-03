@@ -2,9 +2,12 @@
 title: ทำไมทองขึ้นวันนี้? ทองคำ +2.7% เงิน +8% หลังแตะจุดต่ำสุดในรอบ 14 เดือน
 description: ทำไมทองขึ้นวันนี้? ฟิวเจอร์สทองคำพุ่ง 2.7% สู่ราว 3,662 ดอลลาร์ และเงินบวก 8% เมื่อ 27 พ.ย. จากแรงซื้อของถูกในตลาดบางหลังวันขอบคุณพระเจ้าของสหรัฐฯ
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**อัปเดต 3 ธันวาคม 18:30 UTC:** ทองคำวันนี้ขึ้นอีกครั้ง ทองคำสปอตบวกราว 2.3% ไปอยู่ราว 3,743 ดอลลาร์ต่อออนซ์ เมื่อเวลา 16:46 UTC (ก่อนหน้านั้นเคยบวกกว่า 3%) สูงสุดนับตั้งแต่ 18 พฤศจิกายน ส่วนสัญญาล่วงหน้าเดือนกุมภาพันธ์ซื้อขายใกล้ 3,769 ดอลลาร์ เงินบวกราว 3% ไปอยู่ราว 46 ดอลลาร์ เหตุผลมีสองข้อ: คริปโตร่วงหนัก (บิทคอยน์ลงไปต่ำสุดในรอบสองปีจากความกังวลเรื่องการเข้ารหัส) ทำให้เงินบางส่วนไหลไปยังสินทรัพย์ปลอดภัยแบบดั้งเดิม และตัวเลขการจ้างงานภาคเอกชนสหรัฐฯ ที่อ่อนลงกับราคาน้ำมันที่ถูกลงช่วยลดความกังวลว่าดอกเบี้ยจะสูงไปนาน แม้ตลาดยังคาดว่าเฟดจะขึ้นดอกเบี้ย 0.25% ในสัปดาห์หน้า ทั้งปี 2026 ทองคำยังติดลบราว 14%
+
 ทองขึ้นวันนี้เพราะแรงซื้อกลับเข้ามาหลังราคาร่วงหนัก: เช้าวันศุกร์ที่ 27 พฤศจิกายน ฟิวเจอร์สทองคำ COMEX บวกราว 2.7% สู่ประมาณ 3,662 ดอลลาร์ต่อออนซ์ ขณะที่เงิน (silver) พุ่งเกือบ 8% สู่ราว 43.7 ดอลลาร์ นักวิเคราะห์มองว่าเป็นแรงซื้อของถูกหลังโลหะมีค่าแตะจุดต่ำสุดในรอบราว 14 เดือน บรรยากาศหุ้นเทคโนโลยีที่สงบลง และการซื้อขายที่บางหลังวันหยุดขอบคุณพระเจ้าของสหรัฐฯ ไม่มีข่าวใดข่าวหนึ่งเป็นตัวจุดชนวน
 
 ## เกิดอะไรขึ้น
@@ -32,5 +35,7 @@ assets: gold, silver, btc
 - [Upstox — ติดตามราคาทองคำ 27 พฤศจิกายน](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — ทองคำขึ้นเกือบ 2% เงินพุ่ง 4%](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — ฟิวเจอร์สสหรัฐฯ บวกช่วงปิดสัปดาห์วันหยุด](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *ไม่ใช่คำแนะนำการลงทุน*

@@ -2,9 +2,12 @@
 title: 金价今天为什么上涨？黄金从14个月低点反弹2.7%，白银大涨8%
 description: 金价今天为什么上涨？11月27日黄金期货上涨2.7%至约3,662美元，白银大涨8%，感恩节后交投清淡，低位买盘推动反弹。
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**12月3日 18:30 UTC 更新：** 金价今天再度上涨。截至16:46 UTC，现货黄金上涨约2.3%，至每盎司约3,743美元（盘中一度涨超3%），为11月18日以来最高；2月期货交投于约3,769美元。白银上涨约3%，至约46美元。原因有二：加密货币暴跌（比特币因加密安全担忧跌至两年低点）推动部分资金流向传统避险资产；美国私营部门就业数据走弱、油价下跌，缓解了利率长期高企的担忧——不过市场仍预计美联储下周加息25个基点。2026年以来，黄金仍下跌约14%。
+
 金价今天上涨，是因为在大幅下跌之后买家重新入场：11月27日（周五）早盘，COMEX黄金期货上涨约2.7%，至每盎司约3,662美元；白银大涨近8%，至约43.7美元。分析人士认为，原因在于贵金属跌至约14个月低点后的逢低买入、科技股情绪趋稳，以及美国感恩节假期后的清淡交投。此轮上涨并非由某一条消息触发。
 
 ## 发生了什么
@@ -32,5 +35,7 @@ assets: gold, silver, btc
 - [Upstox — 金价追踪，11月27日](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — 黄金上涨近2%，白银大涨4%](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — 假期周收官，美国期货上涨](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *不构成投资建议。*

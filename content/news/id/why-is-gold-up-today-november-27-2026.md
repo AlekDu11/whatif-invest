@@ -2,9 +2,12 @@
 title: Kenapa harga emas naik hari ini? Emas +2,7%, perak +8% usai titik terendah 14 bulan
 description: Kenapa harga emas naik hari ini? Kontrak berjangka emas naik 2,7% ke sekitar $3.662 dan perak 8% pada 27 November, rebound di pasar sepi usai Thanksgiving.
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**Pembaruan 3 Desember, 18:30 UTC:** emas kembali naik hari ini. Emas spot naik sekitar 2,3% ke kisaran $3.743 per ons pada 16:46 UTC — sebelumnya sempat naik lebih dari 3% — tertinggi sejak 18 November; kontrak berjangka Februari diperdagangkan di dekat $3.769. Perak naik sekitar 3% ke kisaran $46. Ada dua alasan: anjloknya kripto (bitcoin menyentuh titik terendah dua tahun karena kekhawatiran soal enkripsi) mendorong sebagian dana ke aset aman tradisional, dan data lapangan kerja swasta AS yang lebih lemah serta minyak yang lebih murah meredakan kekhawatiran suku bunga tetap tinggi lama — meski pasar masih memperkirakan kenaikan suku bunga Fed 0,25 poin pekan depan. Sepanjang 2026, emas masih turun sekitar 14%.
+
 Harga emas naik hari ini karena pembeli kembali masuk setelah penurunan tajam: kontrak berjangka emas COMEX naik sekitar 2,7% ke kisaran $3.662 per ons pada Jumat pagi, 27 November, sementara perak melonjak hampir 8% ke sekitar $43,7. Analis menyebut aksi beli saat harga murah setelah logam mulia menyentuh level terendah sekitar 14 bulan, sentimen saham teknologi yang lebih tenang, serta perdagangan yang sepi setelah libur Thanksgiving di AS. Tidak ada satu kabar khusus yang memicu kenaikan ini.
 
 ## Apa yang terjadi
@@ -32,5 +35,7 @@ Satu hari bagus tidak menghapus penurunan 30%, dan rebound di pasar libur yang s
 - [Upstox — Pantauan harga emas, 27 November](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — Emas naik hampir 2%, perak melonjak 4%](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — Futures AS naik di akhir pekan libur](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *Bukan saran investasi.*

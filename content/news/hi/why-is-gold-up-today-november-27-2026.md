@@ -2,9 +2,12 @@
 title: आज सोना क्यों बढ़ रहा है? 14 महीने के निचले स्तर के बाद सोना 2.7%, चांदी 8% उछली
 description: आज सोना क्यों बढ़ रहा है? 27 नवंबर को गोल्ड फ्यूचर्स 2.7% चढ़कर करीब $3,662 पर पहुंचे और चांदी 8% उछली — थैंक्सगिविंग के बाद पतले कारोबार में निचले स्तरों पर खरीदारी।
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**अपडेट 3 दिसंबर, 18:30 UTC:** आज सोना फिर चढ़ा है। हाजिर सोना 16:46 UTC तक लगभग 2.3% बढ़कर करीब $3,743 प्रति औंस पर पहुँचा — पहले यह 3% से ज़्यादा ऊपर था — जो 18 नवंबर के बाद सबसे ऊँचा स्तर है; फ़रवरी वायदा लगभग $3,769 पर था। चाँदी करीब 3% बढ़कर लगभग $46 पर रही। दो कारण हैं: क्रिप्टो क्रैश (एन्क्रिप्शन की चिंता से बिटकॉइन दो साल के निचले स्तर पर) ने कुछ पैसा पारंपरिक सुरक्षित ठिकानों की ओर भेजा, और अमेरिका में निजी नौकरियों के कमज़ोर आँकड़ों व सस्ते तेल ने लंबे समय तक ऊँची ब्याज दरों की चिंता घटाई — हालाँकि बाज़ार अब भी अगले हफ्ते फेड की 0.25 अंक की बढ़ोतरी की उम्मीद कर रहा है। 2026 में सोना अब भी करीब 14% नीचे है।
+
 आज सोना इसलिए बढ़ रहा है क्योंकि तेज़ गिरावट के बाद खरीदार फिर बाज़ार में लौटे हैं: शुक्रवार, 27 नवंबर की सुबह COMEX गोल्ड फ्यूचर्स करीब 2.7% चढ़कर लगभग $3,662 प्रति औंस पर पहुंच गए, और चांदी लगभग 8% उछलकर करीब $43.7 पर आ गई। विश्लेषकों के मुताबिक़ इसकी वजह है धातुओं के करीब 14 महीने के निचले स्तर पर पहुंचने के बाद हुई सस्ती खरीदारी, टेक शेयरों में लौटी शांति और अमेरिका में थैंक्सगिविंग की छुट्टी के बाद का पतला कारोबार। इस तेज़ी के पीछे कोई एक ख़बर नहीं है।
 
 ## क्या हुआ
@@ -32,5 +35,7 @@ assets: gold, silver, btc
 - [Upstox — गोल्ड प्राइस ट्रैकर, 27 नवंबर](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — सोना करीब 2% चढ़ा, चांदी 4% उछली](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — छुट्टियों वाले हफ़्ते के अंत में अमेरिकी फ्यूचर्स में तेज़ी](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *यह निवेश सलाह नहीं है।*

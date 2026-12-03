@@ -2,9 +2,12 @@
 title: 金価格 上昇 理由は？ 約14カ月ぶり安値から金2.7%高、銀は8%急騰
 description: 金価格が今日上昇した理由は？ 11月27日、金先物は2.7%高の約3,662ドル、銀は8%急騰。感謝祭明けの薄商いの中、安値拾いの買いが入った。
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**12月3日 18:30 UTC 更新：** 金は今日も上昇しています。金スポットは16:46 UTC時点で約2.3%高の1オンス約3,743ドル（一時は3%超高）と、11月18日以来の高値。2月限の先物は約3,769ドルでした。銀も約3%上がり約46ドル。理由は2つあります。暗号資産の急落（暗号化への懸念でビットコインが2年ぶり安値）で一部の資金が伝統的な安全資産に向かったこと、そして米民間雇用統計の弱さと原油安で「高金利が長引く」という不安がやや和らいだことです。ただし市場は来週のFRBによる0.25ポイント利上げを依然として予想しています。金は2026年の年初来ではまだ約14%安です。
+
 金価格が今日上昇しているのは、急落の後で買い手が戻ってきたためだ。11月27日（金）早朝、COMEX金先物は約2.7%高の1オンス約3,662ドル、銀は8%近く急騰して約43.7ドルとなった。アナリストは、貴金属が約14カ月ぶりの安値をつけた後の安値拾い、ハイテク株の落ち着き、米感謝祭の祝日明けの薄商いを要因に挙げる。特定のニュースが上昇を引き起こしたわけではない。
 
 ## 何が起きたか
@@ -32,5 +35,7 @@ assets: gold, silver, btc
 - [Upstox — 金価格トラッカー、11月27日](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — 金は2%近く上昇、銀は4%急騰](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — 祝日週の終わりに米先物が上昇](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *投資助言ではありません。*

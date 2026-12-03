@@ -2,9 +2,12 @@
 title: Pourquoi l'or monte aujourd'hui ? L'or +2,7 %, l'argent +8 % après des plus bas de 14 mois
 description: Pourquoi l'or monte aujourd'hui ? Les contrats à terme sur l'or ont gagné 2,7 % à 3 662 $ et l'argent 8 % le 27 novembre, sur des achats après Thanksgiving.
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**Mise à jour du 3 décembre, 18:30 UTC :** l'or remonte encore aujourd'hui. L'once au comptant gagnait environ 2,3 %, vers 3 743 $, à 16 h 46 UTC — après plus de 3 % de hausse plus tôt —, son plus haut depuis le 18 novembre ; les contrats à terme de février s'échangeaient près de 3 769 $. L'argent prenait environ 3 %, vers 46 $. Deux raisons : le krach crypto (le bitcoin au plus bas depuis deux ans sur fond de craintes liées au chiffrement) a poussé une partie de l'argent vers les valeurs refuges classiques, et des chiffres de l'emploi privé américain plus faibles ainsi qu'un pétrole moins cher ont atténué la crainte de taux élevés durablement — même si le marché attend toujours une hausse d'un quart de point de la Fed la semaine prochaine. L'or reste en baisse d'environ 14 % sur 2026.
+
 L'or monte aujourd'hui parce que les acheteurs sont revenus après une forte chute : les contrats à terme sur l'or au COMEX gagnaient environ 2,7 %, à près de 3 662 $ l'once, tôt ce vendredi 27 novembre, et l'argent bondissait de près de 8 %, à environ 43,7 $. Les analystes y voient des achats à bon compte après que les métaux ont touché des plus bas d'environ 14 mois, un climat plus serein sur les valeurs technologiques et des échanges clairsemés après Thanksgiving aux États-Unis. Aucune nouvelle en particulier n'a déclenché le mouvement.
 
 ## Ce qui s'est passé
@@ -32,5 +35,7 @@ Une bonne journée n'efface pas une chute de 30 %, et un rebond dans un marché 
 - [Upstox — Suivi du cours de l'or, 27 novembre](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — L'or gagne près de 2 %, l'argent bondit de 4 %](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — Les contrats à terme américains montent en fin de semaine fériée](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *Ceci n'est pas un conseil en investissement.*

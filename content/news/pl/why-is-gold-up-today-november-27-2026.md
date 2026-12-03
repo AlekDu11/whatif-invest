@@ -2,9 +2,12 @@
 title: Dlaczego złoto drożeje? Złoto +2,7%, srebro +8% po dołkach z 14 miesięcy
 description: Dlaczego złoto drożeje? 27 listopada kontrakty na złoto zyskały 2,7%, do ok. 3662 dolarów, a srebro 8% — odbicie w płytkim handlu po Święcie Dziękczynienia.
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**Aktualizacja 3 grudnia, 18:30 UTC:** złoto znów dziś drożeje. Złoto spot zyskiwało ok. 2,3% do ok. 3743 USD za uncję o 16:46 UTC — wcześniej rosło o ponad 3% — najwyżej od 18 listopada; kontrakty lutowe kosztowały ok. 3769 USD. Srebro zyskało ok. 3%, do ok. 46 USD. Dwa powody: krach kryptowalut (bitcoin na dwuletnim minimum przez obawy o szyfrowanie) skierował część pieniędzy do tradycyjnych bezpiecznych przystani, a słabsze dane o zatrudnieniu w sektorze prywatnym w USA i tańsza ropa osłabiły obawy, że stopy długo pozostaną wysokie — choć rynek wciąż spodziewa się podwyżki stóp Fed o 0,25 pkt proc. w przyszłym tygodniu. Od początku 2026 r. złoto jest wciąż ok. 14% na minusie.
+
 Złoto drożeje dziś, bo po ostrej przecenie wrócili kupujący: w piątek 27 listopada rano kontrakty terminowe na złoto na COMEX zyskiwały około 2,7%, do mniej więcej 3662 dolarów za uncję, a srebro podskoczyło o prawie 8%, do około 43,7 dolara. Analitycy wskazują na kupowanie po okazyjnych cenach po tym, jak metale spadły do najniższych poziomów od około 14 miesięcy, na spokojniejsze nastroje wokół spółek technologicznych i na płytki handel po amerykańskim Święcie Dziękczynienia. Ruchu nie wywołała żadna konkretna wiadomość.
 
 ## Co się stało
@@ -32,5 +35,7 @@ Jeden dobry dzień nie odrabia 30-procentowego spadku, a odbicie przy płytkim, 
 - [Upstox — notowania złota na żywo, 27 listopada](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — złoto w górę o prawie 2%, srebro o 4%](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — kontrakty w USA rosną na koniec świątecznego tygodnia](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *To nie jest porada inwestycyjna.*

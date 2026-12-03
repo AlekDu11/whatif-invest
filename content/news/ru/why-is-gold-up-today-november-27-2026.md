@@ -2,9 +2,12 @@
 title: Почему растёт золото сегодня? Золото +2,7%, серебро +8% после 14-месячных минимумов
 description: Почему растёт золото сегодня? 27 ноября фьючерсы на золото выросли на 2,7% до ~$3 662, серебро — на 8%: покупки на просадке после Дня благодарения.
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**Обновление 3 декабря, 18:30 UTC:** золото сегодня снова дорожает. Спотовое золото к 16:46 UTC выросло примерно на 2,3% — до около $3 743 за унцию (раньше рост превышал 3%), это максимум с 18 ноября; февральские фьючерсы торговались около $3 769. Серебро прибавило около 3%, до примерно $46. Две причины: обвал крипты (биткоин упал до двухлетнего минимума из-за страхов вокруг шифрования) толкнул часть денег в классические «тихие гавани», а более слабые данные о частной занятости в США и подешевевшая нефть ослабили страх, что ставки долго останутся высокими, — хотя рынок всё ещё ждёт повышения ставки ФРС на 0,25 п. п. на следующей неделе. С начала 2026 года золото всё ещё примерно на 14% ниже.
+
 Золото сегодня растёт, потому что после резкого падения покупатели вернулись на рынок: в пятницу, 27 ноября, фьючерсы на золото на COMEX утром подорожали примерно на 2,7% — до около $3 662 за унцию, а серебро подскочило почти на 8%, до около $43,7. Аналитики объясняют это покупками на просадке после того, как металлы опустились примерно к 14-месячным минимумам, более спокойными настроениями в акциях техкомпаний и тонкими торгами после Дня благодарения в США. Какой-то одной новости, которая запустила бы движение, не было.
 
 ## Что произошло
@@ -32,5 +35,7 @@ assets: gold, silver, btc
 - [Upstox — цены на золото 27 ноября](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — золото выросло почти на 2%, серебро — на 4%](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — фьючерсы США растут в конце праздничной недели](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *Не является инвестиционной рекомендацией.*

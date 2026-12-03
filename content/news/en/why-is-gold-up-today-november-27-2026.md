@@ -2,9 +2,12 @@
 title: Why is gold up today? Gold jumps 2.7%, silver 8% after 14-month lows
 description: Why is gold up today? Gold futures rose 2.7% to about $3,662 and silver jumped 8% on November 27, a bargain-hunting rebound in thin post-Thanksgiving trade.
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**Update December 3, 18:30 UTC:** gold is up again today. Spot gold rose about 2.3% to roughly $3,743 an ounce by 16:46 UTC — after being up more than 3% earlier — its highest since November 18; February futures traded near $3,769. Silver gained about 3% to around $46. Two reasons: the crypto crash (bitcoin hit a two-year low on encryption fears) pushed some money into traditional safe havens, and softer US private jobs data plus cheaper oil eased worries about rates staying high — although markets still expect a quarter-point Fed hike next week. Gold remains about 14% lower in 2026.
+
 Gold is up today because buyers stepped back in after a steep slide: COMEX gold futures rose about 2.7% to roughly $3,662 an ounce early on Friday, November 27, and silver jumped almost 8% to about $43.7. Analysts point to bargain buying after metals hit roughly 14-month lows, a calmer mood in tech stocks and thin trading after the US Thanksgiving holiday. No single piece of news triggered the move.
 
 ## What happened
@@ -32,5 +35,7 @@ One good day does not undo a 30% fall, and a rebound in thin holiday trade can f
 - [Upstox — Gold price tracker, November 27](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — Gold climbs nearly 2%, silver jumps 4%](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — US futures rise as markets end holiday week](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *Not investment advice.*

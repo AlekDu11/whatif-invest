@@ -2,9 +2,12 @@
 title: Waarom stijgt goud vandaag? Goud +2,7%, zilver +8% na laagste stand in 14 maanden
 description: Waarom stijgt goud vandaag? Goudfutures stegen op 27 november 2,7% tot circa $3.662 en zilver 8%, koopjesjagers na de daling, in dunne handel na Thanksgiving.
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**Update 3 december, 18:30 UTC:** goud stijgt vandaag opnieuw. Spotgoud ging om 16:46 UTC ongeveer 2,3% omhoog naar zo'n $3.743 per ons — eerder op de dag was de winst meer dan 3% — het hoogste niveau sinds 18 november; februari-futures noteerden rond $3.769. Zilver steeg ongeveer 3% naar circa $46. Twee redenen: de cryptocrash (bitcoin op een tweejaarsdieptepunt door zorgen over versleuteling) dreef geld naar klassieke veilige havens, en zwakkere Amerikaanse banencijfers in de private sector plus goedkopere olie temperden de vrees voor langdurig hoge rentes — al rekent de markt volgende week nog altijd op een renteverhoging van een kwart procentpunt door de Fed. Goud staat in 2026 nog zo'n 14% lager.
+
 Goud stijgt vandaag omdat kopers na een flinke daling terugkeren: COMEX-goudfutures stegen vrijdagochtend 27 november zo'n 2,7% tot ongeveer $3.662 per troy ounce, en zilver sprong bijna 8% naar circa $43,7. Analisten wijzen op koopjesjagers nadat edelmetalen op het laagste niveau in ongeveer 14 maanden waren beland, een rustiger sentiment rond techaandelen en dunne handel na het Amerikaanse Thanksgiving. Eén concreet nieuwsfeit achter de beweging is er niet.
 
 ## Wat er gebeurde
@@ -32,5 +35,7 @@ Eén goede dag maakt een daling van 30% niet ongedaan, en een herstel in dunne f
 - [Upstox — Goudprijs live, 27 november](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — Goud stijgt bijna 2%, zilver 4%](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — Amerikaanse futures hoger aan het eind van de feestweek](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *Geen beleggingsadvies.*

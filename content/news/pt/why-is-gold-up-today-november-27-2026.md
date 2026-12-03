@@ -2,9 +2,12 @@
 title: Por que o ouro está subindo hoje? Ouro avança 2,7% e prata 8% após mínimas de 14 meses
 description: Por que o ouro está subindo hoje? Os futuros do ouro subiram 2,7%, a cerca de $3.662, e a prata 8% em 27 de novembro, com compras na baixa pós-feriado.
 date: 2026-11-27 06:20
+updated: 2026-12-03 18:30
 tags: movers, markets
 assets: gold, silver, btc
 ---
+**Atualização 3 de dezembro, 18:30 UTC:** o ouro volta a subir hoje. O ouro à vista avançava cerca de 2,3%, para aproximadamente US$ 3.743 a onça às 16:46 UTC — antes chegou a subir mais de 3% —, o maior nível desde 18 de novembro; os futuros de fevereiro eram negociados perto de US$ 3.769. A prata subia cerca de 3%, para uns US$ 46. Dois motivos: o tombo das criptomoedas (o bitcoin foi à mínima em dois anos por medo sobre criptografia) levou parte do dinheiro a portos seguros tradicionais, e dados mais fracos de emprego privado nos EUA, além do petróleo mais barato, reduziram o medo de juros altos por mais tempo — embora o mercado ainda espere uma alta de 0,25 ponto do Fed na próxima semana. O ouro ainda acumula queda de cerca de 14% em 2026.
+
 O ouro está subindo hoje porque os compradores voltaram depois de uma queda forte: os futuros de ouro na COMEX avançavam cerca de 2,7%, para perto de $3.662 a onça, no início da sexta-feira, 27 de novembro, e a prata disparou quase 8%, para cerca de $43,7. Analistas apontam compras na baixa depois que os metais tocaram mínimas de cerca de 14 meses, um clima mais calmo nas ações de tecnologia e o volume fraco após o feriado de Ação de Graças nos EUA. Nenhuma notícia isolada provocou o movimento.
 
 ## O que aconteceu
@@ -32,5 +35,7 @@ Um dia bom não desfaz uma queda de 30%, e uma alta em pregão fraco de feriado 
 - [Upstox — Acompanhamento do preço do ouro, 27 de novembro](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/)
 - [Business Today — Ouro sobe quase 2%, prata salta 4%](https://www.businesstoday.in/markets/story/gold-silver-prices-gold-climbs-nearly-2-silver-jumps-4-what-should-investors-watch-569818-2026-11-27)
 - [IC Markets — Futuros dos EUA sobem no fim da semana de feriado](https://www.icmarkets.com.au/blog/u-s-futures-rise-as-markets-end-holiday-week-27-november-ic-markets/)
+- [urgent.news — Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off](https://urgent.news/2026/12/03/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 
 *Não é recomendação de investimento.*
