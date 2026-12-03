@@ -938,6 +938,11 @@ def main():
         prev = old.get(base.lower()) or old.get(base.lower() + '-token') or {}
         if CRYPTO_FROZEN and not quick and prev.get('tk') != base:
             continue                                      # frozen: no new coins
+        if r and m.get('price') and not (m['price'] / 1.35 < r['price'] < m['price'] * 1.35):
+            log(f"  {base}: Binance {base}USDT {r['price']} ≠ CoinGecko {m['price']} — another coin with this ticker, or a dead pair → other exchanges")
+            r = None                                      # owner 2026-12-04: never show a chart of another coin (ONE, XAI, AI, ANT…)
+            if prev.get('src') == 'binance':
+                prev = {}
         if r:
             s, src = binance_monthly(r['symbol']), 'binance'
         elif quick:
@@ -970,8 +975,8 @@ def main():
                     s, src = (extend_old(prev, m.get('price'), now), 'cg-spot') if prev.get('src') == 'cg-spot' and prev.get('tk') == base else spot()
         if not s or (len(s['p']) >= 3 and looks_stable(s)) or broken(s):
             continue
-        if not r and m.get('price') and not (m['price'] / 3 < s['p'][-1] < m['price'] * 3):
-            continue                                    # same ticker, different coin on that exchange
+        if not r and m.get('price') and not (m['price'] / 2 < s['p'][-1] < m['price'] * 2):
+            continue                                    # same ticker, different coin on that exchange (or a dead pair)
         aid = base.lower()
         if aid in assets:
             aid += '-token'

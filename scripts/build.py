@@ -106,10 +106,40 @@ _END_I0 = (lambda s: int(s[:4]) * 12 + int(s[5:7]) - 1)(market['updated'][:7])
 # owner 2026-11-23 quality filter: crypto only if it trades on an exchange we read (Binance/Gate/MEXC/OKX/Kraken/Yahoo);
 # CoinGecko-only coins (src cg-spot / coingecko: no exchange, no chart) are dropped → redirect stubs to /crypto/, DEX tokens live on /memes/
 NOEX_SRC = ('cg-spot', 'coingecko')
+# owner 2026-12-04 «only clear, quality coins — remove wrappers and inactive coins, keep real projects of any size»:
+#  - wrappers: tokenized funds/stocks/metals (Ondo «… Portfolio», xStocks, Robinhood tokens) and fiat stablecoins (stablecoins live as st-* in mkt.json)
+#  - inactive: under $25k traded in 24 h on all exchanges (CoinGecko)
+#  - wrong identity: the exchange price × supply is far from CoinGecko's market cap → the ticker belongs to another coin there, or the pair is
+#    delisted/stale (ONE, XAI, AI, ANT, WAVES…). fetch_data.py now checks this before picking an exchange; until then such pages are dropped.
+_CI0 = json.load(open(os.path.join(ROOT, 'data/coininfo.json'))) if os.path.exists(os.path.join(ROOT, 'data/coininfo.json')) else {}
+WRAP_CATS = {'Ondo Tokenized Assets', 'Tokenized Stocks', 'Tokenized Pre-IPO Stocks', 'PreStocks Ecosystem', 'Four.Meme Tokenized Stocks (4Stock)',
+             'Robinhood Chain Stocks Ecosystem', 'Tokenized Gold', 'Tokenized Uranium', 'Tokenized Treasury Bills (T-Bills)', 'Tokenized Treasury Bonds (T-Bonds)',
+             'Tokenized Exchange-Traded Funds (ETFs)', 'Stablecoins', 'EUR Stablecoin', 'GBP Stablecoin', 'Fiat-backed Stablecoin'}
+_WRAP_RX = _re.compile(r'Ondo .*(Portfolio|Powered by)|Robinhood Token|xStock|Tokeni[sz]ed ', _re.I)
+_PINNED_IDS = {a['id'] for a in pinned}
+
+
+def crypto_drop(aid, a):
+    """why a crypto asset is not shown (None = shown)."""
+    if a.get('cat') != 'crypto' or aid in _PINNED_IDS:
+        return None
+    if a.get('src') in NOEX_SRC:
+        return 'noex'
+    if set((_CI0.get(a.get('cgid') or '') or {}).get('cat') or []) & WRAP_CATS or _WRAP_RX.search((a.get('name') or {}).get('en', '') if isinstance(a.get('name'), dict) else str(a.get('name'))):
+        return 'wrapper'
+    if (a.get('vol') or 0) < 25e3:
+        return 'inactive'
+    if a.get('mcap') and a.get('circ') and a.get('price'):
+        r = a['price'] * a['circ'] / a['mcap']
+        if not 0.6 < r < 1.67:
+            return 'identity'
+    return None
+
+
 # delisted or stale series (last price older than a month) are dropped: "today" numbers would be false
 A = {(f"{aid}-{a['cat']}" if aid in RESERVED else aid): a for aid, a in market['assets'].items()
      if a.get('p') and (lambda s: int(s[:4]) * 12 + int(s[5:7]) - 1)(a['end']) >= _END_I0 - 1
-     and not (a.get('cat') == 'crypto' and a.get('src') in NOEX_SRC)}
+     and not crypto_drop(aid, a)}
 # Yahoo quotes grains, softs and livestock futures in US cents (595 = $5.95 a bushel): show them in dollars
 CENT_FUT = {'ZW=F', 'ZC=F', 'ZS=F', 'ZL=F', 'ZO=F', 'SB=F', 'KC=F', 'CT=F', 'OJ=F', 'LE=F', 'HE=F', 'KE=F', 'GF=F'}
 for _a in A.values():
@@ -6093,7 +6123,7 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
     for _aid, _a in market['assets'].items():
         if _aid in A or _aid in RESERVED:
             continue
-        for _l in (ORDER if not (_a.get('cat') == 'crypto' and _a.get('src') in NOEX_SRC) else (DEFAULT, 'en')):   # other languages: api/page.py 301
+        for _l in (ORDER if not crypto_drop(_aid, _a) else (DEFAULT, 'en')):   # other languages: api/page.py 301
             _d = os.path.join(DIST, *([_l] if _l != DEFAULT else []), _aid)
             if os.path.exists(os.path.join(_d, 'index.html')):
                 continue
