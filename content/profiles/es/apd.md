@@ -1,7 +1,7 @@
 ---
 title: Air Products (APD) explicada: el fabricante de gases que abandonó sus grandes apuestas por el hidrógeno
 description: Air Products explicada fácil: 13.000 millones de dólares de ventas en el año fiscal 2026, 3.200 millones en cargos por dejar proyectos verdes, cifras y riesgos.
-date: 2026-11-19
+date: 2026-12-04
 kind: analysis
 ---
 **Air Products** fabrica los gases sin los que la industria no puede funcionar: oxígeno para acerías y hospitales, nitrógeno para envasar alimentos y fabricar chips, hidrógeno para refinerías de petróleo y helio para resonancias magnéticas. A menudo construye una planta justo al lado de un gran cliente y le suministra el gas por tubería con un contrato a largo plazo. Con sede en Pensilvania, es una de las mayores empresas de gases industriales del mundo.
@@ -10,7 +10,7 @@ kind: analysis
 > - Año fiscal 2026 (hasta el 30 de septiembre): ventas de 13.000 millones de dólares, +8%; BPA ajustado de 13,45 $, +12%.
 > - Salir de proyectos de energía limpia en Luisiana y Arizona costó unos 3.200 millones de dólares en cargos antes de impuestos, por lo que el BPA según GAAP fue de solo 2,39 $.
 > - La inversión se recortó en 1.800 millones, hasta 3.300 millones de dólares; la previsión para el año fiscal 2027 es un BPA ajustado de 14,15–14,50 $.
-> - La acción marcó un récord de 338,07 $ en febrero de 2025 y ha caído más de un 30% dos veces desde finales de 2022.
+> - La acción cayó más de un 30% dos veces: un 33,8% de diciembre de 2022 a febrero de 2024 y un 31,7% de febrero a diciembre de 2025.
 
 ## Cómo gana dinero
 
@@ -27,6 +27,8 @@ Las cifras según GAAP parecen mucho más débiles por la retirada de la energí
 Durante años Air Products fue un valor de crecimiento constante. La peor caída de su historia moderna llegó en 2008, cuando perdió un 60,7% entre junio y noviembre. De diciembre de 2022 a febrero de 2024 cayó un 33,8%, porque a los inversores les inquietaban cada vez más los miles de millones que destinaba a grandes proyectos de hidrógeno. A principios de 2025, el inversor activista Mantle Ridge, con una participación de unos 1.300 millones de dólares, forzó cambios: el veterano consejero delegado Seifi Ghasemi (al frente desde 2014) se marchó y el exdirectivo de Linde Eduardo Menezes asumió el cargo el 7 de febrero de 2025. La acción había marcado su cierre récord de 338,07 $ días antes; luego cayó un 31,7% hasta diciembre de 2025 y se recuperó: el 30 de octubre de 2026 estaba un 6,4% por debajo del máximo.
 
 - Precio actual: {{price:apd}}
+- Valor de mercado: {{mcap:apd}} ({{rank:apd}} entre las mayores empresas del mundo en WhatIfStack)
+- Máximo histórico: {{ath:apd}} ({{athd:apd}}), {{fromath:apd}} desde él
 - 10 $ al día durante 10 años: {{dca:apd:10}} con {{dcainv:10}} invertidos ({{dcaroi:apd:10}})
 
 ## Competidores

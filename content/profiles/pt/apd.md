@@ -1,7 +1,7 @@
 ---
 title: Air Products (APD) explicada: a fabricante de gases que desistiu das grandes apostas no hidrogênio
 description: Air Products sem complicação: US$ 13,0 bilhões em vendas no ano fiscal 2026, US$ 3,2 bilhões em baixas pela saída de projetos verdes, números e riscos.
-date: 2026-11-19
+date: 2026-12-04
 kind: analysis
 ---
 A **Air Products** produz os gases sem os quais a indústria não funciona: oxigênio para siderúrgicas e hospitais, nitrogênio para embalar alimentos e fabricar chips, hidrogênio para refinarias de petróleo e hélio para aparelhos de ressonância magnética. Muitas vezes ela constrói uma usina bem ao lado de um grande cliente e fornece o gás por tubulação sob contrato de longo prazo. Com sede na Pensilvânia, é uma das maiores empresas de gases industriais do mundo.
@@ -10,7 +10,7 @@ A **Air Products** produz os gases sem os quais a indústria não funciona: oxig
 > - Ano fiscal 2026 (até 30 de setembro): vendas de US$ 13,0 bilhões, alta de 8%; lucro por ação ajustado de US$ 13,45, alta de 12%.
 > - Sair de projetos de energia limpa na Louisiana e no Arizona custou cerca de US$ 3,2 bilhões em baixas antes de impostos, por isso o lucro por ação pelo GAAP foi de apenas US$ 2,39.
 > - Os investimentos foram cortados em US$ 1,8 bilhão, para US$ 3,3 bilhões; a projeção para o ano fiscal 2027 é de lucro por ação ajustado de US$ 14,15–14,50.
-> - A ação bateu o recorde de US$ 338,07 em fevereiro de 2025 e caiu mais de 30% duas vezes desde o fim de 2022.
+> - A ação caiu mais de 30% duas vezes: 33,8% de dezembro de 2022 a fevereiro de 2024 e 31,7% de fevereiro a dezembro de 2025.
 
 ## Como ganha dinheiro
 
@@ -27,6 +27,8 @@ Os números pelo GAAP parecem bem mais fracos por causa do recuo na energia limp
 Por anos, a Air Products foi uma ação de crescimento constante. A pior queda de sua história moderna veio em 2008, quando perdeu 60,7% entre junho e novembro. De dezembro de 2022 a fevereiro de 2024, recuou 33,8%, à medida que os investidores ficavam incomodados com os bilhões aplicados em grandes projetos de hidrogênio. No início de 2025, o investidor ativista Mantle Ridge, com uma participação de cerca de US$ 1,3 bilhão, pressionou por mudanças: o antigo CEO Seifi Ghasemi (no cargo desde 2014) saiu, e o ex-executivo da Linde Eduardo Menezes assumiu em 7 de fevereiro de 2025. A ação havia atingido seu fechamento recorde de US$ 338,07 dias antes; depois caiu 31,7% até dezembro de 2025 e se recuperou: em 30 de outubro de 2026 estava 6,4% abaixo do pico.
 
 - Preço hoje: {{price:apd}}
+- Valor de mercado: {{mcap:apd}} ({{rank:apd}} entre as maiores empresas do mundo no WhatIfStack)
+- Máxima histórica: {{ath:apd}} ({{athd:apd}}), {{fromath:apd}} desde ela
 - US$ 10 por dia durante 10 anos: {{dca:apd:10}} com {{dcainv:10}} investidos ({{dcaroi:apd:10}})
 
 ## Concorrentes

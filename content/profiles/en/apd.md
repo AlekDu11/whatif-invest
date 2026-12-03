@@ -1,7 +1,7 @@
 ---
 title: Air Products (APD) explained: the gas maker that walked away from big hydrogen bets
 description: Air Products in plain language — $13.0 billion of sales in fiscal 2026, $3.2 billion of charges to exit clean-energy projects, the numbers and risks.
-date: 2026-11-19
+date: 2026-12-04
 kind: analysis
 ---
 **Air Products** makes the gases industry can't work without: oxygen for steel mills and hospitals, nitrogen for food packaging and chip factories, hydrogen for oil refineries, helium for MRI scanners. It often builds a plant right next to a big customer and pipes the gas in under a long-term contract. Based in Pennsylvania, it is one of the world's largest industrial-gas companies.
@@ -10,7 +10,7 @@ kind: analysis
 > - Fiscal 2026 (to 30 September): sales of $13.0 billion, up 8%; adjusted EPS $13.45, up 12%.
 > - Exiting clean-energy projects in Louisiana and Arizona cost about $3.2 billion in pre-tax charges, so GAAP EPS was only $2.39.
 > - Capital spending was cut by $1.8 billion to $3.3 billion; guidance for fiscal 2027 is adjusted EPS of $14.15–14.50.
-> - The stock set a record of $338.07 in February 2025 and has fallen more than 30% twice since late 2022.
+> - The stock fell more than 30% twice: by 33.8% from December 2022 to February 2024 and by 31.7% from February to December 2025.
 
 ## How it makes money
 
@@ -27,6 +27,8 @@ The headline GAAP numbers look much weaker because of the clean-energy retreat. 
 For years Air Products was a steady compounder. The worst fall in its modern history came in 2008, when it lost 60.7% between June and November. From December 2022 to February 2024 it dropped 33.8% as investors grew uneasy about the billions it was pouring into large hydrogen projects. In early 2025 activist investor Mantle Ridge, holding a stake of about $1.3 billion, pushed for change: long-time CEO Seifi Ghasemi (in charge since 2014) left, and former Linde executive Eduardo Menezes took over on 7 February 2025. The stock hit its record close of $338.07 days earlier, then fell 31.7% by December 2025 before recovering; on 30 October 2026 it was 6.4% below the peak.
 
 - Price today: {{price:apd}}
+- Market value: {{mcap:apd}} ({{rank:apd}} among the world's largest companies on WhatIfStack)
+- Record high: {{ath:apd}} ({{athd:apd}}), {{fromath:apd}} from it
 - $10 a day for 10 years: {{dca:apd:10}} from {{dcainv:10}} invested ({{dcaroi:apd:10}})
 
 ## Competitors

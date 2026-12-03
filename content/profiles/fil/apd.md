@@ -1,7 +1,7 @@
 ---
 title: Air Products (APD) stock: ang gumagawa ng gas na umatras sa malalaking taya sa hydrogen
 description: Air Products sa simpleng salita: $13.0 bilyong benta sa fiscal 2026, $3.2 bilyong gastos sa paglabas sa mga clean-energy project, ang mga numero at panganib.
-date: 2026-11-19
+date: 2026-12-04
 kind: analysis
 ---
 Gumagawa ang **Air Products** ng mga gas na hindi kayang mawala sa industriya: oxygen para sa mga pagawaan ng bakal at ospital, nitrogen para sa pagbabalot ng pagkain at mga pabrika ng chip, hydrogen para sa mga oil refinery, at helium para sa mga MRI scanner. Madalas itong nagtatayo ng planta mismo sa tabi ng malaking customer at dinadaluyan ito ng gas sa pamamagitan ng tubo sa ilalim ng pangmatagalang kontrata. Nakabase sa Pennsylvania, isa ito sa pinakamalalaking kumpanya ng industrial gas sa mundo.
@@ -10,7 +10,7 @@ Gumagawa ang **Air Products** ng mga gas na hindi kayang mawala sa industriya: o
 > - Fiscal 2026 (hanggang 30 Setyembre): benta na $13.0 bilyon, tumaas ng 8%; adjusted EPS na $13.45, tumaas ng 12%.
 > - Ang paglabas sa mga clean-energy project sa Louisiana at Arizona ay nagkahalaga ng mga $3.2 bilyong charge bago buwis, kaya ang EPS ayon sa GAAP ay $2.39 lamang.
 > - Binawasan ng $1.8 bilyon ang capital spending, sa $3.3 bilyon; ang guidance para sa fiscal 2027 ay adjusted EPS na $14.15–14.50.
-> - Umabot ang stock sa rekord na $338.07 noong Pebrero 2025 at dalawang beses nang bumagsak nang higit 30% mula huling bahagi ng 2022.
+> - Dalawang beses bumagsak ang stock nang higit 30%: 33.8% mula Disyembre 2022 hanggang Pebrero 2024 at 31.7% mula Pebrero hanggang Disyembre 2025.
 
 ## Paano ito kumikita
 
@@ -27,6 +27,8 @@ Mas mahina ang hitsura ng mga numero ayon sa GAAP dahil sa pag-atras sa clean en
 Sa loob ng maraming taon, steady na lumalago ang Air Products. Ang pinakamalalang pagbagsak sa makabagong kasaysayan nito ay noong 2008, nang mawalan ito ng 60.7% mula Hunyo hanggang Nobyembre. Mula Disyembre 2022 hanggang Pebrero 2024, bumaba ito ng 33.8% habang lalong nababahala ang mga investor sa bilyun-bilyong ibinubuhos nito sa malalaking proyekto sa hydrogen. Noong unang bahagi ng 2025, itinulak ng activist investor na Mantle Ridge, na may stake na mga $1.3 bilyon, ang pagbabago: umalis ang matagal nang CEO na si Seifi Ghasemi (namumuno mula 2014), at pumalit noong 7 Pebrero 2025 ang dating executive ng Linde na si Eduardo Menezes. Ilang araw bago nito, naabot ng stock ang rekord na closing price na $338.07, saka bumagsak ng 31.7% hanggang Disyembre 2025 bago bumawi; noong 30 Oktubre 2026, 6.4% ito sa ibaba ng peak.
 
 - Presyo ngayon: {{price:apd}}
+- Halaga sa merkado: {{mcap:apd}} ({{rank:apd}} sa pinakamalalaking kumpanya sa mundo sa WhatIfStack)
+- Pinakamataas na presyo: {{ath:apd}} ({{athd:apd}}), {{fromath:apd}} mula roon
 - $10 kada araw sa loob ng 10 taon: {{dca:apd:10}} mula sa {{dcainv:10}} na inilagay ({{dcaroi:apd:10}})
 
 ## Mga kakumpitensya

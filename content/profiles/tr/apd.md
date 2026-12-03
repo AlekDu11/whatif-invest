@@ -1,7 +1,7 @@
 ---
 title: Air Products (APD) hissesi: büyük hidrojen bahislerinden vazgeçen gaz üreticisi
 description: Air Products sade dille: 2026 mali yılında 13,0 milyar $ satış, temiz enerji projelerinden çıkış için 3,2 milyar $ gider, rakamlar ve riskler.
-date: 2026-11-19
+date: 2026-12-04
 kind: analysis
 ---
 **Air Products**, sanayinin onlarsız çalışamayacağı gazları üretir: çelik fabrikaları ve hastaneler için oksijen, gıda ambalajı ve çip fabrikaları için azot, petrol rafinerileri için hidrojen, MR cihazları için helyum. Çoğu zaman büyük bir müşterinin hemen yanına tesis kurar ve gazı uzun vadeli bir sözleşmeyle boru hattından verir. Merkezi Pensilvanya'da olan şirket, dünyanın en büyük endüstriyel gaz şirketlerinden biridir.
@@ -10,7 +10,7 @@ kind: analysis
 > - 2026 mali yılı (30 Eylül'e kadar): satışlar 13,0 milyar $, %8 artış; düzeltilmiş hisse başına kâr 13,45 $, %12 artış.
 > - Louisiana ve Arizona'daki temiz enerji projelerinden çıkmak vergi öncesi yaklaşık 3,2 milyar $ gidere mal oldu, bu yüzden GAAP'e göre hisse başına kâr yalnızca 2,39 $ oldu.
 > - Yatırım harcamaları 1,8 milyar $ kısılarak 3,3 milyar $'a indi; 2027 mali yılı beklentisi 14,15–14,50 $ düzeltilmiş hisse başına kâr.
-> - Hisse Şubat 2025'te 338,07 $ ile rekor kırdı ve 2022 sonundan bu yana iki kez %30'dan fazla düştü.
+> - Hisse iki kez %30'dan fazla düştü: Aralık 2022–Şubat 2024 arasında %33,8 ve Şubat–Aralık 2025 arasında %31,7.
 
 ## Nasıl para kazanıyor
 
@@ -27,6 +27,8 @@ GAAP rakamları temiz enerjiden geri çekilme nedeniyle çok daha zayıf görün
 Air Products yıllarca istikrarlı büyüyen bir hisseydi. Modern tarihindeki en kötü düşüş 2008'de geldi: Haziran ile Kasım arasında %60,7 değer kaybetti. Aralık 2022'den Şubat 2024'e kadar ise yatırımcılar büyük hidrojen projelerine akıtılan milyarlardan giderek tedirgin olurken %33,8 düştü. 2025 başında yaklaşık 1,3 milyar $'lık paya sahip aktivist yatırımcı Mantle Ridge değişim için bastırdı: 2014'ten beri görevde olan uzun süreli CEO Seifi Ghasemi ayrıldı ve eski Linde yöneticisi Eduardo Menezes 7 Şubat 2025'te göreve başladı. Hisse birkaç gün önce 338,07 $ ile rekor kapanışını yapmıştı; ardından Aralık 2025'e kadar %31,7 düştü ve sonra toparlandı; 30 Ekim 2026'da zirvenin %6,4 altındaydı.
 
 - Bugünkü fiyat: {{price:apd}}
+- Piyasa değeri: {{mcap:apd}} (WhatIfStack'teki dünyanın en büyük şirketleri arasında {{rank:apd}})
+- Rekor: {{ath:apd}} ({{athd:apd}}), ondan {{fromath:apd}}
 - 10 yıl boyunca günde 10 $: {{dca:apd:10}}, yatırılan {{dcainv:10}} ({{dcaroi:apd:10}})
 
 ## Rakipler

@@ -1,7 +1,7 @@
 ---
 title: Air Products (APD) w prostych słowach: producent gazów, który wycofał się z wielkich zakładów na wodór
 description: Air Products w prostych słowach: 13,0 mld $ sprzedaży w roku obrotowym 2026, 3,2 mld $ odpisów za wyjście z zielonych projektów, liczby i ryzyka.
-date: 2026-11-19
+date: 2026-12-04
 kind: analysis
 ---
 **Air Products** produkuje gazy, bez których przemysł nie może działać: tlen dla hut i szpitali, azot do pakowania żywności i fabryk chipów, wodór dla rafinerii, hel do rezonansu magnetycznego. Często buduje instalację tuż obok dużego klienta i dostarcza mu gaz rurociągiem w ramach długoterminowej umowy. Firma z siedzibą w Pensylwanii jest jednym z największych producentów gazów technicznych na świecie.
@@ -10,7 +10,7 @@ kind: analysis
 > - Rok obrotowy 2026 (do 30 września): sprzedaż 13,0 mld $, +8%; skorygowany zysk na akcję 13,45 $, +12%.
 > - Wyjście z projektów czystej energii w Luizjanie i Arizonie kosztowało ok. 3,2 mld $ odpisów przed opodatkowaniem, więc zysk na akcję według GAAP wyniósł tylko 2,39 $.
 > - Nakłady inwestycyjne obcięto o 1,8 mld $, do 3,3 mld $; prognoza na rok obrotowy 2027 to skorygowany zysk na akcję 14,15–14,50 $.
-> - Akcja ustanowiła rekord 338,07 $ w lutym 2025 roku i od końca 2022 roku dwukrotnie spadała o ponad 30%.
+> - Akcja dwukrotnie spadła o ponad 30%: o 33,8% od grudnia 2022 do lutego 2024 roku i o 31,7% od lutego do grudnia 2025 roku.
 
 ## Jak zarabia
 
@@ -27,6 +27,8 @@ Wyniki według GAAP wyglądają znacznie słabiej z powodu odwrotu od czystej en
 Przez lata Air Products była spółką o stabilnym wzroście. Najgłębszy spadek w jej nowszej historii przyszedł w 2008 roku, gdy między czerwcem a listopadem straciła 60,7%. Od grudnia 2022 do lutego 2024 roku spadła o 33,8%, bo inwestorów coraz bardziej niepokoiły miliardy wkładane w wielkie projekty wodorowe. Na początku 2025 roku inwestor aktywista Mantle Ridge, z udziałem wartym ok. 1,3 mld $, wymusił zmiany: wieloletni prezes Seifi Ghasemi (u steru od 2014 roku) odszedł, a 7 lutego 2025 roku stanowisko objął były menedżer Linde Eduardo Menezes. Kilka dni wcześniej akcja ustanowiła rekordowe zamknięcie na poziomie 338,07 $, potem do grudnia 2025 roku spadła o 31,7% i odbiła; 30 października 2026 roku była 6,4% poniżej szczytu.
 
 - Cena teraz: {{price:apd}}
+- Wartość rynkowa: {{mcap:apd}} ({{rank:apd}} wśród największych firm świata na WhatIfStack)
+- Rekord: {{ath:apd}} ({{athd:apd}}), {{fromath:apd}} od niego
 - 10 $ dziennie przez 10 lat: {{dca:apd:10}} przy wpłaconych {{dcainv:10}} ({{dcaroi:apd:10}})
 
 ## Konkurenci

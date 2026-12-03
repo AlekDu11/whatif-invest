@@ -1,7 +1,7 @@
 ---
 title: Air Products (APD) spiegata: il produttore di gas che ha abbandonato le grandi scommesse sull'idrogeno
 description: Air Products in parole semplici: 13,0 miliardi $ di vendite nell'esercizio 2026, 3,2 miliardi $ di oneri per uscire da progetti verdi, numeri e rischi.
-date: 2026-11-19
+date: 2026-12-04
 kind: analysis
 ---
 **Air Products** produce i gas senza cui l'industria non può funzionare: ossigeno per acciaierie e ospedali, azoto per il confezionamento alimentare e le fabbriche di chip, idrogeno per le raffinerie di petrolio, elio per le risonanze magnetiche. Spesso costruisce un impianto proprio accanto a un grande cliente e gli fornisce il gas tramite tubazione con un contratto a lungo termine. Con sede in Pennsylvania, è una delle maggiori aziende di gas industriali al mondo.
@@ -10,7 +10,7 @@ kind: analysis
 > - Esercizio 2026 (al 30 settembre): vendite per 13,0 miliardi $, +8%; utile per azione rettificato 13,45 $, +12%.
 > - L'uscita da progetti di energia pulita in Louisiana e Arizona è costata circa 3,2 miliardi $ di oneri ante imposte, quindi l'utile per azione secondo i principi GAAP è stato di soli 2,39 $.
 > - Gli investimenti sono stati tagliati di 1,8 miliardi, a 3,3 miliardi $; la guidance per l'esercizio 2027 è un utile per azione rettificato di 14,15–14,50 $.
-> - Il titolo ha toccato il record di 338,07 $ nel febbraio 2025 ed è sceso di oltre il 30% due volte dalla fine del 2022.
+> - Il titolo è sceso di oltre il 30% due volte: del 33,8% da dicembre 2022 a febbraio 2024 e del 31,7% da febbraio a dicembre 2025.
 
 ## Come guadagna
 
@@ -27,6 +27,8 @@ I numeri GAAP appaiono molto più deboli a causa della ritirata dall'energia pul
 Per anni Air Products è stata un titolo dalla crescita costante. Il calo peggiore della sua storia moderna è arrivato nel 2008, quando ha perso il 60,7% tra giugno e novembre. Da dicembre 2022 a febbraio 2024 è sceso del 33,8%, mentre gli investitori si preoccupavano sempre più dei miliardi riversati in grandi progetti di idrogeno. All'inizio del 2025 l'investitore attivista Mantle Ridge, con una quota di circa 1,3 miliardi $, ha ottenuto un cambio di rotta: lo storico amministratore delegato Seifi Ghasemi (alla guida dal 2014) se n'è andato e l'ex dirigente di Linde Eduardo Menezes è subentrato il 7 febbraio 2025. Pochi giorni prima il titolo aveva segnato la chiusura record di 338,07 $; poi è sceso del 31,7% fino a dicembre 2025 e si è ripreso: il 30 ottobre 2026 era il 6,4% sotto il massimo.
 
 - Prezzo oggi: {{price:apd}}
+- Valore di mercato: {{mcap:apd}} ({{rank:apd}} tra le più grandi aziende del mondo su WhatIfStack)
+- Massimo storico: {{ath:apd}} ({{athd:apd}}), {{fromath:apd}} da lì
 - 10 $ al giorno per 10 anni: {{dca:apd:10}} con {{dcainv:10}} investiti ({{dcaroi:apd:10}})
 
 ## Concorrenti

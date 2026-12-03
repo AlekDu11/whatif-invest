@@ -1,7 +1,7 @@
 ---
 title: Air Products (APD) uitgelegd: de gasproducent die afstand nam van grote waterstofgokken
 description: Air Products in gewone taal: $13,0 miljard omzet in boekjaar 2026, $3,2 miljard aan lasten voor het stoppen met groene projecten, cijfers en risico's.
-date: 2026-11-19
+date: 2026-12-04
 kind: analysis
 ---
 **Air Products** maakt de gassen waar de industrie niet zonder kan: zuurstof voor staalfabrieken en ziekenhuizen, stikstof voor voedselverpakkingen en chipfabrieken, waterstof voor olieraffinaderijen, helium voor MRI-scanners. Vaak bouwt het bedrijf een installatie direct naast een grote klant en levert het gas via een pijpleiding onder een langlopend contract. Het bedrijf uit Pennsylvania is een van de grootste industriële gasbedrijven ter wereld.
@@ -10,7 +10,7 @@ kind: analysis
 > - Boekjaar 2026 (tot 30 september): omzet $13,0 miljard, +8%; aangepaste winst per aandeel $13,45, +12%.
 > - Het stoppen met schone-energieprojecten in Louisiana en Arizona kostte ongeveer $3,2 miljard aan lasten vóór belasting, waardoor de winst per aandeel volgens GAAP maar $2,39 was.
 > - De investeringen werden met $1,8 miljard verlaagd naar $3,3 miljard; de prognose voor boekjaar 2027 is een aangepaste winst per aandeel van $14,15–14,50.
-> - Het aandeel bereikte in februari 2025 een record van $338,07 en is sinds eind 2022 twee keer meer dan 30% gedaald.
+> - Het aandeel daalde twee keer meer dan 30%: met 33,8% van december 2022 tot februari 2024 en met 31,7% van februari tot december 2025.
 
 ## Hoe het geld verdient
 
@@ -27,6 +27,8 @@ De GAAP-cijfers zien er veel zwakker uit door de terugtrekking uit schone energi
 Jarenlang was Air Products een gestage groeier. De zwaarste daling in de moderne geschiedenis kwam in 2008, toen het aandeel tussen juni en november 60,7% verloor. Van december 2022 tot februari 2024 daalde het met 33,8%, omdat beleggers steeds ongeruster werden over de miljarden die in grote waterstofprojecten werden gestoken. Begin 2025 dwong activistische belegger Mantle Ridge, met een belang van ongeveer $1,3 miljard, veranderingen af: de jarenlange CEO Seifi Ghasemi (aan het roer sinds 2014) vertrok en voormalig Linde-bestuurder Eduardo Menezes nam het op 7 februari 2025 over. Het aandeel had enkele dagen eerder zijn recordslotkoers van $338,07 bereikt, daalde daarna tot december 2025 met 31,7% en herstelde zich vervolgens; op 30 oktober 2026 stond het 6,4% onder de piek.
 
 - Koers nu: {{price:apd}}
+- Marktwaarde: {{mcap:apd}} ({{rank:apd}} onder de grootste bedrijven ter wereld op WhatIfStack)
+- Recordkoers: {{ath:apd}} ({{athd:apd}}), {{fromath:apd}} daarvan af
 - $10 per dag gedurende 10 jaar: {{dca:apd:10}} bij {{dcainv:10}} ingelegd ({{dcaroi:apd:10}})
 
 ## Concurrenten

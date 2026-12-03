@@ -1,7 +1,7 @@
 ---
 title: Air Products (APD) Aktie erklärt: der Gasehersteller, der sich von großen Wasserstoff-Wetten verabschiedet hat
 description: Air Products einfach erklärt: 13,0 Mrd. $ Umsatz im Geschäftsjahr 2026, 3,2 Mrd. $ Belastungen durch den Ausstieg aus grünen Projekten, Zahlen und Risiken.
-date: 2026-11-19
+date: 2026-12-04
 kind: analysis
 ---
 **Air Products** stellt die Gase her, ohne die die Industrie nicht laufen kann: Sauerstoff für Stahlwerke und Krankenhäuser, Stickstoff für Lebensmittelverpackungen und Chipfabriken, Wasserstoff für Ölraffinerien, Helium für MRT-Geräte. Oft baut das Unternehmen eine Anlage direkt neben einem großen Kunden und liefert das Gas per Pipeline im Rahmen eines langfristigen Vertrags. Der Konzern mit Sitz in Pennsylvania ist einer der größten Industriegasehersteller der Welt.
@@ -10,7 +10,7 @@ kind: analysis
 > - Geschäftsjahr 2026 (bis 30. September): Umsatz 13,0 Mrd. $, +8 %; bereinigter Gewinn je Aktie 13,45 $, +12 %.
 > - Der Ausstieg aus Clean-Energy-Projekten in Louisiana und Arizona kostete rund 3,2 Mrd. $ an Belastungen vor Steuern, deshalb lag der Gewinn je Aktie nach GAAP nur bei 2,39 $.
 > - Die Investitionen wurden um 1,8 Mrd. $ auf 3,3 Mrd. $ gekürzt; die Prognose für das Geschäftsjahr 2027 lautet 14,15–14,50 $ bereinigter Gewinn je Aktie.
-> - Die Aktie erreichte im Februar 2025 ein Rekordhoch von 338,07 $ und ist seit Ende 2022 zweimal um mehr als 30 % gefallen.
+> - Die Aktie fiel zweimal um mehr als 30 %: um 33,8 % von Dezember 2022 bis Februar 2024 und um 31,7 % von Februar bis Dezember 2025.
 
 ## Womit das Unternehmen Geld verdient
 
@@ -27,6 +27,8 @@ Die GAAP-Zahlen sehen wegen des Rückzugs aus der sauberen Energie deutlich schw
 Jahrelang war Air Products ein verlässlicher Dauerwachser. Der schwerste Einbruch der jüngeren Geschichte kam 2008, als die Aktie zwischen Juni und November 60,7 % verlor. Von Dezember 2022 bis Februar 2024 fiel sie um 33,8 %, weil Anleger die Milliarden, die in große Wasserstoffprojekte flossen, zunehmend skeptisch sahen. Anfang 2025 setzte der aktivistische Investor Mantle Ridge mit einer Beteiligung von rund 1,3 Mrd. $ Veränderungen durch: Der langjährige CEO Seifi Ghasemi (seit 2014 im Amt) ging, und der frühere Linde-Manager Eduardo Menezes übernahm am 7. Februar 2025. Wenige Tage zuvor hatte die Aktie mit 338,07 $ ihren Rekordschlusskurs erreicht, fiel dann bis Dezember 2025 um 31,7 % und erholte sich danach; am 30. Oktober 2026 lag sie 6,4 % unter dem Hoch.
 
 - Kurs aktuell: {{price:apd}}
+- Marktwert: {{mcap:apd}} ({{rank:apd}} unter den größten Unternehmen der Welt auf WhatIfStack)
+- Rekordhoch: {{ath:apd}} ({{athd:apd}}), {{fromath:apd}} davon entfernt
 - 10 $ pro Tag über 10 Jahre: {{dca:apd:10}} bei {{dcainv:10}} Einsatz ({{dcaroi:apd:10}})
 
 ## Konkurrenten

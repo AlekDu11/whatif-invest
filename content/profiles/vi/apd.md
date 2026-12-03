@@ -1,7 +1,7 @@
 ---
 title: Air Products (APD) giải thích: nhà sản xuất khí công nghiệp từ bỏ các canh bạc hydro lớn
 description: Air Products bằng ngôn ngữ đơn giản: doanh số 13,0 tỷ USD năm tài chính 2026, 3,2 tỷ USD chi phí rút khỏi dự án năng lượng sạch, các con số và rủi ro.
-date: 2026-11-19
+date: 2026-12-04
 kind: analysis
 ---
 **Air Products** sản xuất những loại khí mà công nghiệp không thể thiếu: oxy cho nhà máy thép và bệnh viện, nitơ cho đóng gói thực phẩm và nhà máy chip, hydro cho nhà máy lọc dầu, heli cho máy chụp MRI. Công ty thường xây nhà máy ngay cạnh một khách hàng lớn và dẫn khí bằng đường ống theo hợp đồng dài hạn. Có trụ sở tại Pennsylvania, đây là một trong những công ty khí công nghiệp lớn nhất thế giới.
@@ -10,7 +10,7 @@ kind: analysis
 > - Năm tài chính 2026 (đến 30/9): doanh số 13,0 tỷ USD, tăng 8%; EPS điều chỉnh 13,45 USD, tăng 12%.
 > - Rút khỏi các dự án năng lượng sạch ở Louisiana và Arizona tốn khoảng 3,2 tỷ USD chi phí trước thuế, nên EPS theo GAAP chỉ còn 2,39 USD.
 > - Chi đầu tư bị cắt 1,8 tỷ USD, xuống 3,3 tỷ USD; dự báo năm tài chính 2027 là EPS điều chỉnh 14,15–14,50 USD.
-> - Cổ phiếu lập kỷ lục 338,07 USD vào tháng 2/2025 và đã hai lần giảm hơn 30% kể từ cuối năm 2022.
+> - Cổ phiếu hai lần giảm hơn 30%: giảm 33,8% từ tháng 12/2022 đến tháng 2/2024 và 31,7% từ tháng 2 đến tháng 12/2025.
 
 ## Air Products kiếm tiền thế nào
 
@@ -27,6 +27,8 @@ Các con số theo GAAP trông yếu hơn nhiều do việc rút lui khỏi năn
 Nhiều năm liền Air Products là cổ phiếu tăng trưởng đều đặn. Đợt giảm tệ nhất trong lịch sử hiện đại của nó xảy ra năm 2008, khi cổ phiếu mất 60,7% từ tháng 6 đến tháng 11. Từ tháng 12/2022 đến tháng 2/2024, cổ phiếu giảm 33,8% khi nhà đầu tư ngày càng lo ngại về hàng tỷ USD đổ vào các dự án hydro lớn. Đầu năm 2025, nhà đầu tư chủ động Mantle Ridge, nắm cổ phần khoảng 1,3 tỷ USD, đã thúc đẩy thay đổi: CEO lâu năm Seifi Ghasemi (điều hành từ 2014) ra đi, và cựu lãnh đạo Linde Eduardo Menezes tiếp quản từ ngày 7/2/2025. Vài ngày trước đó cổ phiếu đạt giá đóng cửa kỷ lục 338,07 USD, sau đó giảm 31,7% đến tháng 12/2025 rồi hồi phục; ngày 30/10/2026 cổ phiếu thấp hơn đỉnh 6,4%.
 
 - Giá hôm nay: {{price:apd}}
+- Vốn hóa thị trường: {{mcap:apd}} ({{rank:apd}} trong số các công ty lớn nhất thế giới trên WhatIfStack)
+- Đỉnh kỷ lục: {{ath:apd}} ({{athd:apd}}), cách đỉnh {{fromath:apd}}
 - 10 USD mỗi ngày trong 10 năm: {{dca:apd:10}} từ {{dcainv:10}} đã đầu tư ({{dcaroi:apd:10}})
 
 ## Đối thủ
