@@ -1,0 +1,36 @@
+---
+title: Perché il bitcoin scende oggi? BTC sotto 53.000 $ tra paura quantistica e Fed
+description: Perché il bitcoin scende oggi? Il 3 dicembre BTC ha perso circa l'11%, verso 52.000 $, dopo un avviso della NSA sulla crittografia e voci di un rialzo dei tassi della Fed.
+date: 2026-12-03 12:20
+tags: movers, bitcoin, markets
+assets: btc, eth
+---
+Il bitcoin crolla oggi perché sono arrivate due paure insieme: un avviso del governo USA che ha fatto temere per la crittografia che protegge i wallet bitcoin e nuove voci su un forte rialzo dei tassi della Fed. Giovedì 3 dicembre, dopo la mezzanotte UTC, BTC è sceso fino a circa l'11%, verso 52.000 $ — sotto il minimo di novembre intorno a 55.000 $. Ether e XRP hanno perso circa il 10%.
+
+## Perché il bitcoin scende oggi?
+
+- **L'avviso sulla crittografia (2 dicembre).** NSA, CISA e l'ufficio cyber della Casa Bianca hanno detto che alcune aziende di IA hanno segnalato in privato scoperte che riguardano parte della crittografia in uso oggi. Nessuna minaccia immediata e diffusa, ma le organizzazioni devono accelerare il passaggio alla crittografia resistente ai computer quantistici. Il bitcoin non è stato nominato.
+- **Perché ha spaventato il mercato cripto.** I wallet bitcoin usano la crittografia a curve ellittiche, proprio il tipo di matematica di cui parlano gli avvisi. Alcuni noti sviluppatori bitcoin hanno detto di aver venduto e alcuni wallet molto vecchi, del 2009, hanno spostato fondi, riporta CoinDesk.
+- **Paura dei tassi.** Si torna a parlare di un rialzo di 0,5 punti alla riunione Fed dell'8–9 dicembre, e il rendimento del Treasury USA a 10 anni è tornato sopra il 5%.
+- **Vendite forzate.** Oltre 1,4 miliardi di dollari di scommesse a leva sono stati liquidati in 24 ore, circa il 90% scommesse al rialzo, secondo CoinGlass.
+
+Nota positiva: gli ETF bitcoin spot USA hanno raccolto circa 190 milioni di dollari il 2 dicembre, chiudendo una serie di 10 giorni di deflussi per circa 4,2 miliardi.
+
+## I numeri adesso
+
+Il bitcoin vale {{price:btc}}, {{chg1y:btc}} in 12 mesi. Il record è {{ath:btc}} ({{athd:btc}}). Ether: {{price:eth}}. Quanto dista ogni grande criptovaluta dal suo massimo? Guarda la nostra [pagina sulla distanza dal record]({lang}/ath/).
+
+{{whales:BTC}}
+Cosa fanno i trader più grandi? Posizioni long e short delle balene su BTC, in diretta: [tracker delle balene Hyperliquid]({lang}/trading/hyperliquid/).
+
+## Cosa significa se compri regolarmente
+
+Chi ha messo 10 $ al giorno nel bitcoin per 5 anni ha investito {{dcainv:5}} e oggi ha {{dca:btc:5}} ({{dcaroi:btc:5}}). Giornate così abbassano il prezzo medio di chi accumula, ma mostrano anche quanto possono essere profonde le cadute del bitcoin, e la questione quantistica non ha una risposta rapida. È storia, non una previsione — confronta il bitcoin con azioni e oro nel [calcolatore PAC]({lang}/compare/).
+
+## Fonti
+- [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
+- [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
+- [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
+- [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+
+*Non è un consiglio di investimento.*

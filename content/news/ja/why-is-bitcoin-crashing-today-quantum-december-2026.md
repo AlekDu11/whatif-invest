@@ -1,0 +1,36 @@
+---
+title: ビットコイン 暴落 理由：BTCが5万3000ドル割れ、量子リスクとFRB利上げ懸念
+description: ビットコイン暴落の理由：12月3日、NSAの暗号に関する警告とFRBの大幅利上げ観測を受け、BTCは約11%下落し5万2000ドル近くに。
+date: 2026-12-03 12:20
+tags: movers, bitcoin, markets
+assets: btc, eth
+---
+ビットコインが今日急落しているのは、2つの不安が同時に広がったためです。ビットコインのウォレットを守る暗号技術への不安をかき立てた米政府の警告と、FRBの大幅利上げ観測の再燃です。12月3日（木）、UTCの午前0時以降、BTCは最大約11%下落して5万2000ドル近くまで下げ、11月の安値（約5万5000ドル）を割り込みました。イーサとXRPも約10%下落しています。
+
+## ビットコインはなぜ今日暴落しているのか？
+
+- **暗号に関する警告（12月2日）。** NSA、CISA、ホワイトハウスのサイバー部局は、AI企業が現在使われている暗号の一部に影響する発見を非公開で報告したと発表しました。直ちに広範な脅威はないとしつつ、量子耐性暗号への移行を急ぐよう求めています。ビットコインへの言及はありません。
+- **暗号資産市場が動揺した理由。** ビットコインのウォレットは楕円曲線暗号で守られており、まさに警告が対象とする種類の数学です。CoinDeskによると、著名なビットコイン開発者の一部が保有分を売ったと明かし、2009年ごろの非常に古いウォレットからも資金が移されました。
+- **金利への不安。** 12月8〜9日のFOMCで0.5ポイント利上げとの観測が再び浮上し、米10年債利回りは再び5%を超えました。
+- **強制的な売り。** CoinGlassによると、24時間で14億ドルを超えるレバレッジ取引が清算され、その約9割が買いポジションでした。
+
+明るい材料もあります。米国の現物ビットコインETFには12月2日に約1億9000万ドルが流入し、約42億ドルに上った10日連続の流出が止まりました。
+
+## 現在の数字
+
+ビットコインは{{price:btc}}、12カ月で{{chg1y:btc}}。過去最高値は{{ath:btc}}（{{athd:btc}}）。イーサ：{{price:eth}}。主要コインが最高値からどれだけ下にあるかは[最高値からの距離ページ]({lang}/ath/)で確認できます。
+
+{{whales:BTC}}
+大口トレーダーは何をしているのか？BTCのクジラのロング・ショートをリアルタイムで：[Hyperliquidクジラトラッカー]({lang}/trading/hyperliquid/)。
+
+## 積立投資をしている人にとっての意味
+
+5年間毎日10ドルずつビットコインを買った人は{{dcainv:5}}を投じ、現在{{dca:btc:5}}（{{dcaroi:btc:5}}）を保有しています。こうした日は積立の平均取得価格を下げますが、ビットコインの下落がどれほど深くなり得るかも示しており、量子の問題にすぐ答えは出ません。これは過去の実績であり予測ではありません。ビットコインを株や金と[積立計算ツール]({lang}/compare/)で比べてみてください。
+
+## 出典
+- [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
+- [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
+- [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
+- [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+
+*投資助言ではありません。*

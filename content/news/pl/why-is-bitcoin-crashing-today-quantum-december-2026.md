@@ -1,0 +1,36 @@
+---
+title: Dlaczego bitcoin spada dziś? BTC poniżej 53 000 $ przez strach kwantowy i Fed
+description: Dlaczego bitcoin spada dziś? 3 grudnia BTC stracił ok. 11%, do około 52 000 $, po ostrzeżeniu NSA w sprawie szyfrowania i spekulacjach o podwyżce stóp przez Fed.
+date: 2026-12-03 12:20
+tags: movers, bitcoin, markets
+assets: btc, eth
+---
+Bitcoin dziś gwałtownie spada, bo zbiegły się dwa lęki: ostrzeżenie rządu USA, które wzbudziło obawy o szyfrowanie chroniące portfele bitcoina, i nowe spekulacje o dużej podwyżce stóp przez Fed. W czwartek 3 grudnia, po północy UTC, BTC tracił nawet ok. 11%, schodząc do około 52 000 $ — poniżej listopadowego dołka w okolicach 55 000 $. Ether i XRP straciły około 10%.
+
+## Dlaczego bitcoin spada dziś?
+
+- **Ostrzeżenie o szyfrowaniu (2 grudnia).** NSA, CISA i biuro ds. cyberbezpieczeństwa Białego Domu poinformowały, że firmy AI poufnie zgłosiły odkrycia dotyczące części używanej dziś kryptografii. Nie ma natychmiastowego, powszechnego zagrożenia, ale organizacje mają szybciej przechodzić na szyfrowanie odporne na komputery kwantowe. Bitcoina nie wymieniono.
+- **Dlaczego wystraszyło to rynek krypto.** Portfele bitcoina są chronione kryptografią krzywych eliptycznych — właśnie taką matematyką, o której mowa. Kilku znanych deweloperów bitcoina przyznało, że sprzedało monety, a bardzo stare portfele z 2009 roku przesunęły środki, podaje CoinDesk.
+- **Strach przed stopami.** Wróciły rozmowy o podwyżce o 0,5 pkt proc. na posiedzeniu Fed 8–9 grudnia, a rentowność 10-letnich obligacji USA znów przekracza 5%.
+- **Wymuszona sprzedaż.** W ciągu 24 godzin zlikwidowano ponad 1,4 mld $ lewarowanych zakładów, ok. 90% z nich to zakłady na wzrost (CoinGlass).
+
+Dobra wiadomość: do amerykańskich spotowych ETF na bitcoina wpłynęło 2 grudnia ok. 190 mln $, co przerwało 10-dniową serię odpływów na ok. 4,2 mld $.
+
+## Liczby teraz
+
+Bitcoin kosztuje {{price:btc}}, {{chg1y:btc}} w 12 miesięcy. Rekord to {{ath:btc}} ({{athd:btc}}). Ether: {{price:eth}}. Jak daleko każda duża kryptowaluta jest od szczytu — zobacz na naszej [stronie odległości od rekordu]({lang}/ath/).
+
+{{whales:BTC}}
+Co robią najwięksi traderzy? Pozycje długie i krótkie wielorybów na BTC na żywo: [tracker wielorybów Hyperliquid]({lang}/trading/hyperliquid/).
+
+## Co to oznacza, jeśli kupujesz regularnie
+
+Kto przez 5 lat wkładał 10 $ dziennie w bitcoina, zainwestował {{dcainv:5}} i ma teraz {{dca:btc:5}} ({{dcaroi:btc:5}}). Takie dni obniżają średnią cenę regularnym kupującym, ale pokazują też, jak głębokie bywają spadki bitcoina, a na pytanie o komputery kwantowe nie ma szybkiej odpowiedzi. To historia, nie prognoza — porównaj bitcoina z akcjami i złotem w [kalkulatorze DCA]({lang}/compare/).
+
+## Źródła
+- [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
+- [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
+- [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
+- [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+
+*To nie jest porada inwestycyjna.*

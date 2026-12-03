@@ -1,0 +1,36 @@
+---
+title: 비트코인 오늘 왜 폭락? BTC 5만3000달러 붕괴, 양자 공포와 연준 우려
+description: 비트코인 오늘 왜 폭락했나? 12월 3일 NSA의 암호화 경고와 연준 대폭 금리 인상설에 BTC가 약 11% 떨어져 5만2000달러 부근까지 밀렸다.
+date: 2026-12-03 12:20
+tags: movers, bitcoin, markets
+assets: btc, eth
+---
+비트코인이 오늘 폭락한 것은 두 가지 공포가 한꺼번에 왔기 때문입니다. 비트코인 지갑을 지키는 암호 기술에 대한 걱정을 불러온 미국 정부의 경고, 그리고 연준의 대폭 금리 인상설 재부상입니다. 12월 3일(목) UTC 자정 이후 BTC는 최대 약 11% 떨어져 5만2000달러 부근까지 밀렸고, 11월 저점(약 5만5000달러)을 깨고 내려갔습니다. 이더와 XRP도 약 10% 하락했습니다.
+
+## 비트코인 오늘 왜 떨어지나?
+
+- **암호화 경고(12월 2일).** NSA, CISA, 백악관 사이버국은 AI 기업들이 현재 쓰이는 암호의 일부에 영향을 주는 발견을 비공개로 보고했다고 밝혔습니다. 당장 광범위한 위협은 아니지만, 양자 내성 암호로의 전환을 서두르라고 권고했습니다. 비트코인은 언급되지 않았습니다.
+- **코인 시장이 놀란 이유.** 비트코인 지갑은 타원곡선 암호로 보호되는데, 바로 이번 경고가 다루는 종류의 수학입니다. CoinDesk에 따르면 유명 비트코인 개발자 몇 명이 코인을 팔았다고 밝혔고, 2009년 무렵의 아주 오래된 지갑에서도 코인이 옮겨졌습니다.
+- **금리 공포.** 12월 8~9일 연준 회의에서 0.5%포인트 인상 가능성이 다시 거론되고, 미국 10년물 국채 금리가 다시 5%를 넘었습니다.
+- **강제 매도.** CoinGlass에 따르면 24시간 동안 14억 달러가 넘는 레버리지 포지션이 청산됐고, 그중 약 90%가 상승 베팅이었습니다.
+
+긍정적인 소식도 있습니다. 미국 현물 비트코인 ETF에 12월 2일 약 1억9000만 달러가 들어와 약 42억 달러 규모의 10일 연속 유출이 멈췄습니다.
+
+## 지금의 숫자
+
+비트코인은 {{price:btc}}, 12개월 기준 {{chg1y:btc}}입니다. 사상 최고가는 {{ath:btc}}({{athd:btc}}). 이더: {{price:eth}}. 주요 코인이 고점에서 얼마나 떨어져 있는지는 [최고가 대비 페이지]({lang}/ath/)에서 확인하세요.
+
+{{whales:BTC}}
+큰손 트레이더들은 무엇을 하고 있을까? BTC 고래의 롱·숏 포지션 실시간: [Hyperliquid 고래 추적기]({lang}/trading/hyperliquid/).
+
+## 꾸준히 사는 사람에게 의미
+
+5년 동안 매일 10달러씩 비트코인을 산 사람은 {{dcainv:5}}를 넣었고 지금 {{dca:btc:5}}({{dcaroi:btc:5}})를 갖고 있습니다. 이런 날은 적립식 투자자의 평균 매입가를 낮추지만, 비트코인 하락이 얼마나 깊을 수 있는지도 보여 주며 양자 문제에는 빠른 답이 없습니다. 이것은 과거 기록이지 예측이 아닙니다. [적립식 계산기]({lang}/compare/)에서 비트코인을 주식, 금과 비교해 보세요.
+
+## 출처
+- [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
+- [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
+- [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
+- [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+
+*투자 조언이 아닙니다.*

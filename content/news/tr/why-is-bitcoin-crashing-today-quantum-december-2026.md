@@ -1,0 +1,36 @@
+---
+title: Bitcoin bugün neden düşüyor? BTC kuantum ve Fed korkusuyla 53.000 doların altında
+description: Bitcoin bugün neden düşüyor? 3 Aralık'ta BTC, NSA'nın şifreleme uyarısı ve Fed faiz artırımı konuşmaları sonrası yaklaşık %11 düşerek 52.000 dolara indi.
+date: 2026-12-03 12:20
+tags: movers, bitcoin, markets
+assets: btc, eth
+---
+Bitcoin bugün sert düşüyor çünkü iki korku aynı anda geldi: bitcoin cüzdanlarını koruyan şifreleme hakkında endişe yaratan bir ABD hükümeti uyarısı ve Fed'in büyük bir faiz artırımına gidebileceğine dair yeni konuşmalar. 3 Aralık Perşembe günü UTC gece yarısından sonra BTC yaklaşık %11'e kadar düşerek 52.000 dolar civarına indi — kasımdaki yaklaşık 55.000 dolarlık dibin altına. Ether ve XRP yaklaşık %10 kaybetti.
+
+## Bitcoin bugün neden düşüyor?
+
+- **Şifreleme uyarısı (2 Aralık).** NSA, CISA ve Beyaz Saray siber ofisi, yapay zekâ şirketlerinin bugün kullanılan kriptografinin bir kısmını etkileyen keşifleri gizlice bildirdiğini açıkladı. Ani ve yaygın bir tehdit olmadığını, ancak kuantuma dayanıklı şifrelemeye geçişin hızlandırılması gerektiğini söylediler. Bitcoin'in adı geçmedi.
+- **Kripto piyasası neden korktu?** Bitcoin cüzdanları eliptik eğri kriptografisiyle korunuyor; uyarıların konusu tam da bu tür matematik. CoinDesk'e göre bazı tanınmış bitcoin geliştiricileri coin sattığını söyledi, 2009'dan kalma çok eski cüzdanlar da fon taşıdı.
+- **Faiz korkusu.** Fed'in 8–9 Aralık toplantısında 0,5 puanlık artış konuşmaları geri döndü, ABD 10 yıllık tahvil faizi yeniden %5'in üzerine çıktı.
+- **Zorunlu satışlar.** CoinGlass verilerine göre 24 saatte 1,4 milyar doları aşan kaldıraçlı pozisyon tasfiye edildi; yaklaşık %90'ı yükseliş bahsiydi.
+
+Olumlu tarafı: ABD spot bitcoin ETF'lerine 2 Aralık'ta yaklaşık 190 milyon dolar girdi ve yaklaşık 4,2 milyar dolarlık 10 günlük çıkış serisi sona erdi.
+
+## Şu anki rakamlar
+
+Bitcoin {{price:btc}} seviyesinde, 12 ayda {{chg1y:btc}}. Rekoru {{ath:btc}} ({{athd:btc}}). Ether: {{price:eth}}. Her büyük coinin zirvesinden ne kadar uzakta olduğunu [rekordan uzaklık sayfamızda]({lang}/ath/) görün.
+
+{{whales:BTC}}
+En büyük trader'lar ne yapıyor? Balinaların BTC'deki long ve short pozisyonları canlı: [Hyperliquid balina takipçisi]({lang}/trading/hyperliquid/).
+
+## Düzenli alım yapanlar için anlamı
+
+5 yıl boyunca her gün bitcoine 10 dolar koyan biri {{dcainv:5}} yatırdı ve şu an {{dca:btc:5}} değerinde varlığa sahip ({{dcaroi:btc:5}}). Böyle günler düzenli alıcıların ortalama maliyetini düşürür, ama bitcoinin ne kadar derin düşebileceğini de gösterir; kuantum sorusunun da hızlı bir cevabı yok. Bu geçmiş, tahmin değil — bitcoini hisse ve altınla [DCA hesaplayıcısında]({lang}/compare/) karşılaştırın.
+
+## Kaynaklar
+- [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
+- [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
+- [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
+- [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+
+*Yatırım tavsiyesi değildir.*

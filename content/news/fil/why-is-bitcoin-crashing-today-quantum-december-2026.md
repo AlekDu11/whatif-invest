@@ -1,0 +1,36 @@
+---
+title: Bakit bumabagsak ang bitcoin ngayon? BTC bumaba sa $53,000 dahil sa quantum at Fed
+description: Bakit bumabagsak ang bitcoin ngayon? Noong Disyembre 3, bumaba ang BTC nang mga 11% malapit sa $52,000 matapos ang babala ng NSA sa encryption at usap-usapang pagtaas ng Fed rate.
+date: 2026-12-03 12:20
+tags: movers, bitcoin, markets
+assets: btc, eth
+---
+Bumabagsak ang bitcoin ngayon dahil dalawang takot ang sabay na dumating: isang babala ng gobyerno ng US na nagpaalala sa merkado tungkol sa encryption na nagpoprotekta sa mga bitcoin wallet, at bagong usapan na maaaring malaki ang itaas ng Fed sa interest rate. Noong Huwebes, Disyembre 3, pagkalipas ng hatinggabi UTC, bumagsak ang BTC nang hanggang mga 11% malapit sa $52,000 — mas mababa sa pinakamababang presyo noong Nobyembre na mga $55,000. Bumaba rin nang mga 10% ang Ether at XRP.
+
+## Bakit bumabagsak ang bitcoin ngayon?
+
+- **Babala sa encryption (Disyembre 2).** Sinabi ng NSA, CISA at cyber office ng White House na palihim na nag-ulat ang mga AI company ng mga tuklas na tumatama sa ilang cryptography na gamit ngayon. Wala raw agarang malawak na banta, pero dapat bilisan ang paglipat sa quantum-resistant na encryption. Hindi binanggit ang bitcoin.
+- **Bakit natakot ang crypto market.** Ang mga bitcoin wallet ay protektado ng elliptic-curve cryptography — mismong uri ng math na tinutukoy ng babala. Ayon sa CoinDesk, ilang kilalang bitcoin developer ang nagsabing nagbenta sila, at gumalaw ang ilang napakatandang wallet mula 2009.
+- **Takot sa interest rate.** Bumalik ang usapan ng 0.5-point na pagtaas sa pulong ng Fed sa Disyembre 8–9, at muling lumampas sa 5% ang yield ng 10-year US Treasury.
+- **Sapilitang bentahan.** Mahigit $1.4 bilyong leveraged na taya ang na-liquidate sa loob ng 24 oras, mga 90% ay taya sa pagtaas, ayon sa CoinGlass.
+
+Magandang balita: pumasok ang mga $190 milyon sa US spot bitcoin ETFs noong Disyembre 2, na tumapos sa 10 araw na paglabas ng pera na mga $4.2 bilyon.
+
+## Ang mga numero ngayon
+
+Ang bitcoin ay nasa {{price:btc}}, {{chg1y:btc}} sa loob ng 12 buwan. Ang record nito ay {{ath:btc}} ({{athd:btc}}). Ether: {{price:eth}}. Tingnan kung gaano kalayo ang bawat malaking coin sa tuktok nito sa aming [pahina ng layo mula sa record]({lang}/ath/).
+
+{{whales:BTC}}
+Ano ang ginagawa ng pinakamalalaking trader? Long at short na posisyon ng mga whale sa BTC, live: [Hyperliquid whale tracker]({lang}/trading/hyperliquid/).
+
+## Ano ang ibig sabihin kung regular kang bumibili
+
+Ang naglagay ng $10 kada araw sa bitcoin sa loob ng 5 taon ay nag-invest ng {{dcainv:5}} at may hawak ngayon na {{dca:btc:5}} ({{dcaroi:btc:5}}). Pinabababa ng ganitong mga araw ang average na presyo ng regular na bumibili, pero ipinapakita rin kung gaano kalalim bumagsak ang bitcoin, at walang mabilis na sagot sa tanong ng quantum. Kasaysayan ito, hindi hula — ihambing ang bitcoin sa stocks at ginto sa [DCA calculator]({lang}/compare/).
+
+## Mga pinagkunan
+- [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
+- [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
+- [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
+- [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+
+*Hindi ito payo sa pamumuhunan.*
