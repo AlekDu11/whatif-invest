@@ -45,3 +45,43 @@ _HUB = {  # hub only (other languages)
 }
 for _l, (_n, _h, _ld, _a, _b, _no, _g) in _HUB.items():
     MCO[_l] = dict(MCO['en'], nav=_n, hub_h1=_h, hub_lead=_ld, a=_a, b=_b, note=_no, go=_g, more=MCO['en']['more'])
+
+# Asset pages (owner 2026-12-03): under the description, «what if A were as big as …» — live lines linking to the pair pages.
+# MCOA[lang] = (heading, link to the hub); the line itself is MCO[lang]['lead'] (hub-only languages get their own lead below).
+MCOA = {
+    'en': ('What if {a} were as big as…', 'Compare with any asset'),
+    'uk': ('А якби {a} був таким великим, як…', 'Порівняти з будь-яким активом'),
+    'ru': ('А если бы {a} был таким же большим, как…', 'Сравнить с любым активом'),
+    'es': ('¿Y si {a} fuera tan grande como…?', 'Comparar con cualquier activo'),
+    'pt': ('E se {a} fosse tão grande quanto…', 'Comparar com qualquer ativo'),
+    'de': ('Was wäre, wenn {a} so groß wäre wie…', 'Mit jedem Wert vergleichen'),
+    'tr': ('{a} şu kadar büyük olsaydı…', 'Herhangi bir varlıkla karşılaştır'),
+    'ja': ('もし{a}が…と同じ規模なら', '好きな銘柄と比べる'),
+    'hi': ('अगर {a} इतना बड़ा होता…', 'किसी भी एसेट से तुलना करें'),
+    'fr': ('Et si {a} était aussi gros que…', 'Comparer avec n\'importe quel actif'),
+    'it': ('E se {a} fosse grande quanto…', 'Confronta con qualsiasi asset'),
+    'pl': ('A gdyby {a} był tak duży jak…', 'Porównaj z dowolnym aktywem'),
+    'nl': ('Wat als {a} zo groot was als…', 'Vergelijk met elke asset'),
+    'id': ('Bagaimana jika {a} sebesar…', 'Bandingkan dengan aset apa pun'),
+    'vi': ('Nếu {a} lớn như…', 'So sánh với bất kỳ tài sản nào'),
+    'th': ('ถ้า {a} ใหญ่เท่ากับ…', 'เปรียบเทียบกับสินทรัพย์ใดก็ได้'),
+    'ko': ('{a}가 …만큼 크다면', '어떤 자산과도 비교하기'),
+    'zh': ('如果{a}和……一样大', '与任意资产比较'),
+    'ar': ('ماذا لو كان {a} بحجم…', 'قارن بأي أصل'),
+    'fil': ('Paano kung kasinglaki ng… ang {a}', 'Ikumpara sa kahit anong asset'),
+}
+_LEAD = {
+    'fr': 'Si {a} valait autant que {b}, un {ta} coûterait {p}, soit {x} le prix actuel.',
+    'it': 'Se {a} valesse quanto {b}, un {ta} costerebbe {p}, cioè {x} il prezzo di oggi.',
+    'pl': 'Gdyby {a} był wart tyle co {b}, jeden {ta} kosztowałby {p} — to {x} dzisiejszej ceny.',
+    'nl': 'Als {a} evenveel waard was als {b}, zou één {ta} {p} kosten — {x} de koers van vandaag.',
+    'id': 'Jika {a} bernilai sama dengan {b}, satu {ta} akan seharga {p} — {x} dari harga hari ini.',
+    'vi': 'Nếu {a} có giá trị bằng {b}, một {ta} sẽ có giá {p}, tức {x} so với giá hôm nay.',
+    'th': 'ถ้า {a} มีมูลค่าเท่ากับ {b} ราคา 1 {ta} จะเป็น {p} หรือ {x} ของราคาวันนี้',
+    'ko': '{a}의 가치가 {b}와 같다면 1 {ta}의 가격은 {p}, 오늘 가격의 {x}입니다.',
+    'zh': '如果{a}的市值和{b}一样，1 {ta}将值{p}，是今天价格的{x}。',
+    'ar': 'لو كانت قيمة {a} مثل {b}، لكان سعر {ta} واحد {p}، أي {x} من سعر اليوم.',
+    'fil': 'Kung kasinghalaga ng {b} ang {a}, ang isang {ta} ay nagkakahalaga ng {p} — {x} ng presyo ngayon.',
+}
+for _l, _v in _LEAD.items():
+    MCO[_l]['lead'] = _v

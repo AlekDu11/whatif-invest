@@ -51,7 +51,7 @@ from i18n_lcx import LCX  # noqa: E402
 from i18n_trd import TRDW, TRD  # noqa: E402
 from i18n_side import SIDE, ATHX, ATHN, ATHC  # noqa: E402
 from i18n_memcx import MEMCX  # noqa: E402
-from i18n_mco import MCO, MCO_LANGS  # noqa: E402
+from i18n_mco import MCO, MCO_LANGS, MCOA  # noqa: E402
 from i18n_offer import OFFER_TGW  # noqa: E402
 from i18n_lc import LC, LC_CT  # noqa: E402
 from i18n_mem6 import MEM6  # noqa: E402
@@ -2471,6 +2471,68 @@ def mco_box(lang, a, b):
             f'<p class="muted mcon" data-nt="{esc(M["note"])}">{esc(M["note"].format(a=nm(A[a], lang)))}</p></div>')
 
 
+_MCO_SET = None
+_MCO_POOL = {}
+
+
+def mco_targets(aid, k=5):
+    """Who to compare an asset with (owner 2026-12-03, «sorted smartly»): only BIGGER assets — the next one up (realistic),
+    a few steps up, the leader of its group (crypto: ETH/BTC; stocks: the sector leader) and one giant from the other world."""
+    a = A[aid]
+    if a['cat'] not in ('crypto', 'stock') or a.get('stable') or not mco_sup(aid):
+        return []
+    ma = _mc(aid)
+    if not ma:
+        return []
+    if a['cat'] not in _MCO_POOL:
+        _MCO_POOL[a['cat']] = sorted([i for i in A if A[i]['cat'] == a['cat'] and not A[i].get('stable') and mco_sup(i) and _mc(i)], key=lambda i: -_mc(i))
+    pool = _MCO_POOL[a['cat']]
+    big = [i for i in pool if _mc(i) > ma * 1.05]
+    cand = []
+    if a['cat'] == 'crypto':
+        if big:
+            cand += [big[-1]] + ([big[-4]] if len(big) >= 4 else []) + ([big[min(len(big) - 1, 9)]] if len(big) > 12 else [])
+        cand += ['eth', 'btc', 'nvda', 'aapl', 'msft']
+    else:
+        sec = (stock_stats(a) or {}).get('sec')
+        bs = [i for i in big if sec and (stock_stats(A[i]) or {}).get('sec') == sec]
+        if bs:
+            cand += [bs[-1], bs[0]]
+        if big:
+            cand += [big[-1]] + ([big[-4]] if len(big) >= 4 else [])
+        cand += ['nvda', 'aapl', 'msft', 'btc']
+    out = []
+    for i in cand:
+        if i in A and i != aid and i not in out and mco_sup(i) and _mc(i) > ma * 1.05:
+            out.append(i)
+    return sorted(out[:k], key=_mc)   # smallest step first: next one up → … → the giants
+
+
+def mco_asset_block(lang, aid):
+    """«What if A were as big as B» lines under the asset description; numbers live (data-mco, same calc as /market-cap-of/)."""
+    global _MCO_SET
+    ts = mco_targets(aid)
+    if not ts:
+        return ''
+    if _MCO_SET is None:
+        _MCO_SET = set(MCO_PAIRS)
+    M, H = MCO[lang], MCOA[lang]
+    a, sa, pa = A[aid], mco_sup(aid), METRICS[aid]['price']
+    na = esc(nm(a, lang))
+    rows = ''
+    for b in ts:
+        sb = mco_sup(b)
+        pif = METRICS[b]['price'] * sb / sa
+        x = pif / pa
+        href = url(lang, f'market-cap-of/{aid}/{b}') if lang in MCO_LANGS and (aid, b) in _MCO_SET else url(lang, 'market-cap-of') + f'?a={aid}&b={b}'
+        txt = esc(M['lead']).format(a=na, b=f'<b>{esc(nm(A[b], lang))}</b>', ta=esc(a['tk']), p=f'<strong class="good" data-mcov>{price(pif)}</strong>',
+                                    x=f'<em data-mcox>×{_num(x, 2 if x < 10 else 1)}</em>')
+        rows += (f'<a class="mcoar" href="{href}" data-mco="{aid}" data-b="{b}" data-sa="{sa:.6g}" data-sb="{sb:.6g}">'
+                 f'<span class="mcoi">{icon(a)}{icon(A[b])}</span><span class="mcot2">{txt}</span><i>→</i></a>')
+    return (f'<section class="card section mcoa"><h2>⚖️ {esc(H[0].format(a=nm(a, lang)))}</h2>{rows}'
+            f'<p><a class="more" href="{url(lang, "market-cap-of")}?a={aid}">{esc(H[1])} →</a></p></section>')
+
+
 def mco_picker(lang, a, b):
     """two asset pickers (button → panel with search, Crypto/Stocks tabs, icon list) and a swap button; filled by app.js from WIX.IDX + mco.json."""
     M, u = MCO[lang], TR[lang]['ui']
@@ -3911,7 +3973,7 @@ def asset(aid, lang, ver):
         lead_top = f'<p class="lead" style="margin-top:10px">{ml}{"" if lang in ("ja", "zh") else "."}</p>'
     else:
         lead_top = dca_lead
-    body = (f'{head}{lead_top}{hot_block(lang, aid)}<div class="chartside section">{tv}{side_block(lang, aid)}</div>{qconv(lang, aid)}{(whale_box(lang, hl_coin(aid)) if hl_coin(aid) else '') if cr else ''}{coin_markets_block(lang, aid) if cr else ""}{'' if 'timeline' in tech_news else hot_more(lang, aid)}{stock_block(lang, aid)}{analysis_block(lang, aid)}{offer_card(lang, 'asset-' + aid) if cr else ''}{'' if cr or analysis_block(lang, aid) else xoffer_ph(lang)}{tg_card(lang, 'asset-' + a['cat'])}{dca_lead if cr else ""}{dviz}{long_block(lang, aid)}{seas_block(lang, aid)}{calc_block(lang)}{tech_news}{"" if cr else coin_markets_block(lang, aid)}'
+    body = (f'{head}{lead_top}{hot_block(lang, aid)}<div class="chartside section">{tv}{side_block(lang, aid)}</div>{qconv(lang, aid)}{mco_asset_block(lang, aid)}{(whale_box(lang, hl_coin(aid)) if hl_coin(aid) else '') if cr else ''}{coin_markets_block(lang, aid) if cr else ""}{'' if 'timeline' in tech_news else hot_more(lang, aid)}{stock_block(lang, aid)}{analysis_block(lang, aid)}{offer_card(lang, 'asset-' + aid) if cr else ''}{'' if cr or analysis_block(lang, aid) else xoffer_ph(lang)}{tg_card(lang, 'asset-' + a['cat'])}{dca_lead if cr else ""}{dviz}{long_block(lang, aid)}{seas_block(lang, aid)}{calc_block(lang)}{tech_news}{"" if cr else coin_markets_block(lang, aid)}'
             f'<div class="cols2 section"><section class="card"><h2>{S["a_periods"].format(**fe)}</h2>{ptable}</section>'
             f'<section class="card faq"><h2>{S["faq"]}</h2>' + ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(x)}</p></details>' for q, x in faq) + '</section></div>'
             + (f'<section class="section">{table_block(lang, peers, esc(KS[lang]["peers"]), interactive=False)}</section>' if (peers := stock_peers(aid)) else '') +

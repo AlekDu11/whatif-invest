@@ -2207,6 +2207,8 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
       q.oninput=fill; q.onkeydown=e=>{ if(e.key==='Enter'){ const f=list.querySelector('button'); if(f) f.click() } else if(e.key==='Escape'){ dd.hidden=true; el.classList.remove('open') } };
       list.onclick=e=>{ const b=e.target.closest('button[data-i]'); if(!b) return; sel[k]=b.dataset.i; if(sel.a===sel.b){ const o=k==='a'?'b':'a'; sel[o]=L.find(x=>x.i!==sel[k]).i; btn(o) } btn(k); dd.hidden=true; el.classList.remove('open'); pk.dataset.moved=1; draw() } });
     pk.querySelector('.mcosw').onclick=()=>{ [sel.a,sel.b]=[sel.b,sel.a]; btn('a'); btn('b'); pk.dataset.moved=1; draw() };
+    try{ const q=new URLSearchParams(location.search), qa=q.get('a'), qb=q.get('b');   // links from asset pages: ?a=<id>[&b=<id>]
+      if(qa&&S[qa]&&X.BYID[qa]){ sel.a=qa; if(qb&&S[qb]&&X.BYID[qb]&&qb!==qa) sel.b=qb; else if(sel.b===qa) sel.b=qa==='btc'?'nvda':'btc'; btn('a'); btn('b'); pk.dataset.moved=1; draw() } }catch(e){}
     document.addEventListener('click',()=>{ pk.querySelectorAll('.mcod').forEach(x=>x.hidden=true); pk.querySelectorAll('.mcos').forEach(x=>x.classList.remove('open')) });
   }).catch(()=>{});
 })();
