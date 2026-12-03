@@ -86,11 +86,11 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
   const f=$('#flt'); f.placeholder=T.filter; f.setAttribute('aria-label',T.filter); f.oninput=()=>{q=f.value.trim().toLowerCase(); shown=PAGE.home?20:100; pg=0; draw()};
   try{ const sq=new URLSearchParams(location.search).get('q'); if(sq){ f.value=sq; f.oninput() } }catch(e){}
   // two views: market (CoinMarketCap-style: 7d, market cap, volume, 7-day chart) and DCA returns (tabs «DCA leaders/laggards»)
-  const COLS_DCA=[['n','#','l n hide-sm'],['name',T.name,'l'],['buy','','hide-sm'],['pr',T.price,''],['ch',T.chg,''],['r1',T.d1,'hide-sm'],['r3',T.d3,'hide-sm'],['r5',T.d5,''],['sp',T.spark,'hide-sm'],['go','','hide-sm']];
-  const COLS_MKT=[['n','#','l n hide-sm'],['name',T.name,'l'],['buy','','hide-sm'],['pr',T.price,''],['ch',T.chg,''],['w7',T.mk_d7||'7d','hide-sm'],['mc',T.mk_mcap||'Market cap','hide-sm'],['vo',T.mk_vol||'Volume','hide-md'],['k7',T.mk_k7||'7d','hide-sm'],['go','','hide-sm']];
+  const COLS_DCA=[['n','#','l n hide-sm'],['name',T.name,'l'],['buy','','hide-sm'],['pr',T.price,''],['ch',T.chg,''],['ta',T.torec||'To record','hide-sm'],['r3',T.d3,'hide-sm'],['r5',T.d5,''],['sp',T.spark,'hide-sm'],['go','','hide-sm']];
+  const COLS_MKT=[['n','#','l n hide-sm'],['name',T.name,'l'],['buy','','hide-sm'],['pr',T.price,''],['ch',T.chg,''],['w7',T.mk_d7||'7d','hide-sm'],['ta',T.torec||'To record','hide-sm'],['mc',T.mk_mcap||'Market cap','hide-sm'],['vo',T.mk_vol||'Volume','hide-md'],['k7',T.mk_k7||'7d','hide-sm'],['go','','hide-sm']];
   let COLS=COLS_MKT, ST=[];
   fetch(`${BASE}/assets/mkt.json?v=${WI.v}`).then(r=>r.json()).then(M=>{
-    Object.entries(M.a||{}).forEach(([i,v])=>{ const a=BYID[i]; if(a){ a.mc=v[0]; a.vo=v[1]; a.w7=v[2]; a.k7=v[3]; a.rk=v[4]; if(v[5]) a.sp=v[5]; if(v.length>6){ a.r1=v[6]; a.r3=v[7]; a.r5=v[8] } } });
+    Object.entries(M.a||{}).forEach(([i,v])=>{ const a=BYID[i]; if(a){ a.mc=v[0]; a.vo=v[1]; a.w7=v[2]; a.k7=v[3]; a.rk=v[4]; if(v[5]) a.sp=v[5]; if(v.length>6){ a.r1=v[6]; a.r3=v[7]; a.r5=v[8] } if(v[9]) a.ah=v[9] } });
     const cr=IDX.filter(a=>a.c==='crypto'&&a.rk).sort((x,y)=>x.rk-y.rk);
     ST=(M.st||[]).filter(x=>x.r&&x.pr).map(x=>{ const prev=cr.filter(a=>a.rk<x.r).pop(); return {i:'st-'+x.t.toLowerCase(), st:1, c:'crypto', n:x.n, t:x.t, pr:x.pr, ch:x.ch, l:x.l, mc:x.mc, vo:x.vo, w7:x.w7, k7:x.k7, rk:x.r, o:(prev?prev.o:-1)+0.5-1/(x.r+2)} });
     draw() }).catch(()=>{});
@@ -101,6 +101,7 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
       if(tab==='crypto'||tab==='stock'||tab==='etf'||tab==='metal'||tab==='cmd'){ if(a.c!==tab) return false }
       if((tab==='lead'||tab==='lag')&&a.r5==null) return false;
       return !q||a.t.toLowerCase().includes(q)||nm(a).toLowerCase().includes(q) });
+    rows.forEach(a=>{ a.ta=a.ah&&a.pr>0?a.ah/a.pr-1:null });   // owner 2026-12-03: how much the price must rise to reach its record
     // crypto tab: «#» = market-cap rank like CoinMarketCap (stablecoins included); home «All» keeps its own mix
     const k=sortK==='n'?'o':(sortK==='o'&&PAGE.home&&tab==='all'&&!q?'h':(sortK==='o'&&tab==='crypto'&&ST.length?'rk':sortK));
     rows.sort((x,y)=>{ const vx=k==='name'?nm(x):x[k], vy=k==='name'?nm(y):y[k];
@@ -111,17 +112,18 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
     const split=!!$('#mt2'), top=split?rows.slice(0,10):rows, rest=split?rows.slice(10):[];
     const head='<tr>'+COLS.map(([c,l,cl])=>{ const s=(c===sortK||(c==='n'&&sortK==='o'));
       const sortable=!['buy','sp','go','k7'].includes(c);
-      return `<th class="${cl}${s?' sorted':''}" ${sortable?`data-k="${c}"`:''}>${l}${sortable&&l?`<span class="ar">${s?(sortDir>0?'↑':'↓'):'↕'}</span>`:''}</th>`}).join('')+'</tr>';
+      return `<th class="${cl}${s?' sorted':''}" ${sortable?`data-k="${c}"`:''}${c==='ta'&&T.torect?` title="${esc(T.torect)}"`:''}>${l}${sortable&&l?`<span class="ar">${s?(sortDir>0?'↑':'↓'):'↕'}</span>`:''}</th>`}).join('')+'</tr>';
     $('#mthead').innerHTML=head; if(split) $('#mthead2').innerHTML=head;
     $$('#mthead th[data-k],#mthead2 th[data-k]').forEach(th=>th.onclick=()=>{ let kk=th.dataset.k; if(kk==='n') kk='o';
       if(sortK===kk) sortDir=-sortDir; else {sortK=kk; sortDir=(kk==='name'||kk==='o')?1:-1} pg=0; draw() });
     const cvu=`${PAGE.prefix}/converter/`;
+    const trc=a=>`<td class="num torec hide-sm">${a.ta==null?'—':a.ta<=0.005?'🏆':fmtPct(a.ta)}</td>`;
     const cells=a=>COLS===COLS_DCA?`
-      <td class="num hide-sm ${cls(a.r1)}">${fmtPct(a.r1)}</td>
+      ${trc(a)}
       <td class="num hide-sm ${cls(a.r3)}">${fmtPct(a.r3)}</td>
       <td><span class="pill ${cls(a.r5)}">${fmtPct(a.r5)}</span></td>
       <td class="hide-sm">${spark(a.sp)}</td>`:`
-      <td class="num hide-sm ${cls(a.w7)}">${fmtPct(a.w7)}</td>
+      <td class="num hide-sm ${cls(a.w7)}">${fmtPct(a.w7)}</td>${trc(a)}
       <td class="num hide-sm">${a.mc?fmtUsd(a.mc):'—'}</td>
       <td class="num hide-md">${a.vo?fmtUsd(a.vo):'—'}</td>
       <td class="hide-sm">${spark(a.k7||a.sp)}</td>`;
@@ -136,7 +138,7 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
       <td class="num" data-p="${a.i}">${fmtPrice(a.pr)}</td>
       <td class="num ${cls(a.ch)}" data-c="${a.i}">${fmtPct(a.ch)}</td>${cells(a)}
       <td class="hide-sm"><a class="calc" href="${url(a.i)}">${T.calc} →</a></td></tr>`;
-    tb.innerHTML=top.length?top.map(tr).join(''):`<tr><td colspan="10" class="empty">${T.nothing}</td></tr>`;
+    tb.innerHTML=top.length?top.map(tr).join(''):`<tr><td colspan="${COLS.length}" class="empty">${T.nothing}</td></tr>`;
     if(split){ $('#mt2').innerHTML=rest.map((a,i)=>tr(a,i+10)).join(''); $('#rank2').hidden=!rest.length;
       $('#mttop').innerHTML=total>10?`<a class="more" href="#rank2">${T.more} ↓</a>`:''; }
     if(paged){ const pb=(n,l,dis,on)=>`<button type="button" class="pgb${on?' on':''}" data-pg="${n}"${dis?' disabled':''}>${l}</button>`;

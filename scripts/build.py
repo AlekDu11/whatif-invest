@@ -49,7 +49,7 @@ from i18n_home2 import HM  # noqa: E402
 from i18n_ks import KS, SECT  # noqa: E402
 from i18n_lcx import LCX  # noqa: E402
 from i18n_trd import TRDW, TRD  # noqa: E402
-from i18n_side import SIDE, ATHX, ATHN  # noqa: E402
+from i18n_side import SIDE, ATHX, ATHN, ATHC  # noqa: E402
 from i18n_memcx import MEMCX  # noqa: E402
 from i18n_mco import MCO, MCO_LANGS  # noqa: E402
 from i18n_offer import OFFER_TGW  # noqa: E402
@@ -780,7 +780,7 @@ def shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
            + f'<details class="dd ddt"><summary class="{"on" if tools_on else ""}">{X["nav_tools"]}</summary><div>'
            + f'<a href="#tour" data-tour>{esc(TOUR[lang]["nav"])}</a>'
            + ''.join(f'<a href="{url(lang, k)}">{v}</a>' for k, v in [('portfolios', BP[lang]['nav']), ('compound-interest', IC[lang]['nav'])] + [x for x in tools_menu(lang) if x]) + '</div></details>')
-    i18n = dict(S['ui'], months=S['months'], intl=S['intl'], **{'mk_' + k: v for k, v in MKT[lang].items() if k in ('d7', 'mcap', 'vol', 'k7', 'stable')})
+    i18n = dict(S['ui'], months=S['months'], intl=S['intl'], torec=ATHC[lang][0], torect=ATHC[lang][1], **{'mk_' + k: v for k, v in MKT[lang].items() if k in ('d7', 'mcap', 'vol', 'k7', 'stable')})
     mnav = ''.join(f'<a href="{h}" class="{"on" if on else ""}"><span>{ic}</span>{esc(lb)}</a>' for h, ic, lb, on in (
         (url(lang), '◎', HM[lang]['nav'], p is None), (url(lang, 'news'), '▤', NW[lang]['n_nav'], p == 'news'),
         (url(lang, 'stocks'), '📈', S['ui']['stock'], (p or '').startswith('stocks')), (url(blog_l, 'blog'), '✎', NW[lang]['i_nav'], (p or '').startswith('blog'))))
@@ -1436,7 +1436,7 @@ def row_html_dca(aid, lang, n):
     href = aurl(lang, aid)
     return (f'<tr><td class="l n hide-sm">{n}</td><td class="l"><a class="asset" href="{href}">{icon(a)}<span><span class="nm">{esc(nm(a, lang))}</span>'
             f'<span class="tk">{esc(a["tk"])}{'<i class="enb" title="English">EN</i>' if lang != 'en' and not has_page(lang, aid) else ''}</span></span></a></td><td class="hide-sm"></td><td class="num" data-p="{aid}">{price(m["price"])}</td>'
-            f'<td class="num {cls(m["chg"])}" data-c="{aid}">{pct(m["chg"])}</td><td class="num hide-sm {cls(m["r1"])}">{pct(m["r1"])}</td>'
+            f'<td class="num {cls(m["chg"])}" data-c="{aid}">{pct(m["chg"])}</td>{to_rec_td(aid, ' hide-sm')}'
             f'<td class="num hide-sm {cls(m["r3"])}">{pct(m["r3"])}</td><td><span class="pill {cls(m["r5"])}">{pct(m["r5"])}</span></td>'
             f'<td class="hide-sm">{spark(m["spark"])}</td><td class="hide-sm"><a class="calc" href="{href}">→</a></td></tr>')
 
@@ -1447,20 +1447,21 @@ def row_html(aid, lang, n):
     mc, vol, c7, s7 = mkt_of(aid)
     return (f'<tr><td class="l n hide-sm">{n}</td><td class="l"><a class="asset" href="{href}">{icon(a)}<span><span class="nm">{esc(nm(a, lang))}</span>'
             f'<span class="tk">{esc(a["tk"])}{'<i class="enb" title="English">EN</i>' if lang != 'en' and not has_page(lang, aid) else ''}</span></span></a></td><td class="hide-sm"></td><td class="num" data-p="{aid}">{price(m["price"])}</td>'
-            f'<td class="num {cls(m["chg"])}" data-c="{aid}">{pct(m["chg"])}</td><td class="num hide-sm {cls(c7)}">{pct(c7) if c7 is not None else "—"}</td>'
+            f'<td class="num {cls(m["chg"])}" data-c="{aid}">{pct(m["chg"])}</td><td class="num hide-sm {cls(c7)}">{pct(c7) if c7 is not None else "—"}</td>{to_rec_td(aid, ' hide-sm')}'
             f'<td class="num hide-sm">{fbig(mc) if mc else "—"}</td><td class="num hide-md">{fbig(vol) if vol else "—"}</td>'
             f'<td class="hide-sm">{spark(s7 or m["spark"])}</td><td class="hide-sm"><a class="calc" href="{href}">→</a></td></tr>')
 
 
 def table_block(lang, ids, title=None, interactive=True, start=0, dca=False):
     u, k = TR[lang]['ui'], MKT[lang]
+    rc = f'<span title="{esc(ATHC[lang][1])}">{esc(ATHC[lang][0])}</span>'   # owner 2026-12-03: «to the record» instead of «DCA 1 year»
     if dca:   # the home table keeps its approved DCA columns
-        head = ['#', u['name'], '', u['price'], u['chg'], u['d1'], u['d3'], u['d5'], u['spark'], '']
+        head = ['#', u['name'], '', u['price'], u['chg'], rc, u['d3'], u['d5'], u['spark'], '']
         hc = ['l n hide-sm', 'l', 'hide-sm', '', '', 'hide-sm', 'hide-sm', '', 'hide-sm', 'hide-sm']
         row_html = row_html_dca
     else:
-        head = ['#', u['name'], '', u['price'], u['chg'], k['d7'], k['mcap'], k['vol'], k['k7'], '']
-        hc = ['l n hide-sm', 'l', 'hide-sm', '', '', 'hide-sm', 'hide-sm', 'hide-md', 'hide-sm', 'hide-sm']
+        head = ['#', u['name'], '', u['price'], u['chg'], k['d7'], rc, k['mcap'], k['vol'], k['k7'], '']
+        hc = ['l n hide-sm', 'l', 'hide-sm', '', '', 'hide-sm', 'hide-sm', 'hide-sm', 'hide-md', 'hide-sm', 'hide-sm']
         row_html = globals()['row_html']
     th = ''.join(f'<th class="{c}">{h}</th>' for h, c in zip(head, hc))
     rows = ''.join(row_html(aid, lang, start + k + 1) for k, aid in enumerate(ids))
@@ -4163,6 +4164,30 @@ def inflation_page(lang, ver):
     return shell(lang, 'inflation', f'{t["i_h1"]} | {BRAND}', t['i_d'], body, cfg, ver, [faq])
 
 
+_ATHV = {}
+
+
+def ath_usd(aid):
+    """Record price in USD for the tables' «to the record» column (same rule as /ath/: crypto = CoinGecko record when sane, others = rec_high)."""
+    if aid not in _ATHV:
+        a, v = A[aid], None
+        if a['cat'] == 'crypto':
+            if a.get('p') and ath_ok(a):
+                v = a['ath']
+        elif len(a.get('p') or []) >= 12:
+            v = rec_high(aid)[0]
+        _ATHV[aid] = v
+    return _ATHV[aid]
+
+
+def to_rec_td(aid, extra=''):
+    v, pr = ath_usd(aid), (METRICS.get(aid) or {}).get('price')
+    if not v or not pr:
+        return f'<td class="num torec{extra}">—</td>'
+    g = v / pr - 1
+    return f'<td class="num torec{extra}">{"🏆" if g <= 0.005 else pct(g)}</td>'
+
+
 def ath_ok(a):
     ath = a.get('ath')
     return bool(ath) and ath >= max(a['p']) * 0.8 and a.get('price', a['p'][-1]) <= ath * 1.05
@@ -5941,7 +5966,7 @@ def main():
     for aid in ORDERED:
         mc, vol, c7, s7 = mkt_of(aid)
         if mc or vol or c7 is not None or s7 or any(v is not None for v in SPK.get(aid, [])):
-            mk[aid] = [round(mc) if mc else None, round(vol) if vol else None, round(c7, 4) if c7 is not None else None, s7, A[aid].get('rank') if A[aid]['cat'] == 'crypto' else None] + (SPK.get(aid) or [None] * 4)
+            mk[aid] = [round(mc) if mc else None, round(vol) if vol else None, round(c7, 4) if c7 is not None else None, s7, A[aid].get('rank') if A[aid]['cat'] == 'crypto' else None] + (SPK.get(aid) or [None] * 4) + [float(f'{ath_usd(aid):.6g}') if ath_usd(aid) else None]
     st = [dict(t=k, n=v['name'], pr=v['price'], ch=round(v['chg'], 4) if v.get('chg') is not None else None, l=v.get('logo'), mc=round(v['mcap']) if v.get('mcap') else None,
                vo=round(v['vol']) if v.get('vol') else None, w7=v.get('c7'), k7=v.get('s7'), r=v.get('rank'), g=v.get('gold')) for k, v in SB.items()]
     athj = {}   # owner 2026-11-29: the /ath/ page lists EVERY asset with a search (crypto: CoinGecko record; others: highest monthly close)

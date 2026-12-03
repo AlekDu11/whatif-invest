@@ -84,3 +84,27 @@ ATHN = {
  'ar': ('قريبة من القمة الآن', 'أصول تتداول على بعد أقل من 3% من أعلى مستوى تاريخي (الأسهم: أعلى سعر يومي مع احتساب التجزئة)، الأكبر أولًا.'),
  'fil': ('Malapit sa record ngayon', 'Mga asset na nasa loob ng 3% ng all-time high (stocks: pinakamataas na presyo sa isang araw, kasama ang split), pinakamalaki muna.'),
 }
+
+# Asset tables (owner 2026-12-03): «To the record» column = how much the price must rise to reach its all-time high (replaces «DCA 1 year»)
+ATHC = {
+    'en': ('To record', 'How much the price must rise to reach its all-time high'),
+    'uk': ('До рекорду', 'На скільки має вирости ціна, щоб повернутися до історичного максимуму'),
+    'ru': ('До рекорда', 'На сколько должна вырасти цена, чтобы вернуться к историческому максимуму'),
+    'es': ('Al récord', 'Cuánto debe subir el precio para volver a su máximo histórico'),
+    'pt': ('Até o recorde', 'Quanto o preço precisa subir para voltar à máxima histórica'),
+    'de': ('Bis Rekord', 'Wie stark der Kurs steigen muss, um sein Allzeithoch zu erreichen'),
+    'fr': ('Au record', 'De combien le prix doit monter pour retrouver son plus haut historique'),
+    'it': ('Al record', 'Quanto deve salire il prezzo per tornare al massimo storico'),
+    'pl': ('Do rekordu', 'O ile musi wzrosnąć cena, by wrócić do rekordu wszech czasów'),
+    'tr': ('Rekora', 'Fiyatın tüm zamanların zirvesine dönmesi için ne kadar yükselmesi gerektiği'),
+    'nl': ('Tot record', 'Hoeveel de prijs moet stijgen om de all-time high te halen'),
+    'id': ('Ke rekor', 'Berapa harga harus naik untuk kembali ke rekor tertinggi'),
+    'vi': ('Đến kỷ lục', 'Giá cần tăng bao nhiêu để quay lại đỉnh mọi thời đại'),
+    'th': ('ถึงสถิติ', 'ราคาต้องขึ้นอีกเท่าไรจึงจะกลับไปที่จุดสูงสุดตลอดกาล'),
+    'hi': ('रिकॉर्ड तक', 'ऑल-टाइम हाई तक लौटने के लिए कीमत को कितना बढ़ना होगा'),
+    'ja': ('最高値まで', '過去最高値に戻るには価格があと何%上がる必要があるか'),
+    'ko': ('최고가까지', '역대 최고가로 돌아가려면 가격이 얼마나 올라야 하는지'),
+    'zh': ('距新高', '价格需上涨多少才能回到历史最高价'),
+    'ar': ('حتى القمة', 'كم يجب أن يرتفع السعر ليعود إلى أعلى مستوى تاريخي'),
+    'fil': ('Hanggang record', 'Gaano kailangang tumaas ang presyo para bumalik sa all-time high'),
+}
