@@ -406,6 +406,232 @@
      "https://summ.com/es/blog/tributacion-criptomonedas-espana-guia"
     ]
    ]
+  },
+  "mx": {
+   "flag": "🇲🇽",
+   "cur": "MXN",
+   "langs": [
+    "es",
+    "uk",
+    "ru",
+    "en"
+   ],
+   "checked": "2026-12-03",
+   "name": {
+    "es": "México",
+    "uk": "Мексика",
+    "ru": "Мексика",
+    "en": "Mexico"
+   },
+   "status": {
+    "es": "El SAT no tiene una regla específica para cripto: los asesores la tratan como enajenación de bienes. México planea adoptar el reporte CARF de la OCDE desde 2027.",
+    "uk": "Податкова SAT не має окремого правила для крипти: консультанти трактують її продаж як відчуження майна. Мексика планує запровадити звітність OECD CARF з 2027 року.",
+    "ru": "У налоговой SAT нет отдельного правила для крипты: консультанты трактуют её продажу как отчуждение имущества. Мексика планирует ввести отчётность OECD CARF с 2027 года.",
+    "en": "The SAT has no crypto-specific rule: advisers treat a sale as a disposal of goods. Mexico plans to adopt the OECD CARF reporting from 2027."
+   },
+   "crypto": {
+    "rate": 0.2136,
+    "rate_user": true,
+    "hold_free_m": null,
+    "allow": 0,
+    "allow_kind": "deduct",
+    "points": {
+     "es": [
+      "La ganancia se suma a tus demás ingresos y paga ISR con la tarifa progresiva del art. 152 LISR: del 1.92% al 35% (21.36% es solo un ejemplo)",
+      "Ganancia = precio de venta menos costo actualizado por inflación (INPC)",
+      "Cambiar una cripto por otra también se considera venta (permuta)",
+      "Algunos asesores aplican la exención de bienes muebles de hasta 3 UMA anuales (≈128,000 pesos en 2026); no hay criterio del SAT"
+     ],
+     "uk": [
+      "Прибуток додається до інших доходів і оподатковується ISR за прогресивною шкалою ст. 152: від 1,92% до 35% (21,36% — лише приклад)",
+      "Прибуток = ціна продажу мінус вартість купівлі з поправкою на інфляцію (INPC)",
+      "Обмін однієї крипти на іншу теж вважається продажем",
+      "Деякі консультанти застосовують пільгу до 3 річних UMA (≈128 000 песо у 2026); офіційного роз'яснення SAT немає"
+     ],
+     "ru": [
+      "Прибыль добавляется к другим доходам и облагается ISR по прогрессивной шкале ст. 152: от 1,92% до 35% (21,36% — лишь пример)",
+      "Прибыль = цена продажи минус стоимость покупки с поправкой на инфляцию (INPC)",
+      "Обмен одной крипты на другую тоже считается продажей",
+      "Некоторые консультанты применяют льготу до 3 годовых UMA (≈128 000 песо в 2026); официального разъяснения SAT нет"
+     ],
+     "en": [
+      "The gain is added to your other income and taxed on the progressive ISR scale of art. 152: 1.92% to 35% (21.36% is just an example)",
+      "Gain = sale price minus inflation-adjusted cost (INPC)",
+      "Swapping one crypto for another also counts as a sale (barter)",
+      "Some advisers apply the personal-goods exemption of up to 3 annual UMA (≈128,000 pesos in 2026); there is no SAT ruling"
+     ]
+    }
+   },
+   "stock": {
+    "rate": 0.1,
+    "rate_user": false,
+    "hold_free_m": null,
+    "allow": 0,
+    "allow_kind": "deduct",
+    "points": {
+     "es": [
+      "10% definitivo sobre la ganancia por vender acciones en la BMV, BIVA o el SIC (art. 129 LISR)",
+      "Los dividendos pagan 10% de retención",
+      "Tu casa de bolsa entrega una constancia anual con la ganancia",
+      "Dividendos de EE. UU.: 30% de retención o 10% con el formulario W-8BEN"
+     ],
+     "uk": [
+      "10% остаточного податку з прибутку від продажу акцій на BMV, BIVA або в SIC (ст. 129)",
+      "Дивіденди — утримання 10%",
+      "Брокер щороку видає довідку з прибутком",
+      "Дивіденди США: утримання 30% або 10% з формою W-8BEN"
+     ],
+     "ru": [
+      "10% окончательного налога с прибыли от продажи акций на BMV, BIVA или в SIC (ст. 129)",
+      "Дивиденды — удержание 10%",
+      "Брокер ежегодно выдаёт справку с прибылью",
+      "Дивиденды США: удержание 30% или 10% с формой W-8BEN"
+     ],
+     "en": [
+      "Flat 10% final tax on gains from shares sold on the BMV, BIVA or the SIC (art. 129)",
+      "Dividends: 10% withheld",
+      "Your broker issues a yearly tax statement with the gain",
+      "US dividends: 30% withheld, or 10% with a W-8BEN form"
+     ]
+    }
+   },
+   "deadline": {
+    "es": "Declaración anual de personas físicas: hasta el 30 de abril del año siguiente. Los exchanges extranjeros no retienen ISR",
+    "uk": "Річна декларація фізичної особи — до 30 квітня наступного року. Іноземні біржі податок не утримують",
+    "ru": "Годовая декларация физлица — до 30 апреля следующего года. Иностранные биржи налог не удерживают",
+    "en": "Annual return for individuals: by 30 April of the following year. Foreign exchanges don't withhold ISR"
+   },
+   "src": [
+    [
+     "BMV — Régimen fiscal",
+     "https://www.bmv.com.mx/wb3/wb/MEX/regimen_fiscal"
+    ],
+    [
+     "Forvis Mazars — Tributación de criptoactivos en México (2026)",
+     "https://www.forvismazars.com/mx/es/insights/forvis-mazars-en-mexico-lideres-de-opinion/tax-alert/tributacion-de-criptoactivos-en-mexico"
+    ],
+    [
+     "Rankia — Fiscalidad de las criptomonedas en México (23.11.2026)",
+     "https://www.rankia.mx/blog/criptomonedas/6853176-fiscalidad-criptomonedas-mexico-impuestos-obligaciones-sanciones"
+    ],
+    [
+     "INEGI — UMA 2026",
+     "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+    ]
+   ]
+  },
+  "br": {
+   "flag": "🇧🇷",
+   "cur": "R$",
+   "langs": [
+    "pt",
+    "uk",
+    "ru",
+    "en"
+   ],
+   "checked": "2026-12-03",
+   "name": {
+    "pt": "Brasil",
+    "uk": "Бразилія",
+    "ru": "Бразилия",
+    "en": "Brazil"
+   },
+   "status": {
+    "pt": "A isenção vale para VENDAS de até R$ 35 mil no mês (cripto) e R$ 20 mil (ações), não para o lucro: a calculadora não aplica a isenção automaticamente. A MP 1.303/2025 (17,5%) caducou em 8.10.2025.",
+    "uk": "Пільга діє, якщо сума ПРОДАЖІВ за місяць до R$ 35 тис. (крипта) чи R$ 20 тис. (акції), а не прибуток: калькулятор її автоматично не застосовує. MP 1.303/2025 (17,5%) втратила чинність 8.10.2025.",
+    "ru": "Льгота действует, если сумма ПРОДАЖ за месяц до R$ 35 тыс. (крипта) или R$ 20 тыс. (акции), а не прибыль: калькулятор её автоматически не применяет. MP 1.303/2025 (17,5%) утратила силу 8.10.2025.",
+    "en": "The exemption depends on monthly SALES up to R$35,000 (crypto) or R$20,000 (shares), not on the gain, so the calculator doesn't apply it automatically. MP 1.303/2025 (17.5%) lapsed on 8 Oct 2025."
+   },
+   "crypto": {
+    "rate": 0.15,
+    "rate_user": false,
+    "hold_free_m": null,
+    "allow": 0,
+    "allow_kind": "threshold",
+    "points": {
+     "pt": [
+      "Isento se o total vendido em cripto no mês for de até R$ 35 mil",
+      "Acima disso: 15% do ganho até R$ 5 milhões; 17,5%, 20% e 22,5% nas faixas maiores",
+      "DARF código 4600 até o último dia útil do mês seguinte",
+      "Troca de cripto por cripto conta como venda; declare no grupo 08 cada cripto com custo acima de R$ 5 mil"
+     ],
+     "uk": [
+      "Без податку, якщо за місяць продано крипти на суму до R$ 35 тис.",
+      "Понад це: 15% прибутку до R$ 5 млн; 17,5%, 20% і 22,5% для більших сум",
+      "Сплата DARF з кодом 4600 до останнього робочого дня наступного місяця",
+      "Обмін крипти на крипту — теж продаж; у річній декларації (група 08) — кожна крипта з вартістю понад R$ 5 тис."
+     ],
+     "ru": [
+      "Без налога, если за месяц продано крипты на сумму до R$ 35 тыс.",
+      "Сверх этого: 15% прибыли до R$ 5 млн; 17,5%, 20% и 22,5% для больших сумм",
+      "Оплата DARF с кодом 4600 до последнего рабочего дня следующего месяца",
+      "Обмен крипты на крипту — тоже продажа; в годовой декларации (группа 08) — каждая крипта стоимостью свыше R$ 5 тыс."
+     ],
+     "en": [
+      "Tax-free if your total crypto sales in the month are R$35,000 or less",
+      "Above that: 15% of the gain up to R$5 million; 17.5%, 20% and 22.5% in the higher bands",
+      "Pay by DARF code 4600 by the last business day of the following month",
+      "Crypto-to-crypto swaps count as sales; report each crypto costing over R$5,000 under group 08 of the annual return"
+     ]
+    }
+   },
+   "stock": {
+    "rate": 0.15,
+    "rate_user": false,
+    "hold_free_m": null,
+    "allow": 0,
+    "allow_kind": "threshold",
+    "points": {
+     "pt": [
+      "Swing trade: 15% do lucro; day trade: 20%",
+      "Vendas de ações de até R$ 20 mil no mês são isentas (só swing trade; não vale para ETFs e BDRs)",
+      "DARF código 6015 até o último dia útil do mês seguinte",
+      "Dividendos acima de R$ 50 mil por mês da mesma empresa têm 10% retidos desde 2026 (Lei 15.270/2025)"
+     ],
+     "uk": [
+      "Свінг-трейдинг: 15% прибутку; дейтрейдинг: 20%",
+      "Продажі акцій до R$ 20 тис. на місяць — без податку (не для ETF і BDR)",
+      "Сплата DARF з кодом 6015 до останнього робочого дня наступного місяця",
+      "Дивіденди понад R$ 50 тис. на місяць від однієї компанії — утримання 10% з 2026 року"
+     ],
+     "ru": [
+      "Свинг-трейдинг: 15% прибыли; дейтрейдинг: 20%",
+      "Продажи акций до R$ 20 тыс. в месяц — без налога (не для ETF и BDR)",
+      "Оплата DARF с кодом 6015 до последнего рабочего дня следующего месяца",
+      "Дивиденды свыше R$ 50 тыс. в месяц от одной компании — удержание 10% с 2026 года"
+     ],
+     "en": [
+      "Swing trades: 15% of the gain; day trades: 20%",
+      "Monthly share sales up to R$20,000 are tax-free (swing trades only; not ETFs or BDRs)",
+      "Pay by DARF code 6015 by the last business day of the following month",
+      "Dividends above R$50,000 a month from one company have 10% withheld since 2026 (Law 15.270/2025)"
+     ]
+    }
+   },
+   "deadline": {
+    "pt": "DARF mensal até o último dia útil do mês seguinte à venda. Declaração anual (DIRPF): em 2026, de 23 de março a 29 de maio",
+    "uk": "DARF — щомісяця до останнього робочого дня наступного місяця. Річна декларація DIRPF: у 2026 — з 23 березня до 29 травня",
+    "ru": "DARF — ежемесячно до последнего рабочего дня следующего месяца. Годовая декларация DIRPF: в 2026 — с 23 марта по 29 мая",
+    "en": "Monthly DARF by the last business day of the month after the sale. Annual return (DIRPF): in 2026, 23 March – 29 May"
+   },
+   "src": [
+    [
+     "gov.br — Declarar operações com criptoativos (24.07.2026)",
+     "https://www.gov.br/pt-br/servicos/declarar-operacoes-com-criptoativos"
+    ],
+    [
+     "Planalto — Lei 15.270/2025",
+     "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm"
+    ],
+    [
+     "B3 Bora Investir — Como gerar o DARF",
+     "https://borainvestir.b3.com.br/objetivos-financeiros/como-gerar-o-darf-com-codigo-de-barras/"
+    ],
+    [
+     "XP — Como declarar criptomoeda (14.09.2026)",
+     "https://conteudos.xpi.com.br/aprenda-a-investir/relatorios/imposto-de-renda-aprenda-o-passo-a-passo-para-declarar-criptomoeda/"
+    ]
+   ]
   }
  }
 }

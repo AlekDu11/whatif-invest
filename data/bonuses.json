@@ -854,6 +854,200 @@
      "a": "TR"
     }
    ]
+  },
+  "mx": {
+   "flag": "🇲🇽",
+   "name": {
+    "en": "Mexico",
+    "es": "México",
+    "uk": "Мексика",
+    "ru": "Мексика"
+   },
+   "tz": [
+    "America/Mexico_City",
+    "America/Cancun",
+    "America/Merida",
+    "America/Monterrey",
+    "America/Matamoros",
+    "America/Chihuahua",
+    "America/Ciudad_Juarez",
+    "America/Ojinaga",
+    "America/Mazatlan",
+    "America/Bahia_Banderas",
+    "America/Hermosillo",
+    "America/Tijuana"
+   ],
+   "items": [
+    {
+     "id": "bitso-mx",
+     "go": null,
+     "url": "https://support.bitso.com/hc/en-us/articles/51293035091476-How-Bitso-s-referral-program-works",
+     "kind": "crypto",
+     "v": 400,
+     "cur": "MXN",
+     "until": null,
+     "checked": "2026-12-03",
+     "name": "Bitso",
+     "you": {
+      "en": "No bonus for the new user; the bonus goes to the person who invites",
+      "es": "El nuevo usuario no recibe bono; el bono es para quien invita"
+     },
+     "friend": {
+      "en": "The inviter gets MXN 400 per friend, up to MXN 6,000 in total",
+      "es": "Quien invita recibe 400 pesos por amigo, hasta 6,000 pesos en total"
+     },
+     "need": {
+      "en": "The friend signs up with the invite link or code within 30 days, verifies their ID and makes a first trade within 7 days. Mexico only",
+      "es": "El amigo se registra con el enlace o código en 30 días, verifica su identidad y hace su primera operación en 7 días. Solo México"
+     },
+     "cash": {
+      "en": "The friend needs their own money for a trade; a deposit alone doesn't count",
+      "es": "El amigo necesita dinero propio para operar; un depósito sin operar no cuenta"
+     },
+     "src": [
+      [
+       "Bitso — How the referral program works",
+       "https://support.bitso.com/hc/en-us/articles/51293035091476-How-Bitso-s-referral-program-works"
+      ]
+     ],
+     "c": "#1b2a4a",
+     "a": "B"
+    },
+    {
+     "id": "bbva-mx",
+     "go": null,
+     "url": "https://www.bbva.mx/personas/landings/07/tyc_dinamica_invita_a_un_amigo.html",
+     "kind": "bank",
+     "v": 0,
+     "cur": "MXN",
+     "until": null,
+     "checked": "2026-12-03",
+     "name": "BBVA México",
+     "you": {
+      "en": "The terms don't state a reward for the new cardholder",
+      "es": "Las bases no indican recompensa para el nuevo tarjetahabiente"
+     },
+     "friend": {
+      "en": "The inviting cardholder gets 3,000 BBVA Points per friend, up to 5 rewards",
+      "es": "Quien invita recibe 3,000 Puntos BBVA por amigo, hasta 5 recompensas"
+     },
+     "need": {
+      "en": "The friend's BBVA credit card is approved and activated through the invitation",
+      "es": "La tarjeta de crédito BBVA del amigo se aprueba y se activa con la invitación"
+     },
+     "cash": {
+      "en": "No deposit needed, but it is a credit card: approval, annual fee and interest apply",
+      "es": "No pide depósito, pero es una tarjeta de crédito: requiere aprobación y puede tener anualidad e intereses"
+     },
+     "src": [
+      [
+       "BBVA México — Invita a un amigo (terms)",
+       "https://www.bbva.mx/personas/landings/07/tyc_dinamica_invita_a_un_amigo.html"
+      ]
+     ],
+     "c": "#004481",
+     "a": "B"
+    }
+   ]
+  },
+  "br": {
+   "flag": "🇧🇷",
+   "name": {
+    "en": "Brazil",
+    "pt": "Brasil",
+    "uk": "Бразилія",
+    "ru": "Бразилия"
+   },
+   "tz": [
+    "America/Sao_Paulo",
+    "America/Bahia",
+    "America/Fortaleza",
+    "America/Recife",
+    "America/Maceio",
+    "America/Araguaina",
+    "America/Belem",
+    "America/Santarem",
+    "America/Manaus",
+    "America/Porto_Velho",
+    "America/Boa_Vista",
+    "America/Cuiaba",
+    "America/Campo_Grande",
+    "America/Rio_Branco",
+    "America/Eirunepe",
+    "America/Noronha"
+   ],
+   "items": [
+    {
+     "id": "inter-br",
+     "go": null,
+     "url": "https://blog.inter.co/promocao-indique-e-ganhe",
+     "kind": "bank",
+     "v": 0,
+     "cur": "R$",
+     "until": null,
+     "checked": "2026-12-03",
+     "name": "Inter",
+     "you": {
+      "en": "200 Inter Loop points when you open an account with a friend's code",
+      "pt": "200 pontos Inter Loop ao abrir conta com o código de um amigo"
+     },
+     "friend": {
+      "en": "The friend who invited you also gets 200 Loop points (up to 40,000 points in total)",
+      "pt": "Quem indicou também ganha 200 pontos Loop (até 40 mil pontos no total)"
+     },
+     "need": {
+      "en": "Be 18+, new to Inter, register a Pix key and enter the referral code. Points arrive within 1 business day",
+      "pt": "Ter 18 anos ou mais, ser novo cliente do Inter, cadastrar uma chave Pix e informar o código de indicação. Os pontos caem em até 1 dia útil"
+     },
+     "cash": {
+      "en": "No deposit needed. Points expire 6 months after you last earned points",
+      "pt": "Não exige depósito. Os pontos expiram 6 meses após o último acúmulo"
+     },
+     "src": [
+      [
+       "Inter — Indique e Ganhe (atualizado 24.03.2026)",
+       "https://blog.inter.co/promocao-indique-e-ganhe"
+      ]
+     ],
+     "c": "#ff7a00",
+     "a": "I"
+    },
+    {
+     "id": "kraken-br",
+     "go": null,
+     "url": "https://support.kraken.com/br/articles/kraken-pro-app-referrals",
+     "kind": "crypto",
+     "v": 0,
+     "cur": "R$",
+     "until": null,
+     "checked": "2026-12-03",
+     "name": "Kraken Pro",
+     "you": {
+      "en": "$20 in your default currency if a friend living in Brazil invites you through the Kraken Pro app",
+      "pt": "US$ 20 na sua moeda padrão se um amigo que mora no Brasil te convidar pelo app Kraken Pro"
+     },
+     "friend": {
+      "en": "The friend who invited you gets $20 too, paid within 14 days",
+      "pt": "Quem convidou também ganha US$ 20, pagos em até 14 dias"
+     },
+     "need": {
+      "en": "New customer in the same country as the inviter; deposit reais (not by card) and trade the amount shown in the app within 30 days",
+      "pt": "Ser cliente novo no mesmo país de quem convidou; depositar reais (não vale cartão) e negociar o valor mostrado no app em até 30 dias"
+     },
+     "cash": {
+      "en": "Needs your own money to deposit and trade; the required amount can vary and the page's headline «up to $200» doesn't match the $20 in the terms",
+      "pt": "Exige dinheiro próprio para depositar e negociar; o valor pode variar e o título «até $200» da página não bate com os US$ 20 das regras"
+     },
+     "src": [
+      [
+       "Kraken — Kraken Pro app referrals (atualizado 02.09.2026)",
+       "https://support.kraken.com/br/articles/kraken-pro-app-referrals"
+      ]
+     ],
+     "c": "#5741d9",
+     "a": "K"
+    }
+   ]
   }
  },
  "exchanges": [
