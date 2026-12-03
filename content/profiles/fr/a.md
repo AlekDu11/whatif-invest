@@ -22,7 +22,7 @@ L'exercice d'Agilent se termine le 31 octobre. Au troisième trimestre, clos le 
 
 ## L'histoire de l'action
 
-L'introduction en Bourse d'Agilent en novembre 1999 a levé 2,1 Md$, alors la plus importante de l'histoire de la Silicon Valley. Puis la bulle Internet a éclaté : de mars 2000 à octobre 2002, le cours a chuté de 93 %, et il n'a retrouvé ce sommet qu'en novembre 2020. Après la ruée sur les dépenses de laboratoire pendant la pandémie, l'action a de nouveau reculé, d'environ 45 % entre septembre 2021 et avril 2025, quand les marchés ont plongé sur les annonces de droits de douane américains. En 2026, elle s'est redressée et a signé une clôture record à 181,48 $ le 28 octobre.
+L'introduction en Bourse d'Agilent en novembre 1999 a levé 2,1 Md$, alors la plus importante de l'histoire de la Silicon Valley. Puis la bulle Internet a éclaté : de mars 2000 à octobre 2002, le cours a chuté de 93 %, et il n'a retrouvé ce sommet qu'en novembre 2020. Après la ruée sur les dépenses de laboratoire pendant la pandémie, l'action a de nouveau reculé, d'environ 45 % entre septembre 2021 et avril 2025, quand les marchés ont plongé sur les annonces de droits de douane américains. En 2026, elle s'est redressée et, à partir de fin octobre, a commencé à inscrire de nouveaux records.
 
 - Cours actuel : {{price:a}}
 - 10 $ par jour pendant 10 ans : {{dca:a:10}} pour {{dcainv:10}} investis ({{dcaroi:a:10}})

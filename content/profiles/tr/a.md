@@ -22,7 +22,7 @@ Agilent'in mali yılı 31 Ekim'de biter. 31 Temmuz 2026'da biten ve 26 Ağustos'
 
 ## Hissenin hikâyesi
 
-Agilent'in Kasım 1999'daki halka arzı 2,1 milyar $ topladı; bu, o dönemde Silikon Vadisi tarihinin en büyüğüydü. Ardından dot-com balonu patladı: Mart 2000'den Ekim 2002'ye fiyat %93 düştü ve o zirveye ancak Kasım 2020'de dönebildi. Pandemi döneminin laboratuvar harcaması patlamasının ardından hisse yeniden düştü; Eylül 2021'den, piyasaların ABD gümrük vergisi haberleriyle çöktüğü Nisan 2025'e kadar yaklaşık %45 geriledi. 2026'da toparlandı ve 28 Ekim'de 181,48 $ ile rekor kapanış yaptı.
+Agilent'in Kasım 1999'daki halka arzı 2,1 milyar $ topladı; bu, o dönemde Silikon Vadisi tarihinin en büyüğüydü. Ardından dot-com balonu patladı: Mart 2000'den Ekim 2002'ye fiyat %93 düştü ve o zirveye ancak Kasım 2020'de dönebildi. Pandemi döneminin laboratuvar harcaması patlamasının ardından hisse yeniden düştü; Eylül 2021'den, piyasaların ABD gümrük vergisi haberleriyle çöktüğü Nisan 2025'e kadar yaklaşık %45 geriledi. 2026'da toparlandı ve ekim sonundan itibaren yeni rekorlar kırmaya başladı.
 
 - Bugünkü fiyat: {{price:a}}
 - 10 yıl boyunca günde 10 $: {{dca:a:10}}, yatırılan {{dcainv:10}} ({{dcaroi:a:10}})

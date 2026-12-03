@@ -22,7 +22,7 @@ El año fiscal de Agilent termina el 31 de octubre. En el tercer trimestre, cerr
 
 ## La historia de la acción
 
-La salida a bolsa de Agilent en noviembre de 1999 recaudó 2.100 millones $, entonces la mayor de la historia de Silicon Valley. Luego estalló la burbuja puntocom: de marzo de 2000 a octubre de 2002 el precio cayó un 93%, y no volvió a ese máximo hasta noviembre de 2020. Tras la fiebre de gasto en laboratorios de la pandemia, la acción volvió a caer, alrededor de un 45% entre septiembre de 2021 y abril de 2025, cuando los mercados se hundieron por las noticias sobre aranceles de EE. UU. En 2026 se recuperó y marcó un cierre récord de 181,48 $ el 28 de octubre.
+La salida a bolsa de Agilent en noviembre de 1999 recaudó 2.100 millones $, entonces la mayor de la historia de Silicon Valley. Luego estalló la burbuja puntocom: de marzo de 2000 a octubre de 2002 el precio cayó un 93%, y no volvió a ese máximo hasta noviembre de 2020. Tras la fiebre de gasto en laboratorios de la pandemia, la acción volvió a caer, alrededor de un 45% entre septiembre de 2021 y abril de 2025, cuando los mercados se hundieron por las noticias sobre aranceles de EE. UU. En 2026 se recuperó y desde finales de octubre empezó a marcar nuevos máximos históricos.
 
 - Precio actual: {{price:a}}
 - 10 $ al día durante 10 años: {{dca:a:10}} con {{dcainv:10}} invertidos ({{dcaroi:a:10}})

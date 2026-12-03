@@ -22,7 +22,7 @@ Nagtatapos ang fiscal year ng Agilent sa 31 Oktubre. Sa ikatlong quarter, hangga
 
 ## Ang kuwento ng stock
 
-Ang IPO ng Agilent noong Nobyembre 1999 ay nakalikom ng $2.1 bilyon, ang pinakamalaki noon sa kasaysayan ng Silicon Valley. Sumunod ang pagputok ng dot-com bubble: mula Marso 2000 hanggang Oktubre 2002 bumagsak ang presyo ng 93%, at noong Nobyembre 2020 lang ito nakabalik sa tuktok na iyon. Matapos ang pagdagsa ng gastos sa lab noong pandemya, bumagsak muli ang stock, mga 45% mula Setyembre 2021 hanggang Abril 2025, nang lumagapak ang mga merkado dahil sa balita tungkol sa US tariffs. Noong 2026 nakabawi ito at nagtala ng record close na $181.48 noong 28 Oktubre.
+Ang IPO ng Agilent noong Nobyembre 1999 ay nakalikom ng $2.1 bilyon, ang pinakamalaki noon sa kasaysayan ng Silicon Valley. Sumunod ang pagputok ng dot-com bubble: mula Marso 2000 hanggang Oktubre 2002 bumagsak ang presyo ng 93%, at noong Nobyembre 2020 lang ito nakabalik sa tuktok na iyon. Matapos ang pagdagsa ng gastos sa lab noong pandemya, bumagsak muli ang stock, mga 45% mula Setyembre 2021 hanggang Abril 2025, nang lumagapak ang mga merkado dahil sa balita tungkol sa US tariffs. Noong 2026 nakabawi ito at mula huling bahagi ng Oktubre ay nagsimulang magtala ng mga bagong record high.
 
 - Presyo ngayon: {{price:a}}
 - $10 kada araw sa loob ng 10 taon: {{dca:a:10}} mula sa {{dcainv:10}} na inilagay ({{dcaroi:a:10}})

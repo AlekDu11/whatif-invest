@@ -22,7 +22,7 @@ Tahun fiskal Agilent berakhir pada 31 Oktober. Pada kuartal ketiga, hingga 31 Ju
 
 ## Kisah sahamnya
 
-IPO Agilent pada November 1999 mengumpulkan $2,1 miliar, saat itu yang terbesar dalam sejarah Silicon Valley. Lalu gelembung dot-com pecah: dari Maret 2000 hingga Oktober 2002 harganya turun 93%, dan baru kembali ke puncak itu pada November 2020. Setelah lonjakan belanja laboratorium di masa pandemi, sahamnya turun lagi, sekitar 45% dari September 2021 hingga April 2025, ketika pasar anjlok karena berita tarif AS. Pada 2026 sahamnya pulih dan mencetak rekor penutupan $181,48 pada 28 Oktober.
+IPO Agilent pada November 1999 mengumpulkan $2,1 miliar, saat itu yang terbesar dalam sejarah Silicon Valley. Lalu gelembung dot-com pecah: dari Maret 2000 hingga Oktober 2002 harganya turun 93%, dan baru kembali ke puncak itu pada November 2020. Setelah lonjakan belanja laboratorium di masa pandemi, sahamnya turun lagi, sekitar 45% dari September 2021 hingga April 2025, ketika pasar anjlok karena berita tarif AS. Pada 2026 sahamnya pulih dan sejak akhir Oktober mulai mencetak rekor tertinggi baru.
 
 - Harga hari ini: {{price:a}}
 - $10 per hari selama 10 tahun: {{dca:a:10}} dari {{dcainv:10}} yang diinvestasikan ({{dcaroi:a:10}})

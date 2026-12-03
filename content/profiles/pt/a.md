@@ -22,7 +22,7 @@ O ano fiscal da Agilent termina em 31 de outubro. No terceiro trimestre, encerra
 
 ## A história da ação
 
-O IPO da Agilent em novembro de 1999 levantou US$ 2,1 bilhões, na época o maior da história do Vale do Silício. Depois veio o estouro da bolha pontocom: de março de 2000 a outubro de 2002 o preço caiu 93%, e só voltou àquele pico em novembro de 2020. Após a corrida de gastos com laboratórios na pandemia, a ação caiu de novo, cerca de 45% entre setembro de 2021 e abril de 2025, quando os mercados despencaram com notícias sobre tarifas dos EUA. Em 2026 ela se recuperou e marcou um fechamento recorde de US$ 181,48 em 28 de outubro.
+O IPO da Agilent em novembro de 1999 levantou US$ 2,1 bilhões, na época o maior da história do Vale do Silício. Depois veio o estouro da bolha pontocom: de março de 2000 a outubro de 2002 o preço caiu 93%, e só voltou àquele pico em novembro de 2020. Após a corrida de gastos com laboratórios na pandemia, a ação caiu de novo, cerca de 45% entre setembro de 2021 e abril de 2025, quando os mercados despencaram com notícias sobre tarifas dos EUA. Em 2026 ela se recuperou e, a partir do fim de outubro, passou a renovar suas máximas históricas.
 
 - Preço hoje: {{price:a}}
 - US$ 10 por dia durante 10 anos: {{dca:a:10}} com {{dcainv:10}} investidos ({{dcaroi:a:10}})

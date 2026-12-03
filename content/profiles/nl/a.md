@@ -22,7 +22,7 @@ Het boekjaar van Agilent eindigt op 31 oktober. In het derde kwartaal, tot 31 ju
 
 ## Het verhaal van het aandeel
 
-De beursgang van Agilent in november 1999 haalde $2,1 miljard op, toen de grootste in de geschiedenis van Silicon Valley. Daarna knapte de internetzeepbel: van maart 2000 tot oktober 2002 daalde de koers met 93%, en pas in november 2020 was die top weer bereikt. Na de golf van labuitgaven tijdens de pandemie zakte het aandeel opnieuw, met ongeveer 45% van september 2021 tot april 2025, toen de beurzen onderuitgingen door nieuws over Amerikaanse importheffingen. In 2026 herstelde het en sloot het op 28 oktober op een record van $181,48.
+De beursgang van Agilent in november 1999 haalde $2,1 miljard op, toen de grootste in de geschiedenis van Silicon Valley. Daarna knapte de internetzeepbel: van maart 2000 tot oktober 2002 daalde de koers met 93%, en pas in november 2020 was die top weer bereikt. Na de golf van labuitgaven tijdens de pandemie zakte het aandeel opnieuw, met ongeveer 45% van september 2021 tot april 2025, toen de beurzen onderuitgingen door nieuws over Amerikaanse importheffingen. In 2026 herstelde het en vanaf eind oktober zette het nieuwe records neer.
 
 - Koers nu: {{price:a}}
 - $10 per dag gedurende 10 jaar: {{dca:a:10}} bij {{dcainv:10}} ingelegd ({{dcaroi:a:10}})

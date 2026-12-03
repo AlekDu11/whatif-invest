@@ -22,7 +22,7 @@ Năm tài chính của Agilent kết thúc vào ngày 31/10. Trong quý 3, kết
 
 ## Câu chuyện của cổ phiếu
 
-Đợt IPO của Agilent vào tháng 11/1999 huy động được 2,1 tỷ USD, khi đó là lớn nhất trong lịch sử Thung lũng Silicon. Sau đó bong bóng dot-com vỡ: từ tháng 3/2000 đến tháng 10/2002 giá giảm 93%, và mãi đến tháng 11/2020 mới trở lại đỉnh đó. Sau cơn sốt chi tiêu cho phòng thí nghiệm thời đại dịch, cổ phiếu lại giảm, khoảng 45% từ tháng 9/2021 đến tháng 4/2025, khi thị trường lao dốc vì tin thuế quan của Mỹ. Năm 2026 cổ phiếu phục hồi và lập mức đóng cửa kỷ lục 181,48 USD vào ngày 28/10.
+Đợt IPO của Agilent vào tháng 11/1999 huy động được 2,1 tỷ USD, khi đó là lớn nhất trong lịch sử Thung lũng Silicon. Sau đó bong bóng dot-com vỡ: từ tháng 3/2000 đến tháng 10/2002 giá giảm 93%, và mãi đến tháng 11/2020 mới trở lại đỉnh đó. Sau cơn sốt chi tiêu cho phòng thí nghiệm thời đại dịch, cổ phiếu lại giảm, khoảng 45% từ tháng 9/2021 đến tháng 4/2025, khi thị trường lao dốc vì tin thuế quan của Mỹ. Năm 2026 cổ phiếu phục hồi và từ cuối tháng 10 bắt đầu liên tục lập đỉnh kỷ lục mới.
 
 - Giá hôm nay: {{price:a}}
 - 10 USD mỗi ngày trong 10 năm: {{dca:a:10}} từ {{dcainv:10}} đã đầu tư ({{dcaroi:a:10}})

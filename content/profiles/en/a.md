@@ -1,7 +1,7 @@
 ---
 title: Agilent (A) explained: the lab-equipment maker that waited 20 years for a new high
 description: Agilent in plain language: $1.88 billion a quarter from lab instruments and service, a stock that fell 93% after 2000, the risks and what regular buyers face.
-date: 2026-11-19
+date: 2026-12-03
 kind: analysis
 ---
 **Agilent Technologies** makes the machines and supplies that laboratories use to find out what is inside a sample: a new drug, a blood or tissue sample, river water, food or a microchip material. Drug companies, hospitals, environmental labs and chemical plants buy its instruments, then keep buying columns, chemicals, parts and service for years. It was spun off from Hewlett-Packard in 1999.
@@ -22,7 +22,7 @@ Agilent's fiscal year ends on 31 October. In the third quarter, to 31 July 2026 
 
 ## The stock's story
 
-Agilent's November 1999 IPO raised $2.1 billion, then the largest in Silicon Valley history. The dot-com bust followed: from March 2000 to October 2002 the price fell 93%, and it did not get back to that peak until November 2020. After the pandemic-era rush of lab spending, the stock fell again, by about 45% from September 2021 to April 2025, when markets slumped on US tariff news. In 2026 it recovered and set a record close of $181.48 on 28 October.
+Agilent's November 1999 IPO raised $2.1 billion, then the largest in Silicon Valley history. The dot-com bust followed: from March 2000 to October 2002 the price fell 93%, and it did not get back to that peak until November 2020. After the pandemic-era rush of lab spending, the stock fell again, by about 45% from September 2021 to April 2025, when markets slumped on US tariff news. In 2026 it recovered and from late October began setting new record highs.
 
 - Price today: {{price:a}}
 - $10 a day for 10 years: {{dca:a:10}} from {{dcainv:10}} invested ({{dcaroi:a:10}})

@@ -22,7 +22,7 @@ Rok obrotowy Agilent kończy się 31 października. W trzecim kwartale, zakończ
 
 ## Historia akcji
 
-Debiut Agilent na giełdzie w listopadzie 1999 r. przyniósł 2,1 mld $ — wtedy było to największe IPO w historii Doliny Krzemowej. Potem pękła bańka dotcomów: od marca 2000 do października 2002 r. kurs spadł o 93% i wrócił do tamtego szczytu dopiero w listopadzie 2020 r. Po pandemicznym boomie wydatków na laboratoria akcje znów potaniały — o około 45% od września 2021 do kwietnia 2025 r., gdy rynki tąpnęły na wieść o amerykańskich cłach. W 2026 roku odrobiły straty i 28 października zamknęły się na rekordzie 181,48 $.
+Debiut Agilent na giełdzie w listopadzie 1999 r. przyniósł 2,1 mld $ — wtedy było to największe IPO w historii Doliny Krzemowej. Potem pękła bańka dotcomów: od marca 2000 do października 2002 r. kurs spadł o 93% i wrócił do tamtego szczytu dopiero w listopadzie 2020 r. Po pandemicznym boomie wydatków na laboratoria akcje znów potaniały — o około 45% od września 2021 do kwietnia 2025 r., gdy rynki tąpnęły na wieść o amerykańskich cłach. W 2026 roku odrobiły straty i od końca października zaczęły ustanawiać nowe rekordy.
 
 - Cena teraz: {{price:a}}
 - 10 $ dziennie przez 10 lat: {{dca:a:10}} przy wpłaconych {{dcainv:10}} ({{dcaroi:a:10}})

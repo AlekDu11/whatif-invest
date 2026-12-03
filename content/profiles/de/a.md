@@ -22,7 +22,7 @@ Das Geschäftsjahr von Agilent endet am 31. Oktober. Im dritten Quartal bis 31. 
 
 ## Die Geschichte der Aktie
 
-Der Börsengang von Agilent im November 1999 brachte 2,1 Mrd. $ ein – damals der größte in der Geschichte des Silicon Valley. Dann platzte die Dotcom-Blase: Von März 2000 bis Oktober 2002 fiel der Kurs um 93 %, und erst im November 2020 war dieses Hoch wieder erreicht. Nach dem Ansturm auf Laborausgaben in der Pandemie fiel die Aktie erneut, um etwa 45 % von September 2021 bis April 2025, als die Märkte wegen US-Zollnachrichten einbrachen. 2026 erholte sie sich und schloss am 28. Oktober auf dem Rekord von 181,48 $.
+Der Börsengang von Agilent im November 1999 brachte 2,1 Mrd. $ ein – damals der größte in der Geschichte des Silicon Valley. Dann platzte die Dotcom-Blase: Von März 2000 bis Oktober 2002 fiel der Kurs um 93 %, und erst im November 2020 war dieses Hoch wieder erreicht. Nach dem Ansturm auf Laborausgaben in der Pandemie fiel die Aktie erneut, um etwa 45 % von September 2021 bis April 2025, als die Märkte wegen US-Zollnachrichten einbrachen. 2026 erholte sie sich und markierte ab Ende Oktober neue Rekordhochs.
 
 - Kurs aktuell: {{price:a}}
 - 10 $ pro Tag über 10 Jahre: {{dca:a:10}} bei {{dcainv:10}} Einsatz ({{dcaroi:a:10}})

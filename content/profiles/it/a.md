@@ -22,7 +22,7 @@ L'esercizio di Agilent si chiude il 31 ottobre. Nel terzo trimestre, chiuso il 3
 
 ## La storia del titolo
 
-L'IPO di Agilent del novembre 1999 raccolse 2,1 miliardi $, allora la più grande nella storia della Silicon Valley. Poi scoppiò la bolla delle dot-com: da marzo 2000 a ottobre 2002 il prezzo crollò del 93% e tornò a quel picco solo nel novembre 2020. Dopo la corsa alla spesa per i laboratori durante la pandemia, il titolo è sceso di nuovo, di circa il 45% tra settembre 2021 e aprile 2025, quando i mercati sono crollati per le notizie sui dazi statunitensi. Nel 2026 si è ripreso e il 28 ottobre ha segnato una chiusura record a 181,48 $.
+L'IPO di Agilent del novembre 1999 raccolse 2,1 miliardi $, allora la più grande nella storia della Silicon Valley. Poi scoppiò la bolla delle dot-com: da marzo 2000 a ottobre 2002 il prezzo crollò del 93% e tornò a quel picco solo nel novembre 2020. Dopo la corsa alla spesa per i laboratori durante la pandemia, il titolo è sceso di nuovo, di circa il 45% tra settembre 2021 e aprile 2025, quando i mercati sono crollati per le notizie sui dazi statunitensi. Nel 2026 si è ripreso e da fine ottobre ha iniziato a segnare nuovi massimi storici.
 
 - Prezzo oggi: {{price:a}}
 - 10 $ al giorno per 10 anni: {{dca:a:10}} con {{dcainv:10}} investiti ({{dcaroi:a:10}})
