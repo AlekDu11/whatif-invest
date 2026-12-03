@@ -29,7 +29,7 @@ Nvidia торгуется по {{price:nvda}}, {{chg1y:nvda}} за 12 месяц
 
 ## Что это значит, если вы покупаете регулярно
 
-Кто вкладывал по 0 в день в Nvidia 5 лет, вложил {{dcainv:5}} и теперь имеет {{dca:nvda:5}} ({{dcaroi:nvda:5}}); тот же план в S&P 500 даёт {{dca:spy:5}} ({{dcaroi:spy:5}}). Одна акция может колебаться заметно сильнее индекса из-за одного заголовка. Это история, а не прогноз — сравните оба варианта в [калькуляторе DCA]({lang}/compare/).
+Кто вкладывал по $10 в день в Nvidia 5 лет, вложил {{dcainv:5}} и теперь имеет {{dca:nvda:5}} ({{dcaroi:nvda:5}}); тот же план в S&P 500 даёт {{dca:spy:5}} ({{dcaroi:spy:5}}). Одна акция может колебаться заметно сильнее индекса из-за одного заголовка. Это история, а не прогноз — сравните оба варианта в [калькуляторе DCA]({lang}/compare/).
 
 ## Источники
 - [Bloomberg — Trump administration weighs taking Nvidia stake, Semafor says](https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake) — администрация Трампа рассматривает долю в Nvidia, сообщает Semafor
