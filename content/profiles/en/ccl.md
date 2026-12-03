@@ -1,6 +1,6 @@
 ---
 title: Carnival (CCL) stock: the world's largest cruise company and its $26.6 billion of revenue in 2025
-description: Carnival in plain language: 94 ships, eight cruise brands, $26.6 billion of revenue in 2025, the 2020 crash and comeback, the risks and what regular buyers should know.
+description: Carnival explained: 94 ships, eight brands, $26.6 billion of revenue in 2025, the 2020 crash and comeback, the risks and what regular buyers should know.
 date: 2026-12-03
 kind: analysis
 ---
