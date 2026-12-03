@@ -4,7 +4,7 @@ Goal: free traffic and backlinks from platforms where our readers already are, w
 Daily drafts land in `social/syndication/YYYY-MM-DD.md` (scheduled task "WhatIfStack: syndication"); log every published item in the table at the bottom.
 
 ## Golden rules
-0. **English only (owner, 2026-11-18).** Every social account and every syndicated copy is in English.
+0. **English only (owner, 2026-11-18).** Every social account and every syndicated copy is in English. Exception (owner 2026-12-03): Teletype is in Russian (see «Blog platforms» below).
 1. **Canonical first.** Full copies only where the platform sets a canonical link to whatifstack.com (Medium "Import a story" does this). Everywhere else: a short, useful summary (3–6 numbers) + link to the full article.
 2. **Value in the post itself.** The post must be worth reading without clicking. Numbers, a table, the honest downside.
 3. **Reddit 90/10.** At most 1 in 10 of the account's posts/comments links to us; the rest are helpful comments. Read each subreddit's rules before posting; some ban links in posts — then post the text and add the link only if someone asks. Never post the same link in several subs on the same day.
@@ -29,6 +29,15 @@ Daily drafts land in `social/syndication/YYYY-MM-DD.md` (scheduled task "WhatIfS
 - 2026-11-20: race video not deployed yet → no need for race_snippet: open https://whatifstack.com/x-relay.html (no params), in javascript_tool `fetch('https://raw.githubusercontent.com/AlekDu11/whatif-invest/main/content/video/<slug>.mp4')` (CORS *, works from our origin; platform CSPs block it), FileReader → base64, then `location.href='<platform url>#wisf=<slug>.mp4:'+b64` (≤1.9 MB b64, a 1.2 MB MP4 = 1.6 MB). On the platform decode the hash as usual (find the first ':' after '#wisf='). Bluesky composer: the floating pencil button (left column, ~118,346 in an 800-wide screenshot) — the "Новий пост" ref went stale.
 - **Facebook** (UI in Russian, audience already "Доступно всем"): click the `[role=button]` "Фото/видео" on the home feed — the patched click attaches the video automatically; focus the dialog's `[contenteditable=true]` and type; click `[role=button]` "Опубликовать". A video becomes a Reel; it shows on the profile after ~30 s — read `a[href*="/reel/"]` there.
 
+## Blog platforms — one group: Medium + Substack + Teletype (owner 2026-12-03)
+Goal: brand mentions and readers outside Google. Each data story goes to all three, written separately for each (never a 1:1 copy):
+- **Medium** @whatifstack — English. **Substack** whatifstackhq.substack.com (handle «whatifstack» was taken) — English, own wording. **Teletype** @whatifstack — Russian.
+- Pace: 1–2 stories a week per platform. Original data stories (not copies of site articles): a timely number + history + «what it means if you buy regularly» + 3–4 links to whatifstack.com pages + Telegram line + not-advice line.
+- Cover: `python3 scripts/cover.py --x <slug> --lang <en|ru> --title … --stat … --stat-label … --assets … --label …`, commit it, then insert it via a synthetic paste of `<figure><img src="https://raw.githubusercontent.com/AlekDu11/whatif-invest/main/content/covers/x/<lang>/<slug>.jpg"></figure>` at the start of the body (works in Substack and Teletype).
+- Substack: new post https://whatifstackhq.substack.com/publish/post?type=newsletter; title/subtitle textareas (`textarea.page-title`: focus, select, execCommand insertText — typed text after a click can land in the title); body `.ProseMirror`: click «Start writing…» ref first, then ONE synthetic paste of HTML (lists as `<li><p>…</p></li>`); a paste dispatched before the click may apply later and duplicate — check children count. Publish dialog: tags, «Scan for AI text» — the AI-use statement is saved for the whole account (2026-12-03). Owner presses «Send to everyone now».
+- Teletype: editor https://teletype.in/@whatifstack/editor — title `.editor.m_line` (execCommand insertText), body `.editorPage__text` (synthetic HTML paste; links are kept as span.link). WARNING: in the editor of an already PUBLISHED post every change autosaves live — never paste test content there.
+- Claude writes drafts; the owner presses Publish. Log every publication below.
+
 ## Platforms (account status: owner creates the account once, as WhatIfStack)
 
 | Platform | What we post | How | Account |
@@ -43,6 +52,8 @@ Daily drafts land in `social/syndication/YYYY-MM-DD.md` (scheduled task "WhatIfS
 | Quora | answers to "what if I invested $X in Y" questions with our numbers + link | — | ☐ owner |
 | Threads / Bluesky | same posts as X | Bluesky: X task cross-posts each post (see social/x-log.md) · Threads: needs Instagram first | Bluesky ✅ @whatifstack.bsky.social · Threads ✅ @whatifstack · Instagram ✅ @whatifstack |
 | Telegram channel @whatifstack | daily: 1 article + 1 number | — | ☐ owner |
+| Substack | blog group (above) | drafts by Claude, owner publishes | ✅ whatifstackhq.substack.com (2026-12-03) |
+| Teletype (ru) | blog group (above) | drafts by Claude, owner publishes | ✅ teletype.in/@whatifstack |
 | TradingView Ideas / Binance Square / CMC Community | crypto articles as short ideas (links limited → brand mention) | — | ☐ owner |
 
 ## Where each language goes (communities)
@@ -84,3 +95,5 @@ Next: Teletype (teletype.in, login via Telegram) and Dzen (dzen.ru, Yandex/VK ID
 | 2026-12-02 | Medium | @whatifstack | buffett-index-vs-berkshire (en, original data story, not on the site) | https://medium.com/@whatifstack/buffett-told-you-to-buy-the-index-twenty-years-of-data-prove-him-right-even-against-berkshire-3bbc7e293362 | original (no canonical); new-story + synthetic paste of HTML (h3 title, h4 subtitle, <figure><img> cover imported from our URL); topics: type, wait 1.5–2.5 s, Enter |
 | 2026-11-18 | Teletype | @whatifstack | ai-stocks-sell-off-four-pressures (en) | https://teletype.in/@whatifstack/ai-stocks-sell-off-four-pressures | canonical link ✓ |
 | 2026-11-19 | Teletype | @whatifstack | gold-price-falls-14-month-low (en) | https://teletype.in/@whatifstack/gold-price-falls-14-month-low | canonical link ✓ |
+| 2026-12-03 | Teletype | @whatifstack | bitcoin −58% from the record: the last three crashes (ru, original data story) | https://teletype.in/@whatifstack/M-Wrs0-nzID | published by the owner; cover added after publishing (a stray duplicate line «На этой неделе» under the cover — owner to delete) |
+| 2026-12-03 | Substack | whatifstackhq | Bitcoin is 58% below its record: the last three crashes (en, original) | draft https://whatifstackhq.substack.com/publish/post/227725313 | profile + categories Finance/Crypto, pledges off, AI-use statement, tags Bitcoin/Crypto/Markets; owner publishes |
