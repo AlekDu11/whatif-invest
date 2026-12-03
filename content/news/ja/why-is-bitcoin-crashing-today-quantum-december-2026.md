@@ -2,9 +2,12 @@
 title: ビットコイン 暴落 理由：BTCが5万3000ドル割れ、量子リスクとFRB利上げ懸念
 description: ビットコイン暴落の理由：12月3日、NSAの暗号に関する警告とFRBの大幅利上げ観測を受け、BTCは約11%下落し5万2000ドル近くに。
 date: 2026-12-03 12:20
+updated: 2026-12-03 18:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12月3日 18:30 UTC 更新：** 売りは日中にさらに強まりました。ビットコインは一時約5万700〜5万900ドルまで下落し、2024年8月以来の安値をつけました。この日の高値（約5万9,600ドル）からは約14%安です。その後は5万3,000〜5万4,000ドル付近まで戻しました。レバレッジをかけた取引約18億〜20億ドルが強制決済されました。Strategy（MSTR）株は約16%下落して52週安値をつけ、Coinbase株は約10%下落。イーロン・マスク氏はビットコインは「今のところ」安全だと投稿し、マイケル・セイラー氏はビットコインへの実用的な量子攻撃は示されておらず、ネットワークは暗号を更新できると述べました。一部の資金が伝統的な安全資産に向かい、金は2%超上昇しました。
+
 ビットコインが今日急落しているのは、2つの不安が同時に広がったためです。ビットコインのウォレットを守る暗号技術への不安をかき立てた米政府の警告と、FRBの大幅利上げ観測の再燃です。12月3日（木）、UTCの午前0時以降、BTCは最大約11%下落して5万2000ドル近くまで下げ、11月の安値（約5万5000ドル）を割り込みました。イーサとXRPも約10%下落しています。
 
 ## ビットコインはなぜ今日暴落しているのか？
@@ -32,5 +35,9 @@ assets: btc, eth
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
 - [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+- [crypto.news — Bitcoin drops to $50,855 after record ETF outflows](https://crypto.news/bitcoin-price-50000-selloff-december-3/)
+- [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
+- [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
 
 *投資助言ではありません。*

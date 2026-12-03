@@ -2,9 +2,12 @@
 title: Why is bitcoin crashing today? BTC falls below $53,000 on quantum and Fed fears
 description: Why is bitcoin crashing today? BTC fell about 11% to near $52,000 on December 3 after an NSA warning on encryption and talk of a half-point Fed rate hike.
 date: 2026-12-03 12:20
+updated: 2026-12-03 18:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update December 3, 18:30 UTC:** the sell-off went deeper during the day. Bitcoin touched about $50,700–50,900 — its lowest since August 2024 and roughly 14% below the day's high near $59,600 — before bouncing back toward $53,000–54,000. Leveraged bets worth about $1.8–2 billion were wiped out. Strategy (MSTR) shares fell about 16% to a 52-week low and Coinbase about 10%. Elon Musk wrote that bitcoin is safe "for now"; Michael Saylor said no practical quantum attack on bitcoin has been shown and the network can upgrade its cryptography. Gold rose more than 2% as some money moved to traditional safe havens.
+
 Bitcoin is crashing today because two fears hit at once: a US government warning that pushed people to worry about the encryption that protects bitcoin wallets, and fresh talk of a big Fed rate hike. BTC fell as much as about 11% after midnight UTC on Thursday, December 3, to near $52,000 — below November's low around $55,000. Ether and XRP lost around 10%.
 
 ## Why is bitcoin crashing today?
@@ -32,5 +35,9 @@ Someone who put $10 a day into bitcoin for 5 years has invested {{dcainv:5}} and
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
 - [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+- [crypto.news — Bitcoin drops to $50,855 after record ETF outflows](https://crypto.news/bitcoin-price-50000-selloff-december-3/)
+- [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
+- [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
 
 *Not investment advice.*

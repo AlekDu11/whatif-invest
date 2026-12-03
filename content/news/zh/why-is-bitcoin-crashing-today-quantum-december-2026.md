@@ -2,9 +2,12 @@
 title: 比特币今天为什么暴跌？BTC跌破5.3万美元，量子担忧与美联储加息预期
 description: 比特币今天为什么暴跌？12月3日，在NSA发布加密警告、市场再度押注美联储大幅加息后，BTC一度下跌约11%，逼近5.2万美元。
 date: 2026-12-03 12:20
+updated: 2026-12-03 18:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12月3日 18:30 UTC 更新：** 抛售在日内进一步加剧。比特币一度跌至约50,700–50,900美元，为2024年8月以来最低，较当日约59,600美元的高点低约14%，随后反弹至53,000–54,000美元附近。约18亿至20亿美元的杠杆头寸被强制平仓。Strategy（MSTR）股价下跌约16%，创52周新低；Coinbase下跌约10%。马斯克发文称比特币"暂时"是安全的；迈克尔·塞勒表示，至今没有人展示过针对比特币的实际量子攻击，且网络可以升级其加密算法。部分资金转向传统避险资产，黄金上涨逾2%。
+
 比特币今天暴跌，是因为两种恐慌同时袭来：美国政府的一则警告让市场担心保护比特币钱包的加密技术，同时市场再度议论美联储可能大幅加息。12月3日（周四）UTC零点后，BTC一度下跌约11%，逼近5.2万美元，跌破11月约5.5万美元的低点。以太坊和XRP也下跌约10%。
 
 ## 比特币今天为什么下跌？
@@ -32,5 +35,9 @@ assets: btc, eth
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
 - [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+- [crypto.news — Bitcoin drops to $50,855 after record ETF outflows](https://crypto.news/bitcoin-price-50000-selloff-december-3/)
+- [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
+- [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
 
 *不构成投资建议。*

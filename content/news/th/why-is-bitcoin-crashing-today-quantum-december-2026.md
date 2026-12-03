@@ -2,9 +2,12 @@
 title: ทำไมบิทคอยน์ร่วงวันนี้? BTC หลุด 53,000 ดอลลาร์ เพราะกลัวควอนตัมและเฟด
 description: ทำไมบิทคอยน์ร่วงวันนี้? 3 ธ.ค. BTC ร่วงราว 11% ใกล้ 52,000 ดอลลาร์ หลัง NSA เตือนเรื่องการเข้ารหัส และมีกระแสเฟดอาจขึ้นดอกเบี้ยแรง
 date: 2026-12-03 12:20
+updated: 2026-12-03 18:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**อัปเดต 3 ธันวาคม 18:30 UTC:** แรงขายรุนแรงขึ้นระหว่างวัน บิทคอยน์ลงไปแตะราว 50,700–50,900 ดอลลาร์ ต่ำสุดนับตั้งแต่สิงหาคม 2024 และต่ำกว่าจุดสูงสุดของวันราว 59,600 ดอลลาร์ประมาณ 14% ก่อนจะเด้งกลับขึ้นไปแถว 53,000–54,000 ดอลลาร์ สถานะที่ใช้เลเวอเรจมูลค่าราว 1,800–2,000 ล้านดอลลาร์ถูกบังคับปิด หุ้น Strategy (MSTR) ร่วงราว 16% สู่จุดต่ำสุดในรอบ 52 สัปดาห์ และ Coinbase ลดลงราว 10% อีลอน มัสก์เขียนว่าบิทคอยน์ยังปลอดภัย "ในตอนนี้" ส่วนไมเคิล เซย์เลอร์บอกว่ายังไม่เคยมีใครแสดงการโจมตีด้วยควอนตัมที่ใช้ได้จริงต่อบิทคอยน์ และเครือข่ายสามารถอัปเกรดการเข้ารหัสได้ ทองคำขึ้นกว่า 2% เพราะเงินบางส่วนย้ายไปยังสินทรัพย์ปลอดภัยแบบดั้งเดิม
+
 บิทคอยน์ร่วงแรงวันนี้เพราะความกลัวสองเรื่องมาพร้อมกัน คือคำเตือนจากรัฐบาลสหรัฐฯ ที่ทำให้ตลาดกังวลเรื่องการเข้ารหัสที่ปกป้องกระเป๋าบิทคอยน์ และกระแสใหม่ว่าเฟดอาจขึ้นดอกเบี้ยแรง วันพฤหัสบดีที่ 3 ธันวาคม หลังเที่ยงคืนตามเวลา UTC BTC ร่วงลงสูงสุดราว 11% ไปใกล้ 52,000 ดอลลาร์ ต่ำกว่าจุดต่ำสุดของเดือนพฤศจิกายนที่ราว 55,000 ดอลลาร์ ส่วน Ether และ XRP ลดลงราว 10%
 
 ## ทำไมบิทคอยน์ร่วงวันนี้?
@@ -32,5 +35,9 @@ assets: btc, eth
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
 - [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+- [crypto.news — Bitcoin drops to $50,855 after record ETF outflows](https://crypto.news/bitcoin-price-50000-selloff-december-3/)
+- [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
+- [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
 
 *ไม่ใช่คำแนะนำการลงทุน*

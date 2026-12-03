@@ -2,9 +2,12 @@
 title: Bitcoin bugün neden düşüyor? BTC kuantum ve Fed korkusuyla 53.000 doların altında
 description: Bitcoin bugün neden düşüyor? 3 Aralık'ta BTC, NSA'nın şifreleme uyarısı ve Fed faiz artırımı konuşmaları sonrası yaklaşık %11 düşerek 52.000 dolara indi.
 date: 2026-12-03 12:20
+updated: 2026-12-03 18:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Güncelleme 3 Aralık, 18:30 UTC:** satış gün içinde derinleşti. Bitcoin yaklaşık 50.700–50.900 dolara kadar indi — Ağustos 2024'ten beri en düşük seviye ve günün 59.600 dolar civarındaki zirvesinin yaklaşık %14 altı — ardından 53.000–54.000 dolara toparlandı. Yaklaşık 1,8–2 milyar dolarlık kaldıraçlı pozisyon tasfiye edildi. Strategy (MSTR) hisseleri yaklaşık %16 düşerek 52 haftanın en düşüğüne, Coinbase ise yaklaşık %10 geriledi. Elon Musk bitcoin'in "şimdilik" güvende olduğunu yazdı; Michael Saylor bitcoin'e karşı pratik bir kuantum saldırısı gösterilmediğini ve ağın kriptografisini yükseltebileceğini söyledi. Paranın bir kısmı geleneksel güvenli limanlara yönelince altın %2'den fazla yükseldi.
+
 Bitcoin bugün sert düşüyor çünkü iki korku aynı anda geldi: bitcoin cüzdanlarını koruyan şifreleme hakkında endişe yaratan bir ABD hükümeti uyarısı ve Fed'in büyük bir faiz artırımına gidebileceğine dair yeni konuşmalar. 3 Aralık Perşembe günü UTC gece yarısından sonra BTC yaklaşık %11'e kadar düşerek 52.000 dolar civarına indi — kasımdaki yaklaşık 55.000 dolarlık dibin altına. Ether ve XRP yaklaşık %10 kaybetti.
 
 ## Bitcoin bugün neden düşüyor?
@@ -32,5 +35,9 @@ En büyük trader'lar ne yapıyor? Balinaların BTC'deki long ve short pozisyonl
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
 - [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+- [crypto.news — Bitcoin drops to $50,855 after record ETF outflows](https://crypto.news/bitcoin-price-50000-selloff-december-3/)
+- [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
+- [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
 
 *Yatırım tavsiyesi değildir.*

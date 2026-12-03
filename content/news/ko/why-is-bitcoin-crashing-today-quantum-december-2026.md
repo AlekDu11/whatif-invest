@@ -2,9 +2,12 @@
 title: 비트코인 오늘 왜 폭락? BTC 5만3000달러 붕괴, 양자 공포와 연준 우려
 description: 비트코인 오늘 왜 폭락했나? 12월 3일 NSA의 암호화 경고와 연준 대폭 금리 인상설에 BTC가 약 11% 떨어져 5만2000달러 부근까지 밀렸다.
 date: 2026-12-03 12:20
+updated: 2026-12-03 18:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12월 3일 18:30 UTC 업데이트:** 매도세는 장중 더 깊어졌습니다. 비트코인은 한때 약 5만700~5만900달러까지 떨어졌습니다. 2024년 8월 이후 최저치이며, 이날 고점(약 5만9,600달러)보다 약 14% 낮은 수준입니다. 이후 5만3,000~5만4,000달러 선으로 반등했습니다. 약 18억~20억 달러 규모의 레버리지 포지션이 강제 청산됐습니다. Strategy(MSTR) 주가는 약 16% 떨어져 52주 최저치를 기록했고, 코인베이스는 약 10% 하락했습니다. 일론 머스크는 비트코인이 '아직은' 안전하다고 썼고, 마이클 세일러는 비트코인에 대한 실질적인 양자 공격은 입증된 적이 없으며 네트워크가 암호 방식을 업그레이드할 수 있다고 말했습니다. 일부 자금이 전통적인 안전자산으로 옮겨 가면서 금값은 2% 넘게 올랐습니다.
+
 비트코인이 오늘 폭락한 것은 두 가지 공포가 한꺼번에 왔기 때문입니다. 비트코인 지갑을 지키는 암호 기술에 대한 걱정을 불러온 미국 정부의 경고, 그리고 연준의 대폭 금리 인상설 재부상입니다. 12월 3일(목) UTC 자정 이후 BTC는 최대 약 11% 떨어져 5만2000달러 부근까지 밀렸고, 11월 저점(약 5만5000달러)을 깨고 내려갔습니다. 이더와 XRP도 약 10% 하락했습니다.
 
 ## 비트코인 오늘 왜 떨어지나?
@@ -32,5 +35,9 @@ assets: btc, eth
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
 - [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+- [crypto.news — Bitcoin drops to $50,855 after record ETF outflows](https://crypto.news/bitcoin-price-50000-selloff-december-3/)
+- [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
+- [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
 
 *투자 조언이 아닙니다.*

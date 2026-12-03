@@ -2,9 +2,12 @@
 title: Bakit bumabagsak ang bitcoin ngayon? BTC bumaba sa $53,000 dahil sa quantum at Fed
 description: Bakit bumabagsak ang bitcoin ngayon? Noong Disyembre 3, bumaba ang BTC nang mga 11% malapit sa $52,000 matapos ang babala ng NSA sa encryption at usap-usapang pagtaas ng Fed rate.
 date: 2026-12-03 12:20
+updated: 2026-12-03 18:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update Disyembre 3, 18:30 UTC:** lumalim pa ang bentahan sa loob ng araw. Bumaba ang bitcoin sa mga $50,700–50,900 — pinakamababa mula Agosto 2024 at mga 14% mas mababa sa pinakamataas ng araw na malapit sa $59,600 — bago bumawi sa $53,000–54,000. Humigit-kumulang $1.8–2 bilyong leveraged na taya ang na-liquidate. Bumagsak nang mga 16% ang shares ng Strategy (MSTR) sa 52-week low, at ang Coinbase nang mga 10%. Isinulat ni Elon Musk na ligtas ang bitcoin "sa ngayon"; sinabi ni Michael Saylor na wala pang naipakitang praktikal na quantum attack sa bitcoin at kaya ng network na i-upgrade ang cryptography nito. Tumaas nang higit 2% ang ginto habang lumipat ang ilang pera sa mga tradisyonal na ligtas na kanlungan.
+
 Bumabagsak ang bitcoin ngayon dahil dalawang takot ang sabay na dumating: isang babala ng gobyerno ng US na nagpaalala sa merkado tungkol sa encryption na nagpoprotekta sa mga bitcoin wallet, at bagong usapan na maaaring malaki ang itaas ng Fed sa interest rate. Noong Huwebes, Disyembre 3, pagkalipas ng hatinggabi UTC, bumagsak ang BTC nang hanggang mga 11% malapit sa $52,000 — mas mababa sa pinakamababang presyo noong Nobyembre na mga $55,000. Bumaba rin nang mga 10% ang Ether at XRP.
 
 ## Bakit bumabagsak ang bitcoin ngayon?
@@ -32,5 +35,9 @@ Ang naglagay ng $10 kada araw sa bitcoin sa loob ng 5 taon ay nag-invest ng {{dc
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
 - [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+- [crypto.news — Bitcoin drops to $50,855 after record ETF outflows](https://crypto.news/bitcoin-price-50000-selloff-december-3/)
+- [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
+- [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
 
 *Hindi ito payo sa pamumuhunan.*

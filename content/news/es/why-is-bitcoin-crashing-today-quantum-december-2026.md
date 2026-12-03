@@ -2,9 +2,12 @@
 title: ¿Por qué cae bitcoin hoy? BTC baja de 53.000 $ por miedo cuántico y la Fed
 description: ¿Por qué cae bitcoin hoy? El 3 de diciembre BTC cayó cerca de un 11%, hasta unos 52.000 $, tras un aviso de la NSA sobre cifrado y rumores de subida de tipos de la Fed.
 date: 2026-12-03 12:20
+updated: 2026-12-03 18:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Actualización 3 de diciembre, 18:30 UTC:** la venta se agravó durante el día. Bitcoin tocó unos $50.700–50.900 —su nivel más bajo desde agosto de 2024 y cerca de un 14% por debajo del máximo del día, en torno a $59.600— antes de rebotar hacia $53.000–54.000. Se liquidaron apuestas apalancadas por unos $1.800–2.000 millones. Las acciones de Strategy (MSTR) cayeron alrededor de un 16% hasta su mínimo de 52 semanas y Coinbase cerca de un 10%. Elon Musk escribió que bitcoin está a salvo «por ahora»; Michael Saylor dijo que no se ha demostrado ningún ataque cuántico práctico contra bitcoin y que la red puede actualizar su criptografía. El oro subió más de un 2% porque parte del dinero buscó refugios tradicionales.
+
 Bitcoin se desploma hoy porque llegaron dos miedos a la vez: un aviso del Gobierno de EE. UU. que hizo temer por el cifrado que protege las carteras de bitcoin y nuevas especulaciones sobre una gran subida de tipos de la Fed. El jueves 3 de diciembre, después de la medianoche UTC, BTC llegó a caer cerca de un 11%, hasta unos 52.000 $, por debajo del mínimo de noviembre de unos 55.000 $. Ether y XRP perdieron alrededor de un 10%.
 
 ## ¿Por qué cae bitcoin hoy?
@@ -32,5 +35,9 @@ Quien metió 10 $ al día en bitcoin durante 5 años ha invertido {{dcainv:5}} y
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
 - [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+- [crypto.news — Bitcoin drops to $50,855 after record ETF outflows](https://crypto.news/bitcoin-price-50000-selloff-december-3/)
+- [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
+- [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
 
 *No es asesoramiento de inversión.*

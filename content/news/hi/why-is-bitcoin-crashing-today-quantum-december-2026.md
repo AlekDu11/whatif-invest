@@ -2,9 +2,12 @@
 title: बिटकॉइन आज क्यों गिर रहा है? क्वांटम और फेड के डर से BTC 53,000 डॉलर के नीचे
 description: बिटकॉइन आज क्यों गिर रहा है? 3 दिसंबर को NSA की एन्क्रिप्शन चेतावनी और फेड की ब्याज दर बढ़ोतरी की चर्चा के बाद BTC करीब 11% टूटकर लगभग 52,000 डॉलर पर आया।
 date: 2026-12-03 12:20
+updated: 2026-12-03 18:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**अपडेट 3 दिसंबर, 18:30 UTC:** दिन भर में बिकवाली और गहरी हुई। बिटकॉइन लगभग $50,700–50,900 तक गिरा — अगस्त 2024 के बाद सबसे निचला स्तर और दिन के लगभग $59,600 के ऊपरी स्तर से करीब 14% नीचे — फिर वापस $53,000–54,000 की ओर लौटा। लगभग $1.8–2 अरब के लीवरेज वाले दांव लिक्विडेट हुए। Strategy (MSTR) का शेयर लगभग 16% गिरकर 52 हफ्तों के निचले स्तर पर आया और Coinbase लगभग 10% गिरा। एलन मस्क ने लिखा कि बिटकॉइन "अभी के लिए" सुरक्षित है; माइकल सेलर ने कहा कि बिटकॉइन पर कोई व्यावहारिक क्वांटम हमला अब तक नहीं दिखाया गया और नेटवर्क अपनी क्रिप्टोग्राफी अपग्रेड कर सकता है। कुछ पैसा पारंपरिक सुरक्षित ठिकानों की ओर गया, इसलिए सोना 2% से ज़्यादा चढ़ा।
+
 बिटकॉइन आज इसलिए धड़ाम से गिरा क्योंकि दो डर एक साथ आए: अमेरिकी सरकार की एक चेतावनी, जिससे बिटकॉइन वॉलेट को सुरक्षित रखने वाले एन्क्रिप्शन को लेकर चिंता बढ़ी, और फेड की बड़ी ब्याज दर बढ़ोतरी की नई चर्चा। गुरुवार, 3 दिसंबर को UTC आधी रात के बाद BTC करीब 11% तक गिरकर लगभग 52,000 डॉलर पर आ गया — नवंबर के करीब 55,000 डॉलर के निचले स्तर से भी नीचे। Ether और XRP लगभग 10% टूटे।
 
 ## बिटकॉइन आज क्यों गिर रहा है?
@@ -32,5 +35,9 @@ assets: btc, eth
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
 - [crypto.news — Why is bitcoin down despite $190M in ETF inflows?](https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/)
+- [crypto.news — Bitcoin drops to $50,855 after record ETF outflows](https://crypto.news/bitcoin-price-50000-selloff-december-3/)
+- [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
+- [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
+- [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
 
 *यह निवेश सलाह नहीं है।*
