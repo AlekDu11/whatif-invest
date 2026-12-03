@@ -60,3 +60,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-01 17:51 | 💵 $10 a day | auto: 5 years of $10/day: Meta +97.2%, Alphabet Inc. (Class A) +77.1%, Amazon +57.3% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-02 14:28 | 💵 $10 a day | auto: 5 years of $10/day: TRON +149%, BNB +33.0%, Ethereum −22.5% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-02 20:26 | 📰 Best of the day | auto: article "The order book and the spread: how to read them, step by step" (backup bot) | whatifstack.com/en/blog/order-book-and-spread/ | |
+| 2026-12-03 14:28 | 💵 $10 a day | auto: 5 years of $10/day: Spotify +196%, Walt Disney Company (The) +29.1%, Netflix +22.5% (backup bot) | whatifstack.com/en/compare/ | |
