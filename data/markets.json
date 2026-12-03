@@ -12880,5 +12880,11 @@
 "yahoo": "VSXY",
 "name": "Victorias Secret & Co.",
 "cat": "stock"
+},
+{
+"tk": "TTAN",
+"yahoo": "TTAN",
+"name": "ServiceTitan",
+"cat": "stock"
 }
 ]
