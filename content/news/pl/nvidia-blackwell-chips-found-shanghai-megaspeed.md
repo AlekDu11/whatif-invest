@@ -3,8 +3,11 @@ title: Chipy Nvidia Blackwell w Chinach? Zakazany rack GB300 odnaleziony w Szang
 description: Chipy Nvidia Blackwell w Chinach: Bloomberg namierzył zakazany rack GB300 w centrum danych w Szanghaju powiązanym z Alice Huang, przed przesłuchaniem 3 grudnia.
 date: 2026-11-29 12:30
 tags: ai, markets, regulation
+updated: 2026-12-03 06:40
 assets: nvda, qqq
 ---
+**Aktualizacja 3 grudnia, 06:40 UTC:** po 11-godzinnym niejawnym przesłuchaniu przed dwiema komisjami Izby Reprezentantów we wtorek 1 grudnia kongresmeni oświadczyli, że Jensen Huang przyznał pod przysięgą, iż część chipów Nvidii trafiła do Chin — wcześniej temu zaprzeczał. Dodał jednak, że nie sądził, by to Megaspeed je przekierowywał. 2 grudnia akcje Nvidii spadły o ok. 3,2%, do ok. 151,72 USD. 3 grudnia Huang zeznaje publicznie przed senacką Komisją Bankową; sekretarz handlu Howard Lutnick odwołał swój występ. Nikomu, w tym Nvidii ani Huangowi, nie postawiono zarzutów.
+
 Tak — co najmniej jeden system Nvidia Blackwell, którego nie wolno sprzedawać do Chin bez amerykańskiej licencji, najwyraźniej działa w Szanghaju. Bloomberg podał 27 listopada, że chińskie dokumenty kredytowe umiejscawiają rack GB300 NVL72 w projekcie centrum danych powiązanym z Alice Huang — założycielką Megaspeed, która znalazła się w centrum kryzysu przywództwa w Nvidii. Nie wiadomo, jak sprzęt tam trafił, a Nvidia nie odpowiedziała na pytania Bloomberga.
 
 ## Co się stało
@@ -28,5 +31,7 @@ Ta historia dokłada ryzyko kontroli eksportu do kryzysu ładu korporacyjnego, k
 - [Yahoo / Gadget Review — Sprzęt Nvidia Blackwell znaleziony w szanghajskim obiekcie powiązanym z Huang](https://www.yahoo.com/news/us/articles/nvidia-blackwell-equipment-found-huang-183514875.html)
 - [ForkLog — Serwery Nvidii objęte zakazem eksportu do Chin znalezione w Szanghaju](https://forklog.com/en/bloomberg-nvidia-servers-banned-for-export-to-china-found-in-shanghai/)
 - [Al Jazeera — Senat USA wzywa Huanga z Nvidii i Lutnicka do złożenia zeznań](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
+- [Fortune — Jensen Huang admits some Nvidia chips ended up in China after 11-hour grilling](https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/)
+- [CNBC — Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
 
 *To nie jest porada inwestycyjna.*

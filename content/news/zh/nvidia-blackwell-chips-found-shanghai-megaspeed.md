@@ -3,8 +3,11 @@ title: 英伟达Blackwell芯片现身中国？禁售GB300机柜出现在上海
 description: 英伟达Blackwell芯片在中国被发现：彭博追踪到一台禁售GB300机柜位于与Alice Huang有关的上海数据中心，黄仁勋12月3日将出席听证。
 date: 2026-11-29 12:30
 tags: ai, markets, regulation
+updated: 2026-12-03 06:40
 assets: nvda, qqq
 ---
+**12月3日 06:40 UTC 更新：** 12月1日（周二）美国众议院两个委员会进行了长达11小时的闭门问询，议员们随后表示，黄仁勋宣誓承认部分英伟达芯片曾被转运至中国——此前他一直否认——但他称自己并不认为是Megaspeed在转运这些芯片。英伟达股价12月2日下跌约3.2%，至约151.72美元。黄仁勋将于12月3日在参议院银行委员会公开作证；商务部长卢特尼克已取消出席。包括英伟达和黄仁勋在内，目前无人被指控违法。
+
 是的——至少一套未经美国许可不得售往中国的英伟达Blackwell系统，似乎正在上海运行。彭博社11月27日报道，中国的贷款文件显示，一台GB300 NVL72机柜位于一个与Alice Huang有关的数据中心项目中；她是Megaspeed的创始人，处在英伟达领导层危机的中心。这些硬件如何运抵当地尚不清楚，英伟达没有回答彭博的提问。
 
 ## 发生了什么
@@ -28,5 +31,7 @@ assets: nvda, qqq
 - [Yahoo / Gadget Review — 在与Huang有关的上海设施发现英伟达Blackwell设备](https://www.yahoo.com/news/us/articles/nvidia-blackwell-equipment-found-huang-183514875.html)
 - [ForkLog — 禁止出口中国的英伟达服务器在上海被发现](https://forklog.com/en/bloomberg-nvidia-servers-banned-for-export-to-china-found-in-shanghai/)
 - [Al Jazeera — 美国参议院传召英伟达黄仁勋和卢特尼克作证](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
+- [Fortune — Jensen Huang admits some Nvidia chips ended up in China after 11-hour grilling](https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/)
+- [CNBC — Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
 
 *不构成投资建议。*

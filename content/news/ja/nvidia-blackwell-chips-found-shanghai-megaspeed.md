@@ -3,8 +3,11 @@ title: エヌビディアのBlackwellチップ、中国で発見？　禁輸のG
 description: 中国でエヌビディアのBlackwellチップ発見。ブルームバーグが禁輸のGB300ラックをアリス・ホアン氏関連の上海データセンターで確認、12月3日のフアン氏証言前に。
 date: 2026-11-29 12:30
 tags: ai, markets, regulation
+updated: 2026-12-03 06:40
 assets: nvda, qqq
 ---
+**12月3日 06:40 UTC 更新：** 12月1日（火）に米下院の2つの委員会で行われた11時間に及ぶ非公開の聴取の後、議員らは、ジェンスン・フアン氏が一部のNvidia製チップが中国に流出したことを宣誓のうえで認めたと明らかにしました。同氏は以前これを否定していましたが、流出させたのがMegaspeedだとは考えていなかったとも述べています。Nvidia株は12月2日に約3.2%下落し、約151.72ドルとなりました。フアン氏は12月3日に上院銀行委員会で公開証言に臨みますが、ラトニック商務長官は出席を取りやめました。Nvidiaやフアン氏を含め、誰も不正で起訴されてはいません。
+
 答えは「イエス」だ。米国の許可なしに中国へ販売できないエヌビディアのBlackwellシステムが、少なくとも1台、上海で稼働しているとみられる。ブルームバーグは11月27日、中国の融資関連書類によると、GB300 NVL72ラックがアリス・ホアン氏に関連するデータセンター事業に置かれていると報じた。同氏はエヌビディアの経営危機の中心にいるMegaspeedの創業者だ。機器がどのように運び込まれたかは不明で、エヌビディアはブルームバーグの質問に回答していない。
 
 ## 何が起きたか
@@ -28,5 +31,7 @@ assets: nvda, qqq
 - [Yahoo / Gadget Review — フアン氏関連の上海施設でエヌビディアBlackwell機器発見](https://www.yahoo.com/news/us/articles/nvidia-blackwell-equipment-found-huang-183514875.html)
 - [ForkLog — 中国への輸出が禁止されたエヌビディアのサーバー、上海で見つかる](https://forklog.com/en/bloomberg-nvidia-servers-banned-for-export-to-china-found-in-shanghai/)
 - [Al Jazeera — 米上院、エヌビディアのフアン氏とラトニック氏に証言を要請](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
+- [Fortune — Jensen Huang admits some Nvidia chips ended up in China after 11-hour grilling](https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/)
+- [CNBC — Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
 
 *投資助言ではありません。*

@@ -3,8 +3,11 @@ title: هل وُجدت رقائق Nvidia Blackwell في الصين؟ رف GB300 
 description: رقائق Nvidia Blackwell في الصين: بلومبرغ تتتبع رف GB300 محظورًا إلى مركز بيانات في شنغهاي مرتبط بـ Alice Huang قبل شهادة جنسن هوانغ في 3 ديسمبر.
 date: 2026-11-29 12:30
 tags: ai, markets, regulation
+updated: 2026-12-03 06:40
 assets: nvda, qqq
 ---
+**تحديث 3 ديسمبر، 06:40 بتوقيت UTC:** بعد جلسة مغلقة استمرت 11 ساعة أمام لجنتين في مجلس النواب الأمريكي يوم الثلاثاء 1 ديسمبر، قال نواب إن جنسن هوانغ أقرّ تحت القسم بأن بعض رقائق Nvidia جرى تحويلها إلى الصين — بعدما كان ينفي ذلك — مع قوله إنه لم يعتقد أن Megaspeed هي من حوّلتها. وتراجع سهم Nvidia نحو 3.2% في 2 ديسمبر إلى قرابة 151.72 دولارًا. ويدلي هوانغ بشهادة علنية أمام لجنة الشؤون المصرفية في مجلس الشيوخ في 3 ديسمبر، فيما انسحب وزير التجارة هوارد لوتنيك من جلسته. ولم تُوجَّه أي تهمة لأحد، بما في ذلك Nvidia أو هوانغ.
+
 نعم — يبدو أن نظامًا واحدًا على الأقل من أنظمة Nvidia Blackwell، التي لا يجوز بيعها للصين من دون ترخيص أمريكي، يعمل في شنغهاي. أفادت بلومبرغ في 27 نوفمبر بأن وثائق قروض صينية تضع رف GB300 NVL72 في مشروع مركز بيانات مرتبط بـ Alice Huang، مؤسِّسة Megaspeed التي تقف في قلب أزمة القيادة في Nvidia. ولا يُعرف كيف وصلت الأجهزة إلى هناك، ولم تردّ Nvidia على أسئلة بلومبرغ.
 
 ## ماذا حدث
@@ -28,5 +31,7 @@ assets: nvda, qqq
 - [Yahoo / Gadget Review — العثور على معدات Nvidia Blackwell في منشأة بشنغهاي مرتبطة بـ Huang](https://www.yahoo.com/news/us/articles/nvidia-blackwell-equipment-found-huang-183514875.html)
 - [ForkLog — العثور في شنغهاي على خوادم Nvidia محظور تصديرها إلى الصين](https://forklog.com/en/bloomberg-nvidia-servers-banned-for-export-to-china-found-in-shanghai/)
 - [Al Jazeera — مجلس الشيوخ الأمريكي يستدعي هوانغ من Nvidia ولوتنيك للشهادة](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
+- [Fortune — Jensen Huang admits some Nvidia chips ended up in China after 11-hour grilling](https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/)
+- [CNBC — Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
 
 *ليست نصيحة استثمارية.*
