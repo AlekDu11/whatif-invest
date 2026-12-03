@@ -12874,5 +12874,11 @@
 "yahoo": "QNT",
 "name": "Quantinuum",
 "cat": "stock"
+},
+{
+"tk": "VSXY",
+"yahoo": "VSXY",
+"name": "Victorias Secret & Co.",
+"cat": "stock"
 }
 ]
