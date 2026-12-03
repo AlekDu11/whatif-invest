@@ -3,9 +3,11 @@ title: Nvidia Blackwell çipleri Çin'de mi? Yasaklı GB300 rafı Şanghay'da or
 description: Nvidia Blackwell çipleri Çin'de: Bloomberg yasaklı bir GB300 rafını Alice Huang bağlantılı Şanghay veri merkezinde buldu; Huang 3 Aralık'ta ifade verecek.
 date: 2026-11-29 12:30
 tags: ai, markets, regulation
-updated: 2026-12-03 06:40
+updated: 2026-12-03 18:30
 assets: nvda, qqq
 ---
+**Güncelleme 3 Aralık, 18:30 UTC:** CEO'luğa döndükten sonraki ilk açık oturumunda, Senato Bankacılık Komitesi önünde Jensen Huang, Nvidia çiplerinin Çin'e kaçırıldığını kabul etti; ancak şirketin bunları bilerek yönlendirmediğini yineledi ve Nvidia'nın jeopolitikteki yerini yeterince net göremediğini söyledi. Komite başkanı Tim Scott ulusal güvenliğin riske atıldığını söyledi, Demokrat Elizabeth Warren ise Huang'ı kamuoyunu yanıltmakla suçladı. Bir gün önce baş hukuk müşaviri Tim Teter, ihracat uyumundan kendisinin sorumlu olmadığını söyleyerek Huang'la çelişmişti. Nvidia ABD açılışından önce %4'ten fazla düşüyordu; ifade sırasında artıya geçti ve piyasa değerine yaklaşık 80 milyar dolar ekledi. Kimse hakkında suçlama yapılmadı.
+
 **Güncelleme 3 Aralık, 06:40 UTC:** 1 Aralık Salı günü iki Temsilciler Meclisi komitesiyle yapılan 11 saatlik kapalı oturumun ardından milletvekilleri, Jensen Huang'ın yemin altında bazı Nvidia çiplerinin Çin'e saptırıldığını kabul ettiğini söyledi; Huang bunu daha önce reddetmişti. Huang yine de çipleri saptıranın Megaspeed olduğuna inanmadığını belirtti. Nvidia hissesi 2 Aralık'ta yaklaşık %3,2 düşerek 151,72 dolar civarına geriledi. Huang 3 Aralık'ta Senato Bankacılık Komitesi'nde kamuya açık ifade veriyor; Ticaret Bakanı Howard Lutnick katılımını iptal etti. Nvidia ya da Huang dahil kimse hakkında suçlama yapılmadı.
 
 Evet — ABD lisansı olmadan Çin'e satılamayan en az bir Nvidia Blackwell sisteminin Şanghay'da çalıştığı görülüyor. Bloomberg 27 Kasım'da, Çin'deki kredi belgelerinin bir GB300 NVL72 rafını, Nvidia'daki yönetim krizinin merkezindeki Megaspeed kurucusu Alice Huang ile bağlantılı bir veri merkezi projesine yerleştirdiğini bildirdi. Donanımın oraya nasıl ulaştığı bilinmiyor ve Nvidia, Bloomberg'in sorularını yanıtlamadı.
@@ -33,5 +35,9 @@ Bu haber, hisseyi zaten sert hareket ettiren yönetişim krizine ihracat kontrol
 - [Al Jazeera — ABD Senatosu Nvidia'dan Huang'ı ve Lutnick'i ifadeye çağırdı](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
 - [Fortune — Jensen Huang admits some Nvidia chips ended up in China after 11-hour grilling](https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/)
 - [CNBC — Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
+- [AP via WCCB — Jensen Huang testifies publicly as the scrutiny of Nvidia deepens](https://www.wccbcharlotte.com/2026/12/03/jensen-huang-testifies-publicly-as-the-scrutiny-of-nvidia-deepens-on-capitol-hill/)
+- [AP via Local10 — Senators condemn Jensen Huang's behavior as he testifies publicly](https://www.local10.com/news/2026/12/03/the-latest-senators-condemn-jensen-huangs-behavior-as-he-testifies-publicly-on-nvidia-chip-risks/)
+- [Crypto Briefing — Nvidia stock turns positive, adds $80 billion as Huang testifies](https://cryptobriefing.com/nvidia-stock-adds-80b-huang-testimony/)
+- [Yahoo Finance — Stock market today, December 3](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html)
 
 *Yatırım tavsiyesi değildir.*

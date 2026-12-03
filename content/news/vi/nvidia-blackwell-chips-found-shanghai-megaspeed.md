@@ -3,9 +3,11 @@ title: Chip Nvidia Blackwell bị phát hiện ở Trung Quốc? Tủ GB300 bị
 description: Chip Nvidia Blackwell ở Trung Quốc: Bloomberg lần ra tủ GB300 bị cấm tại trung tâm dữ liệu Thượng Hải gắn với Alice Huang, trước phiên điều trần 3/12.
 date: 2026-11-29 12:30
 tags: ai, markets, regulation
-updated: 2026-12-03 06:40
+updated: 2026-12-03 18:30
 assets: nvda, qqq
 ---
+**Cập nhật ngày 3/12, 18:30 UTC:** tại phiên điều trần công khai đầu tiên kể từ khi trở lại làm CEO, trước Ủy ban Ngân hàng Thượng viện, Jensen Huang thừa nhận chip Nvidia đã bị buôn lậu vào Trung Quốc, nhưng nhắc lại rằng công ty chưa bao giờ cố ý chuyển hướng chúng, và nói ông chưa nhìn đủ rõ vị trí của Nvidia trong địa chính trị. Chủ tịch ủy ban Tim Scott cho rằng an ninh quốc gia đã bị đặt vào rủi ro, còn bà Elizabeth Warren (Dân chủ) cáo buộc Huang gây hiểu lầm cho công chúng. Một ngày trước đó, trưởng pháp chế Tim Teter nói với các nghị sĩ rằng ông không phụ trách tuân thủ xuất khẩu, trái với lời Huang. Cổ phiếu Nvidia giảm hơn 4% trước giờ mở cửa, rồi chuyển sang tăng trong lúc ông điều trần, thêm khoảng 80 tỷ USD vốn hóa. Chưa ai bị buộc tội.
+
 **Cập nhật ngày 3/12, 06:40 UTC:** sau phiên chất vấn kín kéo dài 11 giờ với hai ủy ban Hạ viện vào thứ Ba, 1/12, các nghị sĩ cho biết Jensen Huang đã thừa nhận dưới lời tuyên thệ rằng một số chip Nvidia đã bị chuyển hướng sang Trung Quốc — điều ông từng phủ nhận — dù ông nói không tin Megaspeed là bên chuyển hướng. Cổ phiếu Nvidia giảm khoảng 3,2% ngày 2/12, xuống quanh 151,72 USD. Ngày 3/12, Huang điều trần công khai trước Ủy ban Ngân hàng Thượng viện; Bộ trưởng Thương mại Howard Lutnick đã rút khỏi phiên của mình. Chưa ai, kể cả Nvidia hay Huang, bị cáo buộc sai phạm.
 
 Đúng vậy — ít nhất một hệ thống Nvidia Blackwell vốn không được bán sang Trung Quốc nếu không có giấy phép của Mỹ dường như đang hoạt động ở Thượng Hải. Ngày 27/11, Bloomberg đưa tin hồ sơ vay vốn tại Trung Quốc cho thấy một tủ GB300 NVL72 nằm tại dự án trung tâm dữ liệu liên quan đến Alice Huang, nhà sáng lập Megaspeed đang ở tâm điểm cuộc khủng hoảng lãnh đạo của Nvidia. Chưa rõ thiết bị đến đó bằng cách nào, và Nvidia không trả lời câu hỏi của Bloomberg.
@@ -33,5 +35,9 @@ Câu chuyện bổ sung rủi ro kiểm soát xuất khẩu vào nỗi lo quản
 - [Al Jazeera — Thượng viện Mỹ triệu tập Huang của Nvidia và Lutnick ra điều trần](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
 - [Fortune — Jensen Huang admits some Nvidia chips ended up in China after 11-hour grilling](https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/)
 - [CNBC — Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
+- [AP via WCCB — Jensen Huang testifies publicly as the scrutiny of Nvidia deepens](https://www.wccbcharlotte.com/2026/12/03/jensen-huang-testifies-publicly-as-the-scrutiny-of-nvidia-deepens-on-capitol-hill/)
+- [AP via Local10 — Senators condemn Jensen Huang's behavior as he testifies publicly](https://www.local10.com/news/2026/12/03/the-latest-senators-condemn-jensen-huangs-behavior-as-he-testifies-publicly-on-nvidia-chip-risks/)
+- [Crypto Briefing — Nvidia stock turns positive, adds $80 billion as Huang testifies](https://cryptobriefing.com/nvidia-stock-adds-80b-huang-testimony/)
+- [Yahoo Finance — Stock market today, December 3](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html)
 
 *Không phải lời khuyên đầu tư.*

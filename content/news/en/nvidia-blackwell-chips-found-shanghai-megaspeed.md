@@ -3,9 +3,11 @@ title: Nvidia Blackwell chips found in China? A banned GB300 rack turns up in Sh
 description: Nvidia Blackwell chips in China: Bloomberg traced a banned GB300 rack to a Shanghai data center tied to Alice Huang, days before Jensen Huang testifies on Dec 3.
 date: 2026-11-29 12:30
 tags: ai, markets, regulation
-updated: 2026-12-03 06:40
+updated: 2026-12-03 18:30
 assets: nvda, qqq
 ---
+**Update December 3, 18:30 UTC:** at his first public hearing since returning as CEO, before the Senate Banking Committee, Jensen Huang conceded that Nvidia chips have been smuggled into China while repeating that the company never knowingly diverted them, and said he had not seen Nvidia's place in geopolitics clearly enough. Chairman Tim Scott said national security had been put at risk, and ranking Democrat Elizabeth Warren accused Huang of misleading the public. A day earlier, general counsel Tim Teter told lawmakers he was not in charge of export compliance, contradicting Huang. Nvidia fell more than 4% before the US open, then turned positive during the testimony, adding about $80 billion in market value. Nobody has been charged.
+
 **Update December 3, 06:40 UTC:** after an 11-hour closed-door session with two House committees on Tuesday, December 1, lawmakers said Jensen Huang admitted under oath that some Nvidia chips had been diverted to China — he had earlier denied it — while saying he did not believe Megaspeed was the one diverting them. Nvidia fell about 3.2% on December 2 to roughly $151.72. Huang testifies in public before the Senate Banking Committee on December 3; Commerce Secretary Howard Lutnick pulled out of his appearance. Nobody, including Nvidia or Huang, has been charged with wrongdoing.
 
 Yes — at least one Nvidia Blackwell system that may not be sold to China without a US licence appears to be running in Shanghai. Bloomberg reported on November 27 that Chinese loan filings place a GB300 NVL72 rack at a data-center project linked to Alice Huang, the Megaspeed founder at the centre of Nvidia's leadership crisis. How the hardware got there is not known, and Nvidia did not answer Bloomberg's questions.
@@ -33,5 +35,9 @@ $10 a day in Nvidia for 5 years means {{dcainv:5}} invested, now worth {{dca:nvd
 - [Al Jazeera — US Senate summons Nvidia's Huang, Lutnick to testify](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
 - [Fortune — Jensen Huang admits some Nvidia chips ended up in China after 11-hour grilling](https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/)
 - [CNBC — Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
+- [AP via WCCB — Jensen Huang testifies publicly as the scrutiny of Nvidia deepens](https://www.wccbcharlotte.com/2026/12/03/jensen-huang-testifies-publicly-as-the-scrutiny-of-nvidia-deepens-on-capitol-hill/)
+- [AP via Local10 — Senators condemn Jensen Huang's behavior as he testifies publicly](https://www.local10.com/news/2026/12/03/the-latest-senators-condemn-jensen-huangs-behavior-as-he-testifies-publicly-on-nvidia-chip-risks/)
+- [Crypto Briefing — Nvidia stock turns positive, adds $80 billion as Huang testifies](https://cryptobriefing.com/nvidia-stock-adds-80b-huang-testimony/)
+- [Yahoo Finance — Stock market today, December 3](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html)
 
 *Not investment advice.*

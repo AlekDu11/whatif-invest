@@ -3,9 +3,11 @@ title: 엔비디아 블랙웰 칩 중국서 발견? 수출 금지 GB300 랙 상�
 description: 엔비디아 블랙웰 칩 중국 발견: 블룸버그, 금지된 GB300 랙이 앨리스 황 관련 상하이 데이터센터에 있다고 보도. 젠슨 황 12월 3일 청문회 직전.
 date: 2026-11-29 12:30
 tags: ai, markets, regulation
-updated: 2026-12-03 06:40
+updated: 2026-12-03 18:30
 assets: nvda, qqq
 ---
+**12월 3일 18:30 UTC 업데이트:** CEO 복귀 후 첫 공개 청문회인 상원 은행위원회에서 젠슨 황은 엔비디아 칩이 중국으로 밀반입됐다는 점을 인정했습니다. 다만 회사가 의도적으로 유출한 적은 없다고 거듭 밝혔고, 지정학 속 엔비디아의 위치를 충분히 분명하게 보지 못했다고 말했습니다. 팀 스콧 위원장은 국가안보가 위험에 처했다고 했고, 민주당 엘리자베스 워런 의원은 황이 대중을 오도했다고 비판했습니다. 하루 전 법무총괄 팀 티터는 자신이 수출 규정 준수 책임자가 아니었다고 의원들에게 말해 황의 설명과 엇갈렸습니다. 엔비디아 주가는 미국 정규장 개장 전 4% 넘게 떨어졌다가 증언 도중 상승 전환해 시가총액이 약 800억 달러 늘었습니다. 기소된 사람은 없습니다.
+
 **12월 3일 06:40 UTC 업데이트:** 12월 1일(화) 미 하원 2개 위원회의 11시간 비공개 조사 이후, 의원들은 젠슨 황이 일부 엔비디아 칩이 중국으로 유출됐다는 사실을 선서하에 인정했다고 밝혔습니다. 그는 이전에는 이를 부인했으며, 유출 주체가 Megaspeed라고는 생각하지 않았다고 말했습니다. 엔비디아 주가는 12월 2일 약 3.2% 하락해 약 151.72달러를 기록했습니다. 황 CEO는 12월 3일 상원 은행위원회에서 공개 증언하며, 하워드 러트닉 상무장관은 출석을 취소했습니다. 엔비디아나 황 CEO를 포함해 누구도 위법 혐의로 기소되지 않았습니다.
 
 그렇다. 미국 허가 없이는 중국에 팔 수 없는 엔비디아 블랙웰 시스템 최소 1대가 상하이에서 가동 중인 것으로 보인다. 블룸버그는 11월 27일 중국 대출 서류에 따르면 GB300 NVL72 랙이 엔비디아 리더십 위기의 중심에 있는 Megaspeed 창업자 앨리스 황(Alice Huang)과 연결된 데이터센터 프로젝트에 있다고 보도했다. 장비가 어떻게 그곳에 들어갔는지는 알려지지 않았고, 엔비디아는 블룸버그의 질문에 답하지 않았다.
@@ -33,5 +35,9 @@ assets: nvda, qqq
 - [Al Jazeera — 미 상원, 엔비디아 황·러트닉 증언 소환](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
 - [Fortune — Jensen Huang admits some Nvidia chips ended up in China after 11-hour grilling](https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/)
 - [CNBC — Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
+- [AP via WCCB — Jensen Huang testifies publicly as the scrutiny of Nvidia deepens](https://www.wccbcharlotte.com/2026/12/03/jensen-huang-testifies-publicly-as-the-scrutiny-of-nvidia-deepens-on-capitol-hill/)
+- [AP via Local10 — Senators condemn Jensen Huang's behavior as he testifies publicly](https://www.local10.com/news/2026/12/03/the-latest-senators-condemn-jensen-huangs-behavior-as-he-testifies-publicly-on-nvidia-chip-risks/)
+- [Crypto Briefing — Nvidia stock turns positive, adds $80 billion as Huang testifies](https://cryptobriefing.com/nvidia-stock-adds-80b-huang-testimony/)
+- [Yahoo Finance — Stock market today, December 3](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html)
 
 *투자 조언이 아닙니다.*

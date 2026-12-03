@@ -3,9 +3,11 @@ title: Chips Nvidia Blackwell na China? Rack GB300 proibido aparece em Xangai
 description: Chips Nvidia Blackwell na China: a Bloomberg achou um rack GB300 proibido num data center de Xangai ligado a Alice Huang, antes de Huang depor em 3 de dezembro.
 date: 2026-11-29 12:30
 tags: ai, markets, regulation
-updated: 2026-12-03 06:40
+updated: 2026-12-03 18:30
 assets: nvda, qqq
 ---
+**Atualização 3 de dezembro, 18:30 UTC:** em sua primeira audiência pública desde que voltou ao cargo de CEO, no Comitê Bancário do Senado, Jensen Huang admitiu que chips da Nvidia foram contrabandeados para a China, mas repetiu que a empresa nunca os desviou conscientemente, e disse que não enxergou com clareza suficiente o papel geopolítico da Nvidia. O presidente do comitê, Tim Scott, disse que a segurança nacional foi colocada em risco, e a democrata Elizabeth Warren acusou Huang de enganar o público. Um dia antes, o diretor jurídico Tim Teter disse aos parlamentares que não era o responsável pelo controle de exportações, contradizendo Huang. A Nvidia caía mais de 4% antes da abertura e passou para o positivo durante o depoimento, ganhando cerca de US$ 80 bilhões em valor de mercado. Ninguém foi acusado.
+
 **Atualização 3 de dezembro, 06:40 UTC:** depois de uma sessão fechada de 11 horas com duas comissões da Câmara dos Representantes na terça-feira, 1º de dezembro, parlamentares disseram que Jensen Huang admitiu sob juramento que alguns chips da Nvidia foram desviados para a China — antes ele havia negado —, embora tenha dito não acreditar que a Megaspeed fosse a responsável pelo desvio. A Nvidia caiu cerca de 3,2% em 2 de dezembro, para cerca de US$ 151,72. Huang depõe publicamente no Comitê Bancário do Senado em 3 de dezembro; o secretário de Comércio, Howard Lutnick, desistiu de comparecer. Ninguém, nem a Nvidia nem Huang, foi acusado de irregularidades.
 
 Sim — pelo menos um sistema Nvidia Blackwell que não pode ser vendido à China sem licença dos EUA parece estar funcionando em Xangai. A Bloomberg informou em 27 de novembro que documentos de empréstimos chineses colocam um rack GB300 NVL72 em um projeto de data center ligado a Alice Huang, a fundadora da Megaspeed no centro da crise de liderança da Nvidia. Não se sabe como o equipamento chegou lá, e a Nvidia não respondeu às perguntas da Bloomberg.
@@ -33,5 +35,9 @@ US$ 10 por dia na Nvidia durante 5 anos significam {{dcainv:5}} investidos, que 
 - [Al Jazeera — Senado dos EUA convoca Huang, da Nvidia, e Lutnick para depor](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
 - [Fortune — Jensen Huang admits some Nvidia chips ended up in China after 11-hour grilling](https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/)
 - [CNBC — Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
+- [AP via WCCB — Jensen Huang testifies publicly as the scrutiny of Nvidia deepens](https://www.wccbcharlotte.com/2026/12/03/jensen-huang-testifies-publicly-as-the-scrutiny-of-nvidia-deepens-on-capitol-hill/)
+- [AP via Local10 — Senators condemn Jensen Huang's behavior as he testifies publicly](https://www.local10.com/news/2026/12/03/the-latest-senators-condemn-jensen-huangs-behavior-as-he-testifies-publicly-on-nvidia-chip-risks/)
+- [Crypto Briefing — Nvidia stock turns positive, adds $80 billion as Huang testifies](https://cryptobriefing.com/nvidia-stock-adds-80b-huang-testimony/)
+- [Yahoo Finance — Stock market today, December 3](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html)
 
 *Não é recomendação de investimento.*

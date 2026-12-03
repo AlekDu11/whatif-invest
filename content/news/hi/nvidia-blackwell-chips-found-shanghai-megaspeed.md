@@ -3,9 +3,11 @@ title: क्या चीन में मिले Nvidia Blackwell चिप�
 description: चीन में Nvidia Blackwell चिप्स: Bloomberg ने प्रतिबंधित GB300 रैक को Alice Huang से जुड़े शंघाई डेटा सेंटर तक ट्रैक किया, 3 दिसंबर को Jensen Huang की गवाही।
 date: 2026-11-29 12:30
 tags: ai, markets, regulation
-updated: 2026-12-03 06:40
+updated: 2026-12-03 18:30
 assets: nvda, qqq
 ---
+**अपडेट 3 दिसंबर, 18:30 UTC:** CEO के रूप में लौटने के बाद अपनी पहली सार्वजनिक सुनवाई में, सीनेट की बैंकिंग समिति के सामने, जेन्सन हुआंग ने माना कि Nvidia के चिप्स तस्करी से चीन पहुँचे हैं, लेकिन दोहराया कि कंपनी ने उन्हें कभी जानबूझकर नहीं भेजा, और कहा कि वे भू-राजनीति में Nvidia की जगह को पर्याप्त साफ़ नहीं देख पाए। समिति अध्यक्ष टिम स्कॉट ने कहा कि राष्ट्रीय सुरक्षा खतरे में डाली गई, और डेमोक्रेट एलिज़ाबेथ वॉरेन ने हुआंग पर जनता को गुमराह करने का आरोप लगाया। एक दिन पहले जनरल काउंसल टिम टेटर ने सांसदों से कहा था कि निर्यात अनुपालन उनकी ज़िम्मेदारी नहीं थी — जो हुआंग की बात से उलट है। अमेरिकी बाज़ार खुलने से पहले Nvidia 4% से ज़्यादा गिरा हुआ था, फिर गवाही के दौरान बढ़त में आ गया और बाज़ार मूल्य में करीब $80 अरब जुड़े। किसी पर आरोप तय नहीं हुए हैं।
+
 **अपडेट 3 दिसंबर, 06:40 UTC:** मंगलवार, 1 दिसंबर को अमेरिकी प्रतिनिधि सभा की दो समितियों के साथ 11 घंटे की बंद कमरे की पूछताछ के बाद सांसदों ने कहा कि जेन्सन हुआंग ने शपथ लेकर माना कि Nvidia के कुछ चिप्स चीन पहुंचे — पहले वे इससे इनकार करते थे — हालांकि उन्होंने कहा कि उन्हें नहीं लगता था कि यह काम Megaspeed कर रही थी। 2 दिसंबर को Nvidia का शेयर करीब 3.2% गिरकर लगभग $151.72 पर आ गया। 3 दिसंबर को हुआंग सीनेट बैंकिंग समिति के सामने सार्वजनिक गवाही दे रहे हैं; वाणिज्य मंत्री हॉवर्ड लुटनिक ने अपनी पेशी रद्द कर दी। Nvidia या हुआंग समेत किसी पर भी कोई आरोप तय नहीं हुआ है।
 
 हां — ऐसा लगता है कि Nvidia का कम से कम एक Blackwell सिस्टम, जिसे अमेरिकी लाइसेंस के बिना चीन को बेचा नहीं जा सकता, शंघाई में चल रहा है। Bloomberg ने 27 नवंबर को बताया कि चीन के लोन दस्तावेज़ों में एक GB300 NVL72 रैक उस डेटा-सेंटर प्रोजेक्ट में दर्ज है जो Alice Huang से जुड़ा है — Megaspeed की संस्थापक, जो Nvidia के नेतृत्व संकट के केंद्र में हैं। हार्डवेयर वहां कैसे पहुंचा, यह पता नहीं है, और Nvidia ने Bloomberg के सवालों का जवाब नहीं दिया।
@@ -33,5 +35,9 @@ assets: nvda, qqq
 - [Al Jazeera — अमेरिकी सीनेट ने Nvidia के Huang और Lutnick को गवाही के लिए बुलाया](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
 - [Fortune — Jensen Huang admits some Nvidia chips ended up in China after 11-hour grilling](https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/)
 - [CNBC — Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
+- [AP via WCCB — Jensen Huang testifies publicly as the scrutiny of Nvidia deepens](https://www.wccbcharlotte.com/2026/12/03/jensen-huang-testifies-publicly-as-the-scrutiny-of-nvidia-deepens-on-capitol-hill/)
+- [AP via Local10 — Senators condemn Jensen Huang's behavior as he testifies publicly](https://www.local10.com/news/2026/12/03/the-latest-senators-condemn-jensen-huangs-behavior-as-he-testifies-publicly-on-nvidia-chip-risks/)
+- [Crypto Briefing — Nvidia stock turns positive, adds $80 billion as Huang testifies](https://cryptobriefing.com/nvidia-stock-adds-80b-huang-testimony/)
+- [Yahoo Finance — Stock market today, December 3](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html)
 
 *यह निवेश सलाह नहीं है।*

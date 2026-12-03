@@ -3,9 +3,11 @@ title: Чипы Nvidia Blackwell в Китае? Запрещённую стой�
 description: Чипы Nvidia Blackwell в Китае: Bloomberg отследил запрещённую стойку GB300 в дата-центре Шанхая, связанном с Элис Хуанг, перед выступлением Хуанга 3 декабря.
 date: 2026-11-29 12:30
 tags: ai, markets, regulation
-updated: 2026-12-03 06:40
+updated: 2026-12-03 18:30
 assets: nvda, qqq
 ---
+**Обновление 3 декабря, 18:30 UTC:** на первых публичных слушаниях после возвращения на пост CEO, в банковском комитете Сената, Дженсен Хуанг признал, что чипы Nvidia контрабандой попадали в Китай, но повторил, что компания сознательно их не перенаправляла, и сказал, что недостаточно ясно видел место Nvidia в геополитике. Председатель комитета Тим Скотт заявил, что под угрозой оказалась национальная безопасность, а демократ Элизабет Уоррен обвинила Хуанга во вводящих в заблуждение заявлениях. Накануне главный юрист Тим Тетер сказал законодателям, что не отвечал за экспортный контроль, — это противоречит словам Хуанга. До открытия торгов в США Nvidia падала более чем на 4%, а во время показаний вышла в плюс, прибавив около $80 млрд рыночной стоимости. Обвинений никому не предъявлено.
+
 **Обновление 3 декабря, 06:40 UTC:** после 11-часового закрытого опроса в двух комитетах Палаты представителей во вторник, 1 декабря, конгрессмены заявили, что Дженсен Хуанг под присягой признал: часть чипов Nvidia попала в Китай, хотя раньше он это отрицал. При этом он сказал, что не считал именно Megaspeed каналом этих поставок. 2 декабря акции Nvidia упали примерно на 3,2%, до около $151,72. 3 декабря Хуанг публично выступает в банковском комитете Сената; министр торговли Говард Латник от своего выступления отказался. Никому, включая Nvidia и Хуанга, обвинений не предъявлено.
 
 Да — как минимум одна система Nvidia Blackwell, которую нельзя продавать в Китай без американской лицензии, судя по всему, работает в Шанхае. 27 ноября Bloomberg сообщил, что китайские кредитные документы указывают на стойку GB300 NVL72 в проекте дата-центра, связанном с Элис Хуанг — основательницей Megaspeed, оказавшейся в центре кризиса руководства Nvidia. Как оборудование туда попало, неизвестно, а Nvidia не ответила на вопросы Bloomberg.
@@ -33,5 +35,9 @@ $10 в день в Nvidia в течение 5 лет — это {{dcainv:5}} в�
 - [Al Jazeera — Сенат США вызвал Хуанга из Nvidia и Лутника для показаний](https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate)
 - [Fortune — Jensen Huang admits some Nvidia chips ended up in China after 11-hour grilling](https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/)
 - [CNBC — Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
+- [AP via WCCB — Jensen Huang testifies publicly as the scrutiny of Nvidia deepens](https://www.wccbcharlotte.com/2026/12/03/jensen-huang-testifies-publicly-as-the-scrutiny-of-nvidia-deepens-on-capitol-hill/)
+- [AP via Local10 — Senators condemn Jensen Huang's behavior as he testifies publicly](https://www.local10.com/news/2026/12/03/the-latest-senators-condemn-jensen-huangs-behavior-as-he-testifies-publicly-on-nvidia-chip-risks/)
+- [Crypto Briefing — Nvidia stock turns positive, adds $80 billion as Huang testifies](https://cryptobriefing.com/nvidia-stock-adds-80b-huang-testimony/)
+- [Yahoo Finance — Stock market today, December 3](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html)
 
 *Не является инвестиционной рекомендацией.*
