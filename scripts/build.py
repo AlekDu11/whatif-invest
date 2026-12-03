@@ -51,7 +51,7 @@ from i18n_lcx import LCX  # noqa: E402
 from i18n_trd import TRDW, TRD  # noqa: E402
 from i18n_side import SIDE, ATHX, ATHN, ATHC  # noqa: E402
 from i18n_memcx import MEMCX  # noqa: E402
-from i18n_mco import MCO, MCO_LANGS, MCOA  # noqa: E402
+from i18n_mco import MCO, MCO_LANGS, MCOA, MCOC  # noqa: E402
 from i18n_offer import OFFER_TGW  # noqa: E402
 from i18n_lc import LC, LC_CT  # noqa: E402
 from i18n_mem6 import MEM6  # noqa: E402
@@ -2475,37 +2475,28 @@ _MCO_SET = None
 _MCO_POOL = {}
 
 
-def mco_targets(aid, k=5):
-    """Who to compare an asset with (owner 2026-12-03, «sorted smartly»): only BIGGER assets — the next one up (realistic),
-    a few steps up, the leader of its group (crypto: ETH/BTC; stocks: the sector leader) and one giant from the other world."""
+def mco_targets(aid, k=2):
+    """Who to compare an asset with (owner 2026-12-04: «only 2, where the numbers are big — interesting»): only BIGGER assets,
+    crypto → Bitcoin, Ethereum (then the giants Nvidia/Apple/Microsoft); stocks → the sector leader, Nvidia, Apple, Microsoft, Bitcoin."""
     a = A[aid]
     if a['cat'] not in ('crypto', 'stock') or a.get('stable') or not mco_sup(aid):
         return []
     ma = _mc(aid)
     if not ma:
         return []
-    if a['cat'] not in _MCO_POOL:
-        _MCO_POOL[a['cat']] = sorted([i for i in A if A[i]['cat'] == a['cat'] and not A[i].get('stable') and mco_sup(i) and _mc(i)], key=lambda i: -_mc(i))
-    pool = _MCO_POOL[a['cat']]
-    big = [i for i in pool if _mc(i) > ma * 1.05]
-    cand = []
     if a['cat'] == 'crypto':
-        if big:
-            cand += [big[-1]] + ([big[-4]] if len(big) >= 4 else []) + ([big[min(len(big) - 1, 9)]] if len(big) > 12 else [])
-        cand += ['eth', 'btc', 'nvda', 'aapl', 'msft']
+        cand = ['btc', 'eth', 'nvda', 'aapl', 'msft']
     else:
+        if 'stock' not in _MCO_POOL:
+            _MCO_POOL['stock'] = sorted([i for i in A if A[i]['cat'] == 'stock' and mco_sup(i) and _mc(i)], key=lambda i: -_mc(i))
         sec = (stock_stats(a) or {}).get('sec')
-        bs = [i for i in big if sec and (stock_stats(A[i]) or {}).get('sec') == sec]
-        if bs:
-            cand += [bs[-1], bs[0]]
-        if big:
-            cand += [big[-1]] + ([big[-4]] if len(big) >= 4 else [])
-        cand += ['nvda', 'aapl', 'msft', 'btc']
+        lead = [i for i in _MCO_POOL['stock'] if sec and (stock_stats(A[i]) or {}).get('sec') == sec][:1]
+        cand = lead + ['nvda', 'aapl', 'msft', 'btc']
     out = []
     for i in cand:
-        if i in A and i != aid and i not in out and mco_sup(i) and _mc(i) > ma * 1.05:
+        if i in A and i != aid and i not in out and mco_sup(i) and _mc(i) > ma * 1.3:
             out.append(i)
-    return sorted(out[:k], key=_mc)   # smallest step first: next one up → … → the giants
+    return sorted(out[:k], key=_mc)
 
 
 def mco_asset_block(lang, aid):
@@ -2525,8 +2516,8 @@ def mco_asset_block(lang, aid):
         pif = METRICS[b]['price'] * sb / sa
         x = pif / pa
         href = url(lang, f'market-cap-of/{aid}/{b}') if lang in MCO_LANGS and (aid, b) in _MCO_SET else url(lang, 'market-cap-of') + f'?a={aid}&b={b}'
-        txt = esc(M['lead']).format(a=na, b=f'<b>{esc(nm(A[b], lang))}</b>', ta=esc(a['tk']), p=f'<strong class="good" data-mcov>{price(pif)}</strong>',
-                                    x=f'<em data-mcox>×{_num(x, 2 if x < 10 else 1)}</em>')
+        txt = esc(MCOC[lang]).format(a=f'<b>{na}</b>', b=f'<b>{esc(nm(A[b], lang))}</b>', ta=esc(a['tk']), p=f'<strong class="good" data-mcov>{price(pif)}</strong>',
+                                     x=f'<em data-mcop>+{_num((x - 1) * 100, 0)}%</em>')
         rows += (f'<a class="mcoar" href="{href}" data-mco="{aid}" data-b="{b}" data-sa="{sa:.6g}" data-sb="{sb:.6g}">'
                  f'<span class="mcoi">{icon(a)}{icon(A[b])}</span><span class="mcot2">{txt}</span><i>→</i></a>')
     return (f'<section class="card section mcoa"><h2>⚖️ {esc(H[0].format(a=nm(a, lang)))}</h2>{rows}'

@@ -2176,7 +2176,7 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const nf=(v,d)=>new Intl.NumberFormat(document.documentElement.lang||'en',{maximumFractionDigits:d}).format(v);
   const calc=box=>{ const a=X.BYID[box.dataset.mco], b=X.BYID[box.dataset.b], sa=+box.dataset.sa, sb=+box.dataset.sb; if(!a||!b||!(a.pr>0)||!(b.pr>0)||!sa||!sb) return;
     const pif=b.pr*sb/sa, v=box.querySelector('[data-mcov]'), x=box.querySelector('[data-mcox]');
-    if(v) v.textContent=X.fmtPrice(pif); if(x) x.textContent='×'+nf(pif/a.pr, pif/a.pr<10?2:1) };
+    if(v) v.textContent=X.fmtPrice(pif); if(x) x.textContent='×'+nf(pif/a.pr, pif/a.pr<10?2:1); const pc=box.querySelector('[data-mcop]'); if(pc) pc.textContent='+'+nf((pif/a.pr-1)*100,0)+'%' };
   const all=()=>document.querySelectorAll('[data-mco]').forEach(calc);
   all(); document.addEventListener('wi:tick',all);
   // owner 2026-12-02 (2nd pass, marketcapof-style): two pickers with search + Crypto/Stocks tabs + icons, swap button; the box below updates live

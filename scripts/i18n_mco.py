@@ -85,3 +85,27 @@ _LEAD = {
 }
 for _l, _v in _LEAD.items():
     MCO[_l]['lead'] = _v
+
+# Asset-page lines v2 (owner 2026-12-04): «if A's market cap were B's, 1 A would cost P — +X% from today» (two lines, big numbers)
+MCOC = {
+    'en': "If {a} had {b}'s market cap, 1 {ta} would cost {p} — {x} from today's price.",
+    'uk': 'Якби капіталізація {a} дорівнювала капіталізації {b}, 1 {ta} коштував би {p} — це {x} до сьогоднішньої ціни.',
+    'ru': 'Если бы капитализация {a} сравнялась с капитализацией {b}, 1 {ta} стоил бы {p} — это {x} к сегодняшней цене.',
+    'es': 'Si la capitalización de {a} igualara la de {b}, 1 {ta} costaría {p}: {x} sobre el precio actual.',
+    'pt': 'Se a capitalização de {a} fosse igual à de {b}, 1 {ta} custaria {p} — {x} sobre o preço de hoje.',
+    'de': 'Hätte {a} die Marktkapitalisierung von {b}, würde 1 {ta} {p} kosten – {x} gegenüber heute.',
+    'fr': "Si la capitalisation de {a} égalait celle de {b}, 1 {ta} vaudrait {p}, soit {x} par rapport à aujourd'hui.",
+    'it': 'Se la capitalizzazione di {a} fosse pari a quella di {b}, 1 {ta} costerebbe {p}: {x} rispetto a oggi.',
+    'pl': 'Gdyby kapitalizacja {a} równała się kapitalizacji {b}, 1 {ta} kosztowałby {p} — to {x} względem dzisiejszej ceny.',
+    'tr': '{a} piyasa değeri {b} kadar olsaydı, 1 {ta} {p} olurdu — bugünkü fiyata göre {x}.',
+    'nl': 'Als de marktwaarde van {a} gelijk was aan die van {b}, kostte 1 {ta} {p} — {x} ten opzichte van vandaag.',
+    'id': 'Jika kapitalisasi pasar {a} sama dengan {b}, 1 {ta} akan seharga {p} — {x} dari harga hari ini.',
+    'vi': 'Nếu vốn hóa của {a} bằng {b}, 1 {ta} sẽ có giá {p}, tức {x} so với giá hôm nay.',
+    'th': 'ถ้ามูลค่าตลาดของ {a} เท่ากับ {b} ราคา 1 {ta} จะเป็น {p} หรือ {x} จากราคาวันนี้',
+    'hi': 'अगर {a} का मार्केट कैप {b} जितना होता, तो 1 {ta} की कीमत {p} होती — आज की कीमत से {x}।',
+    'ja': '{a}の時価総額が{b}と同じなら、1 {ta}は{p}、今日の価格から{x}です。',
+    'ko': '{a}의 시가총액이 {b}와 같다면 1 {ta}의 가격은 {p}, 오늘 가격 대비 {x}입니다.',
+    'zh': '如果{a}的市值与{b}相同，1 {ta}将值{p}，较今天的价格{x}。',
+    'ar': 'لو كانت القيمة السوقية لـ{a} مثل {b}، لكان سعر 1 {ta} هو {p}، أي {x} عن سعر اليوم.',
+    'fil': 'Kung kasinlaki ng market cap ng {b} ang sa {a}, ang 1 {ta} ay nagkakahalaga ng {p} — {x} mula sa presyo ngayon.',
+}
