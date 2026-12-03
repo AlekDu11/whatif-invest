@@ -3,7 +3,7 @@ title: Warum steigen Cybersecurity-Aktien heute? Cloudflare +10 %, Palo Alto +8 
 description: Warum steigen Cybersecurity-Aktien heute? Cloudflare, Palo Alto und CrowdStrike legten am 3. Dezember vorbörslich 7–10 % zu – nach einer NSA-Warnung zu KI und Verschlüsselung.
 date: 2026-12-03 13:40
 tags: movers, ai, markets
-assets: net, panw, crwd
+assets: net-etf, panw, crwd
 ---
 Cybersecurity-Aktien steigen heute, weil US-Regierung und Big Tech Organisationen aufgefordert haben, ihre Verschlüsselung schnell zu erneuern – genau das verkaufen Sicherheitsfirmen. Vor US-Börsenstart am Donnerstag, 3. Dezember, stieg Cloudflare um fast 10 %, Palo Alto Networks um mehr als 8 %, CrowdStrike und Zscaler um etwa 7 %.
 
@@ -16,11 +16,11 @@ Cybersecurity-Aktien steigen heute, weil US-Regierung und Big Tech Organisatione
 
 ## Die Zahlen jetzt
 
-Cloudflare steht bei {{price:net}} ({{chg1y:net}} in 12 Monaten, Rekord {{ath:net}}), Palo Alto Networks bei {{price:panw}} ({{chg1y:panw}}), CrowdStrike bei {{price:crwd}} ({{chg1y:crwd}}). Wie KI die Märkte bewegt: [KI-Bereich]({lang}/ai/).
+Cloudflare steht bei {{price:net-etf}} ({{chg1y:net-etf}} in 12 Monaten, Rekord {{ath:net-etf}}), Palo Alto Networks bei {{price:panw}} ({{chg1y:panw}}), CrowdStrike bei {{price:crwd}} ({{chg1y:crwd}}). Wie KI die Märkte bewegt: [KI-Bereich]({lang}/ai/).
 
 ## Was das für regelmäßige Käufer bedeutet
 
-10 $ am Tag über 5 Jahre sind {{dcainv:5}} Einsatz. In Cloudflare sind das heute {{dca:net:5}} ({{dcaroi:net:5}}), in CrowdStrike {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Kurssprünge auf Nachrichten verpuffen oft – entscheidend ist das langfristige Ergebnis. Das ist Vergangenheit, keine Prognose – vergleiche im [Sparplan-Rechner]({lang}/compare/).
+10 $ am Tag über 5 Jahre sind {{dcainv:5}} Einsatz. In Cloudflare sind das heute {{dca:net-etf:5}} ({{dcaroi:net-etf:5}}), in CrowdStrike {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Kurssprünge auf Nachrichten verpuffen oft – entscheidend ist das langfristige Ergebnis. Das ist Vergangenheit, keine Prognose – vergleiche im [Sparplan-Rechner]({lang}/compare/).
 
 ## Quellen
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)

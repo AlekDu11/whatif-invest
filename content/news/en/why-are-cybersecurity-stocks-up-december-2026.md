@@ -3,7 +3,7 @@ title: Why are cybersecurity stocks up today? Cloudflare +10%, Palo Alto +8% on 
 description: Why are cybersecurity stocks up today? Cloudflare, Palo Alto and CrowdStrike jumped 7–10% before the bell on December 3 after an NSA warning on AI and encryption.
 date: 2026-12-03 13:40
 tags: movers, ai, markets
-assets: net, panw, crwd
+assets: net-etf, panw, crwd
 ---
 Cybersecurity stocks are up today because the US government and Big Tech told organisations to upgrade their encryption fast — work that security companies sell. Before the US open on Thursday, December 3, Cloudflare rose nearly 10%, Palo Alto Networks more than 8%, and CrowdStrike and Zscaler about 7%.
 
@@ -16,11 +16,11 @@ Cybersecurity stocks are up today because the US government and Big Tech told or
 
 ## The numbers right now
 
-Cloudflare trades at {{price:net}} ({{chg1y:net}} over 12 months, record {{ath:net}}), Palo Alto Networks at {{price:panw}} ({{chg1y:panw}}), CrowdStrike at {{price:crwd}} ({{chg1y:crwd}}). More on how AI moves markets: [AI hub]({lang}/ai/).
+Cloudflare trades at {{price:net-etf}} ({{chg1y:net-etf}} over 12 months, record {{ath:net-etf}}), Palo Alto Networks at {{price:panw}} ({{chg1y:panw}}), CrowdStrike at {{price:crwd}} ({{chg1y:crwd}}). More on how AI moves markets: [AI hub]({lang}/ai/).
 
 ## What it means if you buy regularly
 
-$10 a day for 5 years is {{dcainv:5}} invested. In Cloudflare that is now {{dca:net:5}} ({{dcaroi:net:5}}); in CrowdStrike, {{dca:crwd:5}} ({{dcaroi:crwd:5}}). One-day jumps on news often fade, so the long-term result matters more than today's move. That is history, not a forecast — compare in the [DCA calculator]({lang}/compare/).
+$10 a day for 5 years is {{dcainv:5}} invested. In Cloudflare that is now {{dca:net-etf:5}} ({{dcaroi:net-etf:5}}); in CrowdStrike, {{dca:crwd:5}} ({{dcaroi:crwd:5}}). One-day jumps on news often fade, so the long-term result matters more than today's move. That is history, not a forecast — compare in the [DCA calculator]({lang}/compare/).
 
 ## Sources
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)

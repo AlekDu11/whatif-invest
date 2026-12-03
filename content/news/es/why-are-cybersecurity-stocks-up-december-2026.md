@@ -3,7 +3,7 @@ title: ¿Por qué suben las acciones de ciberseguridad hoy? Cloudflare +10% y Pa
 description: ¿Por qué suben las acciones de ciberseguridad hoy? Cloudflare, Palo Alto y CrowdStrike subieron un 7–10% antes de la apertura del 3 de diciembre tras un aviso de la NSA.
 date: 2026-12-03 13:40
 tags: movers, ai, markets
-assets: net, panw, crwd
+assets: net-etf, panw, crwd
 ---
 Las acciones de ciberseguridad suben hoy porque el Gobierno de EE. UU. y las grandes tecnológicas pidieron a las organizaciones renovar su cifrado cuanto antes, justo lo que venden estas empresas. Antes de la apertura del jueves 3 de diciembre, Cloudflare subía casi un 10%, Palo Alto Networks más de un 8% y CrowdStrike y Zscaler cerca de un 7%.
 
@@ -16,11 +16,11 @@ Las acciones de ciberseguridad suben hoy porque el Gobierno de EE. UU. y las gra
 
 ## Las cifras ahora
 
-Cloudflare cotiza a {{price:net}} ({{chg1y:net}} en 12 meses, récord {{ath:net}}), Palo Alto Networks a {{price:panw}} ({{chg1y:panw}}) y CrowdStrike a {{price:crwd}} ({{chg1y:crwd}}). Cómo mueve la IA los mercados: [sección de IA]({lang}/ai/).
+Cloudflare cotiza a {{price:net-etf}} ({{chg1y:net-etf}} en 12 meses, récord {{ath:net-etf}}), Palo Alto Networks a {{price:panw}} ({{chg1y:panw}}) y CrowdStrike a {{price:crwd}} ({{chg1y:crwd}}). Cómo mueve la IA los mercados: [sección de IA]({lang}/ai/).
 
 ## Qué significa si compras de forma periódica
 
-10 $ al día durante 5 años son {{dcainv:5}} invertidos. En Cloudflare hoy valen {{dca:net:5}} ({{dcaroi:net:5}}); en CrowdStrike, {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Los saltos de un día por noticias a menudo se desinflan, así que importa más el resultado a largo plazo. Es historia, no un pronóstico: compara en la [calculadora DCA]({lang}/compare/).
+10 $ al día durante 5 años son {{dcainv:5}} invertidos. En Cloudflare hoy valen {{dca:net-etf:5}} ({{dcaroi:net-etf:5}}); en CrowdStrike, {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Los saltos de un día por noticias a menudo se desinflan, así que importa más el resultado a largo plazo. Es historia, no un pronóstico: compara en la [calculadora DCA]({lang}/compare/).
 
 ## Fuentes
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)

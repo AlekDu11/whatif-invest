@@ -3,7 +3,7 @@ title: Kenapa saham keamanan siber naik hari ini? Cloudflare +10%, Palo Alto +8%
 description: Kenapa saham keamanan siber naik hari ini? Cloudflare, Palo Alto, dan CrowdStrike naik 7–10% sebelum pasar buka 3 Desember setelah peringatan NSA soal AI dan enkripsi.
 date: 2026-12-03 13:40
 tags: movers, ai, markets
-assets: net, panw, crwd
+assets: net-etf, panw, crwd
 ---
 Saham keamanan siber naik hari ini karena pemerintah AS dan raksasa teknologi meminta organisasi segera memperbarui enkripsinya — persis yang dijual perusahaan keamanan. Sebelum pasar AS buka pada Kamis, 3 Desember, Cloudflare naik hampir 10%, Palo Alto Networks lebih dari 8%, serta CrowdStrike dan Zscaler sekitar 7%.
 
@@ -16,11 +16,11 @@ Saham keamanan siber naik hari ini karena pemerintah AS dan raksasa teknologi me
 
 ## Angka saat ini
 
-Cloudflare di {{price:net}} ({{chg1y:net}} dalam 12 bulan, rekor {{ath:net}}), Palo Alto Networks di {{price:panw}} ({{chg1y:panw}}), CrowdStrike di {{price:crwd}} ({{chg1y:crwd}}). Bagaimana AI menggerakkan pasar: [bagian AI]({lang}/ai/).
+Cloudflare di {{price:net-etf}} ({{chg1y:net-etf}} dalam 12 bulan, rekor {{ath:net-etf}}), Palo Alto Networks di {{price:panw}} ({{chg1y:panw}}), CrowdStrike di {{price:crwd}} ({{chg1y:crwd}}). Bagaimana AI menggerakkan pasar: [bagian AI]({lang}/ai/).
 
 ## Artinya jika kamu membeli rutin
 
-$10 sehari selama 5 tahun berarti {{dcainv:5}} disetor. Di Cloudflare kini bernilai {{dca:net:5}} ({{dcaroi:net:5}}); di CrowdStrike, {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Lonjakan sehari karena berita sering memudar, jadi hasil jangka panjang lebih penting. Ini sejarah, bukan ramalan — bandingkan di [kalkulator DCA]({lang}/compare/).
+$10 sehari selama 5 tahun berarti {{dcainv:5}} disetor. Di Cloudflare kini bernilai {{dca:net-etf:5}} ({{dcaroi:net-etf:5}}); di CrowdStrike, {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Lonjakan sehari karena berita sering memudar, jadi hasil jangka panjang lebih penting. Ini sejarah, bukan ramalan — bandingkan di [kalkulator DCA]({lang}/compare/).
 
 ## Sumber
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)

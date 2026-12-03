@@ -3,7 +3,7 @@ title: साइबर सुरक्षा शेयर आज क्यों
 description: साइबर सुरक्षा शेयर आज क्यों चढ़ रहे हैं? AI और एन्क्रिप्शन पर NSA की चेतावनी के बाद 3 दिसंबर को बाजार खुलने से पहले Cloudflare, Palo Alto और CrowdStrike 7–10% चढ़े।
 date: 2026-12-03 13:40
 tags: movers, ai, markets
-assets: net, panw, crwd
+assets: net-etf, panw, crwd
 ---
 साइबर सुरक्षा शेयर आज इसलिए चढ़ रहे हैं क्योंकि अमेरिकी सरकार और बड़ी टेक कंपनियों ने संगठनों से अपना एन्क्रिप्शन जल्दी अपग्रेड करने को कहा — और यही काम सुरक्षा कंपनियां बेचती हैं। गुरुवार, 3 दिसंबर को अमेरिकी बाजार खुलने से पहले Cloudflare करीब 10%, Palo Alto Networks 8% से ज्यादा, और CrowdStrike व Zscaler करीब 7% चढ़े।
 
@@ -16,11 +16,11 @@ assets: net, panw, crwd
 
 ## अभी के आंकड़े
 
-Cloudflare {{price:net}} पर है (12 महीनों में {{chg1y:net}}, रिकॉर्ड {{ath:net}}), Palo Alto Networks {{price:panw}} ({{chg1y:panw}}), CrowdStrike {{price:crwd}} ({{chg1y:crwd}})। AI बाजारों को कैसे हिलाता है: [AI सेक्शन]({lang}/ai/)।
+Cloudflare {{price:net-etf}} पर है (12 महीनों में {{chg1y:net-etf}}, रिकॉर्ड {{ath:net-etf}}), Palo Alto Networks {{price:panw}} ({{chg1y:panw}}), CrowdStrike {{price:crwd}} ({{chg1y:crwd}})। AI बाजारों को कैसे हिलाता है: [AI सेक्शन]({lang}/ai/)।
 
 ## नियमित खरीदने वालों के लिए इसका मतलब
 
-5 साल तक रोज 10 डॉलर यानी {{dcainv:5}} का निवेश। Cloudflare में आज इसकी कीमत {{dca:net:5}} ({{dcaroi:net:5}}) है; CrowdStrike में {{dca:crwd:5}} ({{dcaroi:crwd:5}})। खबर पर एक दिन की छलांग अक्सर फीकी पड़ जाती है, इसलिए लंबी अवधि का नतीजा ज्यादा मायने रखता है। यह इतिहास है, भविष्यवाणी नहीं — [DCA कैलकुलेटर]({lang}/compare/) में तुलना करें।
+5 साल तक रोज 10 डॉलर यानी {{dcainv:5}} का निवेश। Cloudflare में आज इसकी कीमत {{dca:net-etf:5}} ({{dcaroi:net-etf:5}}) है; CrowdStrike में {{dca:crwd:5}} ({{dcaroi:crwd:5}})। खबर पर एक दिन की छलांग अक्सर फीकी पड़ जाती है, इसलिए लंबी अवधि का नतीजा ज्यादा मायने रखता है। यह इतिहास है, भविष्यवाणी नहीं — [DCA कैलकुलेटर]({lang}/compare/) में तुलना करें।
 
 ## स्रोत
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)

@@ -3,7 +3,7 @@ title: Siber güvenlik hisseleri bugün neden yükseliyor? Cloudflare %10, Palo 
 description: Siber güvenlik hisseleri bugün neden yükseliyor? Cloudflare, Palo Alto ve CrowdStrike, NSA'nın yapay zekâ ve şifreleme uyarısı sonrası 3 Aralık'ta açılış öncesi %7–10 yükseldi.
 date: 2026-12-03 13:40
 tags: movers, ai, markets
-assets: net, panw, crwd
+assets: net-etf, panw, crwd
 ---
 Siber güvenlik hisseleri bugün yükseliyor çünkü ABD hükümeti ve büyük teknoloji şirketleri kurumları şifrelemelerini hızla yenilemeye çağırdı — tam da güvenlik şirketlerinin sattığı şey. 3 Aralık Perşembe günü ABD açılışından önce Cloudflare yaklaşık %10, Palo Alto Networks %8'den fazla, CrowdStrike ve Zscaler yaklaşık %7 yükseldi.
 
@@ -16,11 +16,11 @@ Siber güvenlik hisseleri bugün yükseliyor çünkü ABD hükümeti ve büyük 
 
 ## Şu anki rakamlar
 
-Cloudflare {{price:net}} ({{chg1y:net}} 12 ayda, rekor {{ath:net}}), Palo Alto Networks {{price:panw}} ({{chg1y:panw}}), CrowdStrike {{price:crwd}} ({{chg1y:crwd}}). Yapay zekâ piyasaları nasıl etkiliyor: [yapay zekâ bölümü]({lang}/ai/).
+Cloudflare {{price:net-etf}} ({{chg1y:net-etf}} 12 ayda, rekor {{ath:net-etf}}), Palo Alto Networks {{price:panw}} ({{chg1y:panw}}), CrowdStrike {{price:crwd}} ({{chg1y:crwd}}). Yapay zekâ piyasaları nasıl etkiliyor: [yapay zekâ bölümü]({lang}/ai/).
 
 ## Düzenli alım yapanlar için anlamı
 
-5 yıl boyunca günde 10 dolar, {{dcainv:5}} yatırım demek. Cloudflare'de bugün {{dca:net:5}} ({{dcaroi:net:5}}), CrowdStrike'ta {{dca:crwd:5}} ({{dcaroi:crwd:5}}) ediyor. Haberle gelen tek günlük sıçramalar çoğu zaman söner; uzun vadeli sonuç daha önemli. Bu geçmiş, tahmin değil — [DCA hesaplayıcısında]({lang}/compare/) karşılaştırın.
+5 yıl boyunca günde 10 dolar, {{dcainv:5}} yatırım demek. Cloudflare'de bugün {{dca:net-etf:5}} ({{dcaroi:net-etf:5}}), CrowdStrike'ta {{dca:crwd:5}} ({{dcaroi:crwd:5}}) ediyor. Haberle gelen tek günlük sıçramalar çoğu zaman söner; uzun vadeli sonuç daha önemli. Bu geçmiş, tahmin değil — [DCA hesaplayıcısında]({lang}/compare/) karşılaştırın.
 
 ## Kaynaklar
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)

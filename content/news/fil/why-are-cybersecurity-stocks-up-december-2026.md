@@ -3,7 +3,7 @@ title: Bakit tumataas ang cybersecurity stocks ngayon? Cloudflare +10%, Palo Alt
 description: Bakit tumataas ang cybersecurity stocks ngayon? Umakyat nang 7–10% ang Cloudflare, Palo Alto at CrowdStrike bago magbukas noong Dis. 3 matapos ang babala ng NSA sa AI at encryption.
 date: 2026-12-03 13:40
 tags: movers, ai, markets
-assets: net, panw, crwd
+assets: net-etf, panw, crwd
 ---
 Tumataas ang cybersecurity stocks ngayon dahil hinimok ng gobyerno ng US at ng Big Tech ang mga organisasyon na bilisan ang pag-upgrade ng encryption — mismong ibinebenta ng mga security company. Bago magbukas ang US market noong Huwebes, Disyembre 3, tumaas nang halos 10% ang Cloudflare, mahigit 8% ang Palo Alto Networks, at mga 7% ang CrowdStrike at Zscaler.
 
@@ -16,11 +16,11 @@ Tumataas ang cybersecurity stocks ngayon dahil hinimok ng gobyerno ng US at ng B
 
 ## Ang mga numero ngayon
 
-Ang Cloudflare ay nasa {{price:net}} ({{chg1y:net}} sa 12 buwan, record {{ath:net}}), Palo Alto Networks sa {{price:panw}} ({{chg1y:panw}}), CrowdStrike sa {{price:crwd}} ({{chg1y:crwd}}). Paano ginagalaw ng AI ang merkado: [AI section]({lang}/ai/).
+Ang Cloudflare ay nasa {{price:net-etf}} ({{chg1y:net-etf}} sa 12 buwan, record {{ath:net-etf}}), Palo Alto Networks sa {{price:panw}} ({{chg1y:panw}}), CrowdStrike sa {{price:crwd}} ({{chg1y:crwd}}). Paano ginagalaw ng AI ang merkado: [AI section]({lang}/ai/).
 
 ## Ano ang ibig sabihin kung regular kang bumibili
 
-$10 kada araw sa loob ng 5 taon ay {{dcainv:5}} na puhunan. Sa Cloudflare, {{dca:net:5}} ({{dcaroi:net:5}}) na ito ngayon; sa CrowdStrike, {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Madalas maglaho ang isang-araw na pagtalon dahil sa balita, kaya mas mahalaga ang pangmatagalang resulta. Kasaysayan ito, hindi hula — ihambing sa [DCA calculator]({lang}/compare/).
+$10 kada araw sa loob ng 5 taon ay {{dcainv:5}} na puhunan. Sa Cloudflare, {{dca:net-etf:5}} ({{dcaroi:net-etf:5}}) na ito ngayon; sa CrowdStrike, {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Madalas maglaho ang isang-araw na pagtalon dahil sa balita, kaya mas mahalaga ang pangmatagalang resulta. Kasaysayan ito, hindi hula — ihambing sa [DCA calculator]({lang}/compare/).
 
 ## Mga pinagkunan
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)

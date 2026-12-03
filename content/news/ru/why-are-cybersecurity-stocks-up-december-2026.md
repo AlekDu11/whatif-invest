@@ -3,7 +3,7 @@ title: Почему растут акции кибербезопасности �
 description: Почему растут акции кибербезопасности сегодня? 3 декабря до открытия Cloudflare, Palo Alto и CrowdStrike прибавили 7–10% после предупреждения АНБ об ИИ и шифровании.
 date: 2026-12-03 13:40
 tags: movers, ai, markets
-assets: net, panw, crwd
+assets: net-etf, panw, crwd
 ---
 Акции компаний кибербезопасности сегодня растут, потому что правительство США и крупные технокомпании призвали организации срочно обновить шифрование — а именно это продают компании по безопасности. До открытия торгов в четверг, 3 декабря, Cloudflare выросла почти на 10%, Palo Alto Networks — более чем на 8%, CrowdStrike и Zscaler — примерно на 7%.
 
@@ -16,11 +16,11 @@ assets: net, panw, crwd
 
 ## Цифры сейчас
 
-Cloudflare стоит {{price:net}} (за 12 месяцев {{chg1y:net}}, рекорд {{ath:net}}), Palo Alto Networks — {{price:panw}} ({{chg1y:panw}}), CrowdStrike — {{price:crwd}} ({{chg1y:crwd}}). Как ИИ двигает рынки: [раздел об ИИ]({lang}/ai/).
+Cloudflare стоит {{price:net-etf}} (за 12 месяцев {{chg1y:net-etf}}, рекорд {{ath:net-etf}}), Palo Alto Networks — {{price:panw}} ({{chg1y:panw}}), CrowdStrike — {{price:crwd}} ({{chg1y:crwd}}). Как ИИ двигает рынки: [раздел об ИИ]({lang}/ai/).
 
 ## Что это значит, если покупать регулярно
 
-$10 в день в течение 5 лет — это {{dcainv:5}} вложений. В Cloudflare это сейчас {{dca:net:5}} ({{dcaroi:net:5}}); в CrowdStrike — {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Однодневные скачки на новостях часто сходят на нет, поэтому долгосрочный результат важнее сегодняшнего движения. Это история, а не прогноз — сравните в [калькуляторе DCA]({lang}/compare/).
+$10 в день в течение 5 лет — это {{dcainv:5}} вложений. В Cloudflare это сейчас {{dca:net-etf:5}} ({{dcaroi:net-etf:5}}); в CrowdStrike — {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Однодневные скачки на новостях часто сходят на нет, поэтому долгосрочный результат важнее сегодняшнего движения. Это история, а не прогноз — сравните в [калькуляторе DCA]({lang}/compare/).
 
 ## Источники
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)

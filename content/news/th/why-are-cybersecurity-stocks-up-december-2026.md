@@ -3,7 +3,7 @@ title: ทำไมหุ้นความปลอดภัยไซเบอ�
 description: ทำไมหุ้นความปลอดภัยไซเบอร์ขึ้นวันนี้? Cloudflare, Palo Alto และ CrowdStrike พุ่ง 7–10% ก่อนตลาดเปิด 3 ธ.ค. หลัง NSA เตือนเรื่อง AI และการเข้ารหัส
 date: 2026-12-03 13:40
 tags: movers, ai, markets
-assets: net, panw, crwd
+assets: net-etf, panw, crwd
 ---
 หุ้นความปลอดภัยไซเบอร์ขึ้นวันนี้เพราะรัฐบาลสหรัฐฯ และบริษัทเทคยักษ์ใหญ่เรียกร้องให้องค์กรต่าง ๆ รีบอัปเกรดการเข้ารหัส ซึ่งเป็นสิ่งที่บริษัทด้านความปลอดภัยขาย ก่อนตลาดสหรัฐฯ เปิดวันพฤหัสบดีที่ 3 ธันวาคม Cloudflare ขึ้นเกือบ 10% Palo Alto Networks ขึ้นกว่า 8% ส่วน CrowdStrike และ Zscaler ขึ้นราว 7%
 
@@ -16,11 +16,11 @@ assets: net, panw, crwd
 
 ## ตัวเลขตอนนี้
 
-Cloudflare อยู่ที่ {{price:net}} ({{chg1y:net}} ใน 12 เดือน สถิติ {{ath:net}}) Palo Alto Networks {{price:panw}} ({{chg1y:panw}}) CrowdStrike {{price:crwd}} ({{chg1y:crwd}}) AI ขับเคลื่อนตลาดอย่างไร: [หมวด AI]({lang}/ai/)
+Cloudflare อยู่ที่ {{price:net-etf}} ({{chg1y:net-etf}} ใน 12 เดือน สถิติ {{ath:net-etf}}) Palo Alto Networks {{price:panw}} ({{chg1y:panw}}) CrowdStrike {{price:crwd}} ({{chg1y:crwd}}) AI ขับเคลื่อนตลาดอย่างไร: [หมวด AI]({lang}/ai/)
 
 ## ความหมายสำหรับคนที่ซื้อสม่ำเสมอ
 
-วันละ 10 ดอลลาร์เป็นเวลา 5 ปี คือเงินลงทุน {{dcainv:5}} ถ้าซื้อ Cloudflare ตอนนี้มีมูลค่า {{dca:net:5}} ({{dcaroi:net:5}}) ถ้าซื้อ CrowdStrike {{dca:crwd:5}} ({{dcaroi:crwd:5}}) การพุ่งวันเดียวจากข่าวมักจางหายไป ผลลัพธ์ระยะยาวจึงสำคัญกว่า นี่คือประวัติศาสตร์ ไม่ใช่การพยากรณ์ — เปรียบเทียบได้ใน[เครื่องคำนวณ DCA]({lang}/compare/)
+วันละ 10 ดอลลาร์เป็นเวลา 5 ปี คือเงินลงทุน {{dcainv:5}} ถ้าซื้อ Cloudflare ตอนนี้มีมูลค่า {{dca:net-etf:5}} ({{dcaroi:net-etf:5}}) ถ้าซื้อ CrowdStrike {{dca:crwd:5}} ({{dcaroi:crwd:5}}) การพุ่งวันเดียวจากข่าวมักจางหายไป ผลลัพธ์ระยะยาวจึงสำคัญกว่า นี่คือประวัติศาสตร์ ไม่ใช่การพยากรณ์ — เปรียบเทียบได้ใน[เครื่องคำนวณ DCA]({lang}/compare/)
 
 ## แหล่งที่มา
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)

@@ -3,7 +3,7 @@ title: Pourquoi les actions cybersécurité montent aujourd'hui ? Cloudflare +10
 description: Pourquoi les actions de cybersécurité montent aujourd'hui ? Cloudflare, Palo Alto et CrowdStrike ont pris 7 à 10 % avant l'ouverture le 3 décembre après une alerte de la NSA.
 date: 2026-12-03 13:40
 tags: movers, ai, markets
-assets: net, panw, crwd
+assets: net-etf, panw, crwd
 ---
 Les actions de cybersécurité montent aujourd'hui parce que le gouvernement américain et les géants de la tech ont demandé aux organisations de moderniser vite leur chiffrement — exactement ce que vendent ces entreprises. Avant l'ouverture jeudi 3 décembre, Cloudflare gagnait près de 10 %, Palo Alto Networks plus de 8 %, CrowdStrike et Zscaler environ 7 %.
 
@@ -16,11 +16,11 @@ Les actions de cybersécurité montent aujourd'hui parce que le gouvernement am�
 
 ## Les chiffres en direct
 
-Cloudflare vaut {{price:net}} ({{chg1y:net}} sur 12 mois, record {{ath:net}}), Palo Alto Networks {{price:panw}} ({{chg1y:panw}}), CrowdStrike {{price:crwd}} ({{chg1y:crwd}}). Comment l'IA fait bouger les marchés : [rubrique IA]({lang}/ai/).
+Cloudflare vaut {{price:net-etf}} ({{chg1y:net-etf}} sur 12 mois, record {{ath:net-etf}}), Palo Alto Networks {{price:panw}} ({{chg1y:panw}}), CrowdStrike {{price:crwd}} ({{chg1y:crwd}}). Comment l'IA fait bouger les marchés : [rubrique IA]({lang}/ai/).
 
 ## Ce que cela signifie si vous achetez régulièrement
 
-10 $ par jour pendant 5 ans, c'est {{dcainv:5}} investis. En Cloudflare, cela vaut {{dca:net:5}} ({{dcaroi:net:5}}) ; en CrowdStrike, {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Les bonds d'un jour sur une nouvelle retombent souvent : le résultat à long terme compte davantage. C'est du passé, pas une prévision — comparez avec le [calculateur DCA]({lang}/compare/).
+10 $ par jour pendant 5 ans, c'est {{dcainv:5}} investis. En Cloudflare, cela vaut {{dca:net-etf:5}} ({{dcaroi:net-etf:5}}) ; en CrowdStrike, {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Les bonds d'un jour sur une nouvelle retombent souvent : le résultat à long terme compte davantage. C'est du passé, pas une prévision — comparez avec le [calculateur DCA]({lang}/compare/).
 
 ## Sources
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)

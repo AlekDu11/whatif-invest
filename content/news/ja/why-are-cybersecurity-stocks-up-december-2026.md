@@ -3,7 +3,7 @@ title: サイバーセキュリティ株 上昇 理由：NSA警告でCloudflare1
 description: サイバーセキュリティ株が今日上昇した理由：AIと暗号に関するNSAの警告を受け、12月3日の取引開始前にCloudflare、Palo Alto、CrowdStrikeが7〜10%上昇。
 date: 2026-12-03 13:40
 tags: movers, ai, markets
-assets: net, panw, crwd
+assets: net-etf, panw, crwd
 ---
 サイバーセキュリティ株が今日上昇しているのは、米政府と大手テック企業が組織に暗号の早急な刷新を呼びかけたためです。それはまさにセキュリティ企業が売っているものです。12月3日（木）の米国市場の取引開始前、Cloudflareは約10%、Palo Alto Networksは8%超、CrowdStrikeとZscalerは約7%上昇しました。
 
@@ -16,11 +16,11 @@ assets: net, panw, crwd
 
 ## 現在の数字
 
-Cloudflareは{{price:net}}（12カ月で{{chg1y:net}}、最高値{{ath:net}}）、Palo Alto Networksは{{price:panw}}（{{chg1y:panw}}）、CrowdStrikeは{{price:crwd}}（{{chg1y:crwd}}）。AIが市場をどう動かすか：[AIページ]({lang}/ai/)。
+Cloudflareは{{price:net-etf}}（12カ月で{{chg1y:net-etf}}、最高値{{ath:net-etf}}）、Palo Alto Networksは{{price:panw}}（{{chg1y:panw}}）、CrowdStrikeは{{price:crwd}}（{{chg1y:crwd}}）。AIが市場をどう動かすか：[AIページ]({lang}/ai/)。
 
 ## 積立投資をしている人にとっての意味
 
-毎日10ドルを5年間で投資額は{{dcainv:5}}。Cloudflareなら現在{{dca:net:5}}（{{dcaroi:net:5}}）、CrowdStrikeなら{{dca:crwd:5}}（{{dcaroi:crwd:5}}）です。ニュースによる1日の急騰はしばしば消えるため、長期の結果のほうが大切です。これは過去の実績であり予測ではありません。[積立計算ツール]({lang}/compare/)で比べてみてください。
+毎日10ドルを5年間で投資額は{{dcainv:5}}。Cloudflareなら現在{{dca:net-etf:5}}（{{dcaroi:net-etf:5}}）、CrowdStrikeなら{{dca:crwd:5}}（{{dcaroi:crwd:5}}）です。ニュースによる1日の急騰はしばしば消えるため、長期の結果のほうが大切です。これは過去の実績であり予測ではありません。[積立計算ツール]({lang}/compare/)で比べてみてください。
 
 ## 出典
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)

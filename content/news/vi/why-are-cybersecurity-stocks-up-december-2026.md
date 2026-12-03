@@ -3,7 +3,7 @@ title: Vì sao cổ phiếu an ninh mạng tăng hôm nay? Cloudflare +10%, Palo
 description: Vì sao cổ phiếu an ninh mạng tăng hôm nay? Cloudflare, Palo Alto và CrowdStrike tăng 7–10% trước giờ mở cửa ngày 3/12 sau cảnh báo của NSA về AI và mã hóa.
 date: 2026-12-03 13:40
 tags: movers, ai, markets
-assets: net, panw, crwd
+assets: net-etf, panw, crwd
 ---
 Cổ phiếu an ninh mạng tăng hôm nay vì chính phủ Mỹ và các ông lớn công nghệ kêu gọi các tổ chức nhanh chóng nâng cấp mã hóa — đúng thứ các công ty bảo mật bán. Trước giờ mở cửa thứ Năm, 3/12, Cloudflare tăng gần 10%, Palo Alto Networks hơn 8%, CrowdStrike và Zscaler khoảng 7%.
 
@@ -16,11 +16,11 @@ Cổ phiếu an ninh mạng tăng hôm nay vì chính phủ Mỹ và các ông l
 
 ## Con số hiện tại
 
-Cloudflare ở {{price:net}} ({{chg1y:net}} trong 12 tháng, kỷ lục {{ath:net}}), Palo Alto Networks ở {{price:panw}} ({{chg1y:panw}}), CrowdStrike ở {{price:crwd}} ({{chg1y:crwd}}). AI tác động thị trường thế nào: [chuyên mục AI]({lang}/ai/).
+Cloudflare ở {{price:net-etf}} ({{chg1y:net-etf}} trong 12 tháng, kỷ lục {{ath:net-etf}}), Palo Alto Networks ở {{price:panw}} ({{chg1y:panw}}), CrowdStrike ở {{price:crwd}} ({{chg1y:crwd}}). AI tác động thị trường thế nào: [chuyên mục AI]({lang}/ai/).
 
 ## Ý nghĩa nếu bạn mua đều đặn
 
-10 USD mỗi ngày trong 5 năm là {{dcainv:5}} vốn bỏ ra. Vào Cloudflare nay là {{dca:net:5}} ({{dcaroi:net:5}}); vào CrowdStrike là {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Những cú tăng một ngày vì tin tức thường xẹp đi, nên kết quả dài hạn quan trọng hơn. Đây là lịch sử, không phải dự báo — so sánh bằng [công cụ tính DCA]({lang}/compare/).
+10 USD mỗi ngày trong 5 năm là {{dcainv:5}} vốn bỏ ra. Vào Cloudflare nay là {{dca:net-etf:5}} ({{dcaroi:net-etf:5}}); vào CrowdStrike là {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Những cú tăng một ngày vì tin tức thường xẹp đi, nên kết quả dài hạn quan trọng hơn. Đây là lịch sử, không phải dự báo — so sánh bằng [công cụ tính DCA]({lang}/compare/).
 
 ## Nguồn
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)
