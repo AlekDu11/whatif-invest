@@ -2,9 +2,12 @@
 title: Kenapa Ethereum turun hari ini? ETH di sekitar $1.650, sekitar 66% di bawah rekornya
 description: Kenapa Ethereum turun hari ini? Ether turun 4–5% ke sekitar $1.650 pada 28 November karena arus keluar ETF, ETH menumpuk di bursa, dan penjualan cadangan WLFI.
 date: 2026-11-28 12:30
+updated: 2026-12-03 18:30
 tags: movers, ethereum, etf
 assets: eth, btc
 ---
+**Pembaruan 3 Desember, 18:30 UTC:** ether kembali turun tajam hari ini. Untuk pertama kalinya sejak April 2025 harganya jatuh di bawah $1.500 dan menyentuh sekitar $1.477 di Coinbase pada 12:10 UTC — turun sekitar 12% dalam 24 jam dan sekitar 70% di bawah rekor Agustus 2025 di dekat $4.956 — sebelum memantul lagi ke atas $1.500. Pemicunya adalah aksi jual di seluruh pasar setelah peringatan pemerintah AS soal enkripsi, yang juga membuat bitcoin jatuh ke titik terendah dua tahun. ETF ether spot di AS sudah 12 hari berturut-turut mengalami arus keluar, total sekitar $732 juta. Ethereum Foundation telah merilis rencana agar jaringan tahan komputer kuantum paling lambat Desember 2029; belum ada laporan serangan kuantum praktis terhadap Ethereum.
+
 Ethereum turun hari ini karena tekanan jual masih lebih besar daripada beli: ether turun sekitar 4–5% dalam 24 jam ke sekitar $1.650 pada Sabtu, 28 November. Dana terus keluar dari ETF ether spot di AS, makin banyak ETH dipindahkan ke bursa, dan cadangan sebuah proyek yang terkait Trump melepas sekitar 12.000 ETH. Di kisaran $1.650, ether berada sekitar 66% di bawah rekornya pada Agustus 2025 di dekat $4.950.
 
 ## Apa yang terjadi
@@ -37,5 +40,7 @@ $10 sehari di ether selama 5 tahun berarti {{dcainv:5}} diinvestasikan, kini ber
 - [CoinGabbar — Ethereum slips: WLFI sale, ETF outflows](https://www.coingabbar.com/en/ethereum-slips-wlfi-sale-etf-outflows-vitalik-glamsterdam-pace)
 - [CryptoDaily — Ethereum funds lost $217.5M in three days](https://cryptodaily.co.uk/2026/11/tom-lee-sees-eth-at-250-000-but-ethereum-funds-just-lost-217-5m-in-three-days)
 - [TokenPost — Crypto market cap falls 2% as bitcoin, ether extend losses](https://www.tokenpost.com/news/investing/64148)
+- [Phemex News — Ether falls below $1,500 for the first time since April 2025](https://phemex.com/news/article/ether-falls-below-1500-for-first-time-since-april-2025-as-market-selloff-intensifies-105531)
+- [COINTURK News — Ethereum falls 8% to $1,533 as ETF outflows and quantum concerns weigh](https://en.coin-turk.com/ethereum-falls-8yuzde-to-1533-as-etf-outflows-and-quantum-concerns-weigh/)
 
 *Bukan saran investasi.*

@@ -2,9 +2,12 @@
 title: イーサリアム 下落 理由：ETHはなぜ今日下がる？1650ドル前後、最高値から約66%安
 description: イーサリアム下落の理由：11月28日、ETHは4〜5%下げ1650ドル前後に。ETFからの資金流出、取引所へのETH流入、WLFI準備金のイーサ売却が重なった。
 date: 2026-11-28 12:30
+updated: 2026-12-03 18:30
 tags: movers, ethereum, etf
 assets: eth, btc
 ---
+**12月3日 18:30 UTC 更新：** イーサは今日も大きく下げています。2025年4月以来初めて1,500ドルを割り込み、12:10 UTCにCoinbaseで約1,477ドルをつけました。24時間で約12%安、2025年8月の最高値（約4,956ドル）からは約70%安です。その後1,500ドル台を回復しました。きっかけは、暗号化をめぐる米政府の警告を受けた市場全体の売りで、ビットコインも2年ぶりの安値をつけました。米国の現物イーサETFからは12日連続で資金が流出し、合計は約7億3,200万ドル。イーサリアム財団は2029年12月までにネットワークを量子耐性にする計画を公表しており、イーサリアムへの実用的な量子攻撃は報告されていません。
+
 イーサリアムが今日下がっているのは、売りが買いを上回り続けているためです。11月28日（土）、イーサ（ETH）は24時間で約4〜5%下落し、1650ドル前後となりました。米国の現物イーサETFからの資金流出が続き、取引所に移されるETHが増え、トランプ氏に関係するプロジェクトの準備金が約1万2000 ETHを売却しました。1650ドル前後のイーサは、2025年8月につけた最高値（約4950ドル）を約66%下回っています。
 
 ## 何が起きたか
@@ -37,5 +40,7 @@ assets: eth, btc
 - [CoinGabbar — Ethereum slips: WLFI sale, ETF outflows](https://www.coingabbar.com/en/ethereum-slips-wlfi-sale-etf-outflows-vitalik-glamsterdam-pace)
 - [CryptoDaily — Ethereum funds lost $217.5M in three days](https://cryptodaily.co.uk/2026/11/tom-lee-sees-eth-at-250-000-but-ethereum-funds-just-lost-217-5m-in-three-days)
 - [TokenPost — Crypto market cap falls 2% as bitcoin, ether extend losses](https://www.tokenpost.com/news/investing/64148)
+- [Phemex News — Ether falls below $1,500 for the first time since April 2025](https://phemex.com/news/article/ether-falls-below-1500-for-first-time-since-april-2025-as-market-selloff-intensifies-105531)
+- [COINTURK News — Ethereum falls 8% to $1,533 as ETF outflows and quantum concerns weigh](https://en.coin-turk.com/ethereum-falls-8yuzde-to-1533-as-etf-outflows-and-quantum-concerns-weigh/)
 
 *投資助言ではありません。*

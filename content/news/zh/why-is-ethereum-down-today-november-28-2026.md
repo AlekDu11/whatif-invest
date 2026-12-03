@@ -2,9 +2,12 @@
 title: 以太坊今天为什么下跌？ETH跌至1650美元附近，较历史高点低约66%
 description: 以太坊今天为什么下跌：11月28日以太币跌4–5%至约1650美元，ETF资金持续流出、交易所ETH增多，WLFI储备钱包也在抛售以太币。
 date: 2026-11-28 12:30
+updated: 2026-12-03 18:30
 tags: movers, ethereum, etf
 assets: eth, btc
 ---
+**12月3日 18:30 UTC 更新：** 以太坊今天再度大跌。它自2025年4月以来首次跌破1,500美元，12:10 UTC在Coinbase一度触及约1,477美元——24小时内下跌约12%，较2025年8月约4,956美元的历史高点低约70%——随后反弹回1,500美元上方。导火索是美国政府发出加密安全警告后的全市场抛售，比特币也因此跌至两年低点。美国现货以太坊ETF已连续12天资金净流出，累计约7.32亿美元。以太坊基金会已公布计划，目标在2029年12月前让网络具备抗量子能力；目前没有针对以太坊的实际量子攻击报告。
+
 以太坊今天下跌，是因为卖盘持续压过买盘：11月28日（周六），以太币（ETH）24小时内下跌约4–5%，跌至1650美元附近。美国现货以太坊ETF资金继续流出，更多ETH被转入交易所，一个与特朗普有关的项目的储备钱包抛售了约12,000枚ETH。在1650美元左右，以太币较2025年8月创下的约4950美元历史高点低约66%。
 
 ## 发生了什么
@@ -37,5 +40,7 @@ assets: eth, btc
 - [CoinGabbar — Ethereum slips: WLFI sale, ETF outflows](https://www.coingabbar.com/en/ethereum-slips-wlfi-sale-etf-outflows-vitalik-glamsterdam-pace)
 - [CryptoDaily — Ethereum funds lost $217.5M in three days](https://cryptodaily.co.uk/2026/11/tom-lee-sees-eth-at-250-000-but-ethereum-funds-just-lost-217-5m-in-three-days)
 - [TokenPost — Crypto market cap falls 2% as bitcoin, ether extend losses](https://www.tokenpost.com/news/investing/64148)
+- [Phemex News — Ether falls below $1,500 for the first time since April 2025](https://phemex.com/news/article/ether-falls-below-1500-for-first-time-since-april-2025-as-market-selloff-intensifies-105531)
+- [COINTURK News — Ethereum falls 8% to $1,533 as ETF outflows and quantum concerns weigh](https://en.coin-turk.com/ethereum-falls-8yuzde-to-1533-as-etf-outflows-and-quantum-concerns-weigh/)
 
 *不构成投资建议。*

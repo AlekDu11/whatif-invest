@@ -2,9 +2,12 @@
 title: Bakit bumababa ang Ethereum ngayon? ETH nasa ~$1,650, mga 66% mas mababa sa record
 description: Bakit bumababa ang Ethereum ngayon? Bumagsak ang ether nang 4–5% sa ~$1,650 noong Nob. 28 dahil sa ETF outflows, ETH sa exchanges at pagbenta ng WLFI reserve.
 date: 2026-11-28 12:30
+updated: 2026-12-03 18:30
 tags: movers, ethereum, etf
 assets: eth, btc
 ---
+**Update Disyembre 3, 18:30 UTC:** bumabagsak na naman nang malaki ang ether ngayon. Bumaba ito sa ilalim ng $1,500 sa unang pagkakataon mula Abril 2025, umabot sa mga $1,477 sa Coinbase noong 12:10 UTC — mga 12% na bagsak sa loob ng 24 oras at mga 70% mas mababa sa record nito noong Agosto 2025 na malapit sa $4,956 — bago bumalik sa itaas ng $1,500. Ang mitsa ay ang malawakang bentahan matapos ang babala ng gobyerno ng US tungkol sa encryption, na nagpababa rin sa bitcoin sa pinakamababa sa dalawang taon. Labindalawang sunod na araw nang may lumalabas na pera sa mga US spot ether ETF, mga $732 milyon sa kabuuan. Naglabas ang Ethereum Foundation ng plano para maging quantum-resistant ang network pagsapit ng Disyembre 2029; walang naiulat na praktikal na quantum attack sa Ethereum.
+
 Bumababa ang Ethereum ngayon dahil mas marami pa rin ang nagbebenta kaysa bumibili: bumagsak ang ether nang mga 4–5% sa loob ng 24 oras sa malapit sa $1,650 nitong Sabado, Nobyembre 28, habang patuloy na lumalabas ang pera sa US spot ether ETF, mas maraming ETH ang inilipat sa mga exchange, at nagbenta ng mga 12,000 ETH ang reserve ng isang proyektong konektado kay Trump. Sa mga $1,650, humigit-kumulang 66% mas mababa ang ether sa record nito noong Agosto 2025 na malapit sa $4,950.
 
 ## Ano ang nangyari
@@ -37,5 +40,7 @@ Ang $10 kada araw sa ether sa loob ng 5 taon ay {{dcainv:5}} na puhunan, na ngay
 - [CoinGabbar — Ethereum slips: WLFI sale, ETF outflows](https://www.coingabbar.com/en/ethereum-slips-wlfi-sale-etf-outflows-vitalik-glamsterdam-pace)
 - [CryptoDaily — Ethereum funds lost $217.5M in three days](https://cryptodaily.co.uk/2026/11/tom-lee-sees-eth-at-250-000-but-ethereum-funds-just-lost-217-5m-in-three-days)
 - [TokenPost — Crypto market cap falls 2% as bitcoin, ether extend losses](https://www.tokenpost.com/news/investing/64148)
+- [Phemex News — Ether falls below $1,500 for the first time since April 2025](https://phemex.com/news/article/ether-falls-below-1500-for-first-time-since-april-2025-as-market-selloff-intensifies-105531)
+- [COINTURK News — Ethereum falls 8% to $1,533 as ETF outflows and quantum concerns weigh](https://en.coin-turk.com/ethereum-falls-8yuzde-to-1533-as-etf-outflows-and-quantum-concerns-weigh/)
 
 *Hindi ito payo sa pamumuhunan.*

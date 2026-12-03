@@ -2,9 +2,12 @@
 title: Why is Ethereum down today? ETH near $1,650, about 66% below its record
 description: Why is Ethereum down today? Ether fell about 4–5% to near $1,650 on Nov 28 as ETF outflows continued, ETH piled up on exchanges and WLFI's reserve sold ether.
 date: 2026-11-28 12:30
+updated: 2026-12-03 18:30
 tags: movers, ethereum, etf
 assets: eth, btc
 ---
+**Update December 3, 18:30 UTC:** ether is down sharply again today. It fell below $1,500 for the first time since April 2025, touching about $1,477 on Coinbase at 12:10 UTC — roughly 12% down in 24 hours and about 70% below its August 2025 record near $4,956 — before bouncing back above $1,500. The trigger was the market-wide sell-off after a US government warning on encryption, which also sent bitcoin to a two-year low. US spot ether ETFs have now seen 12 straight days of outflows, about $732 million in total. The Ethereum Foundation has published a plan to make the network quantum-resistant by December 2029; no practical quantum attack on Ethereum has been reported.
+
 Ethereum is down today because selling keeps outweighing buying: ether fell about 4–5% in 24 hours to near $1,650 on Saturday, November 28, as money kept leaving US spot ether ETFs, more ETH moved onto exchanges and a Trump-linked project's reserve dumped about 12,000 ETH. At around $1,650, ether is roughly 66% below its August 2025 record near $4,950.
 
 ## What happened
@@ -37,5 +40,7 @@ $10 a day in ether for 5 years means {{dcainv:5}} invested, now worth {{dca:eth:
 - [CoinGabbar — Ethereum slips: WLFI sale, ETF outflows](https://www.coingabbar.com/en/ethereum-slips-wlfi-sale-etf-outflows-vitalik-glamsterdam-pace)
 - [CryptoDaily — Ethereum funds lost $217.5M in three days](https://cryptodaily.co.uk/2026/11/tom-lee-sees-eth-at-250-000-but-ethereum-funds-just-lost-217-5m-in-three-days)
 - [TokenPost — Crypto market cap falls 2% as bitcoin, ether extend losses](https://www.tokenpost.com/news/investing/64148)
+- [Phemex News — Ether falls below $1,500 for the first time since April 2025](https://phemex.com/news/article/ether-falls-below-1500-for-first-time-since-april-2025-as-market-selloff-intensifies-105531)
+- [COINTURK News — Ethereum falls 8% to $1,533 as ETF outflows and quantum concerns weigh](https://en.coin-turk.com/ethereum-falls-8yuzde-to-1533-as-etf-outflows-and-quantum-concerns-weigh/)
 
 *Not investment advice.*

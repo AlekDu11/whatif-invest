@@ -2,9 +2,12 @@
 title: 이더리움 하락 이유: 오늘 ETH 왜 떨어지나? 1650달러 안팎, 최고가 대비 약 66% 하락
 description: 이더리움 하락 이유: 11월 28일 ETH가 4~5% 내려 1650달러 안팎. ETF 자금 유출, 거래소로 몰리는 ETH, WLFI 준비금의 이더 매도가 겹쳤다.
 date: 2026-11-28 12:30
+updated: 2026-12-03 18:30
 tags: movers, ethereum, etf
 assets: eth, btc
 ---
+**12월 3일 18:30 UTC 업데이트:** 이더리움이 오늘 다시 급락하고 있습니다. 2025년 4월 이후 처음으로 1,500달러 아래로 내려가 12:10 UTC 코인베이스에서 약 1,477달러를 찍었습니다. 24시간 동안 약 12% 하락한 것이며, 2025년 8월 기록한 사상 최고가(약 4,956달러)보다 약 70% 낮습니다. 이후 1,500달러 위로 반등했습니다. 계기는 미국 정부의 암호화 경고 이후 시장 전반의 매도로, 비트코인도 2년 만의 최저치로 떨어졌습니다. 미국 현물 이더리움 ETF에서는 12일 연속 자금이 빠져나가 총 약 7억3,200만 달러가 유출됐습니다. 이더리움 재단은 2029년 12월까지 네트워크를 양자 내성으로 만들겠다는 계획을 내놓았고, 이더리움에 대한 실질적인 양자 공격은 보고된 바 없습니다.
+
 이더리움이 오늘 떨어지는 이유는 매도가 매수를 계속 앞서고 있기 때문이다. 11월 28일(토) 이더(ETH)는 24시간 동안 약 4~5% 내려 1650달러 안팎에 거래됐다. 미국 현물 이더 ETF에서 자금이 계속 빠져나가고, 거래소로 옮겨지는 ETH가 늘었으며, 트럼프 측과 연관된 프로젝트의 준비금이 약 1만2000 ETH를 팔았다. 1650달러 안팎인 이더는 2025년 8월 기록한 최고가(약 4950달러)보다 약 66% 낮다.
 
 ## 무슨 일이 있었나
@@ -37,5 +40,7 @@ assets: eth, btc
 - [CoinGabbar — Ethereum slips: WLFI sale, ETF outflows](https://www.coingabbar.com/en/ethereum-slips-wlfi-sale-etf-outflows-vitalik-glamsterdam-pace)
 - [CryptoDaily — Ethereum funds lost $217.5M in three days](https://cryptodaily.co.uk/2026/11/tom-lee-sees-eth-at-250-000-but-ethereum-funds-just-lost-217-5m-in-three-days)
 - [TokenPost — Crypto market cap falls 2% as bitcoin, ether extend losses](https://www.tokenpost.com/news/investing/64148)
+- [Phemex News — Ether falls below $1,500 for the first time since April 2025](https://phemex.com/news/article/ether-falls-below-1500-for-first-time-since-april-2025-as-market-selloff-intensifies-105531)
+- [COINTURK News — Ethereum falls 8% to $1,533 as ETF outflows and quantum concerns weigh](https://en.coin-turk.com/ethereum-falls-8yuzde-to-1533-as-etf-outflows-and-quantum-concerns-weigh/)
 
 *투자 조언이 아닙니다.*

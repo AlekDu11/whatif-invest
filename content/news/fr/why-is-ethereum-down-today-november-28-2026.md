@@ -2,9 +2,12 @@
 title: Pourquoi Ethereum baisse aujourd'hui ? L'ETH vers 1 650 $, 66 % sous son record
 description: Pourquoi Ethereum baisse aujourd'hui ? L'ether a perdu 4 à 5 % vers 1 650 $ le 28/11 : sorties d'ETF, plus d'ETH sur les exchanges, ventes de la réserve WLFI.
 date: 2026-11-28 12:30
+updated: 2026-12-03 18:30
 tags: movers, ethereum, etf
 assets: eth, btc
 ---
+**Mise à jour du 3 décembre, 18:30 UTC :** l'ether rechute fortement aujourd'hui. Il est passé sous 1 500 $ pour la première fois depuis avril 2025, touchant environ 1 477 $ sur Coinbase à 12 h 10 UTC — environ −12 % sur 24 heures et quelque 70 % sous son record d'août 2025, proche de 4 956 $ —, avant de repasser au-dessus de 1 500 $. Le déclencheur : la vente généralisée après un avertissement du gouvernement américain sur le chiffrement, qui a aussi envoyé le bitcoin à son plus bas depuis deux ans. Les ETF ether au comptant américains enchaînent 12 jours de sorties, environ 732 millions de dollars au total. L'Ethereum Foundation a publié un plan pour rendre le réseau résistant au quantique d'ici décembre 2029 ; aucune attaque quantique concrète contre Ethereum n'a été signalée.
+
 Ethereum baisse aujourd'hui parce que les ventes l'emportent toujours sur les achats : l'ether a reculé d'environ 4 à 5 % en 24 heures, vers 1 650 $, ce samedi 28 novembre. L'argent continue de quitter les ETF ether au comptant américains, davantage d'ETH arrive sur les plateformes d'échange et la réserve d'un projet lié à Trump a cédé environ 12 000 ETH. Vers 1 650 $, l'ether se situe à environ 66 % sous son record d'août 2025, proche de 4 950 $.
 
 ## Ce qui s'est passé
@@ -37,5 +40,7 @@ L'ether vaut {{price:eth}} ({{chg1y:eth}} sur 12 mois). Son record est de {{ath:
 - [CoinGabbar — Ethereum slips: WLFI sale, ETF outflows](https://www.coingabbar.com/en/ethereum-slips-wlfi-sale-etf-outflows-vitalik-glamsterdam-pace)
 - [CryptoDaily — Ethereum funds lost $217.5M in three days](https://cryptodaily.co.uk/2026/11/tom-lee-sees-eth-at-250-000-but-ethereum-funds-just-lost-217-5m-in-three-days)
 - [TokenPost — Crypto market cap falls 2% as bitcoin, ether extend losses](https://www.tokenpost.com/news/investing/64148)
+- [Phemex News — Ether falls below $1,500 for the first time since April 2025](https://phemex.com/news/article/ether-falls-below-1500-for-first-time-since-april-2025-as-market-selloff-intensifies-105531)
+- [COINTURK News — Ethereum falls 8% to $1,533 as ETF outflows and quantum concerns weigh](https://en.coin-turk.com/ethereum-falls-8yuzde-to-1533-as-etf-outflows-and-quantum-concerns-weigh/)
 
 *Ceci n'est pas un conseil en investissement.*
