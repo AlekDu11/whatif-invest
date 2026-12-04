@@ -110,3 +110,7 @@ Note (2026-12-02 11:5x run): video from GitHub raw by commit SHA (909b806b) via 
 | 2026-12-03 14:2x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
 
 Note (2026-12-03 run): video from GitHub raw by commit SHA (113ec0f2) via the x-relay hash hand-off; the «Новий пост» generic ref did nothing → floating pencil (130,432 in the 800-wide frame) opened the composer; one synthetic paste attached the video once; language «англійська». Bluesky likes, posts of the last 7 days: 11-27, 11-28, 11-29 videos and 12-02 «$10 a day» 1 like each, all others 0; reposts 0.
+| 2026-12-04 11:49 | Bluesky | Race video: $100/mo since Sep 2010 S&P 500 (VOO) vs gold (GLD) (Vanguard S&P 500 ETF $68.7K +251%, SPDR Gold Shares $43.8K +124%, $19,600 in each; same as X 2026-12-04 11:32) + link /en/voo/ (langs en) | https://bsky.app/profile/whatifstack.bsky.social/post/3n3tj7n2iss2k | 0 likes (2026-12-04 11:5x) |
+| 2026-12-04 11:5x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
+
+Note (2026-12-04 run): video from GitHub raw by commit SHA (9c347085) via the x-relay hash hand-off; floating pencil (130,432) did nothing → `find "пост"` generic «Новий пост» ref opened the composer; one synthetic paste attached the video once; language «англійська». Bluesky likes, posts of the last 7 days: 11-28, 11-29 videos and 12-02 «$10 a day» 1 like each, all others 0; reposts 0.
