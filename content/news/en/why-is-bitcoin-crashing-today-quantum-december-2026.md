@@ -2,10 +2,12 @@
 title: Why is bitcoin crashing today? BTC falls below $53,000 on quantum and Fed fears
 description: Why is bitcoin crashing today? BTC fell about 11% to near $52,000 on December 3 after an NSA warning on encryption and talk of a half-point Fed rate hike.
 date: 2026-12-03 12:20
-updated: 2026-12-03 18:30
+updated: 2026-12-04 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update December 4, 06:30 UTC:** bitcoin did not bounce overnight. At 05:00 UTC it traded near $51,700, about 12% lower than 24 hours earlier, and it is on course for a ninth weekly loss in a row. On the blockchain, at least 2,350 BTC from wallets untouched for about 17 years, whose public keys are already visible, moved to newer and safer address types within a day — the biggest such move in at least two years. Nine well-known Bitcoin Core developers, including Pieter Wuille and Matt Corallo, said post-quantum signatures are now their top priority and promised draft proposals by the end of January 2027; there is no activation date yet. Coins built around quantum safety went the other way: read [why Starknet and Algorand are up]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
+
 **Update December 3, 18:30 UTC:** the sell-off went deeper during the day. Bitcoin touched about $50,700–50,900 — its lowest since August 2024 and roughly 14% below the day's high near $59,600 — before bouncing back toward $53,000–54,000. Leveraged bets worth about $1.8–2 billion were wiped out. Strategy (MSTR) shares fell about 16% to a 52-week low and Coinbase about 10%. Elon Musk wrote that bitcoin is safe "for now"; Michael Saylor said no practical quantum attack on bitcoin has been shown and the network can upgrade its cryptography. Gold rose more than 2% as some money moved to traditional safe havens.
 
 Bitcoin is crashing today because two fears hit at once: a US government warning that pushed people to worry about the encryption that protects bitcoin wallets, and fresh talk of a big Fed rate hike. BTC fell as much as about 11% after midnight UTC on Thursday, December 3, to near $52,000 — below November's low around $55,000. Ether and XRP lost around 10%.
@@ -31,6 +33,9 @@ What are the biggest traders doing? Whales' long and short positions on BTC, liv
 Someone who put $10 a day into bitcoin for 5 years has invested {{dcainv:5}} and now holds {{dca:btc:5}} ({{dcaroi:btc:5}}). Days like this lower the average price for regular buyers, but they also show how deep bitcoin's drops can go, and the quantum question has no quick answer. That is history, not a forecast — compare bitcoin with stocks and gold in the [DCA calculator]({lang}/compare/).
 
 ## Sources
+- [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
+- [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
+- [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)
 - [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)

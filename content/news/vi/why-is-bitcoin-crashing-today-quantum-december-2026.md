@@ -2,10 +2,12 @@
 title: Vì sao bitcoin giảm hôm nay? BTC xuống dưới 53.000 USD vì lo ngại lượng tử và Fed
 description: Vì sao bitcoin giảm hôm nay? Ngày 3/12, BTC mất khoảng 11% về gần 52.000 USD sau cảnh báo của NSA về mã hóa và đồn đoán Fed tăng lãi suất mạnh.
 date: 2026-12-03 12:20
-updated: 2026-12-03 18:30
+updated: 2026-12-04 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Cập nhật 4/12, 06:30 UTC:** bitcoin không hồi phục qua đêm. Lúc 05:00 UTC giá quanh 51.700 USD, thấp hơn khoảng 12% so với 24 giờ trước và đang hướng tới tuần giảm thứ chín liên tiếp. Trên blockchain, ít nhất 2.350 BTC từ các ví không động đến khoảng 17 năm, có khóa công khai đã lộ, được chuyển trong một ngày sang loại địa chỉ mới và an toàn hơn — đợt dịch chuyển lớn nhất kiểu này trong ít nhất hai năm. Chín nhà phát triển Bitcoin Core nổi tiếng, gồm Pieter Wuille và Matt Corallo, cho biết chữ ký hậu lượng tử giờ là ưu tiên hàng đầu và hứa đưa ra bản thảo đề xuất trước cuối tháng 1/2027; chưa có ngày kích hoạt. Các đồng coin đặt cược vào bảo mật lượng tử lại đi ngược chiều: đọc [vì sao Starknet và Algorand tăng]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
+
 **Cập nhật ngày 3/12, 18:30 UTC:** đợt bán tháo sâu hơn trong ngày. Bitcoin có lúc xuống khoảng 50.700–50.900 USD — thấp nhất kể từ tháng 8/2024 và thấp hơn khoảng 14% so với đỉnh trong ngày gần 59.600 USD — trước khi hồi lên 53.000–54.000 USD. Khoảng 1,8–2 tỷ USD vị thế đòn bẩy bị thanh lý. Cổ phiếu Strategy (MSTR) giảm khoảng 16% xuống đáy 52 tuần, Coinbase giảm khoảng 10%. Elon Musk viết rằng bitcoin an toàn "lúc này"; Michael Saylor nói chưa ai chứng minh được một cuộc tấn công lượng tử thực tế vào bitcoin và mạng lưới có thể nâng cấp mật mã. Vàng tăng hơn 2% khi một phần dòng tiền chuyển sang các kênh trú ẩn truyền thống.
 
 Bitcoin lao dốc hôm nay vì hai nỗi sợ ập đến cùng lúc: một cảnh báo của chính phủ Mỹ khiến thị trường lo cho công nghệ mã hóa bảo vệ ví bitcoin, và những đồn đoán mới về việc Fed tăng lãi suất mạnh. Thứ Năm, 3/12, sau nửa đêm UTC, BTC có lúc giảm khoảng 11% về gần 52.000 USD — thấp hơn đáy tháng 11 quanh 55.000 USD. Ether và XRP mất khoảng 10%.
@@ -31,6 +33,9 @@ Các trader lớn nhất đang làm gì? Vị thế long và short của cá voi
 Ai bỏ 10 USD mỗi ngày vào bitcoin trong 5 năm đã đầu tư {{dcainv:5}} và hiện có {{dca:btc:5}} ({{dcaroi:btc:5}}). Những ngày như hôm nay kéo giá vốn trung bình của người mua đều xuống, nhưng cũng cho thấy bitcoin có thể giảm sâu thế nào, và câu hỏi lượng tử chưa có lời đáp nhanh. Đây là lịch sử, không phải dự báo — so sánh bitcoin với cổ phiếu và vàng bằng [công cụ tính DCA]({lang}/compare/).
 
 ## Nguồn
+- [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
+- [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
+- [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)
 - [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)

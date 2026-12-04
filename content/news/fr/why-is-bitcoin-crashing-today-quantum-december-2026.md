@@ -2,10 +2,12 @@
 title: Pourquoi le bitcoin chute aujourd'hui ? Le BTC sous 53 000 $, peur quantique et Fed
 description: Pourquoi le bitcoin chute aujourd'hui ? Le 3 décembre, le BTC a perdu environ 11 %, vers 52 000 $, après une alerte de la NSA sur le chiffrement et des rumeurs de hausse de taux.
 date: 2026-12-03 12:20
-updated: 2026-12-03 18:30
+updated: 2026-12-04 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Mise à jour 4 décembre, 06h30 UTC :** le bitcoin n'a pas rebondi pendant la nuit. À 05h00 UTC, il s'échangeait autour de 51 700 dollars, environ 12 % de moins que 24 heures plus tôt, et se dirige vers une neuvième baisse hebdomadaire d'affilée. Sur la blockchain, au moins 2 350 BTC provenant de portefeuilles inactifs depuis environ 17 ans, dont les clés publiques sont déjà visibles, ont été déplacés en une journée vers des types d'adresse plus récents et plus sûrs — le plus gros mouvement de ce genre depuis au moins deux ans. Neuf développeurs connus de Bitcoin Core, dont Pieter Wuille et Matt Corallo, ont fait des signatures post-quantiques leur priorité absolue et promis des projets de propositions d'ici fin janvier 2027 ; aucune date d'activation pour l'instant. Les cryptos axées sur la sécurité quantique ont fait l'inverse : lisez [pourquoi Starknet et Algorand montent]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
+
 **Mise à jour du 3 décembre, 18:30 UTC :** la vente s'est aggravée dans la journée. Le bitcoin est descendu vers 50 700–50 900 $ — son plus bas depuis août 2024 et environ 14 % sous le plus haut du jour, proche de 59 600 $ — avant de rebondir vers 53 000–54 000 $. Environ 1,8 à 2 milliards de dollars de paris à effet de levier ont été liquidés. L'action Strategy (MSTR) a chuté d'environ 16 %, à un plus bas sur 52 semaines, et Coinbase d'environ 10 %. Elon Musk a écrit que le bitcoin est en sécurité « pour l'instant » ; Michael Saylor a rappelé qu'aucune attaque quantique concrète contre le bitcoin n'a été démontrée et que le réseau peut mettre à jour sa cryptographie. L'or a gagné plus de 2 %, une partie de l'argent se repliant vers les valeurs refuges classiques.
 
 Le bitcoin s'effondre aujourd'hui parce que deux peurs sont arrivées en même temps : un avertissement du gouvernement américain qui a fait craindre pour le chiffrement protégeant les portefeuilles bitcoin, et de nouvelles rumeurs de forte hausse des taux de la Fed. Jeudi 3 décembre, après minuit UTC, le BTC a chuté jusqu'à environ 11 %, vers 52 000 $ — sous le plus bas de novembre, autour de 55 000 $. L'ether et le XRP ont perdu près de 10 %.
@@ -31,6 +33,9 @@ Que font les plus gros traders ? Positions longues et courtes des baleines sur l
 Quelqu'un qui a placé 10 $ par jour dans le bitcoin pendant 5 ans a investi {{dcainv:5}} et détient aujourd'hui {{dca:btc:5}} ({{dcaroi:btc:5}}). Ces journées font baisser le prix moyen des acheteurs réguliers, mais montrent aussi à quel point les chutes du bitcoin peuvent être profondes, et la question quantique n'a pas de réponse rapide. C'est du passé, pas une prévision — comparez le bitcoin aux actions et à l'or avec le [calculateur DCA]({lang}/compare/).
 
 ## Sources
+- [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
+- [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
+- [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)
 - [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)

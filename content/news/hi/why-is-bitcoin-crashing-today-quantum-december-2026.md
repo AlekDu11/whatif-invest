@@ -2,10 +2,12 @@
 title: बिटकॉइन आज क्यों गिर रहा है? क्वांटम और फेड के डर से BTC 53,000 डॉलर के नीचे
 description: बिटकॉइन आज क्यों गिर रहा है? 3 दिसंबर को NSA की एन्क्रिप्शन चेतावनी और फेड की ब्याज दर बढ़ोतरी की चर्चा के बाद BTC करीब 11% टूटकर लगभग 52,000 डॉलर पर आया।
 date: 2026-12-03 12:20
-updated: 2026-12-03 18:30
+updated: 2026-12-04 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**अपडेट 4 दिसंबर, 06:30 UTC:** रात में बिटकॉइन नहीं संभला। 05:00 UTC पर यह लगभग $51,700 पर था, यानी 24 घंटे पहले से करीब 12% नीचे, और लगातार नौवें हफ्ते की गिरावट की ओर बढ़ रहा है। ब्लॉकचेन पर करीब 17 साल से अछूते, पहले से दिख रही पब्लिक की वाले वॉलेट्स से कम से कम 2,350 BTC एक दिन में नए और ज़्यादा सुरक्षित एड्रेस टाइप में भेजे गए — कम से कम दो साल में ऐसी सबसे बड़ी हलचल। Pieter Wuille और Matt Corallo समेत Bitcoin Core के नौ जाने-माने डेवलपर्स ने कहा कि पोस्ट-क्वांटम सिग्नेचर अब उनकी सबसे बड़ी प्राथमिकता है और जनवरी 2027 के अंत तक ड्राफ्ट प्रस्ताव लाने का वादा किया; अभी कोई एक्टिवेशन तारीख नहीं है। क्वांटम सुरक्षा पर दांव लगाने वाले कॉइन उलटी दिशा में गए: पढ़ें [Starknet और Algorand क्यों बढ़ रहे हैं]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/)।
+
 **अपडेट 3 दिसंबर, 18:30 UTC:** दिन भर में बिकवाली और गहरी हुई। बिटकॉइन लगभग $50,700–50,900 तक गिरा — अगस्त 2024 के बाद सबसे निचला स्तर और दिन के लगभग $59,600 के ऊपरी स्तर से करीब 14% नीचे — फिर वापस $53,000–54,000 की ओर लौटा। लगभग $1.8–2 अरब के लीवरेज वाले दांव लिक्विडेट हुए। Strategy (MSTR) का शेयर लगभग 16% गिरकर 52 हफ्तों के निचले स्तर पर आया और Coinbase लगभग 10% गिरा। एलन मस्क ने लिखा कि बिटकॉइन "अभी के लिए" सुरक्षित है; माइकल सेलर ने कहा कि बिटकॉइन पर कोई व्यावहारिक क्वांटम हमला अब तक नहीं दिखाया गया और नेटवर्क अपनी क्रिप्टोग्राफी अपग्रेड कर सकता है। कुछ पैसा पारंपरिक सुरक्षित ठिकानों की ओर गया, इसलिए सोना 2% से ज़्यादा चढ़ा।
 
 बिटकॉइन आज इसलिए धड़ाम से गिरा क्योंकि दो डर एक साथ आए: अमेरिकी सरकार की एक चेतावनी, जिससे बिटकॉइन वॉलेट को सुरक्षित रखने वाले एन्क्रिप्शन को लेकर चिंता बढ़ी, और फेड की बड़ी ब्याज दर बढ़ोतरी की नई चर्चा। गुरुवार, 3 दिसंबर को UTC आधी रात के बाद BTC करीब 11% तक गिरकर लगभग 52,000 डॉलर पर आ गया — नवंबर के करीब 55,000 डॉलर के निचले स्तर से भी नीचे। Ether और XRP लगभग 10% टूटे।
@@ -31,6 +33,9 @@ assets: btc, eth
 जिसने 5 साल तक रोज 10 डॉलर बिटकॉइन में लगाए, उसने {{dcainv:5}} निवेश किए और अब उसके पास {{dca:btc:5}} ({{dcaroi:btc:5}}) हैं। ऐसे दिन नियमित खरीदारों की औसत लागत घटाते हैं, पर यह भी दिखाते हैं कि बिटकॉइन कितना गहरा गिर सकता है, और क्वांटम सवाल का कोई जल्दी जवाब नहीं है। यह इतिहास है, भविष्यवाणी नहीं — बिटकॉइन की तुलना शेयरों और सोने से [DCA कैलकुलेटर]({lang}/compare/) में करें।
 
 ## स्रोत
+- [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
+- [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
+- [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)
 - [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)

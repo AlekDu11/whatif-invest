@@ -2,10 +2,12 @@
 title: 비트코인 오늘 왜 폭락? BTC 5만3000달러 붕괴, 양자 공포와 연준 우려
 description: 비트코인 오늘 왜 폭락했나? 12월 3일 NSA의 암호화 경고와 연준 대폭 금리 인상설에 BTC가 약 11% 떨어져 5만2000달러 부근까지 밀렸다.
 date: 2026-12-03 12:20
-updated: 2026-12-03 18:30
+updated: 2026-12-04 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12월 4일 06:30 UTC 업데이트:** 비트코인은 밤사이 반등하지 못했습니다. 05:00 UTC 기준 약 5만1700달러로 24시간 전보다 약 12% 낮았고, 9주 연속 주간 하락을 향하고 있습니다. 블록체인에서는 약 17년간 움직이지 않았고 공개키가 이미 드러난 지갑에서 최소 2,350 BTC가 하루 만에 더 새롭고 안전한 주소 형식으로 옮겨졌습니다. 최소 2년 만에 가장 큰 규모입니다. Pieter Wuille, Matt Corallo 등 유명 비트코인 코어 개발자 9명은 양자내성 서명을 최우선 과제로 삼고 2027년 1월 말까지 제안 초안을 내겠다고 밝혔습니다. 활성화 날짜는 아직 없습니다. 양자 보안을 내세운 코인들은 반대로 올랐습니다. [Starknet과 Algorand가 오르는 이유]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/)를 확인하세요.
+
 **12월 3일 18:30 UTC 업데이트:** 매도세는 장중 더 깊어졌습니다. 비트코인은 한때 약 5만700~5만900달러까지 떨어졌습니다. 2024년 8월 이후 최저치이며, 이날 고점(약 5만9,600달러)보다 약 14% 낮은 수준입니다. 이후 5만3,000~5만4,000달러 선으로 반등했습니다. 약 18억~20억 달러 규모의 레버리지 포지션이 강제 청산됐습니다. Strategy(MSTR) 주가는 약 16% 떨어져 52주 최저치를 기록했고, 코인베이스는 약 10% 하락했습니다. 일론 머스크는 비트코인이 '아직은' 안전하다고 썼고, 마이클 세일러는 비트코인에 대한 실질적인 양자 공격은 입증된 적이 없으며 네트워크가 암호 방식을 업그레이드할 수 있다고 말했습니다. 일부 자금이 전통적인 안전자산으로 옮겨 가면서 금값은 2% 넘게 올랐습니다.
 
 비트코인이 오늘 폭락한 것은 두 가지 공포가 한꺼번에 왔기 때문입니다. 비트코인 지갑을 지키는 암호 기술에 대한 걱정을 불러온 미국 정부의 경고, 그리고 연준의 대폭 금리 인상설 재부상입니다. 12월 3일(목) UTC 자정 이후 BTC는 최대 약 11% 떨어져 5만2000달러 부근까지 밀렸고, 11월 저점(약 5만5000달러)을 깨고 내려갔습니다. 이더와 XRP도 약 10% 하락했습니다.
@@ -31,6 +33,9 @@ assets: btc, eth
 5년 동안 매일 10달러씩 비트코인을 산 사람은 {{dcainv:5}}를 넣었고 지금 {{dca:btc:5}}({{dcaroi:btc:5}})를 갖고 있습니다. 이런 날은 적립식 투자자의 평균 매입가를 낮추지만, 비트코인 하락이 얼마나 깊을 수 있는지도 보여 주며 양자 문제에는 빠른 답이 없습니다. 이것은 과거 기록이지 예측이 아닙니다. [적립식 계산기]({lang}/compare/)에서 비트코인을 주식, 금과 비교해 보세요.
 
 ## 출처
+- [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
+- [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
+- [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)
 - [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)

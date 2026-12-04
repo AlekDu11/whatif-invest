@@ -2,10 +2,12 @@
 title: ทำไมบิทคอยน์ร่วงวันนี้? BTC หลุด 53,000 ดอลลาร์ เพราะกลัวควอนตัมและเฟด
 description: ทำไมบิทคอยน์ร่วงวันนี้? 3 ธ.ค. BTC ร่วงราว 11% ใกล้ 52,000 ดอลลาร์ หลัง NSA เตือนเรื่องการเข้ารหัส และมีกระแสเฟดอาจขึ้นดอกเบี้ยแรง
 date: 2026-12-03 12:20
-updated: 2026-12-03 18:30
+updated: 2026-12-04 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**อัปเดต 4 ธ.ค. 06:30 UTC:** บิตคอยน์ไม่ฟื้นตัวในช่วงกลางคืน เวลา 05:00 UTC ราคาอยู่แถว 51,700 ดอลลาร์ ต่ำกว่า 24 ชั่วโมงก่อนราว 12% และกำลังมุ่งสู่การร่วงรายสัปดาห์ติดต่อกันเป็นสัปดาห์ที่เก้า บนบล็อกเชน มี BTC อย่างน้อย 2,350 เหรียญจากกระเป๋าที่ไม่ถูกแตะมาราว 17 ปีและเปิดเผยคีย์สาธารณะแล้ว ถูกย้ายไปยังที่อยู่ประเภทใหม่ที่ปลอดภัยกว่าภายในวันเดียว ซึ่งเป็นการเคลื่อนย้ายลักษณะนี้ครั้งใหญ่ที่สุดในรอบอย่างน้อยสองปี นักพัฒนา Bitcoin Core ชื่อดังเก้าคน รวมถึง Pieter Wuille และ Matt Corallo ระบุว่าลายเซ็นหลังควอนตัมคือเรื่องสำคัญอันดับหนึ่ง และสัญญาว่าจะเสนอร่างข้อเสนอภายในสิ้นเดือนมกราคม 2027 แต่ยังไม่มีวันเปิดใช้งาน ส่วนเหรียญที่ชูเรื่องความปลอดภัยด้านควอนตัมกลับวิ่งสวนทาง อ่าน[ทำไม Starknet และ Algorand ขึ้น]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/)
+
 **อัปเดต 3 ธันวาคม 18:30 UTC:** แรงขายรุนแรงขึ้นระหว่างวัน บิทคอยน์ลงไปแตะราว 50,700–50,900 ดอลลาร์ ต่ำสุดนับตั้งแต่สิงหาคม 2024 และต่ำกว่าจุดสูงสุดของวันราว 59,600 ดอลลาร์ประมาณ 14% ก่อนจะเด้งกลับขึ้นไปแถว 53,000–54,000 ดอลลาร์ สถานะที่ใช้เลเวอเรจมูลค่าราว 1,800–2,000 ล้านดอลลาร์ถูกบังคับปิด หุ้น Strategy (MSTR) ร่วงราว 16% สู่จุดต่ำสุดในรอบ 52 สัปดาห์ และ Coinbase ลดลงราว 10% อีลอน มัสก์เขียนว่าบิทคอยน์ยังปลอดภัย "ในตอนนี้" ส่วนไมเคิล เซย์เลอร์บอกว่ายังไม่เคยมีใครแสดงการโจมตีด้วยควอนตัมที่ใช้ได้จริงต่อบิทคอยน์ และเครือข่ายสามารถอัปเกรดการเข้ารหัสได้ ทองคำขึ้นกว่า 2% เพราะเงินบางส่วนย้ายไปยังสินทรัพย์ปลอดภัยแบบดั้งเดิม
 
 บิทคอยน์ร่วงแรงวันนี้เพราะความกลัวสองเรื่องมาพร้อมกัน คือคำเตือนจากรัฐบาลสหรัฐฯ ที่ทำให้ตลาดกังวลเรื่องการเข้ารหัสที่ปกป้องกระเป๋าบิทคอยน์ และกระแสใหม่ว่าเฟดอาจขึ้นดอกเบี้ยแรง วันพฤหัสบดีที่ 3 ธันวาคม หลังเที่ยงคืนตามเวลา UTC BTC ร่วงลงสูงสุดราว 11% ไปใกล้ 52,000 ดอลลาร์ ต่ำกว่าจุดต่ำสุดของเดือนพฤศจิกายนที่ราว 55,000 ดอลลาร์ ส่วน Ether และ XRP ลดลงราว 10%
@@ -31,6 +33,9 @@ assets: btc, eth
 ใครลงทุนบิทคอยน์วันละ 10 ดอลลาร์ต่อเนื่อง 5 ปี ลงเงินไป {{dcainv:5}} และตอนนี้มีมูลค่า {{dca:btc:5}} ({{dcaroi:btc:5}}) วันแบบนี้ช่วยลดต้นทุนเฉลี่ยของคนที่ซื้อสม่ำเสมอ แต่ก็แสดงให้เห็นว่าบิทคอยน์ร่วงได้ลึกแค่ไหน และคำถามเรื่องควอนตัมยังไม่มีคำตอบเร็ว ๆ นี่คือประวัติศาสตร์ ไม่ใช่การพยากรณ์ — เปรียบเทียบบิทคอยน์กับหุ้นและทองคำได้ใน[เครื่องคำนวณ DCA]({lang}/compare/)
 
 ## แหล่งที่มา
+- [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
+- [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
+- [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)
 - [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)

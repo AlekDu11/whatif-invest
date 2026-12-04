@@ -2,10 +2,12 @@
 title: ビットコイン 暴落 理由：BTCが5万3000ドル割れ、量子リスクとFRB利上げ懸念
 description: ビットコイン暴落の理由：12月3日、NSAの暗号に関する警告とFRBの大幅利上げ観測を受け、BTCは約11%下落し5万2000ドル近くに。
 date: 2026-12-03 12:20
-updated: 2026-12-03 18:30
+updated: 2026-12-04 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12月4日 06:30 UTC 更新:** ビットコインは夜間も反発しませんでした。05:00 UTC時点で約5万1700ドルと24時間前より約12%安く、9週連続の週間下落に向かっています。ブロックチェーン上では、約17年間動いておらず公開鍵がすでに見えているウォレットから、少なくとも2,350 BTCが1日のうちに新しく安全なアドレス形式へ移されました。この種の移動としては少なくとも2年ぶりの規模です。Pieter Wuille氏やMatt Corallo氏ら著名なBitcoin Core開発者9人は、耐量子署名を最優先課題とし、2027年1月末までに提案の草案を出すと表明しました。有効化の日程はまだありません。一方、量子耐性を掲げるコインは逆に上昇しています。[StarknetとAlgorandが上がる理由]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/)もご覧ください。
+
 **12月3日 18:30 UTC 更新：** 売りは日中にさらに強まりました。ビットコインは一時約5万700〜5万900ドルまで下落し、2024年8月以来の安値をつけました。この日の高値（約5万9,600ドル）からは約14%安です。その後は5万3,000〜5万4,000ドル付近まで戻しました。レバレッジをかけた取引約18億〜20億ドルが強制決済されました。Strategy（MSTR）株は約16%下落して52週安値をつけ、Coinbase株は約10%下落。イーロン・マスク氏はビットコインは「今のところ」安全だと投稿し、マイケル・セイラー氏はビットコインへの実用的な量子攻撃は示されておらず、ネットワークは暗号を更新できると述べました。一部の資金が伝統的な安全資産に向かい、金は2%超上昇しました。
 
 ビットコインが今日急落しているのは、2つの不安が同時に広がったためです。ビットコインのウォレットを守る暗号技術への不安をかき立てた米政府の警告と、FRBの大幅利上げ観測の再燃です。12月3日（木）、UTCの午前0時以降、BTCは最大約11%下落して5万2000ドル近くまで下げ、11月の安値（約5万5000ドル）を割り込みました。イーサとXRPも約10%下落しています。
@@ -31,6 +33,9 @@ assets: btc, eth
 5年間毎日10ドルずつビットコインを買った人は{{dcainv:5}}を投じ、現在{{dca:btc:5}}（{{dcaroi:btc:5}}）を保有しています。こうした日は積立の平均取得価格を下げますが、ビットコインの下落がどれほど深くなり得るかも示しており、量子の問題にすぐ答えは出ません。これは過去の実績であり予測ではありません。ビットコインを株や金と[積立計算ツール]({lang}/compare/)で比べてみてください。
 
 ## 出典
+- [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
+- [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
+- [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)
 - [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)

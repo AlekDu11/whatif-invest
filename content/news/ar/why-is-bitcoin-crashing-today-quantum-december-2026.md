@@ -2,10 +2,12 @@
 title: لماذا ينهار البيتكوين اليوم؟ BTC دون 53,000 دولار وسط مخاوف الكم والفيدرالي
 description: لماذا ينهار البيتكوين اليوم؟ في 3 ديسمبر هبط BTC نحو 11% إلى قرب 52,000 دولار بعد تحذير NSA بشأن التشفير وحديث عن رفع كبير للفائدة من الفيدرالي.
 date: 2026-12-03 12:20
-updated: 2026-12-03 18:30
+updated: 2026-12-04 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**تحديث 4 ديسمبر، 06:30 بتوقيت UTC:** لم يرتد البيتكوين خلال الليل. عند 05:00 UTC كان يتداول قرب 51,700 دولار، أي أقل بنحو 12% مما كان عليه قبل 24 ساعة، ويتجه نحو تاسع خسارة أسبوعية على التوالي. على البلوكشين، نُقل ما لا يقل عن 2,350 BTC من محافظ لم تُلمس منذ نحو 17 عامًا ومفاتيحها العامة مكشوفة بالفعل إلى أنواع عناوين أحدث وأكثر أمانًا خلال يوم واحد، وهي أكبر حركة من هذا النوع منذ عامين على الأقل. وقال تسعة من مطوري Bitcoin Core المعروفين، بينهم Pieter Wuille وMatt Corallo، إن التوقيعات المقاومة للحوسبة الكمية أصبحت أولويتهم القصوى، ووعدوا بمسودات مقترحات قبل نهاية يناير 2027، دون موعد تفعيل حتى الآن. أما العملات التي تراهن على الأمان الكمي فسارت في الاتجاه المعاكس: اقرأ [لماذا ترتفع Starknet وAlgorand]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
+
 **تحديث 3 ديسمبر، 18:30 بتوقيت UTC:** تعمّقت موجة البيع خلال اليوم. هبط البيتكوين إلى نحو 50,700–50,900 دولار، وهو أدنى مستوى منذ أغسطس 2024 وأقل بنحو 14% من أعلى مستوى في اليوم قرب 59,600 دولار، ثم ارتد نحو 53,000–54,000 دولار. جرت تصفية رهانات بالرافعة المالية بقيمة تقارب 1.8–2 مليار دولار. وتراجع سهم Strategy (MSTR) بنحو 16% إلى أدنى مستوى في 52 أسبوعًا، وسهم Coinbase بنحو 10%. كتب إيلون ماسك أن البيتكوين آمن "في الوقت الحالي"، وقال مايكل سايلور إنه لم يُعرض حتى الآن أي هجوم كمّي عملي على البيتكوين وإن الشبكة قادرة على تحديث تشفيرها. وارتفع الذهب بأكثر من 2% مع انتقال جزء من الأموال إلى الملاذات الآمنة التقليدية.
 
 ينهار البيتكوين اليوم لأن مخاوفين وصلتا معًا: تحذير من الحكومة الأمريكية أثار القلق بشأن التشفير الذي يحمي محافظ البيتكوين، وعودة الحديث عن رفع كبير لأسعار الفائدة من الاحتياطي الفيدرالي. يوم الخميس 3 ديسمبر، بعد منتصف الليل بتوقيت UTC، هبط BTC بنحو 11% إلى قرب 52,000 دولار، دون أدنى مستوى في نوفمبر قرب 55,000 دولار. وخسر الإيثر وXRP نحو 10%.
@@ -31,6 +33,9 @@ assets: btc, eth
 من استثمر 10 دولارات يوميًا في البيتكوين لمدة 5 سنوات دفع {{dcainv:5}} ويملك الآن {{dca:btc:5}} ({{dcaroi:btc:5}}). أيام كهذه تخفض متوسط سعر الشراء لمن يشتري بانتظام، لكنها تُظهر أيضًا مدى عمق هبوط البيتكوين، ولا جواب سريعًا على مسألة الكم. هذا تاريخ وليس توقعًا — قارن البيتكوين بالأسهم والذهب في [حاسبة الاستثمار الدوري]({lang}/compare/).
 
 ## المصادر
+- [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
+- [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
+- [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)
 - [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)

@@ -2,10 +2,12 @@
 title: Warum fällt Bitcoin heute? BTC unter 53.000 $ – Quanten-Angst und Fed
 description: Warum fällt Bitcoin heute? Am 3. Dezember verlor BTC rund 11 % auf etwa 52.000 $ – nach einer NSA-Warnung zur Verschlüsselung und Spekulation auf eine Fed-Zinserhöhung.
 date: 2026-12-03 12:20
-updated: 2026-12-03 18:30
+updated: 2026-12-04 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update 4. Dezember, 06:30 UTC:** Bitcoin hat sich über Nacht nicht erholt. Um 05:00 UTC notierte er bei rund 51.700 Dollar, etwa 12 % tiefer als 24 Stunden zuvor, und steuert auf den neunten Wochenverlust in Folge zu. On-Chain wanderten mindestens 2.350 BTC aus Wallets, die seit etwa 17 Jahren unberührt waren und deren öffentliche Schlüssel bereits sichtbar sind, binnen eines Tages zu neueren, sichereren Adresstypen – die größte solche Bewegung seit mindestens zwei Jahren. Neun bekannte Bitcoin-Core-Entwickler, darunter Pieter Wuille und Matt Corallo, erklärten Post-Quanten-Signaturen zu ihrer obersten Priorität und versprachen Entwürfe bis Ende Januar 2027; ein Aktivierungsdatum gibt es noch nicht. Coins, die auf Quantensicherheit setzen, liefen in die Gegenrichtung: Lesen Sie, [warum Starknet und Algorand steigen]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
+
 **Update 3. Dezember, 18:30 UTC:** Der Ausverkauf verschärfte sich im Tagesverlauf. Bitcoin fiel bis auf etwa 50.700–50.900 $ – den tiefsten Stand seit August 2024 und rund 14 % unter dem Tageshoch nahe 59.600 $ – und erholte sich dann auf 53.000–54.000 $. Gehebelte Wetten im Wert von etwa 1,8–2 Mrd. $ wurden zwangsaufgelöst. Die Aktie von Strategy (MSTR) verlor rund 16 % auf ein 52-Wochen-Tief, Coinbase rund 10 %. Elon Musk schrieb, Bitcoin sei „vorerst“ sicher; Michael Saylor sagte, ein praktischer Quantenangriff auf Bitcoin sei nie gezeigt worden und das Netzwerk könne seine Kryptografie aktualisieren. Gold stieg um mehr als 2 %, weil ein Teil des Geldes in klassische sichere Häfen floss.
 
 Bitcoin stürzt heute ab, weil zwei Ängste zusammenkamen: eine Warnung der US-Regierung, die Sorgen um die Verschlüsselung von Bitcoin-Wallets auslöste, und neue Spekulation auf eine große Zinserhöhung der Fed. Am Donnerstag, 3. Dezember, fiel BTC nach Mitternacht UTC um bis zu etwa 11 % auf rund 52.000 $ – unter das November-Tief von etwa 55.000 $. Ether und XRP verloren rund 10 %.
@@ -31,6 +33,9 @@ Was machen die größten Trader? Long- und Short-Positionen der Wale bei BTC, li
 Wer 5 Jahre lang täglich 10 $ in Bitcoin gesteckt hat, hat {{dcainv:5}} investiert und besitzt jetzt {{dca:btc:5}} ({{dcaroi:btc:5}}). Solche Tage senken den Durchschnittspreis für Sparplan-Käufer, zeigen aber auch, wie tief Bitcoin fallen kann – und auf die Quantenfrage gibt es keine schnelle Antwort. Das ist Vergangenheit, keine Prognose – vergleiche Bitcoin mit Aktien und Gold im [Sparplan-Rechner]({lang}/compare/).
 
 ## Quellen
+- [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
+- [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
+- [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)
 - [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)

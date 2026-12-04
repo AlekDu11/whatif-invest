@@ -2,10 +2,12 @@
 title: Чому падає біткоїн сьогодні? BTC нижче $53 000 через квантові страхи і ФРС
 description: Чому падає біткоїн сьогодні? 3 грудня BTC втратив близько 11% і опустився майже до $52 000 після попередження NSA про шифрування та розмов про підвищення ставки ФРС.
 date: 2026-12-03 12:20
-updated: 2026-12-03 18:30
+updated: 2026-12-04 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Оновлення 4 грудня, 06:30 UTC:** за ніч біткоїн не відскочив. О 05:00 UTC він торгувався біля $51 700 — приблизно на 12% нижче, ніж добу тому, і йде до дев'ятого поспіль тижневого падіння. У блокчейні щонайменше 2 350 BTC із гаманців, яких не чіпали близько 17 років і чиї публічні ключі вже видно, за добу переїхали на новіші й безпечніші типи адрес — найбільше таке переміщення щонайменше за два роки. Дев'ять відомих розробників Bitcoin Core, зокрема Пітер Вюйє та Метт Коралло, заявили, що постквантові підписи тепер їхній головний пріоритет, і пообіцяли чернетки пропозицій до кінця січня 2027 року; дати запуску поки немає. Монети, що роблять ставку на квантову безпеку, натомість зросли: читайте, [чому ростуть Starknet і Algorand]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
+
 **Оновлення 3 грудня, 18:30 UTC:** протягом дня розпродаж поглибився. Біткоїн опускався приблизно до $50 700–50 900 — найнижче з серпня 2024 року і приблизно на 14% нижче денного максимуму близько $59 600, — а потім відскочив до $53 000–54 000. Ліквідовано ставок із плечем приблизно на $1,8–2 млрд. Акції Strategy (MSTR) упали приблизно на 16% до мінімуму за 52 тижні, Coinbase — приблизно на 10%. Ілон Маск написав, що біткоїн у безпеці «поки що»; Майкл Сейлор заявив, що практичної квантової атаки на біткоїн ніхто не показав, а мережа може оновити криптографію. Золото подорожчало більш ніж на 2%: частина грошей пішла в класичні «тихі гавані».
 
 Біткоїн сьогодні обвалюється, бо одночасно спрацювали два страхи: попередження уряду США, через яке ринок занервував щодо шифрування, що захищає біткоїн-гаманці, і нові розмови про велике підвищення ставки ФРС. У четвер, 3 грудня, після опівночі за UTC BTC падав приблизно на 11% — майже до $52 000, нижче листопадового мінімуму близько $55 000. Ether і XRP втратили близько 10%.
@@ -31,6 +33,9 @@ assets: btc, eth
 Хто вкладав $10 на день у біткоїн 5 років, вніс {{dcainv:5}} і зараз має {{dca:btc:5}} ({{dcaroi:btc:5}}). Такі дні знижують середню ціну для регулярних покупців, але й показують, якими глибокими бувають падіння біткоїна, а на квантове питання швидкої відповіді немає. Це історія, а не прогноз — порівняйте біткоїн з акціями й золотом у [калькуляторі DCA]({lang}/compare/).
 
 ## Джерела
+- [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
+- [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
+- [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)
 - [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)

@@ -2,10 +2,12 @@
 title: Perché il bitcoin scende oggi? BTC sotto 53.000 $ tra paura quantistica e Fed
 description: Perché il bitcoin scende oggi? Il 3 dicembre BTC ha perso circa l'11%, verso 52.000 $, dopo un avviso della NSA sulla crittografia e voci di un rialzo dei tassi della Fed.
 date: 2026-12-03 12:20
-updated: 2026-12-03 18:30
+updated: 2026-12-04 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Aggiornamento 4 dicembre, 06:30 UTC:** il bitcoin non è rimbalzato durante la notte. Alle 05:00 UTC passava di mano intorno ai 51.700 dollari, circa il 12% in meno rispetto a 24 ore prima, ed è avviato verso la nona settimana consecutiva in calo. Sulla blockchain, almeno 2.350 BTC da wallet fermi da circa 17 anni, con chiavi pubbliche già visibili, sono stati spostati in un giorno verso tipi di indirizzo più nuovi e sicuri: il movimento più grande di questo tipo da almeno due anni. Nove noti sviluppatori di Bitcoin Core, tra cui Pieter Wuille e Matt Corallo, hanno detto che le firme post-quantistiche sono ora la loro priorità assoluta e hanno promesso bozze di proposte entro fine gennaio 2027; una data di attivazione non c'è ancora. Le monete puntate sulla sicurezza quantistica sono andate nella direzione opposta: leggi [perché salgono Starknet e Algorand]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
+
 **Aggiornamento 3 dicembre, 18:30 UTC:** la vendita si è aggravata nel corso della giornata. Il bitcoin è sceso fino a circa 50.700–50.900 $ — il minimo da agosto 2024 e circa il 14% sotto il massimo di giornata, vicino a 59.600 $ — prima di risalire verso 53.000–54.000 $. Sono state liquidate scommesse con leva per circa 1,8–2 miliardi di dollari. Le azioni Strategy (MSTR) hanno perso circa il 16%, toccando il minimo a 52 settimane, e Coinbase circa il 10%. Elon Musk ha scritto che il bitcoin è al sicuro «per ora»; Michael Saylor ha detto che non è mai stato dimostrato un attacco quantistico pratico al bitcoin e che la rete può aggiornare la sua crittografia. L'oro è salito di oltre il 2%, con parte del denaro spostata verso i beni rifugio tradizionali.
 
 Il bitcoin crolla oggi perché sono arrivate due paure insieme: un avviso del governo USA che ha fatto temere per la crittografia che protegge i wallet bitcoin e nuove voci su un forte rialzo dei tassi della Fed. Giovedì 3 dicembre, dopo la mezzanotte UTC, BTC è sceso fino a circa l'11%, verso 52.000 $ — sotto il minimo di novembre intorno a 55.000 $. Ether e XRP hanno perso circa il 10%.
@@ -31,6 +33,9 @@ Cosa fanno i trader più grandi? Posizioni long e short delle balene su BTC, in 
 Chi ha messo 10 $ al giorno nel bitcoin per 5 anni ha investito {{dcainv:5}} e oggi ha {{dca:btc:5}} ({{dcaroi:btc:5}}). Giornate così abbassano il prezzo medio di chi accumula, ma mostrano anche quanto possono essere profonde le cadute del bitcoin, e la questione quantistica non ha una risposta rapida. È storia, non una previsione — confronta il bitcoin con azioni e oro nel [calcolatore PAC]({lang}/compare/).
 
 ## Fonti
+- [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
+- [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
+- [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)
 - [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)

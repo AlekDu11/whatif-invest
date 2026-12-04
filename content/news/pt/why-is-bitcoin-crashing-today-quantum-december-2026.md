@@ -2,10 +2,12 @@
 title: Por que o bitcoin está caindo hoje? BTC abaixo de US$ 53 mil com medo quântico e Fed
 description: Por que o bitcoin está caindo hoje? Em 3 de dezembro o BTC caiu cerca de 11%, para perto de US$ 52 mil, após alerta da NSA sobre criptografia e conversa de alta de juros do Fed.
 date: 2026-12-03 12:20
-updated: 2026-12-03 18:30
+updated: 2026-12-04 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Atualização 4 de dezembro, 06:30 UTC:** o bitcoin não se recuperou durante a noite. Às 05:00 UTC era negociado perto de US$ 51.700, cerca de 12% abaixo de 24 horas antes, e caminha para a nona semana seguida de queda. Na blockchain, pelo menos 2.350 BTC de carteiras paradas há cerca de 17 anos, com chaves públicas já visíveis, foram movidos em um dia para tipos de endereço mais novos e seguros — o maior movimento desse tipo em pelo menos dois anos. Nove desenvolvedores conhecidos do Bitcoin Core, entre eles Pieter Wuille e Matt Corallo, disseram que assinaturas pós-quânticas agora são sua prioridade máxima e prometeram rascunhos de propostas até o fim de janeiro de 2027; ainda não há data de ativação. As moedas focadas em segurança quântica foram na direção oposta: leia [por que Starknet e Algorand estão subindo]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
+
 **Atualização 3 de dezembro, 18:30 UTC:** a venda se aprofundou ao longo do dia. O bitcoin chegou a cerca de US$ 50.700–50.900 — o menor nível desde agosto de 2024 e cerca de 14% abaixo da máxima do dia, perto de US$ 59.600 — antes de voltar para US$ 53.000–54.000. Apostas alavancadas de aproximadamente US$ 1,8–2 bilhões foram liquidadas. As ações da Strategy (MSTR) caíram cerca de 16%, para a mínima de 52 semanas, e as da Coinbase cerca de 10%. Elon Musk escreveu que o bitcoin está seguro "por enquanto"; Michael Saylor disse que nenhum ataque quântico prático contra o bitcoin foi demonstrado e que a rede pode atualizar sua criptografia. O ouro subiu mais de 2%, com parte do dinheiro migrando para portos seguros tradicionais.
 
 O bitcoin está despencando hoje porque dois medos chegaram juntos: um alerta do governo dos EUA que fez o mercado temer pela criptografia que protege as carteiras de bitcoin e novas apostas em uma alta forte de juros pelo Fed. Na quinta-feira, 3 de dezembro, depois da meia-noite UTC, o BTC chegou a cair cerca de 11%, para perto de US$ 52 mil — abaixo da mínima de novembro, de cerca de US$ 55 mil. Ether e XRP perderam em torno de 10%.
@@ -31,6 +33,9 @@ O que os maiores traders estão fazendo? Posições compradas e vendidas das bal
 Quem colocou US$ 10 por dia em bitcoin durante 5 anos investiu {{dcainv:5}} e hoje tem {{dca:btc:5}} ({{dcaroi:btc:5}}). Dias assim baixam o preço médio de quem compra com regularidade, mas também mostram como as quedas do bitcoin podem ser fundas, e a questão quântica não tem resposta rápida. Isso é histórico, não previsão — compare o bitcoin com ações e ouro na [calculadora de DCA]({lang}/compare/).
 
 ## Fontes
+- [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
+- [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
+- [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)
 - [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)

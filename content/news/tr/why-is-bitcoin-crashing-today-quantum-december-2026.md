@@ -2,10 +2,12 @@
 title: Bitcoin bugün neden düşüyor? BTC kuantum ve Fed korkusuyla 53.000 doların altında
 description: Bitcoin bugün neden düşüyor? 3 Aralık'ta BTC, NSA'nın şifreleme uyarısı ve Fed faiz artırımı konuşmaları sonrası yaklaşık %11 düşerek 52.000 dolara indi.
 date: 2026-12-03 12:20
-updated: 2026-12-03 18:30
+updated: 2026-12-04 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Güncelleme 4 Aralık, 06:30 UTC:** bitcoin gece boyunca toparlanmadı. 05:00 UTC'de 51.700 dolar civarında işlem gördü; bu, 24 saat öncesine göre yaklaşık %12 daha düşük ve üst üste dokuzuncu haftalık kayba gidiyor. Zincir üzerinde, yaklaşık 17 yıldır dokunulmamış ve açık anahtarları zaten görünen cüzdanlardan en az 2.350 BTC bir gün içinde daha yeni ve güvenli adres türlerine taşındı — en az iki yılın bu türdeki en büyük hareketi. Aralarında Pieter Wuille ve Matt Corallo'nun da olduğu dokuz tanınmış Bitcoin Core geliştiricisi, kuantum sonrası imzaların artık en büyük öncelikleri olduğunu söyledi ve Ocak 2027 sonuna kadar taslak öneriler sözü verdi; henüz bir aktivasyon tarihi yok. Kuantum güvenliğine odaklanan coinler ise ters yöne gitti: [Starknet ve Algorand neden yükseliyor]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/) okuyun.
+
 **Güncelleme 3 Aralık, 18:30 UTC:** satış gün içinde derinleşti. Bitcoin yaklaşık 50.700–50.900 dolara kadar indi — Ağustos 2024'ten beri en düşük seviye ve günün 59.600 dolar civarındaki zirvesinin yaklaşık %14 altı — ardından 53.000–54.000 dolara toparlandı. Yaklaşık 1,8–2 milyar dolarlık kaldıraçlı pozisyon tasfiye edildi. Strategy (MSTR) hisseleri yaklaşık %16 düşerek 52 haftanın en düşüğüne, Coinbase ise yaklaşık %10 geriledi. Elon Musk bitcoin'in "şimdilik" güvende olduğunu yazdı; Michael Saylor bitcoin'e karşı pratik bir kuantum saldırısı gösterilmediğini ve ağın kriptografisini yükseltebileceğini söyledi. Paranın bir kısmı geleneksel güvenli limanlara yönelince altın %2'den fazla yükseldi.
 
 Bitcoin bugün sert düşüyor çünkü iki korku aynı anda geldi: bitcoin cüzdanlarını koruyan şifreleme hakkında endişe yaratan bir ABD hükümeti uyarısı ve Fed'in büyük bir faiz artırımına gidebileceğine dair yeni konuşmalar. 3 Aralık Perşembe günü UTC gece yarısından sonra BTC yaklaşık %11'e kadar düşerek 52.000 dolar civarına indi — kasımdaki yaklaşık 55.000 dolarlık dibin altına. Ether ve XRP yaklaşık %10 kaybetti.
@@ -31,6 +33,9 @@ En büyük trader'lar ne yapıyor? Balinaların BTC'deki long ve short pozisyonl
 5 yıl boyunca her gün bitcoine 10 dolar koyan biri {{dcainv:5}} yatırdı ve şu an {{dca:btc:5}} değerinde varlığa sahip ({{dcaroi:btc:5}}). Böyle günler düzenli alıcıların ortalama maliyetini düşürür, ama bitcoinin ne kadar derin düşebileceğini de gösterir; kuantum sorusunun da hızlı bir cevabı yok. Bu geçmiş, tahmin değil — bitcoini hisse ve altınla [DCA hesaplayıcısında]({lang}/compare/) karşılaştırın.
 
 ## Kaynaklar
+- [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
+- [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
+- [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)
 - [CoinDesk — US government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000](https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000)
 - [CoinDesk — Live updates: bitcoin below $53,000 on quantum fears](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
 - [The Register — NSA pushes post-quantum cryptography](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
