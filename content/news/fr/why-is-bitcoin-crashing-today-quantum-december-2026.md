@@ -1,11 +1,13 @@
 ---
-title: Pourquoi le bitcoin chute aujourd'hui ? Le BTC sous 53 000 $, peur quantique et Fed
+title: Pourquoi le bitcoin chute aujourd'hui ? Le BTC sous 50 000 $, peur quantique et Fed
 description: Pourquoi le bitcoin chute aujourd'hui ? Le 3 décembre, le BTC a perdu environ 11 %, vers 52 000 $, après une alerte de la NSA sur le chiffrement et des rumeurs de hausse de taux.
 date: 2026-12-03 12:20
-updated: 2026-12-04 12:55
+updated: 2026-12-04 18:10
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Mise à jour 4 décembre, 18h10 UTC :** le bitcoin est passé sous 50 000 $ vers 18h00 UTC, une première depuis août 2024, et a touché environ 49 300 $ quelques minutes plus tard. Il perd près de 17 % sur la semaine et se situe à plus de 60 % sous son record d'octobre 2025. Les ETF bitcoin au comptant américains ont subi 715,6 millions de dollars de sorties jeudi, le plus gros retrait quotidien depuis mai, et environ 491 millions de dollars de paris à effet de levier sur le bitcoin ont été liquidés vendredi. Strategy (MSTR) a reculé d'environ 9 %, à un nouveau plus bas sur 52 semaines vers 64,6 $, et Coinbase d'environ 6 %. Les actions ont aussi baissé : le Nasdaq a cédé environ 2,4 % et Nvidia près de 8 % après l'article sur les revenus d'OpenAI, tandis que l'économie américaine a perdu à la surprise générale 6 000 emplois en novembre — voir [ce que signifie le rapport sur l'emploi]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
+
 **Mise à jour 4 décembre, 12h55 UTC :** le bitcoin a touché 50 000 dollars sur Bitstamp vendredi matin, son plus bas depuis août 2024, et recule de plus de 15 % depuis le 1er décembre, selon CoinGlass. La moyenne sur sept jours des pertes réalisées sur la blockchain — des bitcoins déplacés à un prix inférieur à celui de leur dernier mouvement — a atteint jeudi un record d'environ 2,8 milliards de dollars, selon Checkonchain, signe que de nombreux détenteurs jettent l'éponge. Chainalysis a qualifié le déplacement de plus de 2 300 bitcoins antérieurs à 2011 de plus important depuis au moins deux ans. L'ether s'est maintenu autour de 1 550–1 600 dollars. Les contrats à terme sur le Nasdaq ont perdu plus de 2 % après un article sur les revenus d'OpenAI — voyez [pourquoi l'action Nvidia baisse aujourd'hui]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — et le rapport sur l'emploi américain de novembre est attendu à 13h30 UTC.
 
 **Mise à jour 4 décembre, 06h30 UTC :** le bitcoin n'a pas rebondi pendant la nuit. À 05h00 UTC, il s'échangeait autour de 51 700 dollars, environ 12 % de moins que 24 heures plus tôt, et se dirige vers une neuvième baisse hebdomadaire d'affilée. Sur la blockchain, au moins 2 350 BTC provenant de portefeuilles inactifs depuis environ 17 ans, dont les clés publiques sont déjà visibles, ont été déplacés en une journée vers des types d'adresse plus récents et plus sûrs — le plus gros mouvement de ce genre depuis au moins deux ans. Neuf développeurs connus de Bitcoin Core, dont Pieter Wuille et Matt Corallo, ont fait des signatures post-quantiques leur priorité absolue et promis des projets de propositions d'ici fin janvier 2027 ; aucune date d'activation pour l'instant. Les cryptos axées sur la sécurité quantique ont fait l'inverse : lisez [pourquoi Starknet et Algorand montent]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
@@ -35,6 +37,7 @@ Que font les plus gros traders ? Positions longues et courtes des baleines sur l
 Quelqu'un qui a placé 10 $ par jour dans le bitcoin pendant 5 ans a investi {{dcainv:5}} et détient aujourd'hui {{dca:btc:5}} ({{dcaroi:btc:5}}). Ces journées font baisser le prix moyen des acheteurs réguliers, mais montrent aussi à quel point les chutes du bitcoin peuvent être profondes, et la question quantique n'a pas de réponse rapide. C'est du passé, pas une prévision — comparez le bitcoin aux actions et à l'or avec le [calculateur DCA]({lang}/compare/).
 
 ## Sources
+- [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)

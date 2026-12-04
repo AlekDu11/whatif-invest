@@ -1,11 +1,13 @@
 ---
-title: 比特币今天为什么暴跌？BTC跌破5.3万美元，量子担忧与美联储加息预期
+title: 比特币今天为什么暴跌？BTC跌破5万美元，量子担忧与美联储加息预期
 description: 比特币今天为什么暴跌？12月3日，在NSA发布加密警告、市场再度押注美联储大幅加息后，BTC一度下跌约11%，逼近5.2万美元。
 date: 2026-12-03 12:20
-updated: 2026-12-04 12:55
+updated: 2026-12-04 18:10
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12月4日 18:10 UTC 更新：** 比特币在约18:00 UTC跌破5万美元，为2024年8月以来首次，数分钟后一度触及约49,300美元。本周累计下跌约17%，较2025年10月的历史高点低60%以上。美国现货比特币ETF周四净流出7.156亿美元，为5月以来最大单日流出；周五约4.91亿美元的比特币杠杆仓位被强平。Strategy（MSTR）下跌约9%，创下约64.6美元的52周新低，Coinbase下跌约6%。股市同样走弱：受OpenAI营收报道影响，纳斯达克下跌约2.4%，英伟达下跌约8%；美国11月非农就业意外减少6,000人——详见[非农就业报告意味着什么]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)。
+
 **12月4日 12:55 UTC 更新：** 周五上午比特币在 Bitstamp 上一度触及 50,000 美元，为 2024 年 8 月以来最低价；据 CoinGlass 数据，自 12 月 1 日以来已累计下跌超过 15%。据 Checkonchain 数据，链上已实现亏损（以低于上次转移时的价格转移的币）的七日均值周四创下约 28 亿美元的纪录，表明许多持有者正在放弃。Chainalysis 称，超过 2,300 枚 2011 年前的比特币发生转移，是至少两年来规模最大的一次。以太坊守在 1,550–1,600 美元附近。一篇关于 OpenAI 营收的报道令纳斯达克期货下跌超过 2%——见[英伟达股价今天为什么下跌]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/)——美国 11 月非农就业报告将于 13:30 UTC 公布。
 
 **12月4日 06:30 UTC 更新：** 比特币一夜之间没有反弹。05:00 UTC 时报约 51,700 美元，比 24 小时前低约 12%，正走向连续第九周下跌。链上数据显示，至少 2,350 枚来自约 17 年未动、公钥已暴露的钱包中的 BTC 在一天内被转到更新、更安全的地址类型——这是至少两年来同类转移中规模最大的一次。包括 Pieter Wuille 和 Matt Corallo 在内的九位知名 Bitcoin Core 开发者表示，抗量子签名现在是他们的首要任务，并承诺在 2027 年 1 月底前拿出提案草案；目前还没有激活日期。主打抗量子的币则逆势上涨：阅读[Starknet 和 Algorand 为什么上涨]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/)。
@@ -35,6 +37,7 @@ assets: btc, eth
 5年来每天定投10美元比特币的人，共投入{{dcainv:5}}，现在持有{{dca:btc:5}}（{{dcaroi:btc:5}}）。这样的日子会拉低定投者的平均成本，但也显示了比特币的跌幅可以有多深，而量子问题没有快速的答案。这是历史，不是预测——在[定投计算器]({lang}/compare/)中把比特币与股票和黄金对比。
 
 ## 来源
+- [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)

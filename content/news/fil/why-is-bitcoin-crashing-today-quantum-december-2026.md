@@ -1,11 +1,13 @@
 ---
-title: Bakit bumabagsak ang bitcoin ngayon? BTC bumaba sa $53,000 dahil sa quantum at Fed
+title: Bakit bumabagsak ang bitcoin ngayon? BTC bumaba sa $50,000 dahil sa quantum at Fed
 description: Bakit bumabagsak ang bitcoin ngayon? Noong Disyembre 3, bumaba ang BTC nang mga 11% malapit sa $52,000 matapos ang babala ng NSA sa encryption at usap-usapang pagtaas ng Fed rate.
 date: 2026-12-03 12:20
-updated: 2026-12-04 12:55
+updated: 2026-12-04 18:10
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update Disyembre 4, 18:10 UTC:** bumaba ang bitcoin sa ilalim ng $50,000 bandang 18:00 UTC, unang beses mula Agosto 2024, at ilang minuto pagkatapos ay umabot sa humigit-kumulang $49,300. Halos 17% na ang ibinaba nito ngayong linggo at mahigit 60% na itong mas mababa sa record nito noong Oktubre 2025. Umabot sa $715.6 milyon ang lumabas sa mga spot bitcoin ETF sa US noong Huwebes, ang pinakamalaki sa isang araw mula Mayo, at mga $491 milyon na leveraged na taya sa bitcoin ang na-liquidate noong Biyernes. Bumagsak nang mga 9% ang Strategy (MSTR) sa bagong 52-week low na malapit sa $64.6, at ang Coinbase nang mga 6%. Bumaba rin ang stocks: mga 2.4% ang nawala sa Nasdaq at mga 8% sa Nvidia matapos ang ulat sa kita ng OpenAI, habang hindi inaasahang nawalan ng 6,000 trabaho ang US noong Nobyembre — basahin [ang ibig sabihin ng jobs report]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
+
 **Update Disyembre 4, 12:55 UTC:** umabot ang bitcoin sa $50,000 sa Bitstamp noong Biyernes ng umaga, ang pinakamababang presyo nito mula Agosto 2024, at bumaba na nang higit 15% mula Disyembre 1, ayon sa CoinGlass. Ang pitong-araw na average ng realised losses sa blockchain — mga coin na gumalaw sa mas mababang presyo kaysa noong huli silang gumalaw — ay umabot sa record na mga $2.8 bilyon noong Huwebes, ayon sa Checkonchain, senyales na maraming holder ang sumusuko na. Tinawag ng Chainalysis na pinakamalaki sa loob ng hindi bababa sa dalawang taon ang paggalaw ng mahigit 2,300 bitcoin mula bago 2011. Nanatili ang ether malapit sa $1,550–1,600. Bumagsak nang higit 2% ang Nasdaq futures matapos ang ulat tungkol sa kita ng OpenAI — tingnan [kung bakit bumababa ang Nvidia stock ngayon]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — at lalabas ang US November jobs report sa 13:30 UTC.
 
 **Update Disyembre 4, 06:30 UTC:** hindi bumawi ang bitcoin magdamag. Noong 05:00 UTC, nasa mga $51,700 ito, mga 12% na mas mababa kaysa 24 oras bago nito, at papunta sa ikasiyam na sunod-sunod na lingguhang pagbaba. Sa blockchain, hindi bababa sa 2,350 BTC mula sa mga wallet na mga 17 taon nang hindi ginagalaw at kita na ang public key ang inilipat sa loob ng isang araw sa mas bago at mas ligtas na uri ng address — ang pinakamalaking ganitong galaw sa loob ng hindi bababa sa dalawang taon. Siyam na kilalang Bitcoin Core developer, kabilang sina Pieter Wuille at Matt Corallo, ang nagsabing post-quantum signatures na ang pangunahing priyoridad nila at nangakong maglalabas ng draft na panukala bago matapos ang Enero 2027; wala pang petsa ng activation. Ang mga coin na nakatuon sa quantum security naman ay tumaas: basahin [kung bakit tumataas ang Starknet at Algorand]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
@@ -35,6 +37,7 @@ Ano ang ginagawa ng pinakamalalaking trader? Long at short na posisyon ng mga wh
 Ang naglagay ng $10 kada araw sa bitcoin sa loob ng 5 taon ay nag-invest ng {{dcainv:5}} at may hawak ngayon na {{dca:btc:5}} ({{dcaroi:btc:5}}). Pinabababa ng ganitong mga araw ang average na presyo ng regular na bumibili, pero ipinapakita rin kung gaano kalalim bumagsak ang bitcoin, at walang mabilis na sagot sa tanong ng quantum. Kasaysayan ito, hindi hula — ihambing ang bitcoin sa stocks at ginto sa [DCA calculator]({lang}/compare/).
 
 ## Mga pinagkunan
+- [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)

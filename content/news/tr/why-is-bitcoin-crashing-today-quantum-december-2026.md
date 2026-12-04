@@ -1,11 +1,13 @@
 ---
-title: Bitcoin bugün neden düşüyor? BTC kuantum ve Fed korkusuyla 53.000 doların altında
+title: Bitcoin bugün neden düşüyor? BTC kuantum ve Fed korkusuyla 50.000 doların altında
 description: Bitcoin bugün neden düşüyor? 3 Aralık'ta BTC, NSA'nın şifreleme uyarısı ve Fed faiz artırımı konuşmaları sonrası yaklaşık %11 düşerek 52.000 dolara indi.
 date: 2026-12-03 12:20
-updated: 2026-12-04 12:55
+updated: 2026-12-04 18:10
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Güncelleme 4 Aralık, 18:10 UTC:** bitcoin, Ağustos 2024'ten bu yana ilk kez saat 18:00 UTC civarında 50.000 doların altına indi ve birkaç dakika sonra yaklaşık 49.300 doları gördü. Bu hafta yaklaşık %17 değer kaybetti ve Ekim 2025 rekorunun %60'tan fazla altında. ABD'deki spot bitcoin ETF'lerinden perşembe günü 715,6 milyon dolar çıktı; bu, Mayıs'tan bu yana en büyük günlük çıkış. Cuma günü ise yaklaşık 491 milyon dolarlık kaldıraçlı bitcoin pozisyonu tasfiye edildi. Strategy (MSTR) yaklaşık %9 düşerek 64,6 dolar civarında yeni 52 haftalık dibini gördü, Coinbase ise yaklaşık %6 geriledi. Borsalar da düştü: OpenAI gelir haberinin ardından Nasdaq yaklaşık %2,4, Nvidia yaklaşık %8 kaybetti; ABD ekonomisi Kasım'da beklenmedik biçimde 6.000 iş kaybetti — bkz. [istihdam raporu ne anlama geliyor]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
+
 **Güncelleme 4 Aralık, 12:55 UTC:** bitcoin cuma sabahı Bitstamp'te 50.000 doları gördü; bu, Ağustos 2024'ten bu yana en düşük fiyatı. CoinGlass'a göre 1 Aralık'tan bu yana kaybı %15'i aştı. Checkonchain'e göre zincir üzerindeki gerçekleşmiş zararların yedi günlük ortalaması — son hareket ettikleri fiyattan daha düşük fiyatla el değiştiren coinler — perşembe günü yaklaşık 2,8 milyar dolarla rekor kırdı; bu, pek çok yatırımcının pes ettiğinin işareti. Chainalysis, 2011 öncesine ait 2.300'den fazla bitcoinin hareketini en az iki yılın en büyüğü olarak nitelendirdi. Ether 1.550–1.600 dolar civarında tutundu. OpenAI'ın gelirleriyle ilgili bir haberin ardından Nasdaq vadelileri %2'den fazla düştü — [Nvidia hissesi bugün neden düşüyor]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) okuyun — ABD'nin kasım ayı istihdam raporu ise 13:30 UTC'de açıklanacak.
 
 **Güncelleme 4 Aralık, 06:30 UTC:** bitcoin gece boyunca toparlanmadı. 05:00 UTC'de 51.700 dolar civarında işlem gördü; bu, 24 saat öncesine göre yaklaşık %12 daha düşük ve üst üste dokuzuncu haftalık kayba gidiyor. Zincir üzerinde, yaklaşık 17 yıldır dokunulmamış ve açık anahtarları zaten görünen cüzdanlardan en az 2.350 BTC bir gün içinde daha yeni ve güvenli adres türlerine taşındı — en az iki yılın bu türdeki en büyük hareketi. Aralarında Pieter Wuille ve Matt Corallo'nun da olduğu dokuz tanınmış Bitcoin Core geliştiricisi, kuantum sonrası imzaların artık en büyük öncelikleri olduğunu söyledi ve Ocak 2027 sonuna kadar taslak öneriler sözü verdi; henüz bir aktivasyon tarihi yok. Kuantum güvenliğine odaklanan coinler ise ters yöne gitti: [Starknet ve Algorand neden yükseliyor]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/) okuyun.
@@ -35,6 +37,7 @@ En büyük trader'lar ne yapıyor? Balinaların BTC'deki long ve short pozisyonl
 5 yıl boyunca her gün bitcoine 10 dolar koyan biri {{dcainv:5}} yatırdı ve şu an {{dca:btc:5}} değerinde varlığa sahip ({{dcaroi:btc:5}}). Böyle günler düzenli alıcıların ortalama maliyetini düşürür, ama bitcoinin ne kadar derin düşebileceğini de gösterir; kuantum sorusunun da hızlı bir cevabı yok. Bu geçmiş, tahmin değil — bitcoini hisse ve altınla [DCA hesaplayıcısında]({lang}/compare/) karşılaştırın.
 
 ## Kaynaklar
+- [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)

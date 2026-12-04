@@ -1,11 +1,13 @@
 ---
-title: Waarom daalt bitcoin vandaag? BTC onder $53.000 door kwantumangst en Fed
+title: Waarom daalt bitcoin vandaag? BTC onder $50.000 door kwantumangst en Fed
 description: Waarom daalt bitcoin vandaag? Op 3 december verloor BTC zo'n 11% tot bijna $52.000, na een NSA-waarschuwing over encryptie en speculatie over een renteverhoging van de Fed.
 date: 2026-12-03 12:20
-updated: 2026-12-04 12:55
+updated: 2026-12-04 18:10
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update 4 december, 18:10 UTC:** bitcoin zakte rond 18:00 UTC voor het eerst sinds augustus 2024 onder $50.000 en raakte enkele minuten later zo'n $49.300. Deze week staat er een verlies van ongeveer 17% op de teller en de koers ligt ruim 60% onder het record van oktober 2025. Uit Amerikaanse spot-bitcoin-ETF's vloeide donderdag $715,6 miljoen weg, de grootste dagelijkse uitstroom sinds mei, en vrijdag werd ongeveer $491 miljoen aan bitcoinposities met hefboom geliquideerd. Strategy (MSTR) zakte zo'n 9% naar een nieuw 52-weekdieptepunt rond $64,6 en Coinbase circa 6%. Ook aandelen daalden: de Nasdaq verloor ongeveer 2,4% en Nvidia circa 8% na het bericht over de omzet van OpenAI, terwijl de Amerikaanse economie in november onverwacht 6.000 banen verloor — lees [wat het banenrapport betekent]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
+
 **Update 4 december, 12:55 UTC:** bitcoin raakte vrijdagochtend $50.000 op Bitstamp, de laagste koers sinds augustus 2024, en staat volgens CoinGlass sinds 1 december ruim 15% lager. Het zevendaags gemiddelde van gerealiseerde verliezen op de blockchain — munten die tegen een lagere koers worden verplaatst dan bij hun vorige beweging — bereikte donderdag volgens Checkonchain een record van zo'n $2,8 miljard, een teken dat veel houders de handdoek in de ring gooien. Chainalysis noemde de verplaatsing van ruim 2.300 bitcoins van vóór 2011 de grootste in minstens twee jaar. Ether hield stand rond $1.550–1.600. De Nasdaq-futures zakten ruim 2% na een bericht over de omzet van OpenAI — zie [waarom het aandeel Nvidia vandaag daalt]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — en om 13:30 UTC verschijnt het Amerikaanse banenrapport over november.
 
 **Update 4 december, 06:30 UTC:** bitcoin herstelde 's nachts niet. Om 05:00 UTC stond de koers rond 51.700 dollar, zo'n 12% lager dan 24 uur eerder, op weg naar een negende weekverlies op rij. Op de blockchain werden binnen een dag minstens 2.350 BTC uit wallets die zo'n 17 jaar onaangeroerd waren, met al zichtbare publieke sleutels, verplaatst naar nieuwere en veiligere adrestypes — de grootste beweging van dit soort in minstens twee jaar. Negen bekende Bitcoin Core-ontwikkelaars, onder wie Pieter Wuille en Matt Corallo, noemden post-quantumhandtekeningen nu hun hoogste prioriteit en beloofden conceptvoorstellen vóór eind januari 2027; een activeringsdatum is er nog niet. Munten die inzetten op quantumveiligheid gingen de andere kant op: lees [waarom Starknet en Algorand stijgen]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
@@ -35,6 +37,7 @@ Wat doen de grootste traders? Long- en shortposities van walvissen op BTC, live:
 Wie 5 jaar lang $10 per dag in bitcoin stopte, legde {{dcainv:5}} in en heeft nu {{dca:btc:5}} ({{dcaroi:btc:5}}). Zulke dagen verlagen de gemiddelde aankoopprijs voor periodieke kopers, maar laten ook zien hoe diep bitcoin kan vallen, en op de kwantumvraag is er geen snel antwoord. Dat is geschiedenis, geen voorspelling — vergelijk bitcoin met aandelen en goud in de [DCA-calculator]({lang}/compare/).
 
 ## Bronnen
+- [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)

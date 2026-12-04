@@ -1,11 +1,13 @@
 ---
-title: Why is bitcoin crashing today? BTC falls below $53,000 on quantum and Fed fears
+title: Why is bitcoin crashing today? BTC falls below $50,000 on quantum and Fed fears
 description: Why is bitcoin crashing today? BTC fell about 11% to near $52,000 on December 3 after an NSA warning on encryption and talk of a half-point Fed rate hike.
 date: 2026-12-03 12:20
-updated: 2026-12-04 12:55
+updated: 2026-12-04 18:10
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update December 4, 18:10 UTC:** bitcoin fell below $50,000 at about 18:00 UTC for the first time since August 2024 and touched about $49,300 minutes later. It is down about 17% this week and more than 60% below its October 2025 record. US spot bitcoin ETFs lost $715.6 million on Thursday, the biggest daily outflow since May, and about $491 million of leveraged bitcoin bets were wiped out on Friday. Strategy (MSTR) slid about 9% to a new 52-week low near $64.6 and Coinbase about 6%. Stocks fell too: the Nasdaq lost about 2.4% and Nvidia about 8% after the OpenAI revenue report, while the US economy unexpectedly lost 6,000 jobs in November — see [what the jobs report means]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
+
 **Update December 4, 12:55 UTC:** bitcoin touched $50,000 on Bitstamp on Friday morning, its lowest price since August 2024, and is down more than 15% since December 1, per CoinGlass. The seven-day average of realised losses on the blockchain — coins moving at a lower price than when they last moved — hit a record of about $2.8 billion on Thursday, per Checkonchain, a sign that many holders are giving up. Chainalysis called the move of more than 2,300 pre-2011 bitcoins the biggest in at least two years. Ether held near $1,550–1,600. Nasdaq futures fell more than 2% after a report on OpenAI's revenue — see [why Nvidia stock is down today]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — and the US November jobs report is due at 13:30 UTC.
 
 **Update December 4, 06:30 UTC:** bitcoin did not bounce overnight. At 05:00 UTC it traded near $51,700, about 12% lower than 24 hours earlier, and it is on course for a ninth weekly loss in a row. On the blockchain, at least 2,350 BTC from wallets untouched for about 17 years, whose public keys are already visible, moved to newer and safer address types within a day — the biggest such move in at least two years. Nine well-known Bitcoin Core developers, including Pieter Wuille and Matt Corallo, said post-quantum signatures are now their top priority and promised draft proposals by the end of January 2027; there is no activation date yet. Coins built around quantum safety went the other way: read [why Starknet and Algorand are up]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
@@ -36,6 +38,7 @@ Someone who put $10 a day into bitcoin for 5 years has invested {{dcainv:5}} and
 
 ## Sources
 
+- [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)

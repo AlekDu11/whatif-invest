@@ -1,11 +1,13 @@
 ---
-title: ビットコイン 暴落 理由：BTCが5万3000ドル割れ、量子リスクとFRB利上げ懸念
+title: ビットコイン 暴落 理由：BTCが5万ドル割れ、量子リスクとFRB利上げ懸念
 description: ビットコイン暴落の理由：12月3日、NSAの暗号に関する警告とFRBの大幅利上げ観測を受け、BTCは約11%下落し5万2000ドル近くに。
 date: 2026-12-03 12:20
-updated: 2026-12-04 12:55
+updated: 2026-12-04 18:10
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12月4日 18:10 UTC 更新：** ビットコインは18:00 UTCごろ、2024年8月以来初めて5万ドルを割り込み、数分後に約4万9300ドルをつけました。今週の下落率は約17%で、2025年10月の最高値からは60%以上下にあります。米国の現物ビットコインETFからは木曜に7億1560万ドルが流出し、5月以来最大の1日流出額となりました。金曜にはビットコインのレバレッジ取引約4億9100万ドルが強制決済されています。Strategy（MSTR）は約9%下げ、約64.6ドルと52週安値を更新、Coinbaseも約6%安。株式も下落し、OpenAIの売上報道を受けてナスダックは約2.4%、エヌビディアは約8%下落しました。一方、米国の11月雇用者数は予想外に6000人減少しています。詳しくは[雇用統計が意味すること]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)へ。
+
 **12月4日 12:55 UTC 更新:** ビットコインは金曜朝、Bitstampで5万ドルまで下落し、2024年8月以来の安値をつけました。CoinGlassによると12月1日からの下落率は15%を超えています。Checkonchainによると、ブロックチェーン上の実現損失（前回動いた時より安い価格で移動したコイン）の7日平均は木曜に約28億ドルと過去最大に達し、多くの保有者が投げ売りしていることを示しています。Chainalysisは、2011年以前の2,300 BTC超の移動を少なくとも2年ぶりの規模と指摘しました。イーサは1,550〜1,600ドル付近で持ちこたえています。OpenAIの売上に関する報道でナスダック先物は2%超下落しました（[エヌビディア株が今日下落している理由]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/)）。米11月雇用統計は13:30 UTCに発表されます。
 
 **12月4日 06:30 UTC 更新:** ビットコインは夜間も反発しませんでした。05:00 UTC時点で約5万1700ドルと24時間前より約12%安く、9週連続の週間下落に向かっています。ブロックチェーン上では、約17年間動いておらず公開鍵がすでに見えているウォレットから、少なくとも2,350 BTCが1日のうちに新しく安全なアドレス形式へ移されました。この種の移動としては少なくとも2年ぶりの規模です。Pieter Wuille氏やMatt Corallo氏ら著名なBitcoin Core開発者9人は、耐量子署名を最優先課題とし、2027年1月末までに提案の草案を出すと表明しました。有効化の日程はまだありません。一方、量子耐性を掲げるコインは逆に上昇しています。[StarknetとAlgorandが上がる理由]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/)もご覧ください。
@@ -35,6 +37,7 @@ assets: btc, eth
 5年間毎日10ドルずつビットコインを買った人は{{dcainv:5}}を投じ、現在{{dca:btc:5}}（{{dcaroi:btc:5}}）を保有しています。こうした日は積立の平均取得価格を下げますが、ビットコインの下落がどれほど深くなり得るかも示しており、量子の問題にすぐ答えは出ません。これは過去の実績であり予測ではありません。ビットコインを株や金と[積立計算ツール]({lang}/compare/)で比べてみてください。
 
 ## 出典
+- [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)

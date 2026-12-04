@@ -1,11 +1,13 @@
 ---
-title: Por que o bitcoin está caindo hoje? BTC abaixo de US$ 53 mil com medo quântico e Fed
+title: Por que o bitcoin está caindo hoje? BTC abaixo de US$ 50 mil com medo quântico e Fed
 description: Por que o bitcoin está caindo hoje? Em 3 de dezembro o BTC caiu cerca de 11%, para perto de US$ 52 mil, após alerta da NSA sobre criptografia e conversa de alta de juros do Fed.
 date: 2026-12-03 12:20
-updated: 2026-12-04 12:55
+updated: 2026-12-04 18:10
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Atualização 4 de dezembro, 18:10 UTC:** o bitcoin caiu abaixo de US$ 50 mil por volta das 18:00 UTC pela primeira vez desde agosto de 2024 e minutos depois tocou cerca de US$ 49.300. Acumula queda de cerca de 17% na semana e está mais de 60% abaixo do recorde de outubro de 2025. Os ETFs de bitcoin à vista dos EUA tiveram saídas de US$ 715,6 milhões na quinta-feira, as maiores em um dia desde maio, e cerca de US$ 491 milhões em apostas alavancadas em bitcoin foram liquidados na sexta. A Strategy (MSTR) recuou cerca de 9%, para uma nova mínima de 52 semanas perto de US$ 64,6, e a Coinbase cerca de 6%. As bolsas também caíram: a Nasdaq perdeu cerca de 2,4% e a Nvidia cerca de 8% após a notícia sobre a receita da OpenAI, enquanto a economia dos EUA perdeu inesperadamente 6 mil vagas em novembro — veja [o que o relatório de emprego significa]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
+
 **Atualização 4 de dezembro, 12:55 UTC:** o bitcoin tocou US$ 50.000 na Bitstamp na manhã de sexta-feira, o menor preço desde agosto de 2024, e acumula queda de mais de 15% desde 1º de dezembro, segundo a CoinGlass. A média de sete dias das perdas realizadas na blockchain — moedas movimentadas a um preço menor do que na última movimentação — bateu recorde de cerca de US$ 2,8 bilhões na quinta-feira, segundo a Checkonchain, sinal de que muitos detentores estão jogando a toalha. A Chainalysis chamou a movimentação de mais de 2.300 bitcoins anteriores a 2011 de a maior em pelo menos dois anos. O ether se manteve perto de US$ 1.550–1.600. Os futuros do Nasdaq caíram mais de 2% após uma reportagem sobre a receita da OpenAI — veja [por que a ação da Nvidia está caindo hoje]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — e o relatório de emprego dos EUA de novembro sai às 13:30 UTC.
 
 **Atualização 4 de dezembro, 06:30 UTC:** o bitcoin não se recuperou durante a noite. Às 05:00 UTC era negociado perto de US$ 51.700, cerca de 12% abaixo de 24 horas antes, e caminha para a nona semana seguida de queda. Na blockchain, pelo menos 2.350 BTC de carteiras paradas há cerca de 17 anos, com chaves públicas já visíveis, foram movidos em um dia para tipos de endereço mais novos e seguros — o maior movimento desse tipo em pelo menos dois anos. Nove desenvolvedores conhecidos do Bitcoin Core, entre eles Pieter Wuille e Matt Corallo, disseram que assinaturas pós-quânticas agora são sua prioridade máxima e prometeram rascunhos de propostas até o fim de janeiro de 2027; ainda não há data de ativação. As moedas focadas em segurança quântica foram na direção oposta: leia [por que Starknet e Algorand estão subindo]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
@@ -35,6 +37,7 @@ O que os maiores traders estão fazendo? Posições compradas e vendidas das bal
 Quem colocou US$ 10 por dia em bitcoin durante 5 anos investiu {{dcainv:5}} e hoje tem {{dca:btc:5}} ({{dcaroi:btc:5}}). Dias assim baixam o preço médio de quem compra com regularidade, mas também mostram como as quedas do bitcoin podem ser fundas, e a questão quântica não tem resposta rápida. Isso é histórico, não previsão — compare o bitcoin com ações e ouro na [calculadora de DCA]({lang}/compare/).
 
 ## Fontes
+- [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
