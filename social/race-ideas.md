@@ -12,6 +12,7 @@ Every run also renders a 9:16 version for the owner to upload to TikTok and YouT
 (1080x1920, UI-safe margins, higher bitrate ~2 MB). NOT committed to the repo (keeps the repo small). Hand it over with SendUserFile
 (file_uuid) → device_commit_files to `C:\Users\Valid\Videos\WhatIfStack\<YYYY-MM-DD> <slug> 9x16.mp4` (folder granted 2026-11-29).
 If the computer is offline, the SendUserFile card in the run is the copy.
+Owner 2026-12-04: one folder for TikTok / Instagram / YouTube — `C:\Users\Valid\Videos\WhatIfStack\TikTok Insta YouTube\` (the Desktop cannot be connected). Name = `<YYYY-MM-DD> <Name A> vs <Name B> vs <Name C>.mp4` plus a `.txt` with the same name: YouTube title + ready caption with the numbers (🥇🥈🥉 value and %), invested, «Past results, not a forecast.», compare link, hashtags. All 30 race videos up to 2026-12-04 were re-rendered there on 2026-12-04 (numbers as of that day).
 
 ## How to post (tested 2026-11-17)
 - **X** blocks downloads from other sites (CSP), and the built-in browser opens popups in the same tab. Hand-off via URL
