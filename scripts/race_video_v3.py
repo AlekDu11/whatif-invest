@@ -11,7 +11,7 @@ Compared with v2 (scripts/race_video.py, still the live template):
   * ~30 s total; a 5.5-second finale: profit in $, %, value now, bars, "A ended with N× B's balance"
 Buys: $amt on the first day of each month (daily) or each month's close (monthly). Needs pillow + ffmpeg.
 """
-import argparse, json, math, os, subprocess, sys, datetime as dt
+import argparse, json, math, os, re, subprocess, sys, datetime as dt
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -94,7 +94,10 @@ def main():
     days, S, inv = series(ids, A, a.since, daily, a.amt)
     n = len(days)
     name = lambda i: A[i].get('tk') if A[i].get('tk') and not str(A[i]['tk']).split('.')[0].isdigit() else (A[i].get('name') or {}).get('en', i.upper())
-    full = lambda i: (A[i].get('name') or {}).get('en', name(i))
+    def full(i):
+        nm = (A[i].get('name') or {}).get('en', name(i))
+        m_ = re.match(r'^(.+?) \((.+)\)$', nm)        # "Lilly (Eli)" -> "Eli Lilly"
+        return f'{m_.group(2)} {m_.group(1)}' if m_ and len(m_.group(2).split()) == 1 else nm
     col = {i: PAL[k % len(PAL)] for k, i in enumerate(ids)}
     raw = {i: rv.logo(i, 200) or rv.badge(name(i), col[i], 200) for i in ids}
     LG = lambda i, z: rv.ringed(raw[i], col[i], z, ring=max(4, z // 14))
@@ -209,7 +212,7 @@ def main():
             header(d, im)
             cd = days[j]
             pill(d, f'{MON[cd.month - 1]} {cd.year}'.upper(), W - 60, 140 + OY, (238, 245, 241), BG, fB)
-            d.text((60, 196 + OY), f'Invested so far: {money(invd)}', font=fS, fill=MUTED)
+            d.text((60, 196 + OY), f'Invested so far: {money(inv[j])}', font=fS, fill=MUTED)
             ymax_t = max(max(max(S[i][:j + 2]) for i in ids), invd) * 1.10
             ymax_s = ymax_t if ymax_s is None else ymax_s + (ymax_t - ymax_s) * .10
             ymax = max(ymax_s, ymax_t / 1.10 * 1.03, invd * 1.05)
@@ -225,11 +228,13 @@ def main():
                 d.text((CX1 + 16, gy - 14), money(g * st), font=fX, fill=MUTED)
                 g += 1
             # year ticks
-            for q in range(1, j + 1):
-                if days[q].year != days[q - 1].year:
-                    xq = X(q)
-                    if xq > CX0 + 40:
-                        d.text((xq - 26, CY1 + 12), str(days[q].year), font=fX, fill=MUTED)
+            yrs = [q for q in range(1, j + 1) if days[q].year != days[q - 1].year]
+            ev = 1
+            while len(yrs) > 1 and (X(yrs[1]) - X(yrs[0])) * ev < 70:
+                ev = {1: 2, 2: 5, 5: 10}.get(ev, ev * 2)
+            for q in yrs:
+                if days[q].year % ev == 0 and X(q) > CX0 + 40:
+                    d.text((X(q) - 26, CY1 + 12), str(days[q].year), font=fX, fill=MUTED)
             step = max(1, int(pos / 420))              # ~420 points per line keeps drawing fast
             idx = list(range(0, j + 1, step)) + [j]
             order = sorted(ids, key=lambda i: -cv[i])   # biggest first, so the smaller one's fill is on top
@@ -287,7 +292,7 @@ def main():
             # ---------- finale ----------
             k = min(1.0, (fr - intro - anim) / 10)
             header(d, im)
-            pill(d, f'{d1.day} {MON[d1.month - 1]} {d1.year}'.upper(), W - 60, 140 + OY, (238, 245, 241), BG, fB)
+            pill(d, (f'{d1.day} ' if daily else '') + f'{MON[d1.month - 1]} {d1.year}'.upper(), W - 60, 140 + OY, (238, 245, 241), BG, fB)
             rank = sorted(ids, key=lambda i: -S[i][-1])
             y = 250 + OY
             d.text((60, y), f'PROFIT ON {money(inv[-1])} EACH', font=fS, fill=MUTED)

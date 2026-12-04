@@ -6,6 +6,8 @@ comparisons that get thousands of views on crypto X. Keep the matchup a real que
 
 TEMPLATE v2 (owner 2026-11-25: «top — keep this template»): real logos in coloured rings (big in the header, at each line end and on the final ranking), crown + pulsing glow on the current leader, subtle $ / coin symbols drifting up in the background, labels stacked so they never overlap. Do not change the look without the owner. Check the extracted frame: every asset must show its real logo (not a 3-letter badge) — if one is missing, pick another matchup or note it.
 
+TEMPLATE v3 (owner 2026-12-04: «давай завтра спробуємо у новому форматі» — trial from 2026-12-05): `python3 scripts/race_video_v3.py <ids> [--since YYYY-MM] --out …` (+ `--fmt 9x16` for TikTok/Reels/Shorts). 2-s hook intro (thumbnail), area chart, dashed «invested» line, story banners (lead changes, −50 % from a peak), peak markers, ~30 s, profit finale. Monthly closes from data/market.json; `--daily <json>` takes daily closes ({id: {d0, c[]}}) when available. 2-asset rivalries work best. X text = a hook question with cashtags, no results (the video shows them).
+
 ## TikTok / YouTube Shorts copy (owner 2026-11-29)
 Every run also renders a 9:16 version for the owner to upload to TikTok and YouTube Shorts himself:
 `python3 scripts/race_video.py <same ids> --amt 100 [--since …] --lang en --fmt 9x16 --out <scratchpad>/<slug>-9x16.mp4`
