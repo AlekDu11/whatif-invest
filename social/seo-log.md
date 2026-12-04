@@ -128,3 +128,5 @@ Rule (owner 2026-11-25): each URL is requested ONCE — never request a URL that
 | 2026-12-03 | https://whatifstack.com/en/blog/most-profitable-companies-in-the-world/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
 | 2026-12-03 | https://whatifstack.com/ja/blog/most-profitable-companies-in-the-world/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
 | 2026-12-03 | https://whatifstack.com/ko/blog/most-profitable-companies-in-the-world/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-04 | https://whatifstack.com/es/blog/how-to-buy-bitcoin-in-mexico/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-04 | https://whatifstack.com/en/blog/how-to-buy-bitcoin-in-mexico/ | not indexed (URL unknown to Google) | quota exceeded («Квота превышена») — not sent; stopped |
