@@ -2255,6 +2255,39 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   fetch('https://api.alternative.me/fng/?limit=1').then(r=>r.json()).then(d=>{ const v=+d.data[0].value; if(!isFinite(v)) return;
     const T=window.I18N||{}; const b=document.getElementById('fngv'); if(b) b.textContent=v;
     const L=(T.w_fng_l||'').split('|'), l=document.getElementById('fngl'); if(l&&L[0]) l.textContent=L[v<25?0:v<45?1:v<56?2:v<76?3:4]||l.textContent;
-    const a=Math.PI*(1-v/100), dot=document.getElementById('fngdot'); if(dot){dot.setAttribute('cx',100+78*Math.cos(a));dot.setAttribute('cy',100-78*Math.sin(a))} }).catch(()=>{});
+    const a=Math.PI*(1-v/100), dot=document.getElementById('fngdot'); if(dot){dot.setAttribute('cx',100+78*Math.cos(a));dot.setAttribute('cy',100-78*Math.sin(a))}
+    const nd=document.getElementById('fngnd'); if(nd) nd.style.transform='rotate('+(-90+v*1.8)+'deg)'; }).catch(()=>{});
 })();
 
+
+// Fear & Greed page v2 (owner 2026-12-05: «more alive»): animated needle + interactive chart (range tabs, hover tooltip)
+(()=>{ const D=document.getElementById('fngd'), box=document.getElementById('fngbox'); if(!D||!box) return;
+  const C=JSON.parse(D.textContent), s0=new Date(C.s+'T00:00:00Z'), tip=document.getElementById('fngtip');
+  const z=v=>v<25?0:v<45?1:v<56?2:v<76?3:4, NS='http://www.w3.org/2000/svg';
+  const dfmt=d=>{try{return d.toLocaleDateString(C.intl,{day:'numeric',month:'short',year:'numeric'})}catch(e){return d.toISOString().slice(0,10)}};
+  const usd=v=>'$'+Math.round(v).toLocaleString('en-US');
+  let pts=C.p;
+  const draw=r=>{ pts=r?C.p.slice(-Math.round(r*52.18)):C.p; const n=pts.length; if(n<3) return;
+    const W=1000,H1=220,T=12,G=26,H2=90,L=46; const lo=Math.log(Math.min(...pts.map(p=>p[2]))), hi=Math.log(Math.max(...pts.map(p=>p[2])));
+    const X=i=>L+(W-L-8)*i/(n-1), Y=p=>T+H1-(Math.log(p)-lo)/((hi-lo)||1)*H1, y2=T+H1+G, bw=Math.max((W-L-8)/n,1.5);
+    let g=''; let lastY='';
+    pts.forEach((p,i)=>{ const d=new Date(s0.getTime()+p[0]*864e5), yy=d.getUTCFullYear()+(r&&r<=1?'-'+String(d.getUTCMonth()+1).padStart(2,'0'):'');
+      const mark=(r&&r<=1?(d.getUTCDate()<=7):(i&&yy!==lastY))&&X(i)<W-40; if(mark){g+=`<line x1="${X(i)}" x2="${X(i)}" y1="${T}" y2="${y2+H2}" stroke="currentColor" stroke-opacity=".08"/><text x="${X(i)+3}" y="${y2+H2+15}" font-size="11" fill="currentColor" fill-opacity=".5">${r&&r<=1?d.toLocaleDateString(C.intl,{month:'short'}):d.getUTCFullYear()}</text>`} lastY=yy });
+    const tk=(hi-lo>1.5?[1e3,3e3,1e4,3e4,1e5,3e5]:[2e4,3e4,4e4,5e4,6e4,8e4,1e5,1.2e5,1.5e5,2e5]).filter(v=>Math.log(v)>=lo&&Math.log(v)<=hi).map(v=>`<line x1="${L}" x2="${W}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" stroke-opacity=".06"/><text x="0" y="${Y(v)+4}" font-size="11" fill="currentColor" fill-opacity=".55">$${v>=1e3?Math.round(v/1e3)+'K':v}</text>`).join('');
+    const line=pts.map((p,i)=>`${X(i).toFixed(1)},${Y(p[2]).toFixed(1)}`).join(' ');
+    const area=`${X(0)},${T+H1} ${line} ${X(n-1)},${T+H1}`;
+    const bars=pts.map((p,i)=>`<rect x="${(X(i)-bw/2).toFixed(1)}" y="${(y2+H2-p[1]/100*H2).toFixed(1)}" width="${bw.toFixed(2)}" height="${(p[1]/100*H2).toFixed(1)}" fill="${C.c[z(p[1])]}" rx="1"/>`).join('');
+    box.querySelector('svg')?.remove();
+    const sv=document.createElementNS(NS,'svg'); sv.setAttribute('viewBox',`0 0 ${W} ${y2+H2+22}`); sv.setAttribute('class','fngch'); sv.setAttribute('preserveAspectRatio','none');
+    sv.innerHTML=`<defs><linearGradient id="fga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7931a" stop-opacity=".28"/><stop offset="1" stop-color="#f7931a" stop-opacity="0"/></linearGradient></defs>${g}${tk}<polygon points="${area}" fill="url(#fga)"/><polyline points="${line}" fill="none" stroke="#f7931a" stroke-width="2.2" vector-effect="non-scaling-stroke"/>${bars}<line id="fngx" y1="${T}" y2="${y2+H2}" stroke="currentColor" stroke-opacity=".45" stroke-dasharray="3 3" visibility="hidden"/><circle id="fngp" r="5" fill="#f7931a" stroke="#fff" stroke-width="2" visibility="hidden"/>`;
+    box.prepend(sv);
+    const mv=e=>{ const r=sv.getBoundingClientRect(), x=(e.touches?e.touches[0].clientX:e.clientX)-r.left, fx=x/r.width*W; let i=Math.round((fx-L)/(W-L-8)*(n-1)); i=Math.max(0,Math.min(n-1,i)); const p=pts[i];
+      const xl=sv.querySelector('#fngx'), dot=sv.querySelector('#fngp'); xl.setAttribute('x1',X(i)); xl.setAttribute('x2',X(i)); xl.setAttribute('visibility','visible'); dot.setAttribute('cx',X(i)); dot.setAttribute('cy',Y(p[2])); dot.setAttribute('visibility','visible');
+      const d=new Date(s0.getTime()+p[0]*864e5); tip.hidden=false; tip.innerHTML=`<b>${dfmt(d)}</b><span><i style="background:${C.c[z(p[1])]}"></i>${p[1]} · ${C.z[z(p[1])]}</span><span><i style="background:#f7931a"></i>BTC ${usd(p[2])}</span>`;
+      const px=X(i)/W*r.width; tip.style.left=Math.min(Math.max(px-80,0),r.width-170)+'px' };
+    sv.addEventListener('mousemove',mv); sv.addEventListener('touchmove',mv,{passive:true}); sv.addEventListener('mouseleave',()=>{tip.hidden=true; sv.querySelector('#fngx').setAttribute('visibility','hidden'); sv.querySelector('#fngp').setAttribute('visibility','hidden')}) };
+  draw(0);
+  document.getElementById('fngr').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; document.querySelectorAll('#fngr button').forEach(x=>x.classList.toggle('on',x===b)); draw(+b.dataset.r) });
+  // needle: animate from 0 on load
+  const nd=document.getElementById('fngnd'); if(nd){ const to=nd.style.transform; nd.style.transition='none'; nd.style.transform='rotate(-90deg)'; requestAnimationFrame(()=>requestAnimationFrame(()=>{ nd.style.transition='transform 1.2s cubic-bezier(.2,.9,.2,1)'; nd.style.transform=to })) }
+})();

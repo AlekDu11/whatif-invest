@@ -571,7 +571,7 @@ def strip(lang, home=False):
         tot += f'<span>{esc(w["dom"])} <b>{G["btc_dom"]:.1f}%</b></span>'
     fv = (G.get('fng') or [None])[0]
     if fv is not None and not home:
-        tot += f'<span>{esc(MFG[lang])} <b>{fv}/100</b></span>'
+        tot += f'<a class="stfng" href="{url(lang, "fear-and-greed")}">{esc(MFG[lang])} <b>{fv}/100</b></a>'
     return (f'<div class="strip"><div class="in">{tot}{"".join(items)}'
             f'<span>{S["updated"]} <b>{UPDATED}</b></span></div></div>')
 
@@ -1645,7 +1645,7 @@ def brief_block(lang):
             k, m = fresh[0]
             why = f'<a class="bwhy" href="{url(lang, "news/" + k)}">{esc(b["why"])}: {esc(m.get("title", ""))} →</a>'
     fv = (G.get('fng') or [None])[0]; fy = (G.get('fng') or [None, None])[1] if len(G.get('fng') or []) > 1 else None
-    fng = (f'<div class="bfng"><span>{esc(w["fng"])}:</span> <b>{fv}</b> <span>{esc(fng_label(lang, fv))}</span>'
+    fng = (f'<div class="bfng"><a href="{url(lang, "fear-and-greed")}">{esc(w["fng"])}</a>: <b>{fv}</b> <span>{esc(fng_label(lang, fv))}</span>'
            + (f' <span class="muted">· {esc(w["yday"].lower())} {fy}</span>' if fy is not None else '') + '</div>') if fv is not None else ''
     nums = ''.join(f'<a href="{aurl(lang, i)}">{esc(nm(A[i], lang))} <b class="{cls(ch(i))}" data-c="{i}">{pct(ch(i))}</b></a>' for i in ('btc', 'eth', 'spy', 'qqq', 'gold') if ch(i) is not None)
     mvh = (f'<div class="bmove"><span class="muted">{esc(b["move"])}</span>{chip(mv)}{why}</div>') if mv else ''
@@ -1681,7 +1681,7 @@ def home(lang, ver):
                 f'{spark(mm["spark"], 120, 30)}</a>')
     pulse = ''.join(ptile(i) for i in ('btc', 'eth', 'spy', 'gold') if i in A)
     if fv0 is not None:
-        pulse += (f'<a class="pt ptf" href="{url(lang, "news")}"><span class="ptn"><b>{w["fng"]}</b></span><span class="ptp">{fv0}<small>/100</small></span>'
+        pulse += (f'<a class="pt ptf" href="{url(lang, "fear-and-greed")}"><span class="ptn"><b>{w["fng"]}</b></span><span class="ptp">{fv0}<small>/100</small></span>'
                   f'<span class="ptc">{fng_label(lang, fv0)}</span><span class="fbar"><i style="left:{fv0}%"></i></span></a>')
     tools = [('compare', '⇅', S['nav_cmp']), ('compound-interest', '📈', IC[lang]['nav']), ('dividends', '💸', DV[lang]['nav']),
              ('portfolios', '🧺', BP[lang]['nav']), ('exchanges', '🏦', EX[lang]['nav'])]
@@ -1707,7 +1707,7 @@ def home(lang, ver):
     w_dom = (f'<div class="card wd"><div class="wt">{w["dom"]}</div><div class="wv" id="gdom">{f"{dom:.1f}%" if dom else "—"}</div>'
              f'<div class="dbar"><i style="width:{dom or 0:.1f}%;background:#f7931a"></i><i style="width:{edom or 0:.1f}%;background:#627eea"></i></div>'
              f'<div class="ws">BTC {f"{dom:.1f}%" if dom else "—"} · ETH {f"{edom:.1f}%" if edom else "—"}</div></div>')
-    w_fng = (f'<div class="card wd fng"><div class="wt">{w["fng"]}</div><div class="fgw">{fng_gauge(fv)}<div class="fgv"><b id="fngv">{fv if fv is not None else "—"}</b>'
+    w_fng = (f'<div class="card wd fng" onclick="location.href=\'{url(lang, "fear-and-greed")}\'" style="cursor:pointer"><div class="wt"><a href="{url(lang, "fear-and-greed")}">{w["fng"]} →</a></div><div class="fgw">{fng_gauge(fv)}<div class="fgv"><b id="fngv">{fv if fv is not None else "—"}</b>'
              f'<span id="fngl">{fng_label(lang, fv) if fv is not None else ""}</span></div></div>'
              f'<div class="fhs">{fh(1, w["yday"])}{fh(7, w["week"])}{fh(30, w["month"])}</div></div>')
     trend = [s.lower() for s in (G.get('trending') or []) if s.lower() in A and (A[s.lower()].get('mcap') or 0) >= 1e8][:5]
@@ -2736,42 +2736,50 @@ def fng_chart(lang):
 def fng_page(lang, ver):
     F, w = FNGP[lang], TR[lang]['w']
     labs = w['fng_l'].split('|')
-    v = FNGD.get('v') or []
-    vals = [x for x in v]
+    vals = FNGD.get('v') or []
     fv = (G.get('fng') or [None])[0]
     if fv is None and vals:
         fv = vals[-1]
+    cols = ['#e5484d', '#f97316', '#eab308', '#84cc16', '#16a34a']
     def ago(k):
         return vals[-1 - k] if len(vals) > k and vals[-1 - k] is not None else None
-    hist = ''.join(f'<div class="fngh"><span>{esc(lab)}</span><b>{x}</b><i>{esc(labs[fng_zone(x)])}</i></div>'
-                   for lab, x in ((w['yday'], ago(1)), (w['week'], ago(7)), (w['month'], ago(30)), (F['year'], ago(365))) if x is not None)
-    hero = (f'<div class="card fnghero" id="fngpage"><div class="fngg">{fng_gauge(fv)}<div class="fgv"><span class="muted">{esc(F["now"])}</span>'
-            f'<b id="fngv">{fv if fv is not None else "—"}</b><span id="fngl">{esc(labs[fng_zone(fv)]) if fv is not None else ""}</span></div></div>'
-            f'<div class="fnghs">{hist}</div></div>')
-    st = fng_stats()['z'] if FNGD else []
-    rows, tl = '', ''
-    for k, z in enumerate(st):
-        if not z['n']:
+    hist = ''
+    for lab, x in ((w['yday'], ago(1)), (w['week'], ago(7)), (w['month'], ago(30)), (F['year'], ago(365))):
+        if x is None:
             continue
-        r = lambda h: (f'<td class="num {cls(z[h][0])}">{pct(z[h][0])}</td>' if z[h] else '<td class="num">—</td>')
-        cur = fv is not None and fng_zone(fv) == k
-        trc = ' class="cur"' if cur else ''
-        pos = f"{z[365][1] * 100:.0f}%" if z[365] else '—'
-        rows += (f'<tr{trc}><td class="l"><i class="fz z{k}"></i>{esc(labs[k])}</td><td class="num">{z["n"]}</td>{r(30)}{r(90)}{r(365)}'
-                 f'<td class="num">{pos}</td></tr>')
-        if cur and z[365]:
-            tl = F['today_line'].format(z=labs[k], p=f'{z[365][1] * 100:.0f}%', r=pct(z[365][0]))
-    table = ''
-    if rows:
-        s0 = FNGD.get('start', '')
-        table = (f'<section class="section"><h2>{esc(F["after_h"])}</h2><p>{esc(F["after_lead"].format(s=s0))}</p>'
-                 + (f'<p class="fngtl"><b>{esc(tl)}</b></p>' if tl else '') +
-                 f'<div class="tablewrap card"><table class="mt fngt"><thead><tr><th class="l">{esc(F["c_zone"])}</th><th>{esc(F["c_days"])}</th><th>{esc(F["c_30"])}</th>'
-                 f'<th>{esc(F["c_90"])}</th><th>{esc(F["c_365"])}</th><th>{esc(F["c_pos"])}</th></tr></thead><tbody>{rows}</tbody></table></div>'
-                 f'<p class="muted small">{esc(F["after_note"])}</p></section>')
-    ch = fng_chart(lang)
-    chart = (f'<section class="section"><h2>{esc(F["chart_h"].format(y=(FNGD.get("start") or "2018")[:4]))}</h2><div class="card fngcw">{ch}</div>'
-             f'<p class="muted small">{esc(F["chart_note"])}</p></section>') if ch else ''
+        z = fng_zone(x)
+        hist += (f'<div class="fngh"><span>{esc(lab)}</span><div class="fnghv"><b style="color:{cols[z]}">{x}</b><i>{esc(labs[z])}</i></div>'
+                 f'<div class="fnghb"><s style="width:{x}%;background:{cols[z]}"></s></div></div>')
+    z0 = fng_zone(fv) if fv is not None else 2
+    ang = -90 + (fv or 0) * 1.8
+    arc = ''.join(f'<stop offset="{k * 25}%" stop-color="{c}"/>' for k, c in enumerate(cols))
+    gauge = (f'<svg class="fngsv" viewBox="-12 0 264 140" aria-hidden="true"><defs><linearGradient id="fgg" x1="0" x2="1">{arc}</linearGradient></defs>'
+             f'<path d="M20 120 A100 100 0 0 1 220 120" fill="none" stroke="var(--line)" stroke-width="18" stroke-linecap="round"/>'
+             f'<path d="M20 120 A100 100 0 0 1 220 120" fill="none" stroke="url(#fgg)" stroke-width="18" stroke-linecap="round"/>'
+             + ''.join(f'<text x="{120 + 120 * __import__("math").cos(__import__("math").pi * (1 - t / 100)):.0f}" y="{124 - 116 * __import__("math").sin(__import__("math").pi * (1 - t / 100)):.0f}" font-size="9" text-anchor="middle" fill="currentColor" fill-opacity=".45">{t}</text>' for t in (0, 25, 50, 75, 100)) +
+             f'<g id="fngnd" style="transform:rotate({ang:.1f}deg);transform-origin:120px 120px"><line x1="120" y1="120" x2="120" y2="36" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></g>'
+             f'<circle cx="120" cy="120" r="9" fill="currentColor"/></svg>')
+    hero = (f'<div class="card fnghero" id="fngpage"><div class="fngg">{gauge}<div class="fgv"><span class="muted">{esc(F["now"])}</span>'
+            f'<b id="fngv" style="color:{cols[z0]}">{fv if fv is not None else "—"}</b><span id="fngl" class="fngz" style="background:{cols[z0]}">{esc(labs[z0]) if fv is not None else ""}</span></div></div>'
+            f'<div class="fnghs">{hist}</div></div>')
+    # interactive chart data: weekly [days since start, avg index, last BTC close]
+    v, b, st = FNGD.get('v') or [], FNGD.get('btc') or [], FNGD.get('start')
+    pts = []
+    for k in range(0, len(v), 7):
+        vv = [x for x in v[k:k + 7] if x is not None]
+        bb = [x for x in b[k:k + 7] if x]
+        if vv and bb:
+            pts.append([k, round(sum(vv) / len(vv)), round(bb[-1])])
+    chart = ''
+    if pts and st:
+        cfg = json.dumps({'s': st, 'p': pts, 'z': labs, 'c': cols, 'intl': TR[lang]['intl']}, separators=(',', ':'))
+        chart = (f'<section class="section"><h2>{esc(F["chart_h"].format(y=st[:4]))}</h2><div class="card fngcw">'
+                 f'<div class="fngtabs" id="fngr"><button data-r="1">1Y</button><button data-r="3">3Y</button><button data-r="0" class="on">{st[:4]}–</button></div>'
+                 f'<div class="fngbox" id="fngbox">{fng_chart(lang)}'
+                 f'<div class="fngtip" id="fngtip" hidden></div></div>'
+                 f'<div class="fnglg"><span><i style="background:#f7931a"></i>BTC</span>' + ''.join(f'<span><i style="background:{c}"></i>{esc(l)}</span>' for c, l in zip(cols, labs)) + '</div>'
+                 f'<script type="application/json" id="fngd">{cfg}</script></div>'
+                 f'<p class="muted small">{esc(F["chart_note"])}</p></section>')
     txt = ''.join(f'<section class="section"><h2>{esc(F[h])}</h2><p>{esc(F[t])}</p></section>'
                   for h, t in (('what_h', 'what_p'), ('how_h', 'how_p'), ('read_h', 'read_p'), ('dca_h', 'dca_p')))
     links = (f'<p class="fngl"><a class="btn" href="{aurl(lang, "btc")}">₿ Bitcoin →</a> <a class="btn" href="{url(lang, "ath")}">🏆 ATH →</a> '
@@ -2779,7 +2787,7 @@ def fng_page(lang, ver):
     faq = ''.join(f'<details class="card faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in F['faq'])
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in F['faq']]}
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(F["h1"])}</nav><h1>{esc(F["h1"])}</h1><p class="lead">{esc(F["lead"])}</p>'
-            f'{hero}{table}{chart}{links}{txt}<section class="section"><h2>{esc(F["faq_h"])}</h2>{faq}</section><p class="muted small">{esc(F["src"])}</p>')
+            f'{hero}{chart}{links}{txt}<section class="section"><h2>{esc(F["faq_h"])}</h2>{faq}</section><p class="muted small">{esc(F["src"])}</p>')
     return shell(lang, 'fear-and-greed', F['title'], F['d'], body, {}, ver, [ld])
 
 
