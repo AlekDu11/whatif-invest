@@ -2,10 +2,12 @@
 title: Bakit bumabagsak ang bitcoin ngayon? BTC bumaba sa $53,000 dahil sa quantum at Fed
 description: Bakit bumabagsak ang bitcoin ngayon? Noong Disyembre 3, bumaba ang BTC nang mga 11% malapit sa $52,000 matapos ang babala ng NSA sa encryption at usap-usapang pagtaas ng Fed rate.
 date: 2026-12-03 12:20
-updated: 2026-12-04 06:30
+updated: 2026-12-04 12:55
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update Disyembre 4, 12:55 UTC:** umabot ang bitcoin sa $50,000 sa Bitstamp noong Biyernes ng umaga, ang pinakamababang presyo nito mula Agosto 2024, at bumaba na nang higit 15% mula Disyembre 1, ayon sa CoinGlass. Ang pitong-araw na average ng realised losses sa blockchain — mga coin na gumalaw sa mas mababang presyo kaysa noong huli silang gumalaw — ay umabot sa record na mga $2.8 bilyon noong Huwebes, ayon sa Checkonchain, senyales na maraming holder ang sumusuko na. Tinawag ng Chainalysis na pinakamalaki sa loob ng hindi bababa sa dalawang taon ang paggalaw ng mahigit 2,300 bitcoin mula bago 2011. Nanatili ang ether malapit sa $1,550–1,600. Bumagsak nang higit 2% ang Nasdaq futures matapos ang ulat tungkol sa kita ng OpenAI — tingnan [kung bakit bumababa ang Nvidia stock ngayon]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — at lalabas ang US November jobs report sa 13:30 UTC.
+
 **Update Disyembre 4, 06:30 UTC:** hindi bumawi ang bitcoin magdamag. Noong 05:00 UTC, nasa mga $51,700 ito, mga 12% na mas mababa kaysa 24 oras bago nito, at papunta sa ikasiyam na sunod-sunod na lingguhang pagbaba. Sa blockchain, hindi bababa sa 2,350 BTC mula sa mga wallet na mga 17 taon nang hindi ginagalaw at kita na ang public key ang inilipat sa loob ng isang araw sa mas bago at mas ligtas na uri ng address — ang pinakamalaking ganitong galaw sa loob ng hindi bababa sa dalawang taon. Siyam na kilalang Bitcoin Core developer, kabilang sina Pieter Wuille at Matt Corallo, ang nagsabing post-quantum signatures na ang pangunahing priyoridad nila at nangakong maglalabas ng draft na panukala bago matapos ang Enero 2027; wala pang petsa ng activation. Ang mga coin na nakatuon sa quantum security naman ay tumaas: basahin [kung bakit tumataas ang Starknet at Algorand]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
 
 **Update Disyembre 3, 18:30 UTC:** lumalim pa ang bentahan sa loob ng araw. Bumaba ang bitcoin sa mga $50,700–50,900 — pinakamababa mula Agosto 2024 at mga 14% mas mababa sa pinakamataas ng araw na malapit sa $59,600 — bago bumawi sa $53,000–54,000. Humigit-kumulang $1.8–2 bilyong leveraged na taya ang na-liquidate. Bumagsak nang mga 16% ang shares ng Strategy (MSTR) sa 52-week low, at ang Coinbase nang mga 10%. Isinulat ni Elon Musk na ligtas ang bitcoin "sa ngayon"; sinabi ni Michael Saylor na wala pang naipakitang praktikal na quantum attack sa bitcoin at kaya ng network na i-upgrade ang cryptography nito. Tumaas nang higit 2% ang ginto habang lumipat ang ilang pera sa mga tradisyonal na ligtas na kanlungan.
@@ -33,6 +35,7 @@ Ano ang ginagawa ng pinakamalalaking trader? Long at short na posisyon ng mga wh
 Ang naglagay ng $10 kada araw sa bitcoin sa loob ng 5 taon ay nag-invest ng {{dcainv:5}} at may hawak ngayon na {{dca:btc:5}} ({{dcaroi:btc:5}}). Pinabababa ng ganitong mga araw ang average na presyo ng regular na bumibili, pero ipinapakita rin kung gaano kalalim bumagsak ang bitcoin, at walang mabilis na sagot sa tanong ng quantum. Kasaysayan ito, hindi hula — ihambing ang bitcoin sa stocks at ginto sa [DCA calculator]({lang}/compare/).
 
 ## Mga pinagkunan
+- [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
 - [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)

@@ -2,10 +2,12 @@
 title: Warum fällt Bitcoin heute? BTC unter 53.000 $ – Quanten-Angst und Fed
 description: Warum fällt Bitcoin heute? Am 3. Dezember verlor BTC rund 11 % auf etwa 52.000 $ – nach einer NSA-Warnung zur Verschlüsselung und Spekulation auf eine Fed-Zinserhöhung.
 date: 2026-12-03 12:20
-updated: 2026-12-04 06:30
+updated: 2026-12-04 12:55
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update 4. Dezember, 12:55 UTC:** Bitcoin berührte am Freitagmorgen auf Bitstamp die Marke von 50.000 Dollar, den tiefsten Kurs seit August 2024, und liegt laut CoinGlass seit dem 1. Dezember mehr als 15 % im Minus. Der Sieben-Tage-Durchschnitt der realisierten Verluste on-chain – Coins, die zu einem niedrigeren Preis bewegt werden als bei ihrer letzten Bewegung – erreichte am Donnerstag laut Checkonchain einen Rekord von rund 2,8 Milliarden Dollar, ein Zeichen, dass viele Anleger aufgeben. Chainalysis bezeichnete die Bewegung von mehr als 2.300 Bitcoin aus der Zeit vor 2011 als die größte seit mindestens zwei Jahren. Ether hielt sich bei rund 1.550–1.600 Dollar. Die Nasdaq-Futures fielen nach einem Bericht über den Umsatz von OpenAI um mehr als 2 % – lesen Sie, [warum die Nvidia-Aktie heute fällt]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) –, und der US-Arbeitsmarktbericht für November erscheint um 13:30 UTC.
+
 **Update 4. Dezember, 06:30 UTC:** Bitcoin hat sich über Nacht nicht erholt. Um 05:00 UTC notierte er bei rund 51.700 Dollar, etwa 12 % tiefer als 24 Stunden zuvor, und steuert auf den neunten Wochenverlust in Folge zu. On-Chain wanderten mindestens 2.350 BTC aus Wallets, die seit etwa 17 Jahren unberührt waren und deren öffentliche Schlüssel bereits sichtbar sind, binnen eines Tages zu neueren, sichereren Adresstypen – die größte solche Bewegung seit mindestens zwei Jahren. Neun bekannte Bitcoin-Core-Entwickler, darunter Pieter Wuille und Matt Corallo, erklärten Post-Quanten-Signaturen zu ihrer obersten Priorität und versprachen Entwürfe bis Ende Januar 2027; ein Aktivierungsdatum gibt es noch nicht. Coins, die auf Quantensicherheit setzen, liefen in die Gegenrichtung: Lesen Sie, [warum Starknet und Algorand steigen]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
 
 **Update 3. Dezember, 18:30 UTC:** Der Ausverkauf verschärfte sich im Tagesverlauf. Bitcoin fiel bis auf etwa 50.700–50.900 $ – den tiefsten Stand seit August 2024 und rund 14 % unter dem Tageshoch nahe 59.600 $ – und erholte sich dann auf 53.000–54.000 $. Gehebelte Wetten im Wert von etwa 1,8–2 Mrd. $ wurden zwangsaufgelöst. Die Aktie von Strategy (MSTR) verlor rund 16 % auf ein 52-Wochen-Tief, Coinbase rund 10 %. Elon Musk schrieb, Bitcoin sei „vorerst“ sicher; Michael Saylor sagte, ein praktischer Quantenangriff auf Bitcoin sei nie gezeigt worden und das Netzwerk könne seine Kryptografie aktualisieren. Gold stieg um mehr als 2 %, weil ein Teil des Geldes in klassische sichere Häfen floss.
@@ -33,6 +35,7 @@ Was machen die größten Trader? Long- und Short-Positionen der Wale bei BTC, li
 Wer 5 Jahre lang täglich 10 $ in Bitcoin gesteckt hat, hat {{dcainv:5}} investiert und besitzt jetzt {{dca:btc:5}} ({{dcaroi:btc:5}}). Solche Tage senken den Durchschnittspreis für Sparplan-Käufer, zeigen aber auch, wie tief Bitcoin fallen kann – und auf die Quantenfrage gibt es keine schnelle Antwort. Das ist Vergangenheit, keine Prognose – vergleiche Bitcoin mit Aktien und Gold im [Sparplan-Rechner]({lang}/compare/).
 
 ## Quellen
+- [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
 - [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)

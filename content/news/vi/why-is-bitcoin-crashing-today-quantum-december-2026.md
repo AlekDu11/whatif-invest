@@ -2,10 +2,12 @@
 title: Vì sao bitcoin giảm hôm nay? BTC xuống dưới 53.000 USD vì lo ngại lượng tử và Fed
 description: Vì sao bitcoin giảm hôm nay? Ngày 3/12, BTC mất khoảng 11% về gần 52.000 USD sau cảnh báo của NSA về mã hóa và đồn đoán Fed tăng lãi suất mạnh.
 date: 2026-12-03 12:20
-updated: 2026-12-04 06:30
+updated: 2026-12-04 12:55
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Cập nhật 4/12, 12:55 UTC:** sáng thứ Sáu bitcoin chạm 50.000 USD trên Bitstamp, mức giá thấp nhất kể từ tháng 8/2024, và đã giảm hơn 15% kể từ ngày 1/12, theo CoinGlass. Trung bình bảy ngày của khoản lỗ đã hiện thực hóa trên blockchain — những đồng coin được chuyển ở mức giá thấp hơn lần di chuyển trước — lập kỷ lục khoảng 2,8 tỷ USD hôm thứ Năm, theo Checkonchain, dấu hiệu cho thấy nhiều người nắm giữ đang buông xuôi. Chainalysis gọi việc hơn 2.300 bitcoin từ trước năm 2011 được di chuyển là đợt lớn nhất trong ít nhất hai năm. Ether giữ quanh 1.550–1.600 USD. Hợp đồng tương lai Nasdaq giảm hơn 2% sau tin về doanh thu của OpenAI — xem [vì sao cổ phiếu Nvidia giảm hôm nay]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — và báo cáo việc làm tháng 11 của Mỹ sẽ công bố lúc 13:30 UTC.
+
 **Cập nhật 4/12, 06:30 UTC:** bitcoin không hồi phục qua đêm. Lúc 05:00 UTC giá quanh 51.700 USD, thấp hơn khoảng 12% so với 24 giờ trước và đang hướng tới tuần giảm thứ chín liên tiếp. Trên blockchain, ít nhất 2.350 BTC từ các ví không động đến khoảng 17 năm, có khóa công khai đã lộ, được chuyển trong một ngày sang loại địa chỉ mới và an toàn hơn — đợt dịch chuyển lớn nhất kiểu này trong ít nhất hai năm. Chín nhà phát triển Bitcoin Core nổi tiếng, gồm Pieter Wuille và Matt Corallo, cho biết chữ ký hậu lượng tử giờ là ưu tiên hàng đầu và hứa đưa ra bản thảo đề xuất trước cuối tháng 1/2027; chưa có ngày kích hoạt. Các đồng coin đặt cược vào bảo mật lượng tử lại đi ngược chiều: đọc [vì sao Starknet và Algorand tăng]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
 
 **Cập nhật ngày 3/12, 18:30 UTC:** đợt bán tháo sâu hơn trong ngày. Bitcoin có lúc xuống khoảng 50.700–50.900 USD — thấp nhất kể từ tháng 8/2024 và thấp hơn khoảng 14% so với đỉnh trong ngày gần 59.600 USD — trước khi hồi lên 53.000–54.000 USD. Khoảng 1,8–2 tỷ USD vị thế đòn bẩy bị thanh lý. Cổ phiếu Strategy (MSTR) giảm khoảng 16% xuống đáy 52 tuần, Coinbase giảm khoảng 10%. Elon Musk viết rằng bitcoin an toàn "lúc này"; Michael Saylor nói chưa ai chứng minh được một cuộc tấn công lượng tử thực tế vào bitcoin và mạng lưới có thể nâng cấp mật mã. Vàng tăng hơn 2% khi một phần dòng tiền chuyển sang các kênh trú ẩn truyền thống.
@@ -33,6 +35,7 @@ Các trader lớn nhất đang làm gì? Vị thế long và short của cá voi
 Ai bỏ 10 USD mỗi ngày vào bitcoin trong 5 năm đã đầu tư {{dcainv:5}} và hiện có {{dca:btc:5}} ({{dcaroi:btc:5}}). Những ngày như hôm nay kéo giá vốn trung bình của người mua đều xuống, nhưng cũng cho thấy bitcoin có thể giảm sâu thế nào, và câu hỏi lượng tử chưa có lời đáp nhanh. Đây là lịch sử, không phải dự báo — so sánh bitcoin với cổ phiếu và vàng bằng [công cụ tính DCA]({lang}/compare/).
 
 ## Nguồn
+- [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
 - [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)

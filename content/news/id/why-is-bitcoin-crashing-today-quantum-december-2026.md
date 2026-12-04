@@ -2,10 +2,12 @@
 title: Kenapa bitcoin turun hari ini? BTC di bawah $53.000 karena ketakutan kuantum dan The Fed
 description: Kenapa bitcoin turun hari ini? Pada 3 Desember BTC anjlok sekitar 11% ke dekat $52.000 setelah peringatan NSA soal enkripsi dan isu kenaikan suku bunga The Fed.
 date: 2026-12-03 12:20
-updated: 2026-12-04 06:30
+updated: 2026-12-04 12:55
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Pembaruan 4 Desember, 12.55 UTC:** bitcoin menyentuh US$50.000 di Bitstamp pada Jumat pagi, harga terendahnya sejak Agustus 2024, dan sudah turun lebih dari 15% sejak 1 Desember, menurut CoinGlass. Rata-rata tujuh hari kerugian terealisasi di blockchain — koin yang berpindah pada harga lebih rendah dibanding saat terakhir berpindah — mencetak rekor sekitar US$2,8 miliar pada Kamis, menurut Checkonchain, tanda banyak pemegang mulai menyerah. Chainalysis menyebut perpindahan lebih dari 2.300 bitcoin dari era sebelum 2011 sebagai yang terbesar dalam setidaknya dua tahun. Ether bertahan di kisaran US$1.550–1.600. Kontrak berjangka Nasdaq turun lebih dari 2% setelah laporan soal pendapatan OpenAI — lihat [kenapa saham Nvidia turun hari ini]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — dan laporan ketenagakerjaan AS untuk November rilis pukul 13.30 UTC.
+
 **Pembaruan 4 Desember, 06.30 UTC:** bitcoin tidak memantul semalam. Pada 05.00 UTC harganya sekitar US$51.700, kira-kira 12% lebih rendah dibanding 24 jam sebelumnya, dan menuju penurunan mingguan kesembilan berturut-turut. Di blockchain, setidaknya 2.350 BTC dari dompet yang tak tersentuh sekitar 17 tahun dan kunci publiknya sudah terlihat dipindahkan dalam sehari ke jenis alamat yang lebih baru dan aman — perpindahan terbesar semacam ini dalam setidaknya dua tahun. Sembilan pengembang Bitcoin Core ternama, termasuk Pieter Wuille dan Matt Corallo, menyatakan tanda tangan pascakuantum kini prioritas utama mereka dan menjanjikan draf proposal sebelum akhir Januari 2027; belum ada tanggal aktivasi. Koin yang berfokus pada keamanan kuantum justru naik: baca [mengapa Starknet dan Algorand naik]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
 
 **Pembaruan 3 Desember, 18:30 UTC:** aksi jual makin dalam sepanjang hari. Bitcoin sempat menyentuh sekitar $50.700–50.900 — terendah sejak Agustus 2024 dan sekitar 14% di bawah puncak harian di dekat $59.600 — sebelum memantul ke $53.000–54.000. Posisi berleverage senilai sekitar $1,8–2 miliar dilikuidasi. Saham Strategy (MSTR) turun sekitar 16% ke titik terendah 52 minggu dan Coinbase sekitar 10%. Elon Musk menulis bahwa bitcoin aman "untuk sekarang"; Michael Saylor mengatakan belum pernah ada serangan kuantum praktis terhadap bitcoin dan jaringannya bisa memperbarui kriptografinya. Emas naik lebih dari 2% karena sebagian dana pindah ke aset aman tradisional.
@@ -33,6 +35,7 @@ Apa yang dilakukan trader terbesar? Posisi long dan short paus di BTC, langsung:
 Orang yang menaruh $10 sehari di bitcoin selama 5 tahun sudah menyetor {{dcainv:5}} dan kini memegang {{dca:btc:5}} ({{dcaroi:btc:5}}). Hari seperti ini menurunkan harga rata-rata pembeli rutin, tetapi juga menunjukkan seberapa dalam bitcoin bisa jatuh, dan soal kuantum belum punya jawaban cepat. Ini sejarah, bukan ramalan — bandingkan bitcoin dengan saham dan emas di [kalkulator DCA]({lang}/compare/).
 
 ## Sumber
+- [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
 - [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)

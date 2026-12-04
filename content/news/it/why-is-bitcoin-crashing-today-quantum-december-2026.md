@@ -2,10 +2,12 @@
 title: Perché il bitcoin scende oggi? BTC sotto 53.000 $ tra paura quantistica e Fed
 description: Perché il bitcoin scende oggi? Il 3 dicembre BTC ha perso circa l'11%, verso 52.000 $, dopo un avviso della NSA sulla crittografia e voci di un rialzo dei tassi della Fed.
 date: 2026-12-03 12:20
-updated: 2026-12-04 06:30
+updated: 2026-12-04 12:55
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Aggiornamento 4 dicembre, 12:55 UTC:** venerdì mattina il bitcoin ha toccato i 50.000 dollari su Bitstamp, il prezzo più basso da agosto 2024, ed è in calo di oltre il 15% dal 1° dicembre, secondo CoinGlass. La media a sette giorni delle perdite realizzate sulla blockchain — monete spostate a un prezzo inferiore a quello del loro ultimo movimento — ha toccato giovedì il record di circa 2,8 miliardi di dollari, secondo Checkonchain: un segnale che molti detentori stanno gettando la spugna. Chainalysis ha definito lo spostamento di oltre 2.300 bitcoin precedenti al 2011 il più grande da almeno due anni. Ether ha tenuto intorno ai 1.550–1.600 dollari. I futures sul Nasdaq hanno perso più del 2% dopo un report sui ricavi di OpenAI — vedi [perché le azioni Nvidia scendono oggi]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — e alle 13:30 UTC esce il rapporto sull'occupazione USA di novembre.
+
 **Aggiornamento 4 dicembre, 06:30 UTC:** il bitcoin non è rimbalzato durante la notte. Alle 05:00 UTC passava di mano intorno ai 51.700 dollari, circa il 12% in meno rispetto a 24 ore prima, ed è avviato verso la nona settimana consecutiva in calo. Sulla blockchain, almeno 2.350 BTC da wallet fermi da circa 17 anni, con chiavi pubbliche già visibili, sono stati spostati in un giorno verso tipi di indirizzo più nuovi e sicuri: il movimento più grande di questo tipo da almeno due anni. Nove noti sviluppatori di Bitcoin Core, tra cui Pieter Wuille e Matt Corallo, hanno detto che le firme post-quantistiche sono ora la loro priorità assoluta e hanno promesso bozze di proposte entro fine gennaio 2027; una data di attivazione non c'è ancora. Le monete puntate sulla sicurezza quantistica sono andate nella direzione opposta: leggi [perché salgono Starknet e Algorand]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
 
 **Aggiornamento 3 dicembre, 18:30 UTC:** la vendita si è aggravata nel corso della giornata. Il bitcoin è sceso fino a circa 50.700–50.900 $ — il minimo da agosto 2024 e circa il 14% sotto il massimo di giornata, vicino a 59.600 $ — prima di risalire verso 53.000–54.000 $. Sono state liquidate scommesse con leva per circa 1,8–2 miliardi di dollari. Le azioni Strategy (MSTR) hanno perso circa il 16%, toccando il minimo a 52 settimane, e Coinbase circa il 10%. Elon Musk ha scritto che il bitcoin è al sicuro «per ora»; Michael Saylor ha detto che non è mai stato dimostrato un attacco quantistico pratico al bitcoin e che la rete può aggiornare la sua crittografia. L'oro è salito di oltre il 2%, con parte del denaro spostata verso i beni rifugio tradizionali.
@@ -33,6 +35,7 @@ Cosa fanno i trader più grandi? Posizioni long e short delle balene su BTC, in 
 Chi ha messo 10 $ al giorno nel bitcoin per 5 anni ha investito {{dcainv:5}} e oggi ha {{dca:btc:5}} ({{dcaroi:btc:5}}). Giornate così abbassano il prezzo medio di chi accumula, ma mostrano anche quanto possono essere profonde le cadute del bitcoin, e la questione quantistica non ha una risposta rapida. È storia, non una previsione — confronta il bitcoin con azioni e oro nel [calcolatore PAC]({lang}/compare/).
 
 ## Fonti
+- [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
 - [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)

@@ -2,10 +2,12 @@
 title: Waarom daalt bitcoin vandaag? BTC onder $53.000 door kwantumangst en Fed
 description: Waarom daalt bitcoin vandaag? Op 3 december verloor BTC zo'n 11% tot bijna $52.000, na een NSA-waarschuwing over encryptie en speculatie over een renteverhoging van de Fed.
 date: 2026-12-03 12:20
-updated: 2026-12-04 06:30
+updated: 2026-12-04 12:55
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update 4 december, 12:55 UTC:** bitcoin raakte vrijdagochtend $50.000 op Bitstamp, de laagste koers sinds augustus 2024, en staat volgens CoinGlass sinds 1 december ruim 15% lager. Het zevendaags gemiddelde van gerealiseerde verliezen op de blockchain — munten die tegen een lagere koers worden verplaatst dan bij hun vorige beweging — bereikte donderdag volgens Checkonchain een record van zo'n $2,8 miljard, een teken dat veel houders de handdoek in de ring gooien. Chainalysis noemde de verplaatsing van ruim 2.300 bitcoins van vóór 2011 de grootste in minstens twee jaar. Ether hield stand rond $1.550–1.600. De Nasdaq-futures zakten ruim 2% na een bericht over de omzet van OpenAI — zie [waarom het aandeel Nvidia vandaag daalt]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — en om 13:30 UTC verschijnt het Amerikaanse banenrapport over november.
+
 **Update 4 december, 06:30 UTC:** bitcoin herstelde 's nachts niet. Om 05:00 UTC stond de koers rond 51.700 dollar, zo'n 12% lager dan 24 uur eerder, op weg naar een negende weekverlies op rij. Op de blockchain werden binnen een dag minstens 2.350 BTC uit wallets die zo'n 17 jaar onaangeroerd waren, met al zichtbare publieke sleutels, verplaatst naar nieuwere en veiligere adrestypes — de grootste beweging van dit soort in minstens twee jaar. Negen bekende Bitcoin Core-ontwikkelaars, onder wie Pieter Wuille en Matt Corallo, noemden post-quantumhandtekeningen nu hun hoogste prioriteit en beloofden conceptvoorstellen vóór eind januari 2027; een activeringsdatum is er nog niet. Munten die inzetten op quantumveiligheid gingen de andere kant op: lees [waarom Starknet en Algorand stijgen]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
 
 **Update 3 december, 18:30 UTC:** de verkoopgolf werd in de loop van de dag heviger. Bitcoin zakte tot ongeveer $50.700–50.900 — het laagste niveau sinds augustus 2024 en zo'n 14% onder de dagtop rond $59.600 — en veerde daarna terug naar $53.000–54.000. Er werd voor ongeveer $1,8–2 miljard aan posities met hefboom gedwongen gesloten. Het aandeel Strategy (MSTR) daalde zo'n 16% naar een 52-weekse laagste stand en Coinbase ongeveer 10%. Elon Musk schreef dat bitcoin 'voorlopig' veilig is; Michael Saylor zei dat er nooit een praktische kwantumaanval op bitcoin is getoond en dat het netwerk zijn cryptografie kan bijwerken. Goud steeg meer dan 2% doordat een deel van het geld naar klassieke veilige havens ging.
@@ -33,6 +35,7 @@ Wat doen de grootste traders? Long- en shortposities van walvissen op BTC, live:
 Wie 5 jaar lang $10 per dag in bitcoin stopte, legde {{dcainv:5}} in en heeft nu {{dca:btc:5}} ({{dcaroi:btc:5}}). Zulke dagen verlagen de gemiddelde aankoopprijs voor periodieke kopers, maar laten ook zien hoe diep bitcoin kan vallen, en op de kwantumvraag is er geen snel antwoord. Dat is geschiedenis, geen voorspelling — vergelijk bitcoin met aandelen en goud in de [DCA-calculator]({lang}/compare/).
 
 ## Bronnen
+- [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
 - [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)

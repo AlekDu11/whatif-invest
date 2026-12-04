@@ -2,10 +2,12 @@
 title: Why is bitcoin crashing today? BTC falls below $53,000 on quantum and Fed fears
 description: Why is bitcoin crashing today? BTC fell about 11% to near $52,000 on December 3 after an NSA warning on encryption and talk of a half-point Fed rate hike.
 date: 2026-12-03 12:20
-updated: 2026-12-04 06:30
+updated: 2026-12-04 12:55
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update December 4, 12:55 UTC:** bitcoin touched $50,000 on Bitstamp on Friday morning, its lowest price since August 2024, and is down more than 15% since December 1, per CoinGlass. The seven-day average of realised losses on the blockchain — coins moving at a lower price than when they last moved — hit a record of about $2.8 billion on Thursday, per Checkonchain, a sign that many holders are giving up. Chainalysis called the move of more than 2,300 pre-2011 bitcoins the biggest in at least two years. Ether held near $1,550–1,600. Nasdaq futures fell more than 2% after a report on OpenAI's revenue — see [why Nvidia stock is down today]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — and the US November jobs report is due at 13:30 UTC.
+
 **Update December 4, 06:30 UTC:** bitcoin did not bounce overnight. At 05:00 UTC it traded near $51,700, about 12% lower than 24 hours earlier, and it is on course for a ninth weekly loss in a row. On the blockchain, at least 2,350 BTC from wallets untouched for about 17 years, whose public keys are already visible, moved to newer and safer address types within a day — the biggest such move in at least two years. Nine well-known Bitcoin Core developers, including Pieter Wuille and Matt Corallo, said post-quantum signatures are now their top priority and promised draft proposals by the end of January 2027; there is no activation date yet. Coins built around quantum safety went the other way: read [why Starknet and Algorand are up]({lang}/news/why-are-quantum-resistant-coins-up-december-2026/).
 
 **Update December 3, 18:30 UTC:** the sell-off went deeper during the day. Bitcoin touched about $50,700–50,900 — its lowest since August 2024 and roughly 14% below the day's high near $59,600 — before bouncing back toward $53,000–54,000. Leveraged bets worth about $1.8–2 billion were wiped out. Strategy (MSTR) shares fell about 16% to a 52-week low and Coinbase about 10%. Elon Musk wrote that bitcoin is safe "for now"; Michael Saylor said no practical quantum attack on bitcoin has been shown and the network can upgrade its cryptography. Gold rose more than 2% as some money moved to traditional safe havens.
@@ -33,6 +35,8 @@ What are the biggest traders doing? Whales' long and short positions on BTC, liv
 Someone who put $10 a day into bitcoin for 5 years has invested {{dcainv:5}} and now holds {{dca:btc:5}} ({{dcaroi:btc:5}}). Days like this lower the average price for regular buyers, but they also show how deep bitcoin's drops can go, and the quantum question has no quick answer. That is history, not a forecast — compare bitcoin with stocks and gold in the [DCA calculator]({lang}/compare/).
 
 ## Sources
+
+- [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
 - [FinScans — Bitcoin slips to $51,750 as 2,350 Satoshi-era BTC move amid quantum fears](https://finscans.com/news/2026/12/04/bitcoin-slips-to-51750-as-2350-satoshi-era-btc-move-amid)
 - [TokenPost — Bitcoin drops to $51,712 as 24-hour loss deepens](https://tokenpost.com/news/investing/68112)
