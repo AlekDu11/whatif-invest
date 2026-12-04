@@ -2,9 +2,12 @@
 title: Nvidia hissesi neden yükseliyor? Trump'ın devlet payı fikriyle %2,7 arttı
 description: Nvidia hissesi neden yükseliyor? Trump'ın ABD hükümetinin pay alabileceği haberi sonrası 1 Aralık'ta %2,7 arttı; Jensen Huang ise Kongre'nin karşısına çıktı.
 date: 2026-12-02 00:50
+updated: 2026-12-04 06:50
 tags: movers, ai, markets
 assets: nvda, smh, spy
 ---
+**Güncelleme 4 Aralık, 06:50 UTC:** 3 Aralık Perşembe günü Senato Bankacılık Komitesi'ndeki açık oturumda Jensen Huang, Nvidia çipleri içeren bilgisayarların Çin'e kaçırıldığını kabul etti ve bunu karmaşık küresel tedarik zincirine bağladı; ancak Nvidia'nın kendi incelemelerinin Singapur merkezli Megaspeed'in çipleri yönlendirdiğine dair kanıt bulmadığını söyledi. Evlilik dışı ilişkileri için özür diledi, Alice Huang ile hassas bilgi paylaştığını reddetti ve bir baş uyum yöneticisi, ulusal güvenlik ve ihracat kontrolleri için bir yönetim kurulu komitesi ile Nvidia çiplerini izleme teknolojisi duyurdu. İki partiden senatörler de sert sorular sordu: Elizabeth Warren onu yatırımcıları yanıltmakla suçladı, Pete Ricketts ise Nvidia'nın büyük endekslerdeki ağırlığının sıradan insanların emeklilik birikimlerini riske attığı uyarısında bulundu. Komite, Ticaret Bakanı Howard Lutnick'i celp edebilir ve Nvidia yönetim kurulunu çağırmaya açık. Nvidia hisseleri oturumdan önce yaklaşık %3 düştü ve öğleden sonra yaklaşık %1,3 ekside işlem gördü; Nasdaq ise %0,34 yükselişle kapandı.
+
 Nvidia hissesi yükseliyor, çünkü Semafor 1 Aralık Salı günü Başkan Trump'ın, 2025'te Intel'de yaptığı gibi ABD hükümetinin şirkette pay almasını özel görüşmelerde gündeme getirdiğini bildirdi. Nvidia, gün içinde yaklaşık %4'e kadar yükseldikten sonra yaklaşık %2,7 artışla kapandı; Wall Street'e çip hisseleri öncülük etti: Philadelphia Semiconductor Index yaklaşık %4,7 kazandı.
 
 > **Öne çıkanlar**
@@ -32,6 +35,9 @@ Nvidia {{price:nvda}} seviyesinde işlem görüyor, 12 ayda {{chg1y:nvda}}, piya
 5 yıl boyunca her gün 10 dolarlık Nvidia alan biri {{dcainv:5}} yatırmış olur ve şimdi {{dca:nvda:5}} ({{dcaroi:nvda:5}}) değerinde varlığa sahip; aynı plan S&P 500'de {{dca:spy:5}} ({{dcaroi:spy:5}}) sonuç veriyor. Tek bir hisse, tek bir manşetle endeksten çok daha fazla oynayabilir. Bu geçmiştir, tahmin değil — ikisini [DCA hesaplayıcıda]({lang}/compare/) karşılaştırın.
 
 ## Kaynaklar
+- [Al Jazeera — Nvidia CEO Jensen Huang testifies before US Senate: key takeaways](https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways)
+- [CBS News — Jensen Huang faces questions on chip scandal from senators](http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/)
+- [24/7 Wall St. — Nvidia falls 3% ahead of Jensen Huang's Senate hearing](https://247wallst.com/investing/2026/12/03/nvidia-falls-3-ahead-of-jensen-huangs-senate-hearing-as-cathie-wood-trims-stake-broadcom-holds-steady-amd-little-changed/)
 - [Bloomberg — Trump administration weighs taking Nvidia stake, Semafor says](https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake) — Semafor'a göre Trump yönetimi Nvidia'da pay almayı değerlendiriyor
 - [Seoul Economic Daily — Nvidia rises 2.7% on report Trump floated US stake](https://en.sedaily.com/world/2026/12/02/nvidia-rises-27-percent-on-report-trump-floated-us-stake) — ABD payı haberi sonrası Nvidia %2,7 yükseldi
 - [Forbes Middle East — Nvidia shares jump 4% after report on government stake](https://www.forbesmiddleeast.com/innovation/technology/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker) — devlet payı haberi sonrası Nvidia hisseleri %4 sıçradı

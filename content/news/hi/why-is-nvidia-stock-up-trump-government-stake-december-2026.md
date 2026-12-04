@@ -2,9 +2,12 @@
 title: Nvidia शेयर आज क्यों बढ़ा? ट्रंप के सरकारी हिस्सेदारी के संकेत पर 2.7% की तेजी
 description: Nvidia का शेयर आज क्यों बढ़ा? 1 दिसंबर को ट्रंप के अमेरिकी सरकार की हिस्सेदारी पर विचार की खबर से शेयर करीब 2.7% चढ़ा, जबकि जेन्सेन हुआंग कांग्रेस के सामने रहे।
 date: 2026-12-02 00:50
+updated: 2026-12-04 06:50
 tags: movers, ai, markets
 assets: nvda, smh, spy
 ---
+**अपडेट 4 दिसंबर, 06:50 UTC:** गुरुवार, 3 दिसंबर को सीनेट बैंकिंग कमेटी की सार्वजनिक सुनवाई में Jensen Huang ने माना कि Nvidia चिप वाले कंप्यूटर चीन में तस्करी से पहुंच रहे हैं और इसके लिए जटिल वैश्विक सप्लाई चेन को ज़िम्मेदार बताया, लेकिन कहा कि Nvidia की अपनी जांच में सिंगापुर की Megaspeed द्वारा चिप भेजे जाने का कोई सबूत नहीं मिला। उन्होंने विवाहेतर संबंधों के लिए माफी मांगी, Alice Huang को संवेदनशील जानकारी देने से इनकार किया, और एक चीफ कंप्लायंस ऑफिसर, राष्ट्रीय सुरक्षा व निर्यात नियंत्रण पर बोर्ड कमेटी तथा Nvidia चिप ट्रैक करने की तकनीक की घोषणा की। दोनों दलों के सीनेटरों ने कड़े सवाल किए: Elizabeth Warren ने उन पर निवेशकों को गुमराह करने का आरोप लगाया, और Pete Ricketts ने चेताया कि बड़े इंडेक्स में Nvidia का भारी वज़न आम लोगों की रिटायरमेंट बचत को जोखिम में डालता है। कमेटी वाणिज्य मंत्री Howard Lutnick को समन भेज सकती है और Nvidia बोर्ड को बुलाने के लिए तैयार है। सुनवाई से पहले Nvidia के शेयर करीब 3% गिरे और दोपहर में करीब 1.3% नीचे थे, जबकि Nasdaq 0.34% ऊपर बंद हुआ।
+
 Nvidia का शेयर इसलिए बढ़ा क्योंकि Semafor ने मंगलवार, 1 दिसंबर को खबर दी कि राष्ट्रपति ट्रंप ने निजी तौर पर कंपनी में अमेरिकी सरकार की हिस्सेदारी का विचार रखा है, जैसा 2025 में Intel के साथ किया गया था। दिन में करीब 4% तक चढ़ने के बाद Nvidia करीब 2.7% की बढ़त पर बंद हुआ, और चिप शेयरों ने वॉल स्ट्रीट की अगुवाई की: फिलाडेल्फिया सेमीकंडक्टर इंडेक्स करीब 4.7% बढ़ा।
 
 > **मुख्य बातें**
@@ -32,6 +35,9 @@ Nvidia {{price:nvda}} पर कारोबार कर रहा है, 12 �
 जिसने 5 साल तक रोज $10 Nvidia में लगाए, उसने {{dcainv:5}} निवेश किया और अब उसके पास {{dca:nvda:5}} ({{dcaroi:nvda:5}}) है; यही योजना S&P 500 में {{dca:spy:5}} ({{dcaroi:spy:5}}) देती है। एक ही सुर्खी पर एक शेयर इंडेक्स से कहीं ज्यादा हिल सकता है। यह इतिहास है, अनुमान नहीं — दोनों की तुलना [DCA कैलकुलेटर]({lang}/compare/) में करें।
 
 ## स्रोत
+- [Al Jazeera — Nvidia CEO Jensen Huang testifies before US Senate: key takeaways](https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways)
+- [CBS News — Jensen Huang faces questions on chip scandal from senators](http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/)
+- [24/7 Wall St. — Nvidia falls 3% ahead of Jensen Huang's Senate hearing](https://247wallst.com/investing/2026/12/03/nvidia-falls-3-ahead-of-jensen-huangs-senate-hearing-as-cathie-wood-trims-stake-broadcom-holds-steady-amd-little-changed/)
 - [Bloomberg — Trump administration weighs taking Nvidia stake, Semafor says](https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake)
 - [Seoul Economic Daily — Nvidia rises 2.7% on report Trump floated US stake](https://en.sedaily.com/world/2026/12/02/nvidia-rises-27-percent-on-report-trump-floated-us-stake)
 - [Forbes Middle East — Nvidia shares jump 4% after report on government stake](https://www.forbesmiddleeast.com/innovation/technology/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker)

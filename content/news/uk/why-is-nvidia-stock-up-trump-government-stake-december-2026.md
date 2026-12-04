@@ -2,9 +2,12 @@
 title: Чому росте акція Nvidia сьогодні? +2,7% на ідеї Трампа про частку уряду США
 description: Чому росте акція Nvidia сьогодні? Папери подорожчали на 2,7% 1 грудня після звістки, що Трамп розглядає частку уряду США в компанії, а Хуанг був у Конгресі.
 date: 2026-12-02 00:50
+updated: 2026-12-04 06:50
 tags: movers, ai, markets
 assets: nvda, smh, spy
 ---
+**Оновлення 4 грудня, 06:50 UTC:** на публічних слуханнях у банківському комітеті Сенату в четвер, 3 грудня, Дженсен Хуанг визнав, що комп'ютери з чипами Nvidia контрабандою потрапляють до Китаю, пояснивши це складним світовим ланцюгом постачання, але заявив, що власні перевірки Nvidia не знайшли доказів, що сінгапурська Megaspeed перенаправляла чипи. Він вибачився за позашлюбні стосунки, заперечив, що передавав чутливу інформацію Еліс Хуанг, і оголосив посаду головного комплаєнс-офіцера, комітет ради директорів з національної безпеки й експортного контролю та технологію відстеження чипів Nvidia. Сенатори обох партій тиснули жорстко: Елізабет Воррен звинуватила його у введенні інвесторів в оману, а Піт Рікеттс попередив, що вага Nvidia у великих індексах ставить під ризик пенсійні заощадження звичайних людей. Комітет може викликати повісткою міністра торгівлі Говарда Лютніка і готовий викликати раду директорів Nvidia. Акції Nvidia впали приблизно на 3% перед слуханнями і вдень були нижчими приблизно на 1,3%, тоді як Nasdaq закрився зростанням на 0,34%.
+
 Акція Nvidia росте, бо 1 грудня, у вівторок, Semafor повідомило: президент Трамп неофіційно обговорював ідею, щоб уряд США купив частку в компанії, як це було з Intel у 2025 році. Nvidia закрила день приблизно на 2,7% вище після зростання до 4% упродовж сесії, а чипмейкери очолили Волл-стріт: Philadelphia Semiconductor Index додав близько 4,7%.
 
 > **Головне**
@@ -32,6 +35,9 @@ Nvidia торгується за {{price:nvda}}, {{chg1y:nvda}} за 12 міся
 Хто вкладав по $10 на день в Nvidia 5 років, інвестував {{dcainv:5}} і тепер має {{dca:nvda:5}} ({{dcaroi:nvda:5}}); той самий план в S&P 500 дає {{dca:spy:5}} ({{dcaroi:spy:5}}). Одна акція може коливатися значно сильніше за індекс через один заголовок. Це історія, а не прогноз — порівняйте обидва варіанти в [калькуляторі DCA]({lang}/compare/).
 
 ## Джерела
+- [Al Jazeera — Nvidia CEO Jensen Huang testifies before US Senate: key takeaways](https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways)
+- [CBS News — Jensen Huang faces questions on chip scandal from senators](http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/)
+- [24/7 Wall St. — Nvidia falls 3% ahead of Jensen Huang's Senate hearing](https://247wallst.com/investing/2026/12/03/nvidia-falls-3-ahead-of-jensen-huangs-senate-hearing-as-cathie-wood-trims-stake-broadcom-holds-steady-amd-little-changed/)
 - [Bloomberg — Trump administration weighs taking Nvidia stake, Semafor says](https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake) — адміністрація Трампа розглядає частку в Nvidia, пише Semafor
 - [Seoul Economic Daily — Nvidia rises 2.7% on report Trump floated US stake](https://en.sedaily.com/world/2026/12/02/nvidia-rises-27-percent-on-report-trump-floated-us-stake) — Nvidia росте на 2,7% після звістки про частку США
 - [Forbes Middle East — Nvidia shares jump 4% after report on government stake](https://www.forbesmiddleeast.com/innovation/technology/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker) — акції Nvidia стрибнули на 4% після звістки про державну частку

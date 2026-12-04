@@ -2,9 +2,12 @@
 title: Why is Nvidia stock up today? Shares +2.7% as Trump floats a US government stake
 description: Why is Nvidia stock up today? Shares rose about 2.7% on Dec 1 after a report that Trump raised a US government stake in Nvidia, while Jensen Huang faced Congress.
 date: 2026-12-02 00:50
+updated: 2026-12-04 06:50
 tags: movers, ai, markets
 assets: nvda, smh, spy
 ---
+**Update December 4, 06:50 UTC:** at his public Senate Banking Committee hearing on Thursday, December 3, Jensen Huang admitted that computers containing Nvidia chips are being smuggled into China, blaming a complex global supply chain, but said Nvidia's own checks found no proof that Singapore-based Megaspeed diverted chips. He apologised for extramarital affairs, denied sharing sensitive information with Alice Huang, and announced a chief compliance officer, a board committee on national security and export controls, and technology to track Nvidia chips. Senators from both parties pressed hard: Elizabeth Warren accused him of misleading investors, and Pete Ricketts warned that Nvidia's weight in big indices puts ordinary retirement savings at risk. The committee may subpoena Commerce Secretary Howard Lutnick and is open to calling Nvidia's board. Nvidia shares fell about 3% before the hearing and were down about 1.3% in the afternoon, while the Nasdaq closed 0.34% higher.
+
 Nvidia stock is up because Semafor reported on Tuesday, December 1, that President Trump has privately raised the idea of the US government taking a stake in the company, as it did with Intel in 2025. Nvidia closed about 2.7% higher after rising as much as about 4% during the day, and chip stocks led Wall Street: the Philadelphia Semiconductor Index gained about 4.7%.
 
 > **Key takeaways**
@@ -32,6 +35,9 @@ Nvidia trades at {{price:nvda}}, {{chg1y:nvda}} over 12 months, with a market va
 Someone who put $10 a day into Nvidia for 5 years has invested {{dcainv:5}} and now has {{dca:nvda:5}} ({{dcaroi:nvda:5}}); the same plan in the S&P 500 gives {{dca:spy:5}} ({{dcaroi:spy:5}}). One stock can swing far more than an index on a single headline. That is history, not a forecast — compare both in the [DCA calculator]({lang}/compare/).
 
 ## Sources
+- [Al Jazeera — Nvidia CEO Jensen Huang testifies before US Senate: key takeaways](https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways)
+- [CBS News — Jensen Huang faces questions on chip scandal from senators](http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/)
+- [24/7 Wall St. — Nvidia falls 3% ahead of Jensen Huang's Senate hearing](https://247wallst.com/investing/2026/12/03/nvidia-falls-3-ahead-of-jensen-huangs-senate-hearing-as-cathie-wood-trims-stake-broadcom-holds-steady-amd-little-changed/)
 - [Bloomberg — Trump administration weighs taking Nvidia stake, Semafor says](https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake)
 - [Seoul Economic Daily — Nvidia rises 2.7% on report Trump floated US stake](https://en.sedaily.com/world/2026/12/02/nvidia-rises-27-percent-on-report-trump-floated-us-stake)
 - [Forbes Middle East — Nvidia shares jump 4% after report on government stake](https://www.forbesmiddleeast.com/innovation/technology/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker)

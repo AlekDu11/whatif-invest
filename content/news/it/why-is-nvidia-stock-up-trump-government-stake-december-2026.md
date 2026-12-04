@@ -2,9 +2,12 @@
 title: Perché sale il titolo Nvidia oggi? +2,7% sull'idea di Trump di una quota del governo USA
 description: Perché sale il titolo Nvidia oggi? +2,7% l'1 dic. dopo la notizia che Trump valuta una quota del governo USA, mentre Jensen Huang era davanti al Congresso.
 date: 2026-12-02 00:50
+updated: 2026-12-04 06:50
 tags: movers, ai, markets
 assets: nvda, smh, spy
 ---
+**Aggiornamento 4 dicembre, 06:50 UTC:** nell'audizione pubblica alla commissione Banche del Senato di giovedì 3 dicembre, Jensen Huang ha ammesso che computer con chip Nvidia vengono contrabbandati in Cina, attribuendolo a una catena di fornitura globale complessa, ma ha detto che i controlli interni di Nvidia non hanno trovato prove che la singaporiana Megaspeed abbia dirottato chip. Si è scusato per relazioni extraconiugali, ha negato di aver condiviso informazioni sensibili con Alice Huang e ha annunciato un responsabile della compliance, un comitato del consiglio per sicurezza nazionale e controlli sulle esportazioni e una tecnologia per tracciare i chip Nvidia. Senatori di entrambi i partiti lo hanno incalzato: Elizabeth Warren lo ha accusato di aver ingannato gli investitori e Pete Ricketts ha avvertito che il peso di Nvidia nei grandi indici mette a rischio i risparmi pensionistici della gente comune. La commissione potrebbe citare il segretario al Commercio Howard Lutnick ed è aperta a convocare il consiglio di Nvidia. Le azioni Nvidia sono scese di circa il 3% prima dell'audizione e nel pomeriggio cedevano circa l'1,3%, mentre il Nasdaq ha chiuso in rialzo dello 0,34%.
+
 Il titolo Nvidia sale perché martedì 1° dicembre Semafor ha riferito che il presidente Trump ha prospettato in privato l'idea che il governo USA entri nel capitale dell'azienda, come fatto con Intel nel 2025. Nvidia ha chiuso in rialzo del 2,7% circa dopo aver toccato quasi il +4% in giornata, e i chip hanno guidato Wall Street: il Philadelphia Semiconductor Index ha guadagnato circa il 4,7%.
 
 > **Punti chiave**
@@ -32,6 +35,9 @@ Nvidia quota a {{price:nvda}}, {{chg1y:nvda}} in 12 mesi, con una capitalizzazio
 Chi ha investito 10 $ al giorno in Nvidia per 5 anni ha versato {{dcainv:5}} e ora ha {{dca:nvda:5}} ({{dcaroi:nvda:5}}); lo stesso piano sull'S&P 500 dà {{dca:spy:5}} ({{dcaroi:spy:5}}). Un singolo titolo può oscillare molto più di un indice per un solo titolo di giornale. È storia, non una previsione: confronta i due nel [calcolatore DCA]({lang}/compare/).
 
 ## Fonti
+- [Al Jazeera — Nvidia CEO Jensen Huang testifies before US Senate: key takeaways](https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways)
+- [CBS News — Jensen Huang faces questions on chip scandal from senators](http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/)
+- [24/7 Wall St. — Nvidia falls 3% ahead of Jensen Huang's Senate hearing](https://247wallst.com/investing/2026/12/03/nvidia-falls-3-ahead-of-jensen-huangs-senate-hearing-as-cathie-wood-trims-stake-broadcom-holds-steady-amd-little-changed/)
 - [Bloomberg — Trump administration weighs taking Nvidia stake, Semafor says](https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake) — l'amministrazione Trump valuta una quota in Nvidia, secondo Semafor
 - [Seoul Economic Daily — Nvidia rises 2.7% on report Trump floated US stake](https://en.sedaily.com/world/2026/12/02/nvidia-rises-27-percent-on-report-trump-floated-us-stake) — Nvidia sale del 2,7% dopo la notizia di una quota USA
 - [Forbes Middle East — Nvidia shares jump 4% after report on government stake](https://www.forbesmiddleeast.com/innovation/technology/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker) — le azioni Nvidia balzano del 4% dopo la notizia di una quota pubblica

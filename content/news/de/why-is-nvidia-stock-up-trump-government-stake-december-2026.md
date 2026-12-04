@@ -2,9 +2,12 @@
 title: Warum steigt die Nvidia-Aktie heute? +2,7 % nach Bericht über Trumps Staatsbeteiligung
 description: Warum steigt die Nvidia-Aktie heute? Plus 2,7 % am 1. Dezember, nachdem Trump laut Bericht eine US-Staatsbeteiligung erwägt und Huang vor dem Kongress stand.
 date: 2026-12-02 00:50
+updated: 2026-12-04 06:50
 tags: movers, ai, markets
 assets: nvda, smh, spy
 ---
+**Update 4. Dezember, 06:50 UTC:** Bei seiner öffentlichen Anhörung im Bankenausschuss des Senats am Donnerstag, dem 3. Dezember, räumte Jensen Huang ein, dass Computer mit Nvidia-Chips nach China geschmuggelt werden, und verwies auf komplexe globale Lieferketten. Nvidias eigene Prüfungen hätten aber keinen Beleg gefunden, dass die Singapurer Firma Megaspeed Chips umgeleitet habe. Er entschuldigte sich für außereheliche Affären, bestritt, sensible Informationen an Alice Huang weitergegeben zu haben, und kündigte einen Chief Compliance Officer, einen Board-Ausschuss für nationale Sicherheit und Exportkontrollen sowie Technik zur Nachverfolgung von Nvidia-Chips an. Senatoren beider Parteien setzten ihm zu: Elizabeth Warren warf ihm vor, Anleger getäuscht zu haben, Pete Ricketts warnte, Nvidias Gewicht in großen Indizes gefährde die Altersvorsorge normaler Menschen. Der Ausschuss kann Handelsminister Howard Lutnick vorladen und erwägt, Nvidias Verwaltungsrat zu laden. Die Nvidia-Aktie fiel vor der Anhörung um rund 3 % und lag am Nachmittag etwa 1,3 % im Minus, während der Nasdaq 0,34 % höher schloss.
+
 Die Nvidia-Aktie steigt, weil Semafor am Dienstag, dem 1. Dezember, berichtete, Präsident Trump habe privat die Idee angesprochen, dass die US-Regierung bei dem Konzern einsteigt, wie sie es 2025 bei Intel getan hat. Nvidia schloss rund 2,7 % höher, nachdem die Aktie im Tagesverlauf zeitweise um etwa 4 % gestiegen war, und Chipwerte führten die Wall Street an: Der Philadelphia Semiconductor Index gewann etwa 4,7 %.
 
 > **Das Wichtigste**
@@ -32,6 +35,9 @@ Nvidia notiert bei {{price:nvda}}, {{chg1y:nvda}} auf 12 Monate, mit einem Markt
 Wer 5 Jahre lang täglich 10 $ in Nvidia investiert hat, hat {{dcainv:5}} eingesetzt und besitzt jetzt {{dca:nvda:5}} ({{dcaroi:nvda:5}}); derselbe Plan im S&P 500 ergibt {{dca:spy:5}} ({{dcaroi:spy:5}}). Eine einzelne Aktie kann bei einer einzigen Schlagzeile weit stärker schwanken als ein Index. Das ist Vergangenheit, keine Prognose — vergleichen Sie beides im [DCA-Rechner]({lang}/compare/).
 
 ## Quellen
+- [Al Jazeera — Nvidia CEO Jensen Huang testifies before US Senate: key takeaways](https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways)
+- [CBS News — Jensen Huang faces questions on chip scandal from senators](http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/)
+- [24/7 Wall St. — Nvidia falls 3% ahead of Jensen Huang's Senate hearing](https://247wallst.com/investing/2026/12/03/nvidia-falls-3-ahead-of-jensen-huangs-senate-hearing-as-cathie-wood-trims-stake-broadcom-holds-steady-amd-little-changed/)
 - [Bloomberg — Trump administration weighs taking Nvidia stake, Semafor says](https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake) — Trump-Regierung erwägt Nvidia-Beteiligung, berichtet Semafor
 - [Seoul Economic Daily — Nvidia rises 2.7% on report Trump floated US stake](https://en.sedaily.com/world/2026/12/02/nvidia-rises-27-percent-on-report-trump-floated-us-stake) — Nvidia steigt um 2,7 % nach Bericht über US-Beteiligung
 - [Forbes Middle East — Nvidia shares jump 4% after report on government stake](https://www.forbesmiddleeast.com/innovation/technology/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker) — Nvidia-Aktie springt um 4 % nach Bericht über Staatsbeteiligung

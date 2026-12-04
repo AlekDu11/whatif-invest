@@ -2,9 +2,12 @@
 title: エヌビディア株はなぜ上昇？トランプ氏が政府出資に言及、株価は2.7%高
 description: エヌビディア株はなぜ上昇？12月1日、トランプ氏が米政府による同社への出資を提起したと報じられ株価は約2.7%上昇。ジェンスン・フアン氏は議会で対応した。
 date: 2026-12-02 00:50
+updated: 2026-12-04 06:50
 tags: movers, ai, markets
 assets: nvda, smh, spy
 ---
+**12月4日 06:50 UTC 更新:** 12月3日（木）の上院銀行委員会の公開公聴会で、ジェンスン・フアン氏はNvidia製チップを搭載したコンピューターが中国に密輸されていることを認め、複雑な世界的サプライチェーンが原因だと説明しました。一方で、Nvidiaの社内調査ではシンガポールのMegaspeedがチップを横流しした証拠は見つからなかったと述べました。婚外関係について謝罪し、アリス・フアン氏への機密情報の提供は否定。最高コンプライアンス責任者の新設、国家安全保障と輸出管理を担う取締役会委員会、Nvidiaチップの追跡技術を発表しました。超党派の議員が厳しく追及し、エリザベス・ウォーレン議員は投資家を欺いたと非難、ピート・リケッツ議員はNvidiaが主要株価指数で大きな比重を占めるため一般の人の老後資金が危険にさらされると警告しました。委員会はラトニック商務長官への召喚状発出が可能となり、Nvidia取締役会の召喚にも前向きです。Nvidia株は公聴会前に約3%下落し、午後は約1.3%安。ナスダックは0.34%高で引けました。
+
 Nvidia（エヌビディア）株が上昇したのは、12月1日（火）にSemaforが、トランプ大統領が2025年のインテルの例のように米政府が同社に出資するというアイデアを非公式に提起したと報じたためだ。Nvidiaは日中に最大約4%上昇したのち、約2.7%高で取引を終え、半導体株がウォール街を牽引した。フィラデルフィア半導体株指数は約4.7%上昇した。
 
 > **ポイント**
@@ -32,6 +35,9 @@ Nvidiaの株価は{{price:nvda}}、12か月で{{chg1y:nvda}}、時価総額は{{
 Nvidiaに5年間、毎日10ドルずつ投資した人は{{dcainv:5}}を投じ、現在は{{dca:nvda:5}}（{{dcaroi:nvda:5}}）。同じ積立をS&P 500で行うと{{dca:spy:5}}（{{dcaroi:spy:5}}）だ。個別株は1つの見出しで指数よりはるかに大きく動くことがある。これは過去の結果であり予測ではない。両者は[DCA計算ツール]({lang}/compare/)で比較できる。
 
 ## 出典
+- [Al Jazeera — Nvidia CEO Jensen Huang testifies before US Senate: key takeaways](https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways)
+- [CBS News — Jensen Huang faces questions on chip scandal from senators](http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/)
+- [24/7 Wall St. — Nvidia falls 3% ahead of Jensen Huang's Senate hearing](https://247wallst.com/investing/2026/12/03/nvidia-falls-3-ahead-of-jensen-huangs-senate-hearing-as-cathie-wood-trims-stake-broadcom-holds-steady-amd-little-changed/)
 - [Bloomberg — Trump administration weighs taking Nvidia stake, Semafor says](https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake)
 - [Seoul Economic Daily — Nvidia rises 2.7% on report Trump floated US stake](https://en.sedaily.com/world/2026/12/02/nvidia-rises-27-percent-on-report-trump-floated-us-stake)
 - [Forbes Middle East — Nvidia shares jump 4% after report on government stake](https://www.forbesmiddleeast.com/innovation/technology/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker)

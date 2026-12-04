@@ -2,9 +2,12 @@
 title: ทำไมหุ้น Nvidia ขึ้นวันนี้? พุ่ง 2.7% หลังทรัมป์ปูดแนวคิดรัฐบาลสหรัฐถือหุ้น
 description: ทำไมหุ้น Nvidia ขึ้นวันนี้? หุ้นบวกราว 2.7% เมื่อ 1 ธ.ค. หลังมีรายงานว่าทรัมป์เสนอให้รัฐบาลสหรัฐถือหุ้น Nvidia ขณะที่เจนเซน หวงขึ้นให้ปากคำต่อสภาคองเกรส
 date: 2026-12-02 00:50
+updated: 2026-12-04 06:50
 tags: movers, ai, markets
 assets: nvda, smh, spy
 ---
+**อัปเดต 4 ธ.ค. 06:50 UTC:** ในการไต่สวนสาธารณะต่อคณะกรรมาธิการการธนาคารของวุฒิสภาเมื่อวันพฤหัสบดีที่ 3 ธันวาคม Jensen Huang ยอมรับว่ามีการลักลอบนำคอมพิวเตอร์ที่มีชิป Nvidia เข้าจีน โดยโทษห่วงโซ่อุปทานโลกที่ซับซ้อน แต่ระบุว่าการตรวจสอบภายในของ Nvidia ไม่พบหลักฐานว่า Megaspeed ในสิงคโปร์เบี่ยงเส้นทางชิป เขาขอโทษเรื่องความสัมพันธ์นอกสมรส ปฏิเสธว่าไม่ได้ให้ข้อมูลอ่อนไหวแก่ Alice Huang และประกาศตั้งตำแหน่งหัวหน้าฝ่ายกำกับดูแล คณะกรรมการของบอร์ดด้านความมั่นคงและการควบคุมการส่งออก รวมถึงเทคโนโลยีติดตามชิป Nvidia ส.ว. จากทั้งสองพรรคซักถามอย่างหนัก Elizabeth Warren กล่าวหาว่าเขาทำให้นักลงทุนเข้าใจผิด ส่วน Pete Ricketts เตือนว่าน้ำหนักของ Nvidia ในดัชนีใหญ่ทำให้เงินออมเพื่อเกษียณของคนทั่วไปเสี่ยง คณะกรรมาธิการอาจออกหมายเรียก Howard Lutnick รัฐมนตรีพาณิชย์ และเปิดทางเรียกบอร์ด Nvidia หุ้น Nvidia ร่วงราว 3% ก่อนการไต่สวน และลดลงราว 1.3% ในช่วงบ่าย ขณะที่ Nasdaq ปิดบวก 0.34%
+
 หุ้น Nvidia ขึ้นเพราะ Semafor รายงานเมื่อวันอังคารที่ 1 ธันวาคมว่า ประธานาธิบดีทรัมป์เสนอแนวคิดเป็นการส่วนตัวให้รัฐบาลสหรัฐเข้าถือหุ้นในบริษัท เหมือนที่ทำกับ Intel ในปี 2025 Nvidia ปิดบวกราว 2.7% หลังเคยพุ่งสูงสุดราว 4% ระหว่างวัน และหุ้นชิปนำตลาดวอลล์สตรีท โดยดัชนี Philadelphia Semiconductor เพิ่มขึ้นราว 4.7%
 
 > **ประเด็นสำคัญ**
@@ -32,6 +35,9 @@ Nvidia ซื้อขายที่ {{price:nvda}}, {{chg1y:nvda}} ใน 12 �
 คนที่ลงทุน 10 ดอลลาร์ต่อวันใน Nvidia เป็นเวลา 5 ปี ลงทุนไปแล้ว {{dcainv:5}} และตอนนี้มี {{dca:nvda:5}} ({{dcaroi:nvda:5}}) ส่วนแผนเดียวกันใน S&P 500 ได้ {{dca:spy:5}} ({{dcaroi:spy:5}}) หุ้นตัวเดียวอาจผันผวนมากกว่าดัชนีมากจากข่าวเพียงข่าวเดียว นี่คือประวัติศาสตร์ ไม่ใช่การคาดการณ์ — เปรียบเทียบทั้งสองได้ใน[เครื่องคำนวณ DCA]({lang}/compare/)
 
 ## แหล่งข้อมูล
+- [Al Jazeera — Nvidia CEO Jensen Huang testifies before US Senate: key takeaways](https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways)
+- [CBS News — Jensen Huang faces questions on chip scandal from senators](http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/)
+- [24/7 Wall St. — Nvidia falls 3% ahead of Jensen Huang's Senate hearing](https://247wallst.com/investing/2026/12/03/nvidia-falls-3-ahead-of-jensen-huangs-senate-hearing-as-cathie-wood-trims-stake-broadcom-holds-steady-amd-little-changed/)
 - [Bloomberg — Trump administration weighs taking Nvidia stake, Semafor says](https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake)
 - [Seoul Economic Daily — Nvidia rises 2.7% on report Trump floated US stake](https://en.sedaily.com/world/2026/12/02/nvidia-rises-27-percent-on-report-trump-floated-us-stake)
 - [Forbes Middle East — Nvidia shares jump 4% after report on government stake](https://www.forbesmiddleeast.com/innovation/technology/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker)

@@ -2,9 +2,12 @@
 title: Bakit tumaas ang stock ng Nvidia ngayon? +2.7% sa ideya ni Trump na stake ng gobyerno
 description: Bakit tumaas ang stock ng Nvidia ngayon? Umakyat ng mga 2.7% noong Dis 1 matapos iulat na binanggit ni Trump ang stake ng gobyerno ng US sa Nvidia.
 date: 2026-12-02 00:50
+updated: 2026-12-04 06:50
 tags: movers, ai, markets
 assets: nvda, smh, spy
 ---
+**Update Disyembre 4, 06:50 UTC:** sa pampublikong pagdinig ng Senate Banking Committee noong Huwebes, Disyembre 3, inamin ni Jensen Huang na may mga computer na may Nvidia chip na ipinupuslit papuntang China, at isinisi ito sa masalimuot na global supply chain, pero sinabi niyang walang nakitang patunay ang sariling pagsisiyasat ng Nvidia na inilihis ng Megaspeed na taga-Singapore ang mga chip. Humingi siya ng tawad sa mga relasyong extramarital, itinanggi na nagbahagi siya ng sensitibong impormasyon kay Alice Huang, at inanunsyo ang isang chief compliance officer, isang board committee para sa national security at export controls, at teknolohiyang magta-track sa mga Nvidia chip. Mahigpit ang tanong ng mga senador mula sa dalawang partido: inakusahan siya ni Elizabeth Warren ng panlilinlang sa mga investor, at nagbabala si Pete Ricketts na inilalagay sa panganib ng bigat ng Nvidia sa malalaking index ang retirement savings ng karaniwang tao. Puwedeng i-subpoena ng komite si Commerce Secretary Howard Lutnick at bukas itong ipatawag ang board ng Nvidia. Bumaba nang mga 3% ang shares ng Nvidia bago ang pagdinig at mga 1.3% ang baba nito sa hapon, habang nagsara ang Nasdaq nang 0.34% na mas mataas.
+
 Tumaas ang stock ng Nvidia dahil iniulat ng Semafor noong Martes, Disyembre 1, na pribadong iminungkahi ni Pangulong Trump na kumuha ng stake ang gobyerno ng US sa kumpanya, tulad ng ginawa nito sa Intel noong 2025. Nagsara ang Nvidia na mga 2.7% na mas mataas matapos umakyat nang hanggang mga 4% sa loob ng araw, at pinangunahan ng mga chip stock ang Wall Street: tumaas nang mga 4.7% ang Philadelphia Semiconductor Index.
 
 > **Mahahalagang punto**
@@ -32,6 +35,9 @@ Nakikipagkalakalan ang Nvidia sa {{price:nvda}}, {{chg1y:nvda}} sa loob ng 12 bu
 Ang naglagay ng $10 kada araw sa Nvidia sa loob ng 5 taon ay nag-invest ng {{dcainv:5}} at ngayon ay may {{dca:nvda:5}} ({{dcaroi:nvda:5}}); ang parehong plano sa S&P 500 ay nagbibigay ng {{dca:spy:5}} ({{dcaroi:spy:5}}). Mas malaki ang maaaring galaw ng isang stock kaysa sa index dahil sa isang headline. Kasaysayan ito, hindi hula — ihambing ang dalawa sa [DCA calculator]({lang}/compare/).
 
 ## Mga source
+- [Al Jazeera — Nvidia CEO Jensen Huang testifies before US Senate: key takeaways](https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways)
+- [CBS News — Jensen Huang faces questions on chip scandal from senators](http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/)
+- [24/7 Wall St. — Nvidia falls 3% ahead of Jensen Huang's Senate hearing](https://247wallst.com/investing/2026/12/03/nvidia-falls-3-ahead-of-jensen-huangs-senate-hearing-as-cathie-wood-trims-stake-broadcom-holds-steady-amd-little-changed/)
 - [Bloomberg — Trump administration weighs taking Nvidia stake, Semafor says](https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake)
 - [Seoul Economic Daily — Nvidia rises 2.7% on report Trump floated US stake](https://en.sedaily.com/world/2026/12/02/nvidia-rises-27-percent-on-report-trump-floated-us-stake)
 - [Forbes Middle East — Nvidia shares jump 4% after report on government stake](https://www.forbesmiddleeast.com/innovation/technology/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker)
