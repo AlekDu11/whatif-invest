@@ -719,6 +719,71 @@ fetch('/assets/p/'+id+'.json').then(r=>r.json()).then(P=>{
 </script></body></html>"""
 
 
+def embed_dca_page():
+    """/embed/dca/?a=btc,eth,sol,gold&amt=10&y=5&l=uk&th=light|dark|auto — interactive «What if I invested $10 a day?» widget like the home
+    calculator (owner 2026-12-05): asset picker, amount, 1/3/5/10 years, result, chart, link back. Data: /assets/p/<id>.json (monthly closes)."""
+    L = {}
+    for lg in ORDER:
+        S, w = TR[lg], TR[lg]['w']
+        L[lg] = dict(h=S['home_h1'], asset=w['q_asset'], years=w['q_years'], have=w['q_have'], inv=w['q_inv'], more=w['q_more'],
+                     amt=S['ui'].get('amount') or 'Amount', intl=S['intl'], dir=S['dir'], pre='' if lg == DEFAULT else '/' + lg)
+    return """<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>WhatIfStack — DCA calculator</title><style>
+:root{--bg:#fff;--tx:#10231b;--mu:#5d6f67;--ln:#dde6e1;--soft:#f4f8f6;--ac:#0b7a55;--gd:#0f8a4e;--bd:#c8463d;--sel:#10231b;--selt:#fff}
+.dark{--bg:#0f1a16;--tx:#e8f1ed;--mu:#93a49c;--ln:#24362e;--soft:#14221c;--ac:#3fd19b;--gd:#3fd19b;--bd:#ff7a6e;--sel:#e8f1ed;--selt:#0f1a16}
+*{box-sizing:border-box}html,body{margin:0;background:transparent}
+body{font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx)}
+.w{background:linear-gradient(180deg,var(--bg),var(--soft));border:1px solid var(--ln);border-radius:18px;padding:18px 18px 14px;max-width:640px}
+.t{font-weight:800;font-size:18px;margin:0 0 12px}.t em{font-style:italic}
+.g{display:grid;grid-template-columns:1.6fr 1fr;gap:10px}.lb{font-size:12px;color:var(--mu);margin:0 0 5px;font-weight:600}
+select,input{width:100%;font:inherit;font-weight:600;color:var(--tx);background:var(--bg);border:1px solid var(--ln);border-radius:12px;padding:10px 12px;outline:none}
+select:focus,input:focus{border-color:var(--ac)}.am{position:relative}.am span{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--mu)}.am input{padding-left:24px}
+.yr{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--ln);border-radius:12px;overflow:hidden;margin-top:4px}
+.yr button{font:inherit;font-weight:700;border:0;background:var(--bg);color:var(--mu);padding:9px 0;cursor:pointer}.yr button+button{border-left:1px solid var(--ln)}
+.yr button.on{background:var(--sel);color:var(--selt);border-radius:8px}.yr button:disabled{opacity:.35;cursor:default}
+.r{margin-top:12px}.r .lb{margin:0}.v{font-size:34px;font-weight:800;letter-spacing:-.02em;color:var(--gd);line-height:1.15}.v.dn{color:var(--bd)}
+.s{color:var(--mu);font-size:13px}.s b{color:var(--gd)}.s b.dn{color:var(--bd)}svg{display:block;width:100%;height:70px;margin:8px 0}
+.f{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px}.f a{color:var(--ac);font-weight:700;text-decoration:none}.f a:hover{text-decoration:underline}
+.f small{color:var(--mu)}@media(max-width:420px){.g{grid-template-columns:1fr}.v{font-size:28px}}
+</style></head><body><div class="w" id="w"><div class="s">…</div></div><script>
+const L=""" + json.dumps(L, ensure_ascii=False, separators=(',', ':')) + r""";
+const Q=new URLSearchParams(location.search),lg=L[Q.get('l')]?Q.get('l'):'en',T=L[lg];
+const ids=(Q.get('a')||'btc,eth,sol,gold,spy,nvda').split(',').map(x=>x.trim().toLowerCase().replace(/[^a-z0-9-]/g,'')).filter(Boolean).slice(0,12);
+let amt=Math.max(1,Math.min(1e6,+Q.get('amt')||10)),yrs=[1,3,5,10].includes(+Q.get('y'))?+Q.get('y'):5,cur=ids[0];
+const th=Q.get('th')||'light';if(th==='dark'||(th==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.className='dark';
+document.documentElement.lang=lg;document.documentElement.dir=T.dir;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ym=s=>{const[y,m]=s.split('-').map(Number);return y*12+m-1};
+const money=v=>{try{return new Intl.NumberFormat(T.intl,{style:'currency',currency:'USD',currencyDisplay:'narrowSymbol',minimumFractionDigits:0,maximumFractionDigits:v>=100||Number.isInteger(v)?0:2}).format(v)}catch(e){return '$'+Math.round(v)}};
+const D={};const load=id=>D[id]?Promise.resolve(D[id]):fetch('/assets/p/'+id+'.json').then(r=>r.json()).then(P=>(D[id]=P));
+const ten=()=>'<em>'+esc(money(amt))+'</em>';
+const W=document.getElementById('w');
+W.innerHTML=`<div class="t">${T.h.replace('{ten}',ten())}</div><div class="g"><div><div class="lb">${esc(T.asset)}</div><select id="as"></select></div>
+<div><div class="lb">${esc(T.amt)}</div><div class="am"><span>$</span><input id="am" type="number" min="1" max="1000000" value="${amt}" inputmode="decimal"></div></div></div>
+<div class="lb" style="margin-top:10px">${esc(T.years)}</div><div class="yr" id="yr">${[1,3,5,10].map(y=>`<button type="button" data-y="${y}">${y}</button>`).join('')}</div>
+<div class="r"><div class="lb">${esc(T.have)}</div><div class="v" id="v">…</div><div class="s" id="s"></div><svg id="ch" viewBox="0 0 500 70" preserveAspectRatio="none" aria-hidden="true"></svg>
+<div class="f"><a id="mo" target="_blank" rel="noopener" href="#">${esc(T.more)}</a><small>WhatIfStack</small></div></div>`;
+const sel=document.getElementById('as');
+Promise.all(ids.map(id=>load(id).catch(()=>null))).then(()=>{sel.innerHTML=ids.filter(i=>D[i]).map(i=>`<option value="${i}">${esc(D[i].n)} (${esc(D[i].t||'')})</option>`).join('');cur=sel.value;draw()});
+sel.onchange=()=>{cur=sel.value;draw()};
+document.getElementById('am').oninput=e=>{const v=+e.target.value;if(v>0){amt=Math.min(v,1e6);W.querySelector('.t').innerHTML=T.h.replace('{ten}',ten());draw()}};
+document.getElementById('yr').onclick=e=>{const b=e.target.closest('button');if(b&&!b.disabled){yrs=+b.dataset.y;draw()}};
+function draw(){const P=D[cur];if(!P)return;const s0=ym(P.start),e=ym(P.end),now=new Date(),have=e-s0;
+  document.querySelectorAll('#yr button').forEach(b=>{const y=+b.dataset.y;b.disabled=y*12>have+1;b.classList.toggle('on',y===yrs)});
+  if(yrs*12>have+1){const ok=[10,5,3,1].find(y=>y*12<=have+1);if(ok&&ok!==yrs){yrs=ok;return draw()}}
+  let from=Math.max(e-yrs*12,s0),u=0,inv=0;const pts=[];
+  for(let i=from;i<=e;i++){const y=Math.floor(i/12),m=i%12+1;let d=new Date(y,m,0).getDate();if(i===e)d=Math.min(d,now.getDate());if(i===from&&from>s0)d-=Math.min(d,now.getDate());
+    const c=amt*d;u+=c/P.p[i-s0];inv+=c;pts.push([inv,u*P.p[i-s0]])}
+  const val=u*P.p[e-s0],pct=inv?val/inv-1:0,up=pct>=0,pc=(up?'+':'')+(()=>{try{return new Intl.NumberFormat(T.intl,{maximumFractionDigits:1,minimumFractionDigits:1}).format(pct*100)}catch(x){return (pct*100).toFixed(1)}})()+'%';
+  const v=document.getElementById('v');v.textContent=money(val);v.className='v'+(up?'':' dn');
+  document.getElementById('s').innerHTML=`<b class="${up?'':'dn'}">${pc}</b> · ${esc(T.inv)} ${money(inv)}`;
+  const mx=Math.max(...pts.map(p=>Math.max(p[0],p[1])))||1,X=k=>(pts.length>1?k/(pts.length-1):0)*500,Y=x=>68-(x/mx)*64;
+  const ln=pts.map((p,k)=>X(k).toFixed(1)+','+Y(p[1]).toFixed(1)).join(' '),c=up?'var(--gd)':'var(--bd)';
+  document.getElementById('ch').innerHTML=`<polygon points="0,70 ${ln} 500,70" fill="${c}" opacity=".12"/><polyline points="${ln}" fill="none" stroke="${c}" stroke-width="2" vector-effect="non-scaling-stroke"/>`;
+  document.getElementById('mo').href='https://whatifstack.com'+T.pre+'/'+cur+'/?utm_source=embed&utm_medium=dca#calc'}
+</script></body></html>"""
+
+
 def embed_price_page():
     """/embed/price/?a=btc,eth,sol,gold&l=uk&th=light|dark|auto — live price table for other sites (Binance REST + WebSocket for coins,
     last stored price otherwise). The backlink sits under the iframe in the copied code (an iframe's own link passes no SEO value)."""
@@ -6248,6 +6313,8 @@ def main():
         shutil.copytree(os.path.join(ROOT, 'content', 'video'), os.path.join(OUT, 'assets', 'video'), dirs_exist_ok=True)
     os.makedirs(os.path.join(DIST, 'embed'), exist_ok=True)
     open(os.path.join(DIST, 'embed', 'index.html'), 'w', encoding='utf-8').write(embed_page())
+    os.makedirs(os.path.join(DIST, 'embed', 'dca'), exist_ok=True)
+    open(os.path.join(DIST, 'embed', 'dca', 'index.html'), 'w', encoding='utf-8').write(embed_dca_page())
     os.makedirs(os.path.join(DIST, 'embed', 'price'), exist_ok=True)
     open(os.path.join(DIST, 'embed', 'price', 'index.html'), 'w', encoding='utf-8').write(embed_price_page())
     shutil.copytree(os.path.join(ROOT, 'src', 'vendor'), os.path.join(OUT, 'assets', 'vendor'), dirs_exist_ok=True)   # Lightweight Charts (Apache-2.0, TradingView)
