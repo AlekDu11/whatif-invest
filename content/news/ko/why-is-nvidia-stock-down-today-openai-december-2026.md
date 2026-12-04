@@ -1,0 +1,39 @@
+---
+title: 엔비디아 주가 오늘 왜 하락? OpenAI 매출 부진 보도에 프리마켓 −4%
+description: 엔비디아 주가 오늘 왜 하락했나? 12월 4일 OpenAI 매출이 내부 목표보다 약 20% 낮은 수준에서 멈췄다는 보도에 NVDA가 개장 전 약 4% 떨어졌다.
+date: 2026-12-04 12:40
+tags: movers, ai, markets
+assets: nvda, orcl, amd, qqq
+---
+엔비디아 주가가 오늘 하락한 것은 12월 3일(목) 밤 늦게 나온 월스트리트저널(WSJ) 보도 때문입니다. OpenAI의 매출 성장이 멈췄다는 내용입니다. 이 보도로 AI에 가장 많은 돈을 쓰는 기업들이 주문한 칩 대금을 감당할 수 있느냐는 의문이 다시 커졌습니다. NVDA는 금요일 프리마켓에서 약 4% 떨어져, 목요일 종가 150.57달러에서 약 144.6달러가 됐습니다.
+
+> **핵심 요약**
+> - WSJ에 따르면 OpenAI의 11월 말 연환산 매출은 약 500억 달러로 두 달 전과 거의 같았고, 분기 내부 목표보다 20% 가까이 낮았습니다.
+> - OpenAI는 연 매출의 약 15배인 약 7,500억 달러 규모의 컴퓨팅 계약을 맺었기 때문에, 이 회사의 성장은 모든 AI 칩·클라우드 기업에 중요합니다.
+> - 한 회사의 두 달 치 이야기일 뿐, 전체 AI 수요가 줄고 있다는 증거는 아닙니다.
+
+## 엔비디아 주가 오늘 왜 하락하나?
+
+- **OpenAI 보도(12월 3일 목요일 밤).** WSJ가 인용한 관계자들에 따르면 성장 정체의 주된 원인은 OpenAI 최신 모델 GPT-6.2의 부진한 출시였습니다.
+- **함께 떨어진 종목(금요일, 11:30 UTC 이전).** 수주 잔고의 약 45%가 OpenAI인 오라클은 프리마켓에서 약 5% 하락했고, AMD와 코어위브는 약 6%, 브로드컴은 약 4% 떨어졌습니다. 메모리 업체 SK하이닉스와 샌디스크는 5~6% 밀렸습니다. 나스닥100 선물은 약 2~2.5% 하락했습니다.
+- **엔비디아에 긴장된 한 주.** 목요일 젠슨 황 CEO는 중국으로의 칩 밀반출과 회사 지배구조 문제로 상원 은행위원회에 출석했습니다. [청문회에서 무슨 일이 있었는지]({lang}/news/why-is-nvidia-stock-up-trump-government-stake-december-2026/) 확인하세요.
+- **다음 일정.** 미국 11월 고용보고서가 오늘 13:30 UTC에 발표되고, 연준은 12월 8~9일 회의를 엽니다. 금리 인상이 대체로 예상되고 있습니다.
+
+엔비디아는 오늘 하락 전에도 이미 10월 6일 기록한 사상 최고 종가보다 약 39% 낮았습니다.
+
+## 지금의 숫자
+
+엔비디아는 {{price:nvda}}에 거래되고 있으며, 12개월 동안 {{chg1y:nvda}}입니다. 최고가는 {{ath:nvda}}({{athd:nvda}})입니다. 오라클: {{price:orcl}}, AMD: {{price:amd}}. 대형주가 고점에서 얼마나 떨어져 있는지는 [최고가 대비 페이지]({lang}/ath/)에서, AI 관련 흐름은 [AI 페이지]({lang}/ai/)에서 확인하세요.
+
+## 꾸준히 매수하는 사람에게 주는 의미
+
+지난 5년 동안 매일 10달러씩 엔비디아에 투자한 사람은 {{dcainv:5}}를 넣었고, 지금 {{dca:nvda:5}}({{dcaroi:nvda:5}})를 보유하고 있습니다. 같은 방식으로 나스닥100 펀드 QQQ에 투자했다면 {{dca:qqq:5}}입니다. 이는 과거 기록일 뿐 예측이 아닙니다. 대형 개별 종목 하나는 넓은 지수보다 훨씬 크게 출렁일 수 있습니다. 두 가지를 [적립식 계산기]({lang}/compare/)에서 비교해 보세요.
+
+## 출처
+
+- [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
+- [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
+- [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)
+- [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
+
+*투자 조언이 아닙니다.*

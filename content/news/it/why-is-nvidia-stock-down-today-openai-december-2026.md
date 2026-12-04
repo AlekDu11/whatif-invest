@@ -1,0 +1,39 @@
+---
+title: Perché le azioni Nvidia scendono oggi? −4% nel pre-market dopo il report sui ricavi OpenAI
+description: Perché le azioni Nvidia scendono oggi? Il 4 dicembre NVDA perdeva il 4% prima dell'apertura: secondo un report i ricavi di OpenAI sono fermi sotto l'obiettivo.
+date: 2026-12-04 12:40
+tags: movers, ai, markets
+assets: nvda, orcl, amd, qqq
+---
+Le azioni Nvidia scendono oggi per un articolo del Wall Street Journal, uscito nella tarda serata di giovedì 3 dicembre, secondo cui i ricavi di OpenAI hanno smesso di crescere. Sono così tornati i dubbi sulla capacità dei maggiori investitori nell'IA di pagare i chip che hanno ordinato. Venerdì, nel pre-market, NVDA ha perso circa il 4%, scendendo a circa 144,6 dollari dai 150,57 della chiusura di giovedì.
+
+> **Punti chiave**
+> - Secondo il WSJ, OpenAI ha chiuso novembre con circa 50 miliardi di dollari di ricavi annualizzati, quasi gli stessi di due mesi prima e quasi il 20% sotto l'obiettivo interno per il trimestre.
+> - OpenAI ha firmato contratti di calcolo per circa 750 miliardi di dollari, circa 15 volte i suoi ricavi annui: la sua crescita conta per ogni azienda di chip e cloud legata all'IA.
+> - Si tratta di una sola azienda e di due mesi, non della prova che la domanda di IA nel suo insieme stia calando.
+
+## Perché le azioni Nvidia scendono oggi?
+
+- **Il report su OpenAI (tarda serata di giovedì 3 dicembre).** Secondo le fonti citate dal WSJ, la frenata è dovuta soprattutto al lancio deludente del modello più recente di OpenAI, GPT-6.2.
+- **Chi altro è sceso (venerdì, prima delle 11:30 UTC).** Oracle, il cui portafoglio ordini dipende per circa il 45% da OpenAI, perdeva circa il 5% nel pre-market; AMD e CoreWeave circa il 6%; Broadcom circa il 4%. I produttori di memorie SK Hynix e SanDisk cedevano il 5–6%. I futures sul Nasdaq-100 erano in calo di circa il 2–2,5%.
+- **Una settimana tesa per Nvidia.** Giovedì Jensen Huang è stato ascoltato dalla Commissione Bancaria del Senato sui chip contrabbandati in Cina e sulla governance dell'azienda; leggi [cosa è successo all'audizione]({lang}/news/why-is-nvidia-stock-up-trump-government-stake-december-2026/).
+- **Cosa succede ora.** Oggi alle 13:30 UTC esce il rapporto sull'occupazione USA di novembre, e la Fed si riunisce l'8–9 dicembre, con un rialzo dei tassi largamente atteso.
+
+Già prima del calo di oggi Nvidia era circa il 39% sotto la chiusura record del 6 ottobre.
+
+## I numeri adesso
+
+Nvidia quota {{price:nvda}}, {{chg1y:nvda}} in 12 mesi. Il suo record è {{ath:nvda}} ({{athd:nvda}}). Oracle: {{price:orcl}}, AMD: {{price:amd}}. Guarda quanto distano i grandi titoli dai loro massimi nella nostra [pagina dai massimi storici]({lang}/ath/) e segui il tema IA nella nostra [pagina IA]({lang}/ai/).
+
+## Cosa significa se compri regolarmente
+
+Chi ha messo 10 $ al giorno in Nvidia negli ultimi 5 anni ha investito {{dcainv:5}} e oggi ha {{dca:nvda:5}} ({{dcaroi:nvda:5}}). Lo stesso piano sul fondo Nasdaq-100 QQQ vale {{dca:qqq:5}}. È storia, non una previsione: un singolo titolo può oscillare molto più di un indice ampio. Confronta i due nel [calcolatore PAC]({lang}/compare/).
+
+## Fonti
+
+- [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
+- [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
+- [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)
+- [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
+
+*Non è un consiglio di investimento.*

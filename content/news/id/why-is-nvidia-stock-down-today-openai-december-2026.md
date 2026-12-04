@@ -1,0 +1,39 @@
+---
+title: Kenapa saham Nvidia turun hari ini? −4% di pra-pasar karena laporan pendapatan OpenAI
+description: Kenapa saham Nvidia turun hari ini? NVDA turun sekitar 4% sebelum pembukaan 4 Desember setelah laporan bahwa pendapatan OpenAI mandek 20% di bawah target.
+date: 2026-12-04 12:40
+tags: movers, ai, markets
+assets: nvda, orcl, amd, qqq
+---
+Saham Nvidia turun hari ini karena laporan Wall Street Journal yang terbit Kamis malam, 3 Desember, bahwa pendapatan OpenAI berhenti tumbuh. Laporan itu menghidupkan lagi keraguan apakah para pembelanja AI terbesar sanggup membayar chip yang sudah mereka pesan. NVDA turun sekitar 4% di perdagangan pra-pasar Jumat, ke kisaran $144,6 dari harga penutupan Kamis $150,57.
+
+> **Poin penting**
+> - Menurut WSJ, OpenAI menutup November dengan pendapatan tahunan sekitar $50 miliar, hampir tak berubah dari dua bulan sebelumnya dan hampir 20% di bawah target internal kuartal ini.
+> - OpenAI sudah meneken kontrak komputasi sekitar $750 miliar, kira-kira 15 kali pendapatan tahunannya, sehingga pertumbuhannya penting bagi setiap perusahaan chip dan cloud AI.
+> - Ini satu perusahaan dalam dua bulan, bukan bukti bahwa permintaan AI secara keseluruhan sedang turun.
+
+## Kenapa saham Nvidia turun hari ini?
+
+- **Laporan soal OpenAI (Kamis malam, 3 Desember).** Menurut sumber yang dikutip WSJ, penyebab utama mandeknya pendapatan adalah peluncuran model terbaru OpenAI, GPT-6.2, yang kurang sukses.
+- **Siapa lagi yang turun (Jumat, sebelum 11:30 UTC).** Oracle, yang sekitar 45% pesanan tertundanya berasal dari OpenAI, turun sekitar 5% di pra-pasar; AMD dan CoreWeave sekitar 6%; Broadcom sekitar 4%. Produsen memori SK Hynix dan SanDisk turun 5–6%. Kontrak berjangka Nasdaq-100 melemah sekitar 2–2,5%.
+- **Pekan yang menegangkan bagi Nvidia.** Pada Kamis Jensen Huang menghadapi Komite Perbankan Senat soal chip yang diselundupkan ke Tiongkok dan tata kelola perusahaan; baca [apa yang terjadi di sidang itu]({lang}/news/why-is-nvidia-stock-up-trump-government-stake-december-2026/).
+- **Apa selanjutnya.** Laporan ketenagakerjaan AS untuk November rilis hari ini pukul 13:30 UTC, dan The Fed rapat pada 8–9 Desember dengan kenaikan suku bunga yang sudah banyak diperkirakan.
+
+Sebelum penurunan hari ini pun Nvidia sudah sekitar 39% di bawah rekor harga penutupan pada 6 Oktober.
+
+## Angka saat ini
+
+Nvidia diperdagangkan di {{price:nvda}}, {{chg1y:nvda}} dalam 12 bulan. Rekornya {{ath:nvda}} ({{athd:nvda}}). Oracle: {{price:orcl}}, AMD: {{price:amd}}. Lihat seberapa jauh saham-saham besar dari puncaknya di [halaman jarak dari ATH]({lang}/ath/) dan ikuti tren AI di [halaman AI]({lang}/ai/) kami.
+
+## Artinya jika kamu membeli rutin
+
+Orang yang menaruh $10 sehari di Nvidia selama 5 tahun terakhir sudah menyetor {{dcainv:5}} dan kini memegang {{dca:nvda:5}} ({{dcaroi:nvda:5}}). Rencana yang sama di reksa dana Nasdaq-100 QQQ bernilai {{dca:qqq:5}}. Ini sejarah, bukan ramalan: satu saham besar bisa bergerak jauh lebih liar daripada indeks yang luas. Bandingkan keduanya di [kalkulator DCA]({lang}/compare/).
+
+## Sumber
+
+- [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
+- [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
+- [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)
+- [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
+
+*Bukan saran investasi.*

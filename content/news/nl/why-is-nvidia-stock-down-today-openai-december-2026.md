@@ -1,0 +1,39 @@
+---
+title: Waarom daalt het aandeel Nvidia vandaag? −4% voorbeurs na bericht over omzet OpenAI
+description: Waarom daalt het aandeel Nvidia vandaag? NVDA zakte op 4 december zo'n 4% voorbeurs na een bericht dat de omzet van OpenAI 20% onder het interne doel bleef.
+date: 2026-12-04 12:40
+tags: movers, ai, markets
+assets: nvda, orcl, amd, qqq
+---
+Het aandeel Nvidia daalt vandaag door een bericht van The Wall Street Journal, laat op donderdag 3 december gepubliceerd, dat de omzet van OpenAI niet meer groeit. Daarmee kwam de twijfel terug of de grootste AI-investeerders de chips die ze hebben besteld wel kunnen betalen. NVDA zakte vrijdag voorbeurs zo'n 4%, naar ongeveer $144,6, van een slotkoers van $150,57 op donderdag.
+
+> **Kernpunten**
+> - Volgens de WSJ sloot OpenAI november af met zo'n $50 miljard aan omzet op jaarbasis, nauwelijks meer dan twee maanden eerder en bijna 20% onder het interne doel voor het kwartaal.
+> - OpenAI heeft voor ongeveer $750 miljard aan rekenkrachtcontracten getekend, zo'n 15 keer zijn jaaromzet, dus zijn groei telt voor elk AI-chip- en cloudbedrijf.
+> - Het gaat om één bedrijf over twee maanden, niet om bewijs dat de totale vraag naar AI daalt.
+
+## Waarom daalt het aandeel Nvidia vandaag?
+
+- **Het bericht over OpenAI (donderdagavond laat, 3 december).** Volgens bronnen van de WSJ kwam de stilstand vooral door een zwakke lancering van het nieuwste model van OpenAI, GPT-6.2.
+- **Wie er nog meer daalde (vrijdag, vóór 11:30 UTC).** Oracle, waarvan zo'n 45% van de orderportefeuille van OpenAI komt, verloor voorbeurs ongeveer 5%; AMD en CoreWeave zo'n 6%; Broadcom zo'n 4%. Geheugenmakers SK Hynix en SanDisk zakten 5–6%. De Nasdaq-100-futures stonden zo'n 2–2,5% lager.
+- **Een gespannen week voor Nvidia.** Donderdag moest Jensen Huang zich in de bankencommissie van de Senaat verantwoorden over naar China gesmokkelde chips en het bestuur van het bedrijf; lees [wat er tijdens de hoorzitting gebeurde]({lang}/news/why-is-nvidia-stock-up-trump-government-stake-december-2026/).
+- **Wat er nu komt.** Vandaag om 13:30 UTC verschijnt het Amerikaanse banenrapport over november, en de Fed vergadert op 8–9 december, waarbij een renteverhoging grotendeels wordt verwacht.
+
+Nvidia stond al vóór de daling van vandaag zo'n 39% onder zijn recordslot van 6 oktober.
+
+## De cijfers nu
+
+Nvidia noteert {{price:nvda}}, {{chg1y:nvda}} over 12 maanden. Het record is {{ath:nvda}} ({{athd:nvda}}). Oracle: {{price:orcl}}, AMD: {{price:amd}}. Bekijk hoe ver grote aandelen van hun top staan op onze [pagina afstand tot ATH]({lang}/ath/) en volg de AI-handel op onze [AI-pagina]({lang}/ai/).
+
+## Wat het betekent als je regelmatig koopt
+
+Wie de afgelopen 5 jaar $10 per dag in Nvidia stopte, legde {{dcainv:5}} in en heeft nu {{dca:nvda:5}} ({{dcaroi:nvda:5}}). Hetzelfde plan in het Nasdaq-100-fonds QQQ is {{dca:qqq:5}} waard. Dat is geschiedenis, geen voorspelling: één groot aandeel kan veel harder schommelen dan een brede index. Vergelijk de twee in de [DCA-calculator]({lang}/compare/).
+
+## Bronnen
+
+- [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
+- [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
+- [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)
+- [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
+
+*Geen beleggingsadvies.*

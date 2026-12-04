@@ -1,0 +1,39 @@
+---
+title: Bakit bumababa ang Nvidia stock ngayon? −4% sa premarket dahil sa ulat sa kita ng OpenAI
+description: Bakit bumababa ang Nvidia stock ngayon? Bumaba ang NVDA nang mga 4% bago magbukas noong Dis 4 sa ulat na huminto ang kita ng OpenAI, mga 20% kulang sa target.
+date: 2026-12-04 12:40
+tags: movers, ai, markets
+assets: nvda, orcl, amd, qqq
+---
+Bumababa ang Nvidia stock ngayon dahil sa ulat ng Wall Street Journal, na lumabas noong gabi ng Huwebes, Disyembre 3, na huminto na sa paglago ang kita ng OpenAI. Muling umusbong ang duda kung kaya ng pinakamalalaking gumagastos sa AI na bayaran ang mga chip na in-order nila. Bumaba nang mga 4% ang NVDA sa premarket trading noong Biyernes, sa mga $144.6 mula sa $150.57 na pagsara nito noong Huwebes.
+
+> **Mahahalagang punto**
+> - Ayon sa WSJ, nagtapos ang OpenAI sa Nobyembre na may mga $50 bilyong annualised revenue — halos walang pinagbago mula dalawang buwan bago nito at halos 20% kulang sa internal target nito para sa quarter.
+> - Pumirma ang OpenAI ng mga $750 bilyong computing deal, mga 15 beses ng taunang kita nito, kaya mahalaga ang paglago nito sa bawat AI chip at cloud company.
+> - Isang kumpanya lang ito sa loob ng dalawang buwan, hindi patunay na bumababa ang kabuuang demand sa AI.
+
+## Bakit bumababa ang Nvidia stock ngayon?
+
+- **Ang ulat tungkol sa OpenAI (gabi ng Huwebes, Disyembre 3).** Ayon sa mga taong sinipi ng WSJ, ang pangunahing dahilan ng pagtigil ay ang mahinang paglulunsad ng pinakabagong modelo ng OpenAI, ang GPT-6.2.
+- **Sino pa ang bumaba (Biyernes, bago 11:30 UTC).** Ang Oracle, na mga 45% ng order backlog ay mula sa OpenAI, ay nawalan ng mga 5% sa premarket; ang AMD at CoreWeave ng mga 6%; ang Broadcom ng mga 4%. Bumaba nang 5–6% ang mga memory maker na SK Hynix at SanDisk. Bumaba nang mga 2–2.5% ang Nasdaq-100 futures.
+- **Mabigat na linggo para sa Nvidia.** Noong Huwebes, humarap si Jensen Huang sa Senate Banking Committee tungkol sa mga chip na ipinuslit sa China at sa pamamahala ng kumpanya; basahin [kung ano ang nangyari sa pagdinig]({lang}/news/why-is-nvidia-stock-up-trump-government-stake-december-2026/).
+- **Ano ang susunod.** Lalabas ang US November jobs report ngayong 13:30 UTC, at magpupulong ang Fed sa Disyembre 8–9, kung saan malawak na inaasahan ang pagtaas ng rate.
+
+Bago pa ang pagbaba ngayong araw, mga 39% na ang Nvidia na mas mababa sa record close nito noong Oktubre 6.
+
+## Ang mga numero ngayon
+
+Nagte-trade ang Nvidia sa {{price:nvda}}, {{chg1y:nvda}} sa loob ng 12 buwan. Ang record nito ay {{ath:nvda}} ({{athd:nvda}}). Oracle: {{price:orcl}}, AMD: {{price:amd}}. Tingnan kung gaano kalayo ang malalaking stock sa kanilang tuktok sa aming [from-ATH page]({lang}/ath/) at sundan ang AI trade sa aming [AI page]({lang}/ai/).
+
+## Ano ang ibig sabihin kung regular kang bumibili
+
+Ang naglagay ng $10 kada araw sa Nvidia sa nakalipas na 5 taon ay nakapag-invest na ng {{dcainv:5}} at may hawak na ngayong {{dca:nvda:5}} ({{dcaroi:nvda:5}}). Ang parehong plano sa Nasdaq-100 fund na QQQ ay nagkakahalaga ng {{dca:qqq:5}}. Kasaysayan ito, hindi hula: ang iisang malaking stock ay maaaring gumalaw nang mas malayo kaysa sa isang malawak na index. Ikumpara ang dalawa sa [DCA calculator]({lang}/compare/).
+
+## Mga pinagkunan
+
+- [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
+- [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
+- [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)
+- [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
+
+*Hindi ito payo sa pamumuhunan.*

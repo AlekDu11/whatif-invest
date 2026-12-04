@@ -1,0 +1,39 @@
+---
+title: Vì sao cổ phiếu Nvidia giảm hôm nay? −4% trước giờ mở cửa vì tin doanh thu OpenAI
+description: Vì sao cổ phiếu Nvidia giảm hôm nay? Ngày 4/12, NVDA mất khoảng 4% trước giờ mở cửa sau tin doanh thu của OpenAI chững lại, thấp hơn mục tiêu nội bộ khoảng 20%.
+date: 2026-12-04 12:40
+tags: movers, ai, markets
+assets: nvda, orcl, amd, qqq
+---
+Cổ phiếu Nvidia giảm hôm nay vì một bài báo của Wall Street Journal, đăng tối muộn thứ Năm 3/12, cho biết doanh thu của OpenAI đã ngừng tăng. Tin này khơi lại nghi ngờ liệu những bên chi tiêu lớn nhất cho AI có trả nổi tiền cho số chip đã đặt hay không. Trong phiên trước giờ mở cửa thứ Sáu, NVDA giảm khoảng 4%, xuống quanh 144,6 USD so với mức đóng cửa 150,57 USD hôm thứ Năm.
+
+> **Điểm chính**
+> - Theo WSJ, OpenAI kết thúc tháng 11 với doanh thu quy năm khoảng 50 tỷ USD, gần như không đổi so với hai tháng trước và thấp hơn gần 20% so với mục tiêu nội bộ của quý.
+> - OpenAI đã ký các hợp đồng điện toán trị giá khoảng 750 tỷ USD, gấp khoảng 15 lần doanh thu năm, nên tốc độ tăng trưởng của họ quan trọng với mọi công ty chip và đám mây AI.
+> - Đây là một công ty trong hai tháng, chưa phải bằng chứng cho thấy nhu cầu AI nói chung đang giảm.
+
+## Vì sao cổ phiếu Nvidia giảm hôm nay?
+
+- **Tin về OpenAI (tối muộn thứ Năm 3/12).** Theo các nguồn được WSJ dẫn lại, nguyên nhân chính khiến doanh thu chững lại là màn ra mắt kém của mô hình mới nhất của OpenAI, GPT-6.2.
+- **Những mã khác cũng giảm (thứ Sáu, trước 11:30 UTC).** Oracle, với khoảng 45% lượng đơn hàng tồn đọng đến từ OpenAI, mất khoảng 5% trước giờ mở cửa; AMD và CoreWeave khoảng 6%; Broadcom khoảng 4%. Hai nhà sản xuất bộ nhớ SK Hynix và SanDisk giảm 5–6%. Hợp đồng tương lai Nasdaq-100 giảm khoảng 2–2,5%.
+- **Một tuần căng thẳng với Nvidia.** Hôm thứ Năm, Jensen Huang phải điều trần trước Ủy ban Ngân hàng Thượng viện về chip bị buôn lậu sang Trung Quốc và cách quản trị công ty; đọc [chuyện gì đã diễn ra tại phiên điều trần]({lang}/news/why-is-nvidia-stock-up-trump-government-stake-december-2026/).
+- **Sắp tới.** Báo cáo việc làm tháng 11 của Mỹ được công bố lúc 13:30 UTC hôm nay, và Fed họp ngày 8–9/12, với khả năng tăng lãi suất được thị trường kỳ vọng cao.
+
+Ngay trước đợt giảm hôm nay, Nvidia đã thấp hơn khoảng 39% so với giá đóng cửa kỷ lục ngày 6/10.
+
+## Con số hiện tại
+
+Nvidia đang giao dịch ở {{price:nvda}}, {{chg1y:nvda}} trong 12 tháng. Kỷ lục là {{ath:nvda}} ({{athd:nvda}}). Oracle: {{price:orcl}}, AMD: {{price:amd}}. Xem các cổ phiếu lớn còn cách đỉnh bao xa trên [trang khoảng cách tới ATH]({lang}/ath/) và theo dõi làn sóng AI trên [trang AI]({lang}/ai/) của chúng tôi.
+
+## Ý nghĩa nếu bạn mua đều đặn
+
+Ai bỏ 10 USD mỗi ngày vào Nvidia trong 5 năm qua đã đầu tư {{dcainv:5}} và hiện có {{dca:nvda:5}} ({{dcaroi:nvda:5}}). Cùng kế hoạch đó với quỹ Nasdaq-100 QQQ hiện trị giá {{dca:qqq:5}}. Đây là lịch sử, không phải dự báo: một cổ phiếu riêng lẻ có thể biến động mạnh hơn nhiều so với một chỉ số rộng. So sánh hai lựa chọn bằng [công cụ tính DCA]({lang}/compare/).
+
+## Nguồn
+
+- [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
+- [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
+- [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)
+- [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
+
+*Không phải lời khuyên đầu tư.*
