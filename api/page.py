@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'scripts'))
 import build  # noqa: E402  (loads data once per cold start, ~0.6 s)
 
-LEGACY = {'bubbles': '', 'screener': '', 'calendar': '', 'heatmap': '', 'chip': 'crypto'}   # removed tools / dropped coin
+LEGACY = {'bubbles': '', 'screener': '', 'calendar': '', 'heatmap': '', 'chip': 'crypto', 'beamx': 'crypto', 'broccoli714': 'memes', 'gns': 'crypto'}   # 2026-12-04: last 404s from Search Console   # removed tools / dropped coin
 SECTIONS = {'blog', 'news', 'converter', 'compare', 'categories', 'crypto-exchanges', 'investors', 'learn', 'guide', 'memes', 'calculators'}
 LANGS = set(build.ORDER)   # uk/en too: since 2026-11-22 their incomplete (noindex) pages are not static files either
 _VER = {}
