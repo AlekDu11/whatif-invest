@@ -52,6 +52,7 @@ from i18n_trd import TRDW, TRD  # noqa: E402
 from i18n_side import SIDE, ATHX, ATHN, ATHC  # noqa: E402
 from i18n_memcx import MEMCX  # noqa: E402
 from i18n_mco import MCO, MCO_LANGS, MCOA, MCOC  # noqa: E402
+from i18n_fng import FNGP  # noqa: E402
 from i18n_offer import OFFER_TGW  # noqa: E402
 from i18n_lc import LC, LC_CT  # noqa: E402
 from i18n_mem6 import MEM6  # noqa: E402
@@ -99,7 +100,7 @@ OG_LANGS = {f[:-4] for f in os.listdir(os.path.join(ROOT, 'src', 'og')) if f.end
 END = UPDATED[:7]
 END_DAY = int(UPDATED[8:10])
 PIN_ORDER = {a['id']: k for k, a in enumerate(pinned)}
-RESERVED = set(ORDER) | {'assets', 'blog', 'compare', 'crypto', 'stocks', 'etfs', 'metals', 'converter', 'calendar', 'heatmap', 'news', 'bubbles', 'screener', 'habits', 'millionaire', 'compound-interest', 'inflation', 'ath', 'bitcoin-halving', 'exchanges', 'ai', 'me', 'memes', 'stocks-ukraine', 'stocks-poland', 'stocks-germany', 'world-assets', 'guide', 'commodities', 'widgets', 'embed', 'dividends', 'average-price', 'ovdp', 'largest-companies', 'crypto-exchanges', 'partners', 'buy-stocks-ukraine', 'calculators', 'investors', 'watchlist', 'read', 'deposits-ukraine', 'bonuses', 'taxes', 'trading', 'market-cap-of'}
+RESERVED = set(ORDER) | {'assets', 'blog', 'compare', 'crypto', 'stocks', 'etfs', 'metals', 'converter', 'calendar', 'heatmap', 'news', 'bubbles', 'screener', 'habits', 'millionaire', 'compound-interest', 'inflation', 'ath', 'bitcoin-halving', 'exchanges', 'ai', 'me', 'memes', 'stocks-ukraine', 'stocks-poland', 'stocks-germany', 'world-assets', 'guide', 'commodities', 'widgets', 'embed', 'dividends', 'average-price', 'ovdp', 'largest-companies', 'crypto-exchanges', 'partners', 'buy-stocks-ukraine', 'calculators', 'investors', 'watchlist', 'read', 'deposits-ukraine', 'bonuses', 'taxes', 'trading', 'market-cap-of', 'fear-and-greed'}
 RESERVED |= {v[0] for v in MKTS.values()} | {'learn', 'earnings-calendar', 'world-assets', 'activities', 'editorial-policy', 'about', 'portfolios', 'privacy', 'terms', 'categories'}
 # asset ids that clash with a language folder or a section get a suffix (ko -> ko-stock, fil -> fil-crypto)
 _END_I0 = (lambda s: int(s[:4]) * 12 + int(s[5:7]) - 1)(market['updated'][:7])
@@ -283,7 +284,7 @@ def has_page(lang, aid):
         return True
     if aid in ('ai', 'me', 'memes', 'world-assets', 'activities', 'portfolios', 'largest-companies', 'calculators', 'memes/token') or (aid or '').startswith(('portfolios/', 'largest-companies/')):
         return True
-    if aid in ('trading', 'trading/hyperliquid', 'trading/hyperliquid/trader', 'market-cap-of'):
+    if aid in ('trading', 'trading/hyperliquid', 'trading/hyperliquid/trader', 'market-cap-of', 'fear-and-greed'):
         return True
     if (aid or '').startswith('market-cap-of/'):
         return lang in MCO_LANGS
@@ -2598,6 +2599,125 @@ def mco_pair_page(lang, a, b, ver):
     return shell(lang, f'market-cap-of/{a}/{b}', M['title'].format(a=na, ta=ta, b=nb) + f' | {BRAND}', M['d'].format(a=na, ta=ta, b=nb), body, {}, ver)
 
 
+FNGD = _jload('fng.json')
+_FNGS = {}
+
+
+def fng_zone(v):
+    return 0 if v < 25 else 1 if v < 45 else 2 if v < 56 else 3 if v < 76 else 4
+
+
+def fng_stats():
+    """Bitcoin's change 30/90/365 days after each day, grouped by the Fear & Greed zone of that day (data/fng.json)."""
+    if 'z' in _FNGS:
+        return _FNGS
+    v, b = FNGD.get('v') or [], FNGD.get('btc') or []
+    z = [{'n': 0, 30: [], 90: [], 365: []} for _ in range(5)]
+    for i, x in enumerate(v):
+        if x is None or i >= len(b) or not b[i]:
+            continue
+        k = fng_zone(x)
+        z[k]['n'] += 1
+        for h in (30, 90, 365):
+            if i + h < len(b) and b[i + h]:
+                z[k][h].append(b[i + h] / b[i] - 1)
+    for k in z:
+        for h in (30, 90, 365):
+            r = k[h]
+            k[h] = (sum(r) / len(r), sum(1 for x in r if x > 0) / len(r), len(r)) if r else None
+    _FNGS['z'] = z
+    return _FNGS
+
+
+def fng_chart(lang):
+    import math
+    v, b, st = FNGD.get('v') or [], FNGD.get('btc') or [], FNGD.get('start')
+    if not v or not st:
+        return ''
+    d0 = date.fromisoformat(st)
+    wk = []
+    for i in range(0, len(v), 7):
+        vv = [x for x in v[i:i + 7] if x is not None]
+        bb = [x for x in b[i:i + 7] if x]
+        if vv and bb:
+            wk.append((d0 + timedelta(i), sum(vv) / len(vv), bb[-1]))
+    if len(wk) < 10:
+        return ''
+    W, H1, top, gap, H2 = 1000, 220, 10, 24, 90
+    n = len(wk)
+    lo, hi = math.log(min(x[2] for x in wk)), math.log(max(x[2] for x in wk))
+    X = lambda i: 40 + (W - 50) * i / (n - 1)
+    Y = lambda p: top + H1 - (math.log(p) - lo) / (hi - lo) * H1
+    line = ' '.join(f'{X(i):.1f},{Y(x[2]):.1f}' for i, x in enumerate(wk))
+    cols = ['#e5484d', '#f59e0b', '#eab308', '#84cc16', '#14a44d']
+    y2 = top + H1 + gap
+    bw = max((W - 50) / n, 1.2)
+    bars = ''.join(f'<rect x="{X(i) - bw / 2:.1f}" y="{y2 + H2 - x[1] / 100 * H2:.1f}" width="{bw:.2f}" height="{x[1] / 100 * H2:.1f}" fill="{cols[fng_zone(x[1])]}"/>' for i, x in enumerate(wk))
+    yrs = ''
+    for i, x in enumerate(wk):
+        if i and x[0].year != wk[i - 1][0].year:
+            yrs += (f'<line x1="{X(i):.1f}" x2="{X(i):.1f}" y1="{top}" y2="{y2 + H2}" stroke="currentColor" stroke-opacity=".08"/>'
+                    f'<text x="{X(i) + 3:.1f}" y="{y2 + H2 + 14}" font-size="11" fill="currentColor" fill-opacity=".55">{x[0].year}</text>')
+    ticks = ''
+    for p in (1e3, 3e3, 1e4, 3e4, 1e5, 3e5):
+        if math.exp(lo) <= p <= math.exp(hi):
+            ticks += f'<text x="0" y="{Y(p) + 4:.1f}" font-size="11" fill="currentColor" fill-opacity=".55">${int(p / 1000)}K</text>'
+    lab = TR[lang]['w']['fng']
+    return (f'<svg class="fngch" viewBox="0 0 {W} {y2 + H2 + 20}" preserveAspectRatio="none" role="img" aria-label="{esc(lab)}">{yrs}{ticks}'
+            f'<polyline points="{line}" fill="none" stroke="#f7931a" stroke-width="2"/>'
+            f'<text x="44" y="{y2 - 6}" font-size="11" fill="currentColor" fill-opacity=".55">0–100</text>{bars}</svg>')
+
+
+def fng_page(lang, ver):
+    F, w = FNGP[lang], TR[lang]['w']
+    labs = w['fng_l'].split('|')
+    v = FNGD.get('v') or []
+    vals = [x for x in v]
+    fv = (G.get('fng') or [None])[0]
+    if fv is None and vals:
+        fv = vals[-1]
+    def ago(k):
+        return vals[-1 - k] if len(vals) > k and vals[-1 - k] is not None else None
+    hist = ''.join(f'<div class="fngh"><span>{esc(lab)}</span><b>{x}</b><i>{esc(labs[fng_zone(x)])}</i></div>'
+                   for lab, x in ((w['yday'], ago(1)), (w['week'], ago(7)), (w['month'], ago(30)), (F['year'], ago(365))) if x is not None)
+    hero = (f'<div class="card fnghero" id="fngpage"><div class="fngg">{fng_gauge(fv)}<div class="fgv"><span class="muted">{esc(F["now"])}</span>'
+            f'<b id="fngv">{fv if fv is not None else "—"}</b><span id="fngl">{esc(labs[fng_zone(fv)]) if fv is not None else ""}</span></div></div>'
+            f'<div class="fnghs">{hist}</div></div>')
+    st = fng_stats()['z'] if FNGD else []
+    rows, tl = '', ''
+    for k, z in enumerate(st):
+        if not z['n']:
+            continue
+        r = lambda h: (f'<td class="num {cls(z[h][0])}">{pct(z[h][0])}</td>' if z[h] else '<td class="num">—</td>')
+        cur = fv is not None and fng_zone(fv) == k
+        trc = ' class="cur"' if cur else ''
+        pos = f"{z[365][1] * 100:.0f}%" if z[365] else '—'
+        rows += (f'<tr{trc}><td class="l"><i class="fz z{k}"></i>{esc(labs[k])}</td><td class="num">{z["n"]}</td>{r(30)}{r(90)}{r(365)}'
+                 f'<td class="num">{pos}</td></tr>')
+        if cur and z[365]:
+            tl = F['today_line'].format(z=labs[k], p=f'{z[365][1] * 100:.0f}%', r=pct(z[365][0]))
+    table = ''
+    if rows:
+        s0 = FNGD.get('start', '')
+        table = (f'<section class="section"><h2>{esc(F["after_h"])}</h2><p>{esc(F["after_lead"].format(s=s0))}</p>'
+                 + (f'<p class="fngtl"><b>{esc(tl)}</b></p>' if tl else '') +
+                 f'<div class="tablewrap card"><table class="mt fngt"><thead><tr><th class="l">{esc(F["c_zone"])}</th><th>{esc(F["c_days"])}</th><th>{esc(F["c_30"])}</th>'
+                 f'<th>{esc(F["c_90"])}</th><th>{esc(F["c_365"])}</th><th>{esc(F["c_pos"])}</th></tr></thead><tbody>{rows}</tbody></table></div>'
+                 f'<p class="muted small">{esc(F["after_note"])}</p></section>')
+    ch = fng_chart(lang)
+    chart = (f'<section class="section"><h2>{esc(F["chart_h"].format(y=(FNGD.get("start") or "2018")[:4]))}</h2><div class="card fngcw">{ch}</div>'
+             f'<p class="muted small">{esc(F["chart_note"])}</p></section>') if ch else ''
+    txt = ''.join(f'<section class="section"><h2>{esc(F[h])}</h2><p>{esc(F[t])}</p></section>'
+                  for h, t in (('what_h', 'what_p'), ('how_h', 'how_p'), ('read_h', 'read_p'), ('dca_h', 'dca_p')))
+    links = (f'<p class="fngl"><a class="btn" href="{aurl(lang, "btc")}">₿ Bitcoin →</a> <a class="btn" href="{url(lang, "ath")}">🏆 ATH →</a> '
+             f'<a class="btn" href="{url(lang, "compare")}">{esc(TR[lang]["nav_cmp"])} →</a></p>')
+    faq = ''.join(f'<details class="card faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in F['faq'])
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in F['faq']]}
+    body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(F["h1"])}</nav><h1>{esc(F["h1"])}</h1><p class="lead">{esc(F["lead"])}</p>'
+            f'{hero}{table}{chart}{links}{txt}<section class="section"><h2>{esc(F["faq_h"])}</h2>{faq}</section><p class="muted small">{esc(F["src"])}</p>')
+    return shell(lang, 'fear-and-greed', F['title'], F['d'], body, {}, ver, [ld])
+
+
 def mco_hub(lang, ver):
     M = MCO[lang]
     a0, b0 = ('xrp' if 'xrp' in A else 'eth'), 'btc'
@@ -4088,6 +4208,7 @@ def tools_menu(lang):
         items.insert(3, ('investors', INV[lang]['nav']))
     items.insert(1, ('trading', '🐋 ' + TRD[lang]['nav']))
     items.insert(3, ('market-cap-of', '⚖️ ' + MCO[lang]['hub_h1'].rstrip('…. ')))
+    items.insert(4, ('fear-and-greed', '😨 ' + TR[lang]['w']['fng']))
     if lang == 'uk':
         items.append(('ovdp', '🇺🇦 ОВДП і акції з України'))
     return items
@@ -6262,6 +6383,8 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
             extra_pages.append(vs_slug(x, y))
         write(pre + 'market-cap-of/index.html', mco_hub(lang, ver))
         extra_pages.append('market-cap-of')
+        write(pre + 'fear-and-greed/index.html', fng_page(lang, ver))
+        extra_pages.append('fear-and-greed')
         if lang in MCO_LANGS:
             for x, y in MCO_PAIRS:
                 write(pre + f'market-cap-of/{x}/{y}/index.html', mco_pair_page(lang, x, y, ver))

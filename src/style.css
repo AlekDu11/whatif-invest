@@ -1379,3 +1379,12 @@ a.storec .frn{color:var(--muted,#9aa)}a.storec .frn small{font-weight:500;font-s
 .mcoa h2{margin-bottom:6px}.mcoar{display:flex;align-items:center;gap:12px;padding:11px 4px;border-top:1px solid var(--line);color:var(--text);text-decoration:none;line-height:1.45}
 .mcoar:first-of-type{border-top:0}.mcoar:hover{background:var(--hover)}.mcoar .mcoi{display:flex;flex:none}.mcoar .mcoi img,.mcoar .mcoi .ic{width:26px;height:26px}.mcoar .mcoi>*+*{margin-left:-8px}
 .mcoar .mcot2{flex:1}.mcoar strong{font-size:1.05em}.mcoar em{font-style:normal;font-weight:700;padding:1px 6px;border-radius:6px;background:var(--good-soft);color:var(--good)}.mcoar>i{font-style:normal;color:var(--muted)}
+.fnghero{display:flex;flex-wrap:wrap;align-items:center;gap:24px;padding:20px}.fngg{display:flex;align-items:center;gap:16px}.fngg svg{width:220px;height:auto}
+.fngg .fgv{display:flex;flex-direction:column}.fngg .fgv b{font-size:3rem;line-height:1}.fngg .fgv #fngl{font-weight:700}
+.fnghs{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;flex:1;min-width:260px}.fngh{border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column}
+.fngh span{font-size:.8rem;color:var(--muted)}.fngh b{font-size:1.4rem}.fngh i{font-style:normal;font-size:.8rem}
+.fngcw{padding:12px}.fngch{width:100%;height:300px;display:block}.fngt td.l{text-align:left}.fngt tr.cur{background:var(--hover)}.fngt tr.cur td{font-weight:700}
+.fz{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}.fz.z0{background:#e5484d}.fz.z1{background:#f59e0b}.fz.z2{background:#eab308}.fz.z3{background:#84cc16}.fz.z4{background:#14a44d}
+.fngtl{font-size:1.05rem}.fngl{display:flex;gap:8px;flex-wrap:wrap}
+.fngt{min-width:0}.tablewrap:has(.fngt){overflow-x:auto}
+@media(max-width:640px){.fnghero{flex-direction:column;align-items:stretch;padding:14px}.fngg{justify-content:center}.fnghs{min-width:0;grid-template-columns:1fr 1fr}.fngch{height:220px}.fngt th,.fngt td{padding:8px 6px;font-size:.78rem}}

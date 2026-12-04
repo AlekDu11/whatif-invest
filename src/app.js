@@ -2244,3 +2244,12 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   document.addEventListener('keydown',e=>{ if(!P||e.target!==cur) return; if(e.key==='Escape') close(); else if(e.key==='Enter'){ const f=P.querySelector('.apl button'); if(f&&cur.value&&!/\)\s*$/.test(cur.value)){ e.preventDefault(); f.click() } } });
   document.addEventListener('focusout',e=>{ if(e.target===cur) setTimeout(()=>{ if(cur&&document.activeElement!==cur) close() },150) });
 })();
+
+// Fear & Greed page (owner 2026-12-04): live value from alternative.me
+(()=>{ if(!document.getElementById('fngpage')) return;
+  fetch('https://api.alternative.me/fng/?limit=1').then(r=>r.json()).then(d=>{ const v=+d.data[0].value; if(!isFinite(v)) return;
+    const T=window.I18N||{}; const b=document.getElementById('fngv'); if(b) b.textContent=v;
+    const L=(T.w_fng_l||'').split('|'), l=document.getElementById('fngl'); if(l&&L[0]) l.textContent=L[v<25?0:v<45?1:v<56?2:v<76?3:4]||l.textContent;
+    const a=Math.PI*(1-v/100), dot=document.getElementById('fngdot'); if(dot){dot.setAttribute('cx',100+78*Math.cos(a));dot.setAttribute('cy',100-78*Math.sin(a))} }).catch(()=>{});
+})();
+
