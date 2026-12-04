@@ -69,7 +69,7 @@ from i18n_tgj import TGJ  # noqa: E402
 from i18n_my import MY, BR  # noqa: E402
 from i18n_ch import CH  # noqa: E402
 from i18n_inv import INV, INV2, INV_BIO  # noqa: E402
-from i18n_holders import HOLD  # noqa: E402  (big crypto holders on /investors/, owner 2026-11-23)
+from i18n_holders import HOLD, HOLD2  # noqa: E402  (big crypto holders on /investors/, owner 2026-11-23)
 from i18n_mkt import MKT, LEAD as MLEAD, FG as MFG, CALC as MCALC  # noqa: E402
 from i18n_st import ST as STX  # noqa: E402
 from i18n_xc2 import XC2  # noqa: E402
@@ -3583,6 +3583,21 @@ def _hsup(h):
     return pctu(h['amt'] / tot) if tot else '—'
 
 
+def _hpnl(h, lang, cls_=''):
+    """Unrealized P&L cell of a big holder: amt × (price − avg); live in app.js via data-pnl."""
+    t2 = HOLD2[lang]
+    if h.get('mined'):
+        return f'<span class="muted">{esc(t2["mined"])}</span>'
+    if not h.get('avg'):
+        return f'<span class="muted">{esc(t2["nd"])}</span>'
+    pr = METRICS[h['coin']]['price'] or 0
+    g = h['amt'] * (pr - h['avg'])
+    r = pr / h['avg'] - 1
+    sg = '+' if g >= 0 else '−'
+    return (f'<span class="pnl {cls(r)}" data-pnl="{h["amt"]}" data-hc="{h["coin"]}" data-avg="{h["avg"]}"><b>{sg}{_re.sub(r"<[^>]+>", "", usd_h(abs(g)))}</b> '
+            f'<em>{pct(r)}</em></span>')
+
+
 def holders_block(lang):
     """/investors/: who holds the most bitcoin / ether — live value (amount × live price in app.js via data-hq)."""
     if not HOLDERS:
@@ -3597,11 +3612,39 @@ def holders_block(lang):
         rows += (f'<tr><td class="l n">{k + 1}</td><td class="l"><a class="asset" href="{url(lang, "investors/" + fid)}">{inv_icon(fid, h["name"])}'
                  f'<span><span class="nm">{esc(h["name"])}</span><span class="tk">{esc(h["who"] or t[h["k"]])}</span></span></a></td>'
                  f'<td class="num"><b>{_num(h["amt"], 0)}</b> {icon(c)}<span class="muted"> {esc(c["tk"])}</span></td>'
-                 f'<td class="num"><b data-hq="{h["amt"]}" data-hc="{h["coin"]}">{usd_h(v)}</b></td><td class="num hide-sm">{_hsup(h)}</td>'
+                 f'<td class="num"><b data-hq="{h["amt"]}" data-hc="{h["coin"]}">{usd_h(v)}</b></td>'
+                 f'<td class="num hide-sm">{price(h["avg"]) + (" <small class=muted>(" + esc(HOLD2[lang]["est"]) + ")</small>" if h.get("avg_est") else "") if h.get("avg") else "—"}</td>'
+                 f'<td class="num">{_hpnl(h, lang)}</td><td class="num hide-sm">{_hsup(h)}</td>'
                  f'<td class="hide-sm muted">{esc(_hdate(h, lang))}</td></tr>')
     return (f'<section class="section"><h2>🏦 {esc(t["h"])}</h2><p class="muted">{esc(t["lead"])}</p><div class="tw"><table class="mt"><thead><tr><th class="l n">#</th>'
-            f'<th class="l">{esc(INV[lang]["c_inv"])}</th><th>{esc(t["c_amt"])}</th><th>{esc(t["c_val"])}</th><th class="hide-sm">{esc(t["c_sup"])}</th><th class="hide-sm"></th></tr></thead>'
+            f'<th class="l">{esc(INV[lang]["c_inv"])}</th><th>{esc(t["c_amt"])}</th><th>{esc(t["c_val"])}</th><th class="hide-sm">{esc(HOLD2[lang]["avg"])}</th><th>{esc(HOLD2[lang]["pnl"])}</th><th class="hide-sm">{esc(t["c_sup"])}</th><th class="hide-sm"></th></tr></thead>'
             f'<tbody>{rows}</tbody></table></div></section>')
+
+
+def re_strip(x):
+    return _re.sub(r'<[^>]+>', '', x)
+
+
+def holder_pnl(lang, h):
+    """Holder page: balance now, invested, unrealized P&L (owner 2026-12-04, Arkham-style card); live via data-pnl / data-hq."""
+    t2 = HOLD2[lang]
+    if not h.get('avg'):
+        return ''
+    c = A[h['coin']]
+    pr = METRICS[h['coin']]['price'] or 0
+    inv, v = h['amt'] * h['avg'], h['amt'] * pr
+    r = pr / h['avg'] - 1
+    w = max(min(v / inv, 2), 0) / 2 * 100 if inv else 0
+    d = (h.get('avg_d') or '') + (f', {t2["est"]}' if h.get('avg_est') else '')
+    src = h.get('avg_src') or ''
+    return (f'<section class="section card hpnl"><h2>{esc(t2["h"])}</h2><div class="hpnlg">'
+            f'<div><span>{esc(HOLD[lang]["c_val"])}</span><b data-hq="{h["amt"]}" data-hc="{h["coin"]}">{usd_h(v)}</b></div>'
+            f'<div><span>{esc(t2["inv"])}</span><b>{big_usd(inv)}</b></div>'
+            f'<div><span>{esc(t2["pnl"])}</span>{_hpnl(h, lang)}</div>'
+            f'<div><span>{esc(t2["avg"])}</span><b>{price(h["avg"])}</b><small class="muted">{esc(c["tk"])} <i data-p="{h["coin"]}">{price(pr)}</i></small></div></div>'
+            f'<div class="hpbar"><i class="{cls(r)}" data-pnlw="{h["amt"]}" data-avg="{h["avg"]}" data-hc="{h["coin"]}" style="width:{w:.1f}%"></i><b style="left:50%"></b></div>'
+            f'<p class="muted small">{esc(t2["be"].format(tk=c["tk"], p=re_strip(price(h["avg"]))))}. {esc(t2["note"].format(d=d))}'
+            + (f' <a href="{esc(src)}" target="_blank" rel="nofollow noopener">{esc(_up.urlparse(src).netloc)} ↗</a>' if src else '') + '</p></section>')
 
 
 def holder_page(lang, fid, ver):
@@ -3619,6 +3662,7 @@ def holder_page(lang, fid, ver):
             f'<div class="ks"><span>{esc(t["c_sup"])}</span><b>{_hsup(h)}</b></div><div class="ks"><span>{esc(c["tk"])}</span><b data-p="{h["coin"]}">{price(METRICS[h["coin"]]["price"])}</b></div></div>'
             f'<p class="chips"><a class="chip" href="{aurl(lang, h["coin"])}">{icon(c)} {esc(t["coin"].format(**f))} →</a>'
             + (f'<a class="chip" href="{aurl(lang, st)}">{icon(A[st])} {esc(t["stock"].format(name=h["name"]))} →</a>' if st else '') + '</p>'
+            + holder_pnl(lang, h)
             + inv_analysis(lang, fid)
             + f'<p class="note">{esc(t["src"])}: <a href="{esc(h["src"])}" target="_blank" rel="nofollow noopener">{esc(_up.urlparse(h["src"]).netloc)} ↗</a>. {esc(INV[lang]["note"].split(". ")[-1])}</p>'
             f'<section class="section"><h2>🏦 {esc(t["h"])}</h2><div class="chips">{others}</div></section>')

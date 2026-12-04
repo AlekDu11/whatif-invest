@@ -1968,7 +1968,12 @@ if(innerWidth<640) $$('.fcols details').forEach(d=>d.open=false);
 /* ---------- big crypto holders (/investors/): value = coins held × live price ---------- */
 (function(){ const els=[...document.querySelectorAll('[data-hq]')]; if(!els.length) return; const BY=(window.WIX&&window.WIX.BYID)||{};
   const big=v=>v>=1e12?'$'+(v/1e12).toFixed(2)+'T':v>=1e9?'$'+(v/1e9).toFixed(2)+'B':v>=1e6?'$'+(v/1e6).toFixed(1)+'M':'$'+Math.round(v).toLocaleString('en-US');
-  const run=()=>els.forEach(el=>{ const a=BY[el.dataset.hc]; if(a&&a.pr) el.textContent=big(+el.dataset.hq*a.pr) });
+  const fp=(window.WIF&&window.WIF.fmtPct)||(x=>(x>=0?'+':'')+(x*100).toFixed(1)+'%');
+  const pn=[...document.querySelectorAll('[data-pnl]')], pw=[...document.querySelectorAll('[data-pnlw]')];
+  const run=()=>{ els.forEach(el=>{ const a=BY[el.dataset.hc]; if(a&&a.pr) el.textContent=big(+el.dataset.hq*a.pr) });
+    pn.forEach(el=>{ const a=BY[el.dataset.hc], avg=+el.dataset.avg; if(!(a&&a.pr&&avg)) return; const g=+el.dataset.pnl*(a.pr-avg), r=a.pr/avg-1;
+      el.className='pnl '+(r>=0?'good':'bad'); el.innerHTML='<b>'+(g>=0?'+':'−')+big(Math.abs(g))+'</b> <em>'+fp(r)+'</em>' });
+    pw.forEach(el=>{ const a=BY[el.dataset.hc], avg=+el.dataset.avg; if(!(a&&a.pr&&avg)) return; const q=a.pr/avg; el.style.width=Math.max(0,Math.min(q,2))/2*100+'%'; el.className=q>=1?'good':'bad' }) };
   run(); document.addEventListener('wi:tick',run);
 })();
 
