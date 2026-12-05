@@ -48,7 +48,7 @@ The hub /learn/ lists them by track and step; each lesson links to the next one.
 6. ✅ 2026-12-03 (how-a-stock-exchange-works, all 20 languages) How a stock exchange works: NYSE, Nasdaq and your local exchange, trading hours, tickers
 7. ✅ 2026-12-04 (what-is-market-cap, all 20 languages) Market capitalisation in plain words (link {lang}/largest-companies/)
 8. ✅ 2026-12-04 (pe-ratio-explained, all 20 languages) The P/E ratio simply: is a stock cheap or expensive?
-9. Revenue, profit, margin: how to read a company's results in 5 minutes
+9. ✅ 2026-12-05 (revenue-profit-margin-explained, all 20 languages) Revenue, profit, margin: how to read a company's results in 5 minutes
 10. Earnings season: what happens when a company reports (link {lang}/earnings-calendar/)
 11. Growth vs value stocks: the difference with real examples
 12. Stock splits and buybacks: what they change for you
@@ -69,7 +69,7 @@ The hub /learn/ lists them by track and step; each lesson links to the next one.
 5. ✅ 2026-12-03 (support-and-resistance, all 20 languages) Support and resistance: the simplest chart idea
 6. ✅ 2026-12-04 (moving-averages-explained, all 20 languages) Trend and moving averages (MA 50/200) without jargon
 7. ✅ 2026-12-04 (volume-and-rsi-explained, all 20 languages) Volume and RSI: two indicators a beginner can understand
-8. Position size and the 1% rule: how much to risk per trade
+8. ✅ 2026-12-05 (position-size-and-the-1-percent-rule, all 20 languages) Position size and the 1% rule: how much to risk per trade
 9. Stop-loss and take-profit: how to set them and common mistakes
 10. Leverage: what it is and why most people lose with it (regulator statistics, e.g. ESMA CFD warnings)
 11. Futures and perpetual contracts explained simply
