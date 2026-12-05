@@ -1,7 +1,7 @@
 ---
 title: Bitway (BTW) eenvoudig uitgelegd: stablecoin-"Earn"-kluizen op BNB Chain, een aanbod van 10 miljard en maandelijkse unlocks
 description: Bitway in gewone taal: de stablecoin-rendementskluizen en de eigen chain, waarvoor BTW dient, de lancering in 2026, maandelijkse unlocks, rivalen en risico's.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Bitway** is een cryptoproject dat "Earn"-kluizen (vaults) beheert: je stort dollar-stablecoins zoals USDT of USDC op BNB Chain, en professionele tradingdesks proberen daar rendement op te behalen. Het project bouwt ook een eigen Bitcoin-compatibele blockchain, en BTW is de token van dat netwerk. BTW wordt sinds maart 2026 verhandeld en is vandaag {{mcap:btw}} waard ({{rank:btw}} onder de cryptomunten).
@@ -29,7 +29,7 @@ Met BTW betaal je transactiekosten op de eigen chain van Bitway. Validators stak
 
 ## Het verhaal tot nu toe
 
-Het team, toen nog Side Protocol geheten, haalde in juli 2023 $1,5 miljoen op in een pre-seedronde bij onder meer HashKey Capital en KR1. In augustus 2025 veranderde het zijn naam in Bitway, dezelfde maand waarin het steun van YZi Labs aankondigde. In december 2025 hield Binance Wallet een Pre-TGE-verkoop (100 miljoen BTW voor $0,0005 per stuk) en een beloningscampagne van 300 miljoen BTW. In januari 2026 leidde TRON DAO een seedronde van $4,444 miljoen. BTW ging op 2 maart 2026 van start en steeg van minder dan een cent tot ongeveer $2,77 op 14 oktober 2026, geholpen door beloningscampagnes en short squeezes in futures. Daarna daalde de koers binnen een maand met ongeveer 80%, zonder dat er slecht nieuws over het project zelf werd gemeld.
+Het team, toen nog Side Protocol geheten, haalde in juli 2023 $1,5 miljoen op in een pre-seedronde bij onder meer HashKey Capital en KR1. In augustus 2025 veranderde het zijn naam in Bitway, dezelfde maand waarin het steun van YZi Labs aankondigde. In december 2025 hield Binance Wallet een Pre-TGE-verkoop (100 miljoen BTW voor $0,0005 per stuk) en een beloningscampagne van 300 miljoen BTW. In januari 2026 leidde TRON DAO een seedronde van $4,444 miljoen. BTW ging op 2 maart 2026 van start en steeg van minder dan een cent tot ongeveer $2,77 op 14 oktober 2026, geholpen door beloningscampagnes en short squeezes in futures. Daarna daalde de koers binnen een maand met ongeveer 80%, zonder dat er slecht nieuws over het project zelf werd gemeld. Vanaf half november 2026 herstelde de koers zich sterk en op 4 december 2026 zette BTW een nieuw record boven $ 3.
 
 ## Alternatieven
 

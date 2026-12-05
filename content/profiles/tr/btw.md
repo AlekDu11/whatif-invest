@@ -1,7 +1,7 @@
 ---
 title: Bitway (BTW) sade dille: BNB Chain'de stablecoin "Earn" kasaları, 10 milyar arz ve aylık kilit açılımları
 description: Bitway sade dille: stablecoin getiri kasaları ve kendi zinciri nasıl çalışır, BTW ne işe yarar, 2026 lansmanı, aylık kilit açılımları, rakipler ve riskler.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Bitway**, "Earn" kasaları işleten bir kripto projesidir: BNB Chain'de USDT veya USDC gibi dolar stablecoin'lerini yatırırsınız, profesyonel alım satım masaları da bunlar üzerinden getiri elde etmeye çalışır. Proje ayrıca Bitcoin uyumlu kendi blokzincirini geliştiriyor; BTW de bu ağın token'ı. BTW, Mart 2026'da işlem görmeye başladı ve bugün değeri {{mcap:btw}} (kripto paralar arasında {{rank:btw}}).
@@ -29,7 +29,7 @@ BTW, Bitway'in kendi zincirindeki işlem ücretlerini öder. Doğrulayıcılar b
 
 ## Hikâyesi
 
-O zamanki adıyla Side Protocol olan ekip, Temmuz 2023'te aralarında HashKey Capital ve KR1'in de bulunduğu yatırımcılardan 1,5 milyon dolarlık bir pre-seed turu topladı. Ağustos 2025'te adını Bitway olarak değiştirdi; aynı ay YZi Labs'in desteğini duyurdu. Aralık 2025'te Binance Wallet bir Pre-TGE satışı (tanesi 0,0005 dolardan 100 milyon BTW) ve 300 milyon BTW'lik bir ödül kampanyası düzenledi. Ocak 2026'da TRON DAO, 4,444 milyon dolarlık bir seed turuna liderlik etti. BTW 2 Mart 2026'da piyasaya çıktı ve ödül kampanyaları ile vadeli işlemlerdeki short squeeze'lerin de etkisiyle bir sentin altından 14 Ekim 2026'da yaklaşık 2,77 dolara tırmandı. Ardından, projeye özgü bir kötü haber bildirilmeden bir ay içinde yaklaşık %80 düştü.
+O zamanki adıyla Side Protocol olan ekip, Temmuz 2023'te aralarında HashKey Capital ve KR1'in de bulunduğu yatırımcılardan 1,5 milyon dolarlık bir pre-seed turu topladı. Ağustos 2025'te adını Bitway olarak değiştirdi; aynı ay YZi Labs'in desteğini duyurdu. Aralık 2025'te Binance Wallet bir Pre-TGE satışı (tanesi 0,0005 dolardan 100 milyon BTW) ve 300 milyon BTW'lik bir ödül kampanyası düzenledi. Ocak 2026'da TRON DAO, 4,444 milyon dolarlık bir seed turuna liderlik etti. BTW 2 Mart 2026'da piyasaya çıktı ve ödül kampanyaları ile vadeli işlemlerdeki short squeeze'lerin de etkisiyle bir sentin altından 14 Ekim 2026'da yaklaşık 2,77 dolara tırmandı. Ardından, projeye özgü bir kötü haber bildirilmeden bir ay içinde yaklaşık %80 düştü. Kasım 2026 ortasından itibaren sert bir toparlanma yaşadı ve 4 Aralık 2026'da 3 doların üzerinde yeni bir rekor kırdı.
 
 ## Alternatifler
 

@@ -1,7 +1,7 @@
 ---
 title: Bitway (BTW) sa simpleng paliwanag: mga stablecoin "Earn" vault sa BNB Chain, supply na 10 bilyon at buwanang unlock
 description: Bitway sa simpleng salita: ang stablecoin yield vault at sariling chain nito, gamit ng BTW, paglulunsad noong 2026, buwanang unlock, mga karibal at panganib.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 Ang **Bitway** ay isang crypto project na nagpapatakbo ng mga "Earn" vault: nagdedeposito ka ng dollar stablecoin gaya ng USDT o USDC sa BNB Chain, at sinusubukan ng mga propesyonal na trading desk na kumita ng yield mula rito. Gumagawa rin ito ng sarili nitong blockchain na compatible sa Bitcoin, at ang BTW ang token ng network na iyon. Nagsimulang ma-trade ang BTW noong Marso 2026 at {{mcap:btw}} ang halaga nito ngayon ({{rank:btw}} sa mga cryptocurrency).
@@ -29,7 +29,7 @@ Pambayad ang BTW ng transaction fee sa sariling chain ng Bitway. Nag-i-stake ng 
 
 ## Ang kuwento nito hanggang ngayon
 
-Ang team, na noon ay tinatawag na Side Protocol, ay nakalikom ng $1.5 milyong pre-seed round noong Hulyo 2023 mula sa mga investor kabilang ang HashKey Capital at KR1. Pinalitan nito ang pangalan sa Bitway noong Agosto 2025, sa parehong buwan na inanunsyo nito ang suporta ng YZi Labs. Noong Disyembre 2025, nagsagawa ang Binance Wallet ng Pre-TGE sale (100 milyong BTW sa halagang $0.0005 bawat isa) at isang reward campaign na 300 milyong BTW. Noong Enero 2026, pinangunahan ng TRON DAO ang isang $4.444 milyong seed round. Inilunsad ang BTW noong 2 Marso 2026 at umakyat mula sa mas mababa sa isang sentimo hanggang mga $2.77 noong 14 Oktubre 2026, sa tulong ng mga reward campaign at short squeeze sa futures. Pagkatapos, bumagsak ito nang mga 80% sa loob ng isang buwan, nang walang naiulat na masamang balita tungkol mismo sa proyekto.
+Ang team, na noon ay tinatawag na Side Protocol, ay nakalikom ng $1.5 milyong pre-seed round noong Hulyo 2023 mula sa mga investor kabilang ang HashKey Capital at KR1. Pinalitan nito ang pangalan sa Bitway noong Agosto 2025, sa parehong buwan na inanunsyo nito ang suporta ng YZi Labs. Noong Disyembre 2025, nagsagawa ang Binance Wallet ng Pre-TGE sale (100 milyong BTW sa halagang $0.0005 bawat isa) at isang reward campaign na 300 milyong BTW. Noong Enero 2026, pinangunahan ng TRON DAO ang isang $4.444 milyong seed round. Inilunsad ang BTW noong 2 Marso 2026 at umakyat mula sa mas mababa sa isang sentimo hanggang mga $2.77 noong 14 Oktubre 2026, sa tulong ng mga reward campaign at short squeeze sa futures. Pagkatapos, bumagsak ito nang mga 80% sa loob ng isang buwan, nang walang naiulat na masamang balita tungkol mismo sa proyekto. Mula kalagitnaan ng Nobyembre 2026, mabilis itong bumawi at nagtala ng bagong record na lampas $3 noong 4 Disyembre 2026.
 
 ## Mga alternatibo
 

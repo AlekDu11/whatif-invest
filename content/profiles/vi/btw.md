@@ -1,7 +1,7 @@
 ---
 title: Bitway (BTW) giải thích dễ hiểu: kho "Earn" stablecoin trên BNB Chain, tổng cung 10 tỷ và mở khóa hằng tháng
 description: Bitway bằng ngôn ngữ đơn giản: kho lợi suất stablecoin và chuỗi riêng, BTW dùng để làm gì, ra mắt năm 2026, mở khóa hằng tháng, đối thủ và rủi ro chính.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Bitway** là một dự án tiền mã hóa vận hành các kho "Earn" (vault): bạn gửi stablecoin neo theo đô la như USDT hoặc USDC trên BNB Chain, và các bàn giao dịch chuyên nghiệp tìm cách tạo lợi suất từ số tiền đó. Dự án cũng xây dựng blockchain riêng tương thích với Bitcoin, và BTW là token của mạng lưới này. BTW bắt đầu giao dịch từ tháng 3/2026 và hiện có vốn hóa {{mcap:btw}} ({{rank:btw}} trong các đồng tiền mã hóa).
@@ -29,7 +29,7 @@ BTW dùng để trả phí giao dịch trên chuỗi riêng của Bitway. Các v
 
 ## Câu chuyện của Bitway
 
-Đội ngũ, khi đó còn mang tên Side Protocol, đã huy động vòng pre-seed 1,5 triệu USD vào tháng 7/2023 từ các nhà đầu tư trong đó có HashKey Capital và KR1. Dự án đổi tên thành Bitway vào tháng 8/2025, cùng tháng công bố nhận hậu thuẫn từ YZi Labs. Tháng 12/2025, Binance Wallet tổ chức đợt bán Pre-TGE (100 triệu BTW với giá 0,0005 USD mỗi token) và một chiến dịch thưởng 300 triệu BTW. Tháng 1/2026, TRON DAO dẫn đầu vòng seed trị giá 4,444 triệu USD. BTW ra mắt ngày 2/3/2026 và tăng từ dưới một cent lên khoảng 2,77 USD vào ngày 14/10/2026, nhờ các chiến dịch thưởng và những đợt short squeeze trên thị trường hợp đồng tương lai. Sau đó giá giảm khoảng 80% trong vòng một tháng, mà không có tin xấu riêng nào về dự án được ghi nhận.
+Đội ngũ, khi đó còn mang tên Side Protocol, đã huy động vòng pre-seed 1,5 triệu USD vào tháng 7/2023 từ các nhà đầu tư trong đó có HashKey Capital và KR1. Dự án đổi tên thành Bitway vào tháng 8/2025, cùng tháng công bố nhận hậu thuẫn từ YZi Labs. Tháng 12/2025, Binance Wallet tổ chức đợt bán Pre-TGE (100 triệu BTW với giá 0,0005 USD mỗi token) và một chiến dịch thưởng 300 triệu BTW. Tháng 1/2026, TRON DAO dẫn đầu vòng seed trị giá 4,444 triệu USD. BTW ra mắt ngày 2/3/2026 và tăng từ dưới một cent lên khoảng 2,77 USD vào ngày 14/10/2026, nhờ các chiến dịch thưởng và những đợt short squeeze trên thị trường hợp đồng tương lai. Sau đó giá giảm khoảng 80% trong vòng một tháng, mà không có tin xấu riêng nào về dự án được ghi nhận. Từ giữa tháng 11/2026, giá bật tăng mạnh và lập kỷ lục mới trên 3 USD vào ngày 4/12/2026.
 
 ## Các lựa chọn thay thế
 

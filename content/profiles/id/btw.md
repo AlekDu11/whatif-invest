@@ -1,7 +1,7 @@
 ---
 title: Bitway (BTW) dijelaskan sederhana: vault "Earn" stablecoin di BNB Chain, pasokan 10 miliar dan pembukaan kunci bulanan
 description: Bitway dengan bahasa sederhana: vault imbal hasil stablecoin dan chain-nya, kegunaan BTW, peluncuran 2026, pembukaan kunci bulanan, pesaing dan risiko utama.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Bitway** adalah proyek kripto yang menjalankan vault "Earn": Anda menyetor stablecoin dolar seperti USDT atau USDC di BNB Chain, lalu meja trading profesional berusaha menghasilkan imbal hasil darinya. Proyek ini juga membangun blockchain sendiri yang kompatibel dengan Bitcoin, dan BTW adalah token jaringan tersebut. BTW mulai diperdagangkan pada Maret 2026 dan kini bernilai {{mcap:btw}} ({{rank:btw}} di antara mata uang kripto).
@@ -29,7 +29,7 @@ BTW dipakai untuk membayar biaya transaksi di chain milik Bitway. Validator mela
 
 ## Kisahnya sejauh ini
 
-Timnya, yang waktu itu bernama Side Protocol, mengumpulkan pendanaan pre-seed $1,5 juta pada Juli 2023 dari investor termasuk HashKey Capital dan KR1. Proyek berganti nama menjadi Bitway pada Agustus 2025, bulan yang sama saat mengumumkan dukungan dari YZi Labs. Pada Desember 2025, Binance Wallet menggelar penjualan Pre-TGE (100 juta BTW seharga $0,0005 per token) dan kampanye hadiah 300 juta BTW. Pada Januari 2026, TRON DAO memimpin putaran seed senilai $4,444 juta. BTW diluncurkan pada 2 Maret 2026 dan naik dari di bawah satu sen menjadi sekitar $2,77 pada 14 Oktober 2026, didorong kampanye hadiah dan short squeeze di pasar futures. Setelah itu harganya turun sekitar 80% dalam sebulan, tanpa ada kabar buruk khusus tentang proyeknya yang dilaporkan.
+Timnya, yang waktu itu bernama Side Protocol, mengumpulkan pendanaan pre-seed $1,5 juta pada Juli 2023 dari investor termasuk HashKey Capital dan KR1. Proyek berganti nama menjadi Bitway pada Agustus 2025, bulan yang sama saat mengumumkan dukungan dari YZi Labs. Pada Desember 2025, Binance Wallet menggelar penjualan Pre-TGE (100 juta BTW seharga $0,0005 per token) dan kampanye hadiah 300 juta BTW. Pada Januari 2026, TRON DAO memimpin putaran seed senilai $4,444 juta. BTW diluncurkan pada 2 Maret 2026 dan naik dari di bawah satu sen menjadi sekitar $2,77 pada 14 Oktober 2026, didorong kampanye hadiah dan short squeeze di pasar futures. Setelah itu harganya turun sekitar 80% dalam sebulan, tanpa ada kabar buruk khusus tentang proyeknya yang dilaporkan. Sejak pertengahan November 2026 harganya pulih tajam dan mencetak rekor baru di atas $3 pada 4 Desember 2026.
 
 ## Alternatif
 

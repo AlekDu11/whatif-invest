@@ -1,7 +1,7 @@
 ---
 title: Bitway (BTW) explicado fácil: bóvedas «Earn» de stablecoins en BNB Chain, 10.000 millones de tokens y desbloqueos mensuales
 description: Bitway en lenguaje sencillo: sus bóvedas de rendimiento en stablecoins y su propia cadena, para qué sirve BTW, el lanzamiento de 2026, desbloqueos y riesgos.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Bitway** es un proyecto cripto que gestiona bóvedas «Earn»: depositas stablecoins en dólares, como USDT o USDC, en BNB Chain, y mesas de trading profesionales intentan obtener un rendimiento con ellas. Además, construye su propia blockchain compatible con Bitcoin, y BTW es el token de esa red. BTW empezó a cotizar en marzo de 2026 y hoy vale {{mcap:btw}} ({{rank:btw}} entre las criptomonedas).
@@ -29,7 +29,7 @@ BTW paga las comisiones de las transacciones en la cadena propia de Bitway. Los 
 
 ## Su historia
 
-El equipo, entonces llamado Side Protocol, levantó una ronda pre-seed de 1,5 millones de dólares en julio de 2023 con inversores como HashKey Capital y KR1. En agosto de 2025 pasó a llamarse Bitway, el mismo mes en que anunció el respaldo de YZi Labs. En diciembre de 2025 Binance Wallet organizó una venta Pre-TGE (100 millones de BTW a 0,0005 $ cada uno) y una campaña de recompensas de 300 millones de BTW. En enero de 2026 TRON DAO lideró una ronda seed de 4,444 millones de dólares. BTW salió al mercado el 2 de marzo de 2026 y subió de menos de un centavo a unos 2,77 $ el 14 de octubre de 2026, impulsado por campañas de recompensas y short squeezes en futuros. Después cayó alrededor de un 80% en un mes, sin que se informara de ninguna mala noticia propia del proyecto.
+El equipo, entonces llamado Side Protocol, levantó una ronda pre-seed de 1,5 millones de dólares en julio de 2023 con inversores como HashKey Capital y KR1. En agosto de 2025 pasó a llamarse Bitway, el mismo mes en que anunció el respaldo de YZi Labs. En diciembre de 2025 Binance Wallet organizó una venta Pre-TGE (100 millones de BTW a 0,0005 $ cada uno) y una campaña de recompensas de 300 millones de BTW. En enero de 2026 TRON DAO lideró una ronda seed de 4,444 millones de dólares. BTW salió al mercado el 2 de marzo de 2026 y subió de menos de un centavo a unos 2,77 $ el 14 de octubre de 2026, impulsado por campañas de recompensas y short squeezes en futuros. Después cayó alrededor de un 80% en un mes, sin que se informara de ninguna mala noticia propia del proyecto. Desde mediados de noviembre de 2026 rebotó con fuerza y el 4 de diciembre de 2026 marcó un nuevo récord por encima de 3 $.
 
 ## Alternativas
 

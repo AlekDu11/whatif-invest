@@ -1,7 +1,7 @@
 ---
 title: Bitway (BTW) expliqué simplement : coffres « Earn » en stablecoins sur BNB Chain, 10 milliards de jetons et déblocages mensuels
 description: Bitway en clair : ses coffres de rendement en stablecoins et sa chaîne, à quoi sert le BTW, le lancement de 2026, les déblocages mensuels, rivaux et risques.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Bitway** est un projet crypto qui gère des coffres « Earn » : vous déposez des stablecoins adossés au dollar, comme l'USDT ou l'USDC, sur BNB Chain, et des desks de trading professionnels cherchent à en tirer un rendement. Le projet développe aussi sa propre blockchain compatible avec Bitcoin, dont le BTW est le jeton. Le BTW s'échange depuis mars 2026 et vaut {{mcap:btw}} aujourd'hui ({{rank:btw}} parmi les cryptomonnaies).
@@ -29,7 +29,7 @@ Le BTW paie les frais de transaction sur la chaîne de Bitway. Les validateurs i
 
 ## Son histoire
 
-L'équipe, qui s'appelait alors Side Protocol, a levé 1,5 million de dollars en pré-amorçage en juillet 2023 auprès d'investisseurs comme HashKey Capital et KR1. Elle a pris le nom de Bitway en août 2025, le mois où elle a annoncé le soutien de YZi Labs. En décembre 2025, Binance Wallet a organisé une vente Pre-TGE (100 millions de BTW à 0,0005 $ pièce) et une campagne de récompenses de 300 millions de BTW. En janvier 2026, TRON DAO a mené un tour d'amorçage de 4,444 millions de dollars. Le BTW a été lancé le 2 mars 2026 et est passé de moins d'un centime à environ 2,77 $ le 14 octobre 2026, porté par des campagnes de récompenses et des « short squeezes » sur les contrats à terme. Il a ensuite chuté d'environ 80 % en un mois, sans qu'aucune mauvaise nouvelle propre au projet n'ait été signalée.
+L'équipe, qui s'appelait alors Side Protocol, a levé 1,5 million de dollars en pré-amorçage en juillet 2023 auprès d'investisseurs comme HashKey Capital et KR1. Elle a pris le nom de Bitway en août 2025, le mois où elle a annoncé le soutien de YZi Labs. En décembre 2025, Binance Wallet a organisé une vente Pre-TGE (100 millions de BTW à 0,0005 $ pièce) et une campagne de récompenses de 300 millions de BTW. En janvier 2026, TRON DAO a mené un tour d'amorçage de 4,444 millions de dollars. Le BTW a été lancé le 2 mars 2026 et est passé de moins d'un centime à environ 2,77 $ le 14 octobre 2026, porté par des campagnes de récompenses et des « short squeezes » sur les contrats à terme. Il a ensuite chuté d'environ 80 % en un mois, sans qu'aucune mauvaise nouvelle propre au projet n'ait été signalée. À partir de la mi-novembre 2026, il a fortement rebondi et a établi un nouveau record au-dessus de 3 $ le 4 décembre 2026.
 
 ## Alternatives
 

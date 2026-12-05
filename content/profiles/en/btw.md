@@ -1,7 +1,7 @@
 ---
 title: Bitway (BTW) explained: stablecoin "Earn" vaults on BNB Chain, a 10 billion supply and monthly unlocks
 description: Bitway in plain language: how its stablecoin yield vaults and its own chain work, what BTW is for, the 2026 launch, monthly unlocks, rivals and the main risks.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Bitway** is a crypto project that runs "Earn" vaults: you deposit dollar stablecoins such as USDT or USDC on BNB Chain, and professional trading desks try to earn a yield on them. It also builds its own Bitcoin-compatible blockchain, and BTW is the token of that network. BTW started trading in March 2026 and is worth {{mcap:btw}} today ({{rank:btw}} among cryptocurrencies).
@@ -29,7 +29,7 @@ BTW pays transaction fees on Bitway's own chain. Validators stake BTW to secure 
 
 ## Its story so far
 
-The team, then called Side Protocol, raised a $1.5 million pre-seed round in July 2023 from investors including HashKey Capital and KR1. It renamed itself Bitway in August 2025, the same month it announced backing from YZi Labs. In December 2025 Binance Wallet ran a Pre-TGE sale (100 million BTW at $0.0005 each) and a 300 million BTW reward campaign. In January 2026 TRON DAO led a $4.444 million seed round. BTW launched on 2 March 2026 and climbed from under one cent to about $2.77 on 14 October 2026, helped by reward campaigns and short squeezes in futures. It then fell about 80% within a month, with no project-specific bad news reported.
+The team, then called Side Protocol, raised a $1.5 million pre-seed round in July 2023 from investors including HashKey Capital and KR1. It renamed itself Bitway in August 2025, the same month it announced backing from YZi Labs. In December 2025 Binance Wallet ran a Pre-TGE sale (100 million BTW at $0.0005 each) and a 300 million BTW reward campaign. In January 2026 TRON DAO led a $4.444 million seed round. BTW launched on 2 March 2026 and climbed from under one cent to about $2.77 on 14 October 2026, helped by reward campaigns and short squeezes in futures. It then fell about 80% within a month, with no project-specific bad news reported. From mid-November 2026 it rebounded sharply and set a new record above $3 on 4 December 2026.
 
 ## Alternatives
 
