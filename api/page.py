@@ -9,6 +9,7 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 from http.server import BaseHTTPRequestHandler
 from urllib.parse import parse_qs, unquote, urlparse
@@ -22,6 +23,63 @@ SECTIONS = {'blog', 'news', 'converter', 'compare', 'categories', 'crypto-exchan
 LANGS = set(build.ORDER)   # uk/en too: since 2026-11-22 their incomplete (noindex) pages are not static files either
 _VER = {}
 _404 = {}
+RAW = 'https://raw.githubusercontent.com/AlekDu11/whatif-invest/main/'
+_FEED = {}   # {'t': fetched at, 'i': data/feed/index.json}
+
+
+def feed_index():
+    """data/feed/index.json from GitHub (made by scripts/feed.py on every content push), cached 2 min per instance."""
+    import time
+    if _FEED.get('i') is None or time.time() - _FEED.get('t', 0) > 120:
+        try:
+            with urllib.request.urlopen(RAW + 'data/feed/index.json', timeout=4) as r:
+                _FEED['i'] = json.loads(r.read())
+            _FEED['t'] = time.time()
+        except Exception as e:
+            print('feed index failed', repr(e))
+            return _FEED.get('i') or {}
+    return _FEED['i']
+
+
+_cover0 = build.cover
+
+
+def _cover(kind, lang, slug):   # covers of posts newer than the deploy are not in the bundle → GitHub copy
+    c = _cover0(kind, lang, slug)
+    if c:
+        return c
+    langs = (feed_index().get(kind) or {}).get(slug) or {}
+    for lg in (lang, 'en'):
+        if langs.get(lg):   # served from GitHub by the /assets/covers/ rewrite in vercel.json until the deploy copies it
+            return f'/assets/covers/{kind}/{langs[lg].split("/covers/")[1].split("/", 1)[1]}' if '/covers/' in langs[lg] else None
+    return None
+
+
+build.cover = _cover
+
+
+def fresh_post(kind, lang, slug):
+    """Owner 2026-12-05: new articles/news must work at their real URL (indexable) without a deploy.
+    Fetches content/<kind>/<lang>/<slug>.md from GitHub and adds it to build.POSTS/NEWS; other languages of the
+    same post get light placeholders so hreflang links are complete. Returns True when the post can be rendered."""
+    src = build.POSTS if kind == 'blog' else build.NEWS
+    have = (src.get(lang) or {}).get(slug)
+    if have and not have.get('_stub'):
+        return True
+    langs = (feed_index().get(kind) or {}).get(slug)
+    if not langs or lang not in langs:
+        return False
+    try:
+        with urllib.request.urlopen(f'{RAW}content/{kind}/{lang}/{urllib.parse.quote(slug)}.md', timeout=4) as r:
+            meta = build.parse_post(r.read().decode('utf-8'))
+    except Exception as e:
+        print('fresh post failed', kind, lang, slug, repr(e))
+        return False
+    src.setdefault(lang, {})[slug] = meta
+    for lg in langs:
+        if lg != lang and slug not in src.setdefault(lg, {}):
+            src[lg][slug] = dict(meta, _stub=1)
+    return True
 
 
 def ver(host):
@@ -81,6 +139,20 @@ class handler(BaseHTTPRequestHandler):
             self.wfile.write(body)
             return
         sub = unquote((q.get('b') or [''])[0]).lower()
+        if lang in LANGS and aid in ('blog', 'news') and sub and fresh_post(aid, lang, sub):
+            try:
+                build.set_numfmt(lang)
+                body = (build.blog_post if aid == 'blog' else build.news_article)(lang, sub, ver(host)).encode('utf-8')
+                self.send_response(200)
+                self.send_header('Content-Type', 'text/html; charset=utf-8')
+                self.send_header('Cache-Control', 'public, max-age=0, must-revalidate')
+                self.send_header('CDN-Cache-Control', 'public, s-maxage=600, stale-while-revalidate=3600')
+                self.send_header('X-Rendered', 'on-demand-post')
+                self.end_headers()
+                self.wfile.write(body)
+                return
+            except Exception as e:
+                print('post render failed', lang, aid, sub, repr(e))
         loc = None   # old URLs Google still crawls (Search Console 404 report, 2026-11-26) → closest live page, never a 404
         if lang in LANGS and sub:
             if aid in build.A and sub in build.SM_KINDS:      # stock metric page that left the top list → the stock page
@@ -90,9 +162,10 @@ class handler(BaseHTTPRequestHandler):
         elif lang in LANGS and aid in LEGACY:
             loc = build.url(lang, LEGACY[aid])
         if loc:
-            self.send_response(301)
+            fresh = aid in ('blog', 'news')
+            self.send_response(302 if fresh else 301)
             self.send_header('Location', loc)
-            self.send_header('CDN-Cache-Control', 'public, s-maxage=86400')
+            self.send_header('CDN-Cache-Control', 'public, s-maxage=' + ('120' if fresh else '86400'))
             self.end_headers()
             return
         if lang in LANGS and 0 < len(aid) <= 80 and '/' not in aid and aid in build.A and not sub:   # ids can be non-Latin (Chinese memecoins)

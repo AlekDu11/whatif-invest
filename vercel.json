@@ -164,6 +164,10 @@
   ],
   "rewrites": [
     {
+      "source": "/assets/covers/:path*",
+      "destination": "https://raw.githubusercontent.com/AlekDu11/whatif-invest/main/content/covers/:path*"
+    },
+    {
       "source": "/v/:ch/:vid",
       "destination": "/api/v?ch=:ch&vid=:vid"
     },

@@ -21,6 +21,7 @@ RAW = 'https://raw.githubusercontent.com/AlekDu11/whatif-invest/main/content/cov
 out_dir = os.path.join(ROOT, 'data', 'feed')
 os.makedirs(out_dir, exist_ok=True)
 langs = set(B.POSTS) | set(B.NEWS)
+INDEX = {'news': {}, 'blog': {}}   # kind -> slug -> {lang: cover url or ''}: lets api/page.py serve real post URLs before the next deploy
 for lang in sorted(langs):
     if lang not in B.TR:
         continue
@@ -42,6 +43,7 @@ for lang in sorted(langs):
             except Exception as e:   # one bad post must not stop the feed
                 print(f'  {lang}/{kind}/{slug}: {e}', file=sys.stderr)
                 continue
+            INDEX[kind].setdefault(slug, {})[lang] = cv or ''
             items.append(dict(k=kind, s=slug, t=B.post_meta_title(m, lang), d=d, c=m.get('category', ''),
                               g=[x.strip() for x in (m.get('tags') or '').split(',') if x.strip()],
                               x=B.post_meta_title(dict(title=m.get('description', '')), lang), cv=cv, h=html))
@@ -61,3 +63,5 @@ for lang in sorted(langs):
     json.dump({'u': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M'), 'items': items},
               open(os.path.join(out_dir, lang + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f'{lang}: {len(items)} items')
+json.dump(INDEX, open(os.path.join(out_dir, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+print('index:', sum(len(v) for v in INDEX.values()), 'posts')

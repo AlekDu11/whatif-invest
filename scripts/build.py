@@ -5636,20 +5636,24 @@ def load_posts(sub='blog'):
         for fn in sorted(os.listdir(os.path.join(root, lang))):
             if not fn.endswith('.md'):
                 continue
-            raw = open(os.path.join(root, lang, fn), encoding='utf-8').read()
-            meta, body = {}, raw
-            if raw.startswith('---'):
-                head, body = raw[3:].split('\n---', 1)
-                for line in head.strip().splitlines():
-                    k, _, v = line.partition(':')
-                    v = v.strip()
-                    if len(v) > 1 and v[0] == v[-1] and v[0] in '"\'':   # YAML-style quoted value
-                        v = v[1:-1]
-                    meta[k.strip()] = v
-            meta['assets'] = [x.strip() for x in meta.get('assets', '').split(',') if x.strip() in A]
-            meta['body'] = body.strip()
-            posts.setdefault(lang, {})[fn[:-3]] = meta
+            posts.setdefault(lang, {})[fn[:-3]] = parse_post(open(os.path.join(root, lang, fn), encoding='utf-8').read())
     return posts
+
+
+def parse_post(raw):
+    """Markdown file with front matter -> meta dict (+ 'assets' list, 'body'). Also used by api/page.py for posts newer than the deploy."""
+    meta, body = {}, raw
+    if raw.startswith('---'):
+        head, body = raw[3:].split('\n---', 1)
+        for line in head.strip().splitlines():
+            k, _, v = line.partition(':')
+            v = v.strip()
+            if len(v) > 1 and v[0] == v[-1] and v[0] in '"\'':   # YAML-style quoted value
+                v = v[1:-1]
+            meta[k.strip()] = v
+    meta['assets'] = [x.strip() for x in meta.get('assets', '').split(',') if x.strip() in A]
+    meta['body'] = body.strip()
+    return meta
 
 
 POSTS = load_posts()

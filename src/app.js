@@ -1623,7 +1623,7 @@ if(innerWidth<640) $$('.fcols details').forEach(d=>d.open=false);
   const nl=/\/news\/$/.test(location.pathname)?document.querySelector('.nlist.own'):null, posts=document.querySelector('.posts[data-per]'), rd=document.getElementById('reader');
   if(!nl&&!posts&&!rd) return;
   const esc2=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const rurl=r=>`${P}/read/?k=${r.k}&s=${encodeURIComponent(r.s)}`;
+  const rurl=r=>`${P}/${r.k}/${encodeURIComponent(r.s)}/`;   // 2026-12-05: real URL works before the deploy (api/page.py fresh_post)
   fetch(RAW+L+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(F=>{ if(!F) return; const items=F.items||[];
     if(nl){ const have=new Set([...nl.querySelectorAll('a.nrow')].map(a=>a.getAttribute('href')));
       const tags=(PAGE.news&&PAGE.news.tags)||{};
@@ -1759,7 +1759,7 @@ if(innerWidth<640) $$('.fcols details').forEach(d=>d.open=false);
     const have=new Set([...nl.querySelectorAll('a.nrow')].map(a=>a.getAttribute('href')));
     const fresh=(F.items||[]).filter(r=>r.k==='news'&&!have.has(`${P}/news/${r.s}/`)).sort((x,y)=>(y.d||'').localeCompare(x.d||'')).slice(0,4);
     if(!fresh.length) return;
-    nl.insertAdjacentHTML('afterbegin',fresh.map(r=>`<a class="nrow fresh" href="${P}/read/?k=news&s=${encodeURIComponent(r.s)}"><span class="ntx"><b>${esc(r.t)}</b><span class="muted">WhatIfStack · <time data-t="${esc(r.d)}">${esc(r.d)}</time> ${(r.g||[]).filter(g=>tags[g]).map(g=>`<i class="badge">${esc(tags[g])}</i>`).join(' ')}</span></span></a>`).join(''));
+    nl.insertAdjacentHTML('afterbegin',fresh.map(r=>`<a class="nrow fresh" href="${P}/news/${encodeURIComponent(r.s)}/"><span class="ntx"><b>${esc(r.t)}</b><span class="muted">WhatIfStack · <time data-t="${esc(r.d)}">${esc(r.d)}</time> ${(r.g||[]).filter(g=>tags[g]).map(g=>`<i class="badge">${esc(tags[g])}</i>`).join(' ')}</span></span></a>`).join(''));
     [...nl.querySelectorAll('a.nrow')].slice(4).forEach(a=>a.remove());
   }).catch(()=>{});
 })();
