@@ -12886,5 +12886,23 @@
 "yahoo": "TTAN",
 "name": "ServiceTitan",
 "cat": "stock"
+},
+{
+"tk": "MOD",
+"yahoo": "MOD",
+"name": "Modexus Solutions",
+"cat": "stock"
+},
+{
+"tk": "FRHC",
+"yahoo": "FRHC",
+"name": "Freedom Holding",
+"cat": "stock"
+},
+{
+"tk": "LNG",
+"yahoo": "LNG",
+"name": "Cheniere Energy",
+"cat": "stock"
 }
 ]
