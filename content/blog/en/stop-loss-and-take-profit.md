@@ -6,7 +6,7 @@ category: learn
 track: trading
 step: 9
 assets: btc, spy
-stat: 1 : 2
+stat: "1 : 2"
 stat_label: risk-to-reward example — risk $20 to aim for $40; then you can be wrong 2 trades out of 3 and still break even (before fees)
 ---
 **What are stop-loss and take-profit?** A **stop-loss** is an order that sells automatically if the price falls to a level you chose, so a bad trade costs only what you planned. A **take-profit** is an order that sells automatically when the price rises to your target, so a gain is locked in without you watching the screen. Set both **at the moment you open the trade**, not later.
