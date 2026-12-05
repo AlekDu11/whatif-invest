@@ -1,7 +1,7 @@
 ---
 title: Automatic Data Processing (ADP) stock: the payroll giant and its $21.9 billion fiscal 2026
 description: ADP in plain language: $21.9 billion of revenue in fiscal 2026, 1.1 million clients, 52 years of dividend raises, the risks and what regular buyers should know.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Automatic Data Processing (ADP)** runs payroll, taxes, benefits and HR paperwork for more than 1.1 million employers in over 140 countries. Companies pay it a fee for every employee it handles, and ADP also earns interest on the billions of dollars of wages and taxes it holds for a few days before paying them out. In fiscal 2026 (to 30 June) revenue reached $21.9 billion, and in November 2026 the company raised its dividend for the 52nd year in a row.
@@ -34,7 +34,7 @@ ADP raised its fiscal 2027 outlook: revenue growth of about 6% (from 5–6%) and
 
 ADP was founded in New Jersey in 1949 as a payroll service and is still based there, in Roseland. For decades it was one of the steadiest stocks in the S&P 500: earnings and the dividend grew almost every year, and the share price rose through most of the 2010s and early 2020s. The shares set a monthly closing record in May 2025.
 
-Then came a sharp fall. US hiring slowed through 2025 and 2026, which means fewer paychecks for ADP to process, and investors began to worry that AI could reduce the number of workers companies need or let cheaper software replace parts of ADP's service. On 25 March 2026 the stock touched about $201.50, its lowest since April 2023 and about a third lower than a year earlier. The mood turned after fiscal 2026 results on 29 July 2026 beat analysts' estimates, with management pointing to AI-driven efficiency and a margin outlook of 70–90 basis points of expansion; the shares jumped and kept recovering into the autumn. Maria Black has been CEO since 2023.
+Then came a sharp fall. US hiring slowed through 2025 and 2026, which means fewer paychecks for ADP to process, and investors began to worry that AI could reduce the number of workers companies need or let cheaper software replace parts of ADP's service. On 25 March 2026 the stock touched about $201.50, its lowest since April 2023 and about a third lower than a year earlier. The mood turned after fiscal 2026 results on 29 July 2026 beat analysts' estimates, with management pointing to AI-driven efficiency and a margin outlook of 70–90 basis points of expansion; the shares jumped and kept recovering into the autumn. Maria Black has been CEO since 2023. In November 2026 the shares closed a month above the May 2025 level for the first time, setting a new monthly closing record.
 
 ## Competitors
 

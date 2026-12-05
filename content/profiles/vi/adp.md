@@ -1,7 +1,7 @@
 ---
 title: Cổ phiếu Automatic Data Processing (ADP): gã khổng lồ trả lương và 21,9 tỷ USD năm tài chính 2026
 description: ADP bằng ngôn ngữ đơn giản: doanh thu 21,9 tỷ USD năm tài chính 2026, 1,1 triệu khách hàng, 52 năm tăng cổ tức, rủi ro và điều người mua định kỳ cần biết.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Automatic Data Processing (ADP)** lo bảng lương, thuế, phúc lợi và giấy tờ nhân sự cho hơn 1,1 triệu doanh nghiệp tại hơn 140 quốc gia. Các công ty trả phí cho mỗi nhân viên mà ADP xử lý, và ADP còn kiếm lãi từ hàng tỷ USD tiền lương và tiền thuế mà hãng giữ vài ngày trước khi chi trả. Trong năm tài chính 2026 (kết thúc ngày 30/6), doanh thu đạt 21,9 tỷ USD, và tháng 11/2026 công ty tăng cổ tức năm thứ 52 liên tiếp.
@@ -34,7 +34,7 @@ ADP nâng dự báo năm tài chính 2027: doanh thu tăng khoảng 6% (trước
 
 ADP được thành lập ở New Jersey năm 1949 như một dịch vụ tính lương và đến nay vẫn đặt trụ sở tại đó, ở Roseland. Trong nhiều thập kỷ, đây là một trong những cổ phiếu ổn định nhất S&P 500: lợi nhuận và cổ tức tăng gần như mỗi năm, giá cổ phiếu đi lên trong phần lớn thập niên 2010 và đầu thập niên 2020. Cổ phiếu lập kỷ lục giá đóng cửa tháng vào tháng 5/2025.
 
-Sau đó là một cú giảm mạnh. Tốc độ tuyển dụng ở Mỹ chậm lại trong suốt 2025 và 2026, nghĩa là ADP có ít phiếu lương hơn để xử lý, và nhà đầu tư bắt đầu lo AI có thể làm giảm số lao động mà các công ty cần hoặc giúp phần mềm rẻ hơn thay thế một phần dịch vụ của ADP. Ngày 25/3/2026, cổ phiếu chạm khoảng 201,50 USD, thấp nhất kể từ tháng 4/2023 và thấp hơn khoảng một phần ba so với một năm trước. Tâm lý đảo chiều sau khi kết quả năm tài chính 2026 công bố ngày 29/7/2026 vượt dự báo của giới phân tích, với ban lãnh đạo nhấn mạnh hiệu quả nhờ AI và dự báo biên lợi nhuận mở rộng 70–90 điểm cơ bản; cổ phiếu bật tăng và tiếp tục hồi phục đến mùa thu. Maria Black làm CEO từ năm 2023.
+Sau đó là một cú giảm mạnh. Tốc độ tuyển dụng ở Mỹ chậm lại trong suốt 2025 và 2026, nghĩa là ADP có ít phiếu lương hơn để xử lý, và nhà đầu tư bắt đầu lo AI có thể làm giảm số lao động mà các công ty cần hoặc giúp phần mềm rẻ hơn thay thế một phần dịch vụ của ADP. Ngày 25/3/2026, cổ phiếu chạm khoảng 201,50 USD, thấp nhất kể từ tháng 4/2023 và thấp hơn khoảng một phần ba so với một năm trước. Tâm lý đảo chiều sau khi kết quả năm tài chính 2026 công bố ngày 29/7/2026 vượt dự báo của giới phân tích, với ban lãnh đạo nhấn mạnh hiệu quả nhờ AI và dự báo biên lợi nhuận mở rộng 70–90 điểm cơ bản; cổ phiếu bật tăng và tiếp tục hồi phục đến mùa thu. Maria Black làm CEO từ năm 2023. Tháng 11/2026, lần đầu tiên cổ phiếu đóng cửa tháng cao hơn mức của tháng 5/2025, lập kỷ lục giá đóng cửa tháng mới.
 
 ## Đối thủ
 

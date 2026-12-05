@@ -1,7 +1,7 @@
 ---
 title: Automatic Data Processing (ADP): gigant obsługi płac i jego 21,9 mld $ przychodu w roku obrotowym 2026
 description: ADP w prostych słowach: 21,9 mld $ przychodu w roku obrotowym 2026, 1,1 mln klientów, 52 lata podwyżek dywidendy, ryzyka i co wiedzieć, kupując regularnie.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Automatic Data Processing (ADP)** prowadzi listy płac, rozlicza podatki, świadczenia i dokumenty kadrowe dla ponad 1,1 mln pracodawców w ponad 140 krajach. Firmy płacą jej opłatę za każdego obsługiwanego pracownika, a ADP zarabia też odsetki od miliardów dolarów wynagrodzeń i podatków, które przez kilka dni trzyma u siebie, zanim je wypłaci. W roku obrotowym 2026 (do 30 czerwca) przychody sięgnęły 21,9 mld $, a w listopadzie 2026 roku spółka podniosła dywidendę po raz 52. rok z rzędu.
@@ -34,7 +34,7 @@ ADP podniosła prognozę na rok obrotowy 2027: wzrost przychodów o ok. 6% (wcze
 
 ADP powstała w 1949 roku w New Jersey jako usługa obsługi płac i nadal ma tam siedzibę, w Roseland. Przez dziesięciolecia była jedną z najstabilniejszych spółek w S&P 500: zysk i dywidenda rosły niemal co roku, a kurs szedł w górę przez większość lat 2010. i początku lat 2020. Rekord miesięcznego zamknięcia akcje ustanowiły w maju 2025 roku.
 
-Potem przyszedł ostry spadek. Zatrudnianie w USA zwolniło w latach 2025–2026, co oznacza mniej wypłat do obsłużenia przez ADP, a inwestorzy zaczęli się obawiać, że AI zmniejszy liczbę pracowników potrzebnych firmom albo pozwoli tańszemu oprogramowaniu zastąpić część usług ADP. 25 marca 2026 roku kurs dotknął ok. 201,50 $, najniższego poziomu od kwietnia 2023 roku i mniej więcej o jedną trzecią niższego niż rok wcześniej. Nastroje odwróciły się, gdy wyniki za rok obrotowy 2026, opublikowane 29 lipca 2026 roku, przebiły szacunki analityków, a zarząd wskazał na efektywność dzięki AI i prognozę poprawy marży o 70–90 punktów bazowych; kurs podskoczył i odbijał dalej aż do jesieni. Od 2023 roku prezesem jest Maria Black.
+Potem przyszedł ostry spadek. Zatrudnianie w USA zwolniło w latach 2025–2026, co oznacza mniej wypłat do obsłużenia przez ADP, a inwestorzy zaczęli się obawiać, że AI zmniejszy liczbę pracowników potrzebnych firmom albo pozwoli tańszemu oprogramowaniu zastąpić część usług ADP. 25 marca 2026 roku kurs dotknął ok. 201,50 $, najniższego poziomu od kwietnia 2023 roku i mniej więcej o jedną trzecią niższego niż rok wcześniej. Nastroje odwróciły się, gdy wyniki za rok obrotowy 2026, opublikowane 29 lipca 2026 roku, przebiły szacunki analityków, a zarząd wskazał na efektywność dzięki AI i prognozę poprawy marży o 70–90 punktów bazowych; kurs podskoczył i odbijał dalej aż do jesieni. Od 2023 roku prezesem jest Maria Black. W listopadzie 2026 roku akcje po raz pierwszy zamknęły miesiąc powyżej poziomu z maja 2025 roku, ustanawiając nowy rekord miesięcznego zamknięcia.
 
 ## Konkurenci
 

@@ -1,7 +1,7 @@
 ---
 title: Automatic Data Processing (ADP): de salarisreus en zijn $21,9 miljard omzet in boekjaar 2026
 description: ADP in gewone taal: $21,9 miljard omzet in boekjaar 2026, 1,1 miljoen klanten, 52 jaar dividendverhoging, risico's en wat je moet weten als je regelmatig koopt.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Automatic Data Processing (ADP)** verzorgt de salarisadministratie, belastingen, secundaire arbeidsvoorwaarden en personeelspapieren voor meer dan 1,1 miljoen werkgevers in ruim 140 landen. Bedrijven betalen een vergoeding per werknemer die ADP verwerkt, en ADP verdient daarnaast rente op de miljarden dollars aan lonen en belastingen die het een paar dagen aanhoudt voordat ze worden uitbetaald. In boekjaar 2026 (tot 30 juni) bereikte de omzet $21,9 miljard, en in november 2026 verhoogde het bedrijf het dividend voor het 52e jaar op rij.
@@ -34,7 +34,7 @@ ADP verhoogde de verwachting voor boekjaar 2027: omzetgroei van ongeveer 6% (eer
 
 ADP werd in 1949 in New Jersey opgericht als salarisdienst en heeft daar nog altijd het hoofdkantoor, in Roseland. Decennialang was het een van de stabielste aandelen in de S&P 500: winst en dividend groeiden bijna elk jaar, en de koers steeg het grootste deel van de jaren 2010 en het begin van de jaren 2020. Het aandeel zette in mei 2025 een record op basis van het maandelijkse slot.
 
-Daarna volgde een scherpe daling. Het aannemen van personeel in de VS vertraagde in 2025 en 2026, wat minder loonstroken betekent voor ADP om te verwerken, en beleggers begonnen te vrezen dat AI het aantal werknemers dat bedrijven nodig hebben zou verminderen, of goedkopere software delen van de dienstverlening van ADP zou laten overnemen. Op 25 maart 2026 zakte het aandeel naar ongeveer $201,50, het laagste niveau sinds april 2023 en zo'n derde lager dan een jaar eerder. De stemming sloeg om toen de cijfers over boekjaar 2026 op 29 juli 2026 de verwachtingen van analisten overtroffen; het management wees op efficiëntie dankzij AI en een verwachte margeverbetering van 70–90 basispunten. Het aandeel sprong omhoog en bleef herstellen tot in het najaar. Maria Black is sinds 2023 CEO.
+Daarna volgde een scherpe daling. Het aannemen van personeel in de VS vertraagde in 2025 en 2026, wat minder loonstroken betekent voor ADP om te verwerken, en beleggers begonnen te vrezen dat AI het aantal werknemers dat bedrijven nodig hebben zou verminderen, of goedkopere software delen van de dienstverlening van ADP zou laten overnemen. Op 25 maart 2026 zakte het aandeel naar ongeveer $201,50, het laagste niveau sinds april 2023 en zo'n derde lager dan een jaar eerder. De stemming sloeg om toen de cijfers over boekjaar 2026 op 29 juli 2026 de verwachtingen van analisten overtroffen; het management wees op efficiëntie dankzij AI en een verwachte margeverbetering van 70–90 basispunten. Het aandeel sprong omhoog en bleef herstellen tot in het najaar. Maria Black is sinds 2023 CEO. In november 2026 sloot het aandeel voor het eerst een maand boven het niveau van mei 2025 en zette zo een nieuw record op basis van het maandelijkse slot.
 
 ## Concurrenten
 

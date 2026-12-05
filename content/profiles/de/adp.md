@@ -1,7 +1,7 @@
 ---
 title: Automatic Data Processing (ADP) Aktie: der Lohnabrechnungs-Riese und sein Geschäftsjahr 2026 mit 21,9 Mrd. $ Umsatz
 description: ADP einfach erklärt: 21,9 Mrd. $ Umsatz im Geschäftsjahr 2026, 1,1 Mio. Kunden, 52 Jahre steigende Dividende, Risiken und was regelmäßige Käufer wissen sollten.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Automatic Data Processing (ADP)** erledigt Lohnabrechnung, Steuern, Sozialleistungen und Personalpapierkram für mehr als 1,1 Millionen Arbeitgeber in über 140 Ländern. Unternehmen zahlen für jeden betreuten Mitarbeiter eine Gebühr, und ADP verdient zusätzlich Zinsen auf die Milliarden Dollar an Löhnen und Steuern, die es einige Tage hält, bevor sie ausgezahlt werden. Im Geschäftsjahr 2026 (bis 30. Juni) erreichte der Umsatz 21,9 Mrd. $, und im November 2026 erhöhte das Unternehmen seine Dividende im 52. Jahr in Folge.
@@ -34,7 +34,7 @@ ADP hob die Prognose für das Geschäftsjahr 2027 an: Umsatzwachstum von etwa 6 
 
 ADP wurde 1949 in New Jersey als Lohnabrechnungsdienst gegründet und hat seinen Sitz bis heute dort, in Roseland. Jahrzehntelang war es eine der beständigsten Aktien im S&P 500: Gewinn und Dividende wuchsen fast jedes Jahr, und der Kurs stieg in den meisten Jahren der 2010er und frühen 2020er. Ihren Rekord beim Monatsschlusskurs erreichte die Aktie im Mai 2025.
 
-Dann kam ein scharfer Absturz. Die Einstellungen in den USA verlangsamten sich 2025 und 2026, was weniger Gehaltsabrechnungen für ADP bedeutet, und Anleger fürchteten, dass KI die Zahl der benötigten Arbeitskräfte senken oder billigere Software Teile des ADP-Angebots ersetzen könnte. Am 25. März 2026 fiel die Aktie auf rund 201,50 $, den tiefsten Stand seit April 2023 und etwa ein Drittel unter dem Vorjahreswert. Die Stimmung drehte, als die Zahlen zum Geschäftsjahr 2026 am 29. Juli 2026 die Schätzungen der Analysten übertrafen; das Management verwies auf KI-getriebene Effizienz und eine Margenausweitung von 70–90 Basispunkten. Die Aktie sprang nach oben und erholte sich bis in den Herbst weiter. Maria Black ist seit 2023 CEO.
+Dann kam ein scharfer Absturz. Die Einstellungen in den USA verlangsamten sich 2025 und 2026, was weniger Gehaltsabrechnungen für ADP bedeutet, und Anleger fürchteten, dass KI die Zahl der benötigten Arbeitskräfte senken oder billigere Software Teile des ADP-Angebots ersetzen könnte. Am 25. März 2026 fiel die Aktie auf rund 201,50 $, den tiefsten Stand seit April 2023 und etwa ein Drittel unter dem Vorjahreswert. Die Stimmung drehte, als die Zahlen zum Geschäftsjahr 2026 am 29. Juli 2026 die Schätzungen der Analysten übertrafen; das Management verwies auf KI-getriebene Effizienz und eine Margenausweitung von 70–90 Basispunkten. Die Aktie sprang nach oben und erholte sich bis in den Herbst weiter. Maria Black ist seit 2023 CEO. Im November 2026 schloss die Aktie erstmals einen Monat über dem Niveau vom Mai 2025 und stellte damit einen neuen Rekord beim Monatsschlusskurs auf.
 
 ## Konkurrenten
 

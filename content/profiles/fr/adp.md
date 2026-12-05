@@ -1,7 +1,7 @@
 ---
 title: Automatic Data Processing (ADP) : le géant de la paie et ses 21,9 Md$ de chiffre d'affaires sur l'exercice 2026
 description: ADP en clair : 21,9 Md$ de chiffre d'affaires sur l'exercice 2026, 1,1 million de clients, 52 ans de hausse du dividende, les risques et ce qu'il faut savoir.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Automatic Data Processing (ADP)** gère la paie, les impôts, les avantages sociaux et la paperasse RH de plus de 1,1 million d'employeurs dans plus de 140 pays. Les entreprises lui versent des frais pour chaque salarié traité, et ADP gagne aussi des intérêts sur les milliards de dollars de salaires et d'impôts qu'elle conserve quelques jours avant de les reverser. Sur l'exercice 2026 (clos le 30 juin), le chiffre d'affaires a atteint 21,9 Md$, et en novembre 2026 l'entreprise a relevé son dividende pour la 52e année consécutive.
@@ -34,7 +34,7 @@ ADP a relevé ses prévisions pour l'exercice 2027 : croissance du chiffre d'aff
 
 ADP a été fondée dans le New Jersey en 1949 comme service de paie et y a toujours son siège, à Roseland. Pendant des décennies, elle a été l'une des valeurs les plus régulières du S&P 500 : bénéfices et dividende progressaient presque chaque année, et le cours a monté pendant la majeure partie des années 2010 et du début des années 2020. L'action a établi son record de clôture mensuelle en mai 2025.
 
-Puis est venue une forte chute. Les embauches aux États-Unis ont ralenti en 2025 et 2026, ce qui signifie moins de fiches de paie à traiter pour ADP, et les investisseurs ont commencé à craindre que l'IA réduise le nombre de salariés dont les entreprises ont besoin ou permette à des logiciels moins chers de remplacer une partie du service d'ADP. Le 25 mars 2026, l'action a touché environ 201,50 $, son plus bas depuis avril 2023, soit environ un tiers de moins qu'un an plus tôt. Le climat a changé quand les résultats de l'exercice 2026, le 29 juillet 2026, ont dépassé les estimations des analystes, la direction mettant en avant les gains d'efficacité liés à l'IA et une hausse de marge prévue de 70–90 points de base ; l'action a bondi et a continué de se redresser jusqu'à l'automne. Maria Black est PDG depuis 2023.
+Puis est venue une forte chute. Les embauches aux États-Unis ont ralenti en 2025 et 2026, ce qui signifie moins de fiches de paie à traiter pour ADP, et les investisseurs ont commencé à craindre que l'IA réduise le nombre de salariés dont les entreprises ont besoin ou permette à des logiciels moins chers de remplacer une partie du service d'ADP. Le 25 mars 2026, l'action a touché environ 201,50 $, son plus bas depuis avril 2023, soit environ un tiers de moins qu'un an plus tôt. Le climat a changé quand les résultats de l'exercice 2026, le 29 juillet 2026, ont dépassé les estimations des analystes, la direction mettant en avant les gains d'efficacité liés à l'IA et une hausse de marge prévue de 70–90 points de base ; l'action a bondi et a continué de se redresser jusqu'à l'automne. Maria Black est PDG depuis 2023. En novembre 2026, l'action a pour la première fois clôturé un mois au-dessus du niveau de mai 2025, un nouveau record de clôture mensuelle.
 
 ## Concurrents
 

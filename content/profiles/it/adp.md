@@ -1,7 +1,7 @@
 ---
 title: Automatic Data Processing (ADP): il gigante delle buste paga e i suoi 21,9 miliardi $ di ricavi nell'esercizio 2026
 description: ADP in parole semplici: 21,9 miliardi $ di ricavi nell'esercizio 2026, 1,1 milioni di clienti, 52 anni di dividendi in aumento, rischi e cosa sapere se compri.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Automatic Data Processing (ADP)** gestisce buste paga, tasse, benefit e pratiche del personale per oltre 1,1 milioni di datori di lavoro in più di 140 paesi. Le aziende le pagano una commissione per ogni dipendente gestito, e ADP guadagna anche interessi sui miliardi di dollari di stipendi e tasse che trattiene per qualche giorno prima di versarli. Nell'esercizio 2026 (chiuso il 30 giugno) i ricavi hanno raggiunto 21,9 miliardi $, e a novembre 2026 la società ha aumentato il dividendo per il 52° anno consecutivo.
@@ -34,7 +34,7 @@ ADP ha alzato le stime per l'esercizio 2027: crescita dei ricavi di circa il 6% 
 
 ADP è nata nel New Jersey nel 1949 come servizio di elaborazione paghe e ha ancora lì la sua sede, a Roseland. Per decenni è stata uno dei titoli più stabili dell'S&P 500: utili e dividendo crescevano quasi ogni anno, e il prezzo dell'azione è salito per gran parte degli anni 2010 e dei primi anni 2020. Il titolo ha toccato il record di chiusura mensile a maggio 2025.
 
-Poi è arrivato un forte calo. Le assunzioni negli Stati Uniti hanno rallentato nel 2025 e nel 2026, il che significa meno buste paga da elaborare per ADP, e gli investitori hanno iniziato a temere che l'IA riducesse il numero di lavoratori di cui le aziende hanno bisogno o permettesse a software più economici di sostituire parte del servizio di ADP. Il 25 marzo 2026 il titolo ha toccato circa 201,50 $, il minimo da aprile 2023 e circa un terzo in meno rispetto a un anno prima. Il clima è cambiato quando i risultati dell'esercizio 2026, il 29 luglio 2026, hanno battuto le stime degli analisti, con il management che ha indicato l'efficienza guidata dall'IA e un'espansione del margine prevista di 70–90 punti base; il titolo è balzato e ha continuato a recuperare fino all'autunno. Maria Black è CEO dal 2023.
+Poi è arrivato un forte calo. Le assunzioni negli Stati Uniti hanno rallentato nel 2025 e nel 2026, il che significa meno buste paga da elaborare per ADP, e gli investitori hanno iniziato a temere che l'IA riducesse il numero di lavoratori di cui le aziende hanno bisogno o permettesse a software più economici di sostituire parte del servizio di ADP. Il 25 marzo 2026 il titolo ha toccato circa 201,50 $, il minimo da aprile 2023 e circa un terzo in meno rispetto a un anno prima. Il clima è cambiato quando i risultati dell'esercizio 2026, il 29 luglio 2026, hanno battuto le stime degli analisti, con il management che ha indicato l'efficienza guidata dall'IA e un'espansione del margine prevista di 70–90 punti base; il titolo è balzato e ha continuato a recuperare fino all'autunno. Maria Black è CEO dal 2023. A novembre 2026 il titolo ha chiuso per la prima volta un mese sopra il livello di maggio 2025, segnando un nuovo record di chiusura mensile.
 
 ## Concorrenti
 

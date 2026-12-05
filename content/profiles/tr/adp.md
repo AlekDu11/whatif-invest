@@ -1,7 +1,7 @@
 ---
 title: Automatic Data Processing (ADP) hissesi: bordro devi ve 2026 mali yılındaki 21,9 milyar $ geliri
 description: ADP sade dille: 2026 mali yılında 21,9 milyar $ gelir, 1,1 milyon müşteri, 52 yıl üst üste temettü artışı, riskler ve düzenli alanlar için bilinmesi gerekenler.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Automatic Data Processing (ADP)**, 140'tan fazla ülkede 1,1 milyondan fazla işveren için bordro, vergi, yan haklar ve insan kaynakları evrak işlerini yürütür. Şirketler, ADP'nin yönettiği her çalışan için ücret öder; ADP ayrıca maaş ve vergi olarak gelen milyarlarca doları ödemeden önce birkaç gün elinde tutarak faiz kazanır. 2026 mali yılında (30 Haziran'a kadar) gelir 21,9 milyar $'a ulaştı ve Kasım 2026'da şirket temettüsünü üst üste 52. yıl artırdı.
@@ -34,7 +34,7 @@ ADP, 2027 mali yılı beklentisini yükseltti: yaklaşık %6 gelir büyümesi (�
 
 ADP, 1949'da New Jersey'de bir bordro hizmeti olarak kuruldu ve merkezi hâlâ orada, Roseland'dedir. Onlarca yıl boyunca S&P 500'ün en istikrarlı hisselerinden biri oldu: kâr ve temettü neredeyse her yıl büyüdü, hisse fiyatı 2010'ların ve 2020'lerin başının büyük bölümünde yükseldi. Hisse aylık kapanış rekorunu Mayıs 2025'te kırdı.
 
-Ardından sert bir düşüş geldi. ABD'de işe alımlar 2025 ve 2026 boyunca yavaşladı; bu, ADP'nin işleyeceği daha az maaş bordrosu demek. Yatırımcılar ayrıca yapay zekânın şirketlerin ihtiyaç duyduğu çalışan sayısını azaltabileceğinden ya da daha ucuz yazılımların ADP hizmetinin bir kısmının yerini alabileceğinden endişelenmeye başladı. 25 Mart 2026'da hisse yaklaşık 201,50 $'a, Nisan 2023'ten bu yana en düşük seviyeye ve bir yıl öncesine göre yaklaşık üçte bir aşağıya indi. Hava, 29 Temmuz 2026'da açıklanan 2026 mali yılı sonuçlarının analist tahminlerini aşmasıyla değişti; yönetim yapay zekâ kaynaklı verimliliğe ve 70–90 baz puanlık marj genişlemesi beklentisine dikkat çekti. Hisse sıçradı ve sonbahara kadar toparlanmayı sürdürdü. Maria Black 2023'ten beri CEO.
+Ardından sert bir düşüş geldi. ABD'de işe alımlar 2025 ve 2026 boyunca yavaşladı; bu, ADP'nin işleyeceği daha az maaş bordrosu demek. Yatırımcılar ayrıca yapay zekânın şirketlerin ihtiyaç duyduğu çalışan sayısını azaltabileceğinden ya da daha ucuz yazılımların ADP hizmetinin bir kısmının yerini alabileceğinden endişelenmeye başladı. 25 Mart 2026'da hisse yaklaşık 201,50 $'a, Nisan 2023'ten bu yana en düşük seviyeye ve bir yıl öncesine göre yaklaşık üçte bir aşağıya indi. Hava, 29 Temmuz 2026'da açıklanan 2026 mali yılı sonuçlarının analist tahminlerini aşmasıyla değişti; yönetim yapay zekâ kaynaklı verimliliğe ve 70–90 baz puanlık marj genişlemesi beklentisine dikkat çekti. Hisse sıçradı ve sonbahara kadar toparlanmayı sürdürdü. Maria Black 2023'ten beri CEO. Kasım 2026'da hisse ilk kez bir ayı Mayıs 2025 seviyesinin üzerinde kapattı ve yeni bir aylık kapanış rekoru kırdı.
 
 ## Rakipler
 

@@ -1,7 +1,7 @@
 ---
 title: Automatic Data Processing (ADP): el gigante de las nóminas y sus 21.900 millones de dólares de ingresos en el año fiscal 2026
 description: ADP explicada fácil: 21.900 millones de ingresos en el año fiscal 2026, 1,1 millones de clientes, 52 años subiendo el dividendo, riesgos y qué saber si compras.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Automatic Data Processing (ADP)** gestiona las nóminas, los impuestos, los beneficios sociales y el papeleo de recursos humanos de más de 1,1 millones de empleadores en más de 140 países. Las empresas le pagan una tarifa por cada empleado que gestiona, y ADP además gana intereses con los miles de millones de dólares en salarios e impuestos que guarda unos días antes de pagarlos. En el año fiscal 2026 (cerrado el 30 de junio) los ingresos alcanzaron 21.900 millones de dólares, y en noviembre de 2026 la compañía subió el dividendo por 52.º año consecutivo.
@@ -34,7 +34,7 @@ ADP mejoró sus previsiones para el año fiscal 2027: crecimiento de ingresos de
 
 ADP nació en Nueva Jersey en 1949 como servicio de nóminas y sigue teniendo allí su sede, en Roseland. Durante décadas fue una de las acciones más estables del S&P 500: el beneficio y el dividendo crecían casi todos los años, y la cotización subió durante la mayor parte de la década de 2010 y el inicio de la de 2020. La acción marcó su récord de cierre mensual en mayo de 2025.
 
-Después llegó una fuerte caída. La contratación en EE. UU. se frenó a lo largo de 2025 y 2026, lo que significa menos nóminas que procesar para ADP, y los inversores empezaron a temer que la IA redujera el número de trabajadores que necesitan las empresas o permitiera que un software más barato sustituyera parte del servicio de ADP. El 25 de marzo de 2026 la acción tocó unos 201,50 $, su nivel más bajo desde abril de 2023 y alrededor de un tercio menos que un año antes. El ánimo cambió cuando los resultados del año fiscal 2026, el 29 de julio de 2026, superaron las estimaciones de los analistas, con la dirección destacando la eficiencia impulsada por la IA y una previsión de ampliación del margen de 70–90 puntos básicos; la acción se disparó y siguió recuperándose hasta el otoño. Maria Black es consejera delegada desde 2023.
+Después llegó una fuerte caída. La contratación en EE. UU. se frenó a lo largo de 2025 y 2026, lo que significa menos nóminas que procesar para ADP, y los inversores empezaron a temer que la IA redujera el número de trabajadores que necesitan las empresas o permitiera que un software más barato sustituyera parte del servicio de ADP. El 25 de marzo de 2026 la acción tocó unos 201,50 $, su nivel más bajo desde abril de 2023 y alrededor de un tercio menos que un año antes. El ánimo cambió cuando los resultados del año fiscal 2026, el 29 de julio de 2026, superaron las estimaciones de los analistas, con la dirección destacando la eficiencia impulsada por la IA y una previsión de ampliación del margen de 70–90 puntos básicos; la acción se disparó y siguió recuperándose hasta el otoño. Maria Black es consejera delegada desde 2023. En noviembre de 2026 la acción cerró por primera vez un mes por encima del nivel de mayo de 2025 y marcó un nuevo récord de cierre mensual.
 
 ## Competidores
 

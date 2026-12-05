@@ -1,7 +1,7 @@
 ---
 title: Automatic Data Processing (ADP) stock: ang higante sa payroll at ang $21.9 bilyon nito sa fiscal 2026
 description: ADP sa simpleng salita: $21.9 bilyong kita sa fiscal 2026, 1.1 milyong kliyente, 52 taong pagtaas ng dividend, mga panganib at gabay sa regular na pagbili.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Automatic Data Processing (ADP)** ang humahawak ng payroll, buwis, benepisyo at mga papeles ng HR para sa mahigit 1.1 milyong employer sa mahigit 140 bansa. Nagbabayad ang mga kumpanya ng singil para sa bawat empleyadong hinahawakan nito, at kumikita rin ang ADP ng interes sa bilyun-bilyong dolyar ng sahod at buwis na hawak nito nang ilang araw bago ibayad. Sa fiscal 2026 (hanggang 30 Hunyo) umabot sa $21.9 bilyon ang kita, at noong Nobyembre 2026 itinaas ng kumpanya ang dividend nito sa ika-52 sunod na taon.
@@ -34,7 +34,7 @@ Itinaas ng ADP ang outlook nito para sa fiscal 2027: paglago ng kita na mga 6% (
 
 Itinatag ang ADP sa New Jersey noong 1949 bilang serbisyo sa payroll at doon pa rin ang headquarters nito, sa Roseland. Sa loob ng maraming dekada isa ito sa pinakamatatag na stock sa S&P 500: halos taun-taon lumaki ang kita at dividend, at tumaas ang presyo ng share sa karamihan ng 2010s at unang bahagi ng 2020s. Nagtala ang shares ng monthly closing record noong Mayo 2025.
 
-Saka dumating ang matinding pagbagsak. Bumagal ang hiring sa US noong 2025 at 2026, kaya mas kaunting paycheck ang napo-proseso ng ADP, at nagsimulang mangamba ang mga investor na baka mabawasan ng AI ang bilang ng manggagawang kailangan ng mga kumpanya o mapalitan ng mas murang software ang ilang bahagi ng serbisyo ng ADP. Noong 25 Marso 2026 umabot ang stock sa mga $201.50, pinakamababa mula Abril 2023 at mga isang-katlo na mas mababa kaysa isang taon bago iyon. Nagbago ang mood matapos lampasan ng resulta ng fiscal 2026 noong 29 Hulyo 2026 ang tantya ng mga analyst, kung saan itinuro ng management ang efficiency mula sa AI at outlook na 70–90 basis points na paglawak ng margin; tumalon ang shares at patuloy na bumawi hanggang taglagas. Si Maria Black ang CEO mula 2023.
+Saka dumating ang matinding pagbagsak. Bumagal ang hiring sa US noong 2025 at 2026, kaya mas kaunting paycheck ang napo-proseso ng ADP, at nagsimulang mangamba ang mga investor na baka mabawasan ng AI ang bilang ng manggagawang kailangan ng mga kumpanya o mapalitan ng mas murang software ang ilang bahagi ng serbisyo ng ADP. Noong 25 Marso 2026 umabot ang stock sa mga $201.50, pinakamababa mula Abril 2023 at mga isang-katlo na mas mababa kaysa isang taon bago iyon. Nagbago ang mood matapos lampasan ng resulta ng fiscal 2026 noong 29 Hulyo 2026 ang tantya ng mga analyst, kung saan itinuro ng management ang efficiency mula sa AI at outlook na 70–90 basis points na paglawak ng margin; tumalon ang shares at patuloy na bumawi hanggang taglagas. Si Maria Black ang CEO mula 2023. Noong Nobyembre 2026, unang beses na nagsara ang shares ng isang buwan nang mas mataas sa antas ng Mayo 2025, isang bagong monthly closing record.
 
 ## Mga kakumpitensya
 

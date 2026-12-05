@@ -1,7 +1,7 @@
 ---
 title: Saham Automatic Data Processing (ADP): raksasa penggajian dan $21,9 miliar pada tahun fiskal 2026
 description: ADP dengan bahasa sederhana: pendapatan $21,9 miliar pada tahun fiskal 2026, 1,1 juta klien, 52 tahun dividen naik, risiko dan hal penting bagi pembeli rutin.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 **Automatic Data Processing (ADP)** mengurus penggajian, pajak, tunjangan, dan administrasi SDM untuk lebih dari 1,1 juta perusahaan di lebih dari 140 negara. Perusahaan membayar biaya untuk setiap karyawan yang ditangani ADP, dan ADP juga mendapat bunga dari miliaran dolar gaji dan pajak yang disimpannya selama beberapa hari sebelum dibayarkan. Pada tahun fiskal 2026 (hingga 30 Juni) pendapatannya mencapai $21,9 miliar, dan pada November 2026 perusahaan menaikkan dividennya untuk tahun ke-52 berturut-turut.
@@ -34,7 +34,7 @@ ADP menaikkan proyeksi tahun fiskal 2027: pertumbuhan pendapatan sekitar 6% (dar
 
 ADP didirikan di New Jersey pada 1949 sebagai layanan penggajian dan masih berkantor pusat di sana, di Roseland. Selama puluhan tahun ADP termasuk saham paling stabil di S&P 500: laba dan dividen naik hampir setiap tahun, dan harga sahamnya naik sepanjang sebagian besar dekade 2010-an hingga awal 2020-an. Saham ini mencetak rekor penutupan bulanan pada Mei 2025.
 
-Lalu datang penurunan tajam. Perekrutan di AS melambat sepanjang 2025 dan 2026, artinya lebih sedikit slip gaji yang diproses ADP, dan investor mulai khawatir AI bisa mengurangi jumlah pekerja yang dibutuhkan perusahaan atau membuat perangkat lunak yang lebih murah menggantikan sebagian layanan ADP. Pada 25 Maret 2026 sahamnya menyentuh sekitar $201,50, terendah sejak April 2023 dan sekitar sepertiga lebih rendah dibanding setahun sebelumnya. Suasana berbalik setelah hasil tahun fiskal 2026 pada 29 Juli 2026 melampaui perkiraan analis, dengan manajemen menyoroti efisiensi berkat AI dan proyeksi perluasan margin 70–90 basis poin; sahamnya melonjak dan terus pulih hingga musim gugur. Maria Black menjadi CEO sejak 2023.
+Lalu datang penurunan tajam. Perekrutan di AS melambat sepanjang 2025 dan 2026, artinya lebih sedikit slip gaji yang diproses ADP, dan investor mulai khawatir AI bisa mengurangi jumlah pekerja yang dibutuhkan perusahaan atau membuat perangkat lunak yang lebih murah menggantikan sebagian layanan ADP. Pada 25 Maret 2026 sahamnya menyentuh sekitar $201,50, terendah sejak April 2023 dan sekitar sepertiga lebih rendah dibanding setahun sebelumnya. Suasana berbalik setelah hasil tahun fiskal 2026 pada 29 Juli 2026 melampaui perkiraan analis, dengan manajemen menyoroti efisiensi berkat AI dan proyeksi perluasan margin 70–90 basis poin; sahamnya melonjak dan terus pulih hingga musim gugur. Maria Black menjadi CEO sejak 2023. Pada November 2026 saham ini untuk pertama kalinya menutup bulan di atas level Mei 2025 dan mencetak rekor penutupan bulanan baru.
 
 ## Pesaing
 

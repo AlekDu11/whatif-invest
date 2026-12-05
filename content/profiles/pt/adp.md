@@ -1,7 +1,7 @@
 ---
 title: Automatic Data Processing (ADP): a gigante das folhas de pagamento e seus US$ 21,9 bilhões de receita no ano fiscal 2026
 description: ADP sem complicação: US$ 21,9 bilhões de receita no ano fiscal 2026, 1,1 milhão de clientes, 52 anos de dividendos em alta, riscos e o que saber se você compra.
-date: 2026-11-24
+date: 2026-12-05
 kind: analysis
 ---
 A **Automatic Data Processing (ADP)** cuida da folha de pagamento, dos impostos, dos benefícios e da papelada de RH de mais de 1,1 milhão de empregadores em mais de 140 países. As empresas pagam uma taxa por cada funcionário atendido, e a ADP ainda ganha juros sobre os bilhões de dólares em salários e impostos que guarda por alguns dias antes de repassá-los. No ano fiscal 2026 (até 30 de junho) a receita chegou a US$ 21,9 bilhões, e em novembro de 2026 a empresa aumentou o dividendo pelo 52º ano seguido.
@@ -34,7 +34,7 @@ A ADP elevou a projeção para o ano fiscal 2027: crescimento de receita de cerc
 
 A ADP foi fundada em Nova Jersey em 1949 como serviço de folha de pagamento e continua sediada lá, em Roseland. Por décadas foi uma das ações mais estáveis do S&P 500: o lucro e o dividendo cresciam quase todo ano, e a cotação subiu durante a maior parte dos anos 2010 e do início dos anos 2020. A ação bateu seu recorde de fechamento mensal em maio de 2025.
 
-Depois veio uma queda forte. As contratações nos EUA desaceleraram ao longo de 2025 e 2026, o que significa menos contracheques para a ADP processar, e os investidores passaram a temer que a IA reduzisse o número de trabalhadores de que as empresas precisam ou deixasse softwares mais baratos substituírem parte do serviço da ADP. Em 25 de março de 2026 a ação chegou a cerca de US$ 201,50, o menor nível desde abril de 2023 e cerca de um terço abaixo de um ano antes. O humor mudou quando os resultados do ano fiscal 2026, em 29 de julho de 2026, superaram as estimativas dos analistas, com a diretoria destacando a eficiência trazida pela IA e uma expansão de margem prevista de 70–90 pontos-base; a ação disparou e continuou se recuperando até o outono. Maria Black é CEO desde 2023.
+Depois veio uma queda forte. As contratações nos EUA desaceleraram ao longo de 2025 e 2026, o que significa menos contracheques para a ADP processar, e os investidores passaram a temer que a IA reduzisse o número de trabalhadores de que as empresas precisam ou deixasse softwares mais baratos substituírem parte do serviço da ADP. Em 25 de março de 2026 a ação chegou a cerca de US$ 201,50, o menor nível desde abril de 2023 e cerca de um terço abaixo de um ano antes. O humor mudou quando os resultados do ano fiscal 2026, em 29 de julho de 2026, superaram as estimativas dos analistas, com a diretoria destacando a eficiência trazida pela IA e uma expansão de margem prevista de 70–90 pontos-base; a ação disparou e continuou se recuperando até o outono. Maria Black é CEO desde 2023. Em novembro de 2026 a ação fechou pela primeira vez um mês acima do nível de maio de 2025 e bateu um novo recorde de fechamento mensal.
 
 ## Concorrentes
 
