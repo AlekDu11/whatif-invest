@@ -2,10 +2,12 @@
 title: WLFI 왜 폭락? World Liberty 토큰 50% 급락, 스테이블코인 USD1 0.94달러까지
 description: WLFI 폭락 이유: World Liberty 토큰이 11월 28일 2000만 달러 ETH 매도 뒤 50% 넘게 급락했고, USD1은 0.94달러로 밀렸으며 Justin Sun은 사기 의혹을 제기했다.
 date: 2026-11-28 06:30
-updated: 2026-12-02 12:45
+updated: 2026-12-05 18:40
 tags: movers, defi, markets
 assets: wlfi, eth, btc
 ---
+**12월 5일 18:40 UTC 업데이트:** 암호화폐 시장 전체가 급락하면서 WLFI는 저점을 새로 썼고, 대출 상환 뒤의 반등도 모두 사라졌다. 14:30 UTC 기준 약 0.0073달러로 24시간 동안 약 28%, 1주일 동안 61% 떨어졌고 시가총액은 약 1억9,400만 달러다(CoinPaprika). 정치권 압박도 커지고 있다. 12월 4일 하원 금융서비스위원회 민주당 의원 4명(샘 리카르도 의원 주도)이 OCC와 CFTC에 WLFI 매도 사태와 11월 28일 스테이블코인 USD1이 약 0.94달러까지 밀린 일을 조사하라고 요청했고, OCC에는 World Liberty의 국가 신탁은행 인가 최종 승인을 보류하라고 했다. 12월 18일까지 서면 답변을 요구했으며, 이는 요청일 뿐 위법 판단은 아니다. USD1 자체는 1달러 근처를 지켰다. 시장 전체 폭락: [비트코인 오늘 폭락 이유]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+
 **업데이트 12월 2일 12:45 UTC:** WLFI가 반등하고 있습니다. World Liberty Financial은 12월 1일(화) 대출 플랫폼 Dolomite에서 WLFI를 담보로 한 남은 대출을 전액 상환하고 담보를 모두 회수했다고 밝혔습니다. 회사는 4월 약 50억 WLFI를 맡기고 USD1과 USDC로 7,500만 달러를 빌렸습니다. USDC를 담보로 한 약 740만 달러 규모의 USD1 부채는 아직 남아 있습니다. The Block에 따르면 WLFI는 소식 이후 30% 넘게 뛰었고 수요일에도 24시간 기준 약 16% 올랐지만, CoinDesk는 일주일 새 약 70% 폭락한 뒤의 회복이라고 짚었습니다. 압박은 규제 당국 쪽으로 옮겨갔습니다. 조너선 굴드 미국 통화감독청(OCC) 청장은 12월 1일 하원 청문회에서 주말 사이 1달러 아래로 떨어진 USD1의 발행사를 들여다볼 계획이라고 말했습니다. World Liberty의 국가 신탁은행 인가는 아직 예비 승인 단계입니다.
 
 **업데이트 11월 28일 18:30 UTC:** World Liberty Financial이 마침내 입장을 내고 바이낸스를 지목했습니다. 바이낸스의 자동 디레버리징(ADL) 시스템이 밤사이 WLFI 선물의 롱·숏 포지션을 모두 청산해 수익 중이던 일부 트레이더가 손실을 봤다는 설명입니다. 프로젝트는 바이낸스 선물 시장에 아무 역할도 하지 않는다며 피해자들에게 바이낸스 고객센터에 문의하라고 안내했습니다. 바이낸스의 답변은 찾지 못했습니다. WLFI는 16:00 UTC 무렵에도 약 0.0176달러로 24시간 전보다 약 54% 낮았고, WLFI 선물 미결제약정은 약 58% 줄었습니다. 트럼프 관련 밈코인 TRUMP도 24시간 동안 약 12% 하락했습니다.
@@ -34,6 +36,8 @@ WLFI는 {{price:wlfi}}에 거래되고 있습니다(12개월 {{chg1y:wlfi}}). �
 
 ## 출처
 
+- [KuCoin News — US House Democrats call for probe into WLFI sell-off and USD1 depeg](https://www.kucoin.com/news/flash/us-house-democrats-call-for-probe-into-wlfi-sell-off-and-usd1-depeg)
+- [CoinMarketCap — World Liberty Financial (WLFI) latest updates](https://coinmarketcap.com/cmc-ai/world-liberty-financial-wlfi/latest-updates/)
 - [The Block — OCC will examine World Liberty's USD1 stablecoin after depegging and Dolomite concerns](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
 - [CoinDesk — Crypto Markets Today, December 2](https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades)
 - [crypto.news — Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%](https://crypto.news/justin-sun-wlfi-usd1-delisting/)

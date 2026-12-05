@@ -2,10 +2,12 @@
 title: WLFI neden düşüyor? World Liberty token'ı %50 çakıldı, USD1 0,94 dolara geriledi
 description: WLFI neden düşüyor? World Liberty token'ı 28 Kasım'da 20 milyon $'lık ETH satışıyla %50'den fazla düştü, USD1 0,94 $'a indi, Justin Sun dolandırıcılık iddia etti.
 date: 2026-11-28 06:30
-updated: 2026-12-02 12:45
+updated: 2026-12-05 18:40
 tags: movers, defi, markets
 assets: wlfi, eth, btc
 ---
+**Güncelleme 5 Aralık, 18:40 UTC:** WLFI, tüm kripto piyasasının çöküşüyle yeni diplere indi ve kredi geri ödemesinin ardından gelen toparlanmayı sildi. 14:30 UTC'de yaklaşık 0,0073 dolardan işlem gördü; 24 saatte yaklaşık %28, bir haftada %61 düştü, piyasa değeri yaklaşık 194 milyon dolar (CoinPaprika). Siyasi baskı artıyor: 4 Aralık'ta Temsilciler Meclisi Finansal Hizmetler Komitesi'nden Sam Liccardo liderliğindeki dört Demokrat, OCC ve CFTC'den WLFI satışını ve USD1 stablecoin'inin 28 Kasım'da yaklaşık 0,94 dolara gerilemesini incelemesini, OCC'den de World Liberty'nin ulusal güven bankası lisansına nihai onayı bekletmesini istedi. 18 Aralık'a kadar yazılı yanıt bekliyorlar; bunlar talep, usulsüzlük tespiti değil. USD1 ise 1 dolar civarında kaldı. Genel çöküş: [Bitcoin bugün neden çöküyor]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+
 **Güncelleme 2 Aralık, 12:45 UTC:** WLFI toparlanıyor. World Liberty Financial 1 Aralık Salı günü, borç verme platformu Dolomite'taki WLFI teminatlı kalan kredisini tamamen ödediğini ve teminatın tamamını çektiğini açıkladı; proje Nisan'da yaklaşık 5 milyar WLFI yatırarak USD1 ve USDC cinsinden 75 milyon dolar borç almıştı. USDC teminatlı yaklaşık 7,4 milyon dolarlık daha küçük bir USD1 borcu hâlâ açık. The Block'a göre WLFI haberin ardından %30'dan fazla sıçradı ve Çarşamba günü 24 saatte hâlâ yaklaşık %16 yukarıdaydı; ancak CoinDesk, tokenın bir haftada yaklaşık %70'lik düşüşten toparlandığını hatırlatıyor. Baskı artık düzenleyicilerde: ABD Para Denetçisi Jonathan Gould 1 Aralık'ta Temsilciler Meclisi'ndeki oturumda, USD1'in hafta sonu 1 doların altına inmesinin ardından OCC'nin ihraççıyı inceleyeceğini söyledi. World Liberty'nin ulusal tröst bankası lisansı onayı hâlâ yalnızca ön onay.
 
 **Güncelleme 28 Kasım, 18:30 UTC:** World Liberty Financial sonunda açıklama yaptı ve Binance'i işaret etti. Proje, Binance'in otomatik kaldıraç azaltma sisteminin gece boyunca WLFI vadeli işlemlerinde hem uzun hem kısa pozisyonları kapattığını, bu yüzden kârda olan bazı yatırımcıların zarara geçtiğini söyledi; Binance'in vadeli piyasalarında hiçbir rolü olmadığını belirterek etkilenen kullanıcıları Binance desteğine yönlendirdi. Binance'ten bir yanıt bulamadık. WLFI 16:00 UTC civarında hâlâ 0,0176 dolar dolayındaydı, yani 24 saatte yaklaşık %54 düşüş; WLFI vadeli işlemlerindeki açık pozisyon yaklaşık %58 azaldı. Trump'la bağlantılı TRUMP memecoin de 24 saatte yaklaşık %12 değer kaybetti.
@@ -34,6 +36,8 @@ Son bir yılda WLFI'ye günde 10 dolar koyan biri toplam {{dcainv:1}} yatırdı 
 
 ## Kaynaklar
 
+- [KuCoin News — US House Democrats call for probe into WLFI sell-off and USD1 depeg](https://www.kucoin.com/news/flash/us-house-democrats-call-for-probe-into-wlfi-sell-off-and-usd1-depeg)
+- [CoinMarketCap — World Liberty Financial (WLFI) latest updates](https://coinmarketcap.com/cmc-ai/world-liberty-financial-wlfi/latest-updates/)
 - [The Block — OCC, depeg ve Dolomite sonrası World Liberty'nin USD1 stablecoin'ini inceleyecek](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
 - [CoinDesk — Bugün kripto piyasaları, 2 Aralık](https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades)
 - [crypto.news — Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%](https://crypto.news/justin-sun-wlfi-usd1-delisting/)

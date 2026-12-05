@@ -2,10 +2,12 @@
 title: لماذا ينهار WLFI؟ رمز World Liberty يهبط 50% والعملة المستقرة USD1 تنزلق إلى 0.94 دولار
 description: لماذا ينهار WLFI: هبط رمز World Liberty بأكثر من 50% في 28 نوفمبر بعد بيع ETH بقيمة 20 مليون دولار، وانزلقت USD1 إلى 0.94 دولار، واتّهم Justin Sun بالاحتيال.
 date: 2026-11-28 06:30
-updated: 2026-12-02 12:45
+updated: 2026-12-05 18:40
 tags: movers, defi, markets
 assets: wlfi, eth, btc
 ---
+**تحديث 5 ديسمبر، 18:40 بتوقيت UTC:** سجّل WLFI قيعانًا جديدة مع انهيار سوق الكريبتو كله، ومحا الارتداد الذي تلا سداد القرض. ففي 14:30 بتوقيت UTC جرى تداوله قرب 0.0073 دولار، منخفضًا نحو 28% خلال 24 ساعة و61% خلال أسبوع، بقيمة سوقية تقارب 194 مليون دولار (CoinPaprika). ويتزايد الضغط السياسي: في 4 ديسمبر طلب أربعة ديمقراطيين في لجنة الخدمات المالية بمجلس النواب الأمريكي بقيادة سام ليكاردو من OCC وCFTC التحقيق في موجة بيع WLFI وفي انزلاق العملة المستقرة USD1 إلى نحو 0.94 دولار يوم 28 نوفمبر، وطلبوا من OCC تأجيل الموافقة النهائية على ترخيص بنك الائتمان الوطني لـWorld Liberty. ويريدون ردودًا مكتوبة بحلول 18 ديسمبر؛ وهذه طلبات وليست إثباتًا لمخالفات. أما USD1 نفسه فبقي قرب دولار واحد. الانهيار الأوسع: [لماذا ينهار البيتكوين اليوم]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+
 **تحديث 2 ديسمبر، 12:45 UTC:** WLFI ترتد. قالت World Liberty Financial يوم الثلاثاء 1 ديسمبر إنها سددت بالكامل ما تبقى من قرضها المضمون بـWLFI على منصة الإقراض Dolomite وسحبت كل ذلك الضمان — ففي أبريل رهنت نحو 5 مليارات WLFI لاقتراض 75 مليون دولار بعملتي USD1 وUSDC. ولا يزال دين أصغر بنحو 7.4 مليون دولار بعملة USD1، مضمون بـUSDC، قائمًا. قفزت WLFI بأكثر من 30% بعد الخبر وفق The Block، وظلت مرتفعة نحو 16% خلال 24 ساعة يوم الأربعاء، لكن CoinDesk تشير إلى أنها تتعافى من هبوط يقارب 70% في أسبوع. وانتقل الضغط إلى الجهات التنظيمية: قال مراقب العملة الأمريكي (OCC) جوناثان غولد أمام جلسة استماع في مجلس النواب في 1 ديسمبر إن المكتب يعتزم فحص الجهة المصدرة لـUSD1 بعد انزلاقها دون دولار واحد في عطلة نهاية الأسبوع. ولا تزال موافقة World Liberty على ترخيص بنك ائتماني وطني مبدئية فقط.
 
 **تحديث 28 نوفمبر، 18:30 UTC:** ردّت World Liberty Financial أخيراً، ووجّهت أصابع الاتهام إلى Binance. قال المشروع في بيان إن نظام تقليص الرافعة التلقائي لدى Binance أغلق خلال الليل مراكز الشراء والبيع معاً في عقود WLFI الآجلة، فانتهى بعض المتداولين الرابحين بخسائر، مؤكداً أنه لا دور له في أسواق العقود الآجلة لدى Binance، وداعياً المتضررين إلى التواصل مع دعم المنصة. لم نجد رداً من Binance. نحو الساعة 16:00 UTC كان WLFI لا يزال قرب 0.0176 دولار، أي أدنى بنحو 54% خلال 24 ساعة، فيما تراجعت العقود المفتوحة على WLFI بنحو 58%. كما خسرت عملة الميم TRUMP المرتبطة بترامب نحو 12% خلال 24 ساعة.
@@ -34,6 +36,8 @@ assets: wlfi, eth, btc
 
 ## المصادر
 
+- [KuCoin News — US House Democrats call for probe into WLFI sell-off and USD1 depeg](https://www.kucoin.com/news/flash/us-house-democrats-call-for-probe-into-wlfi-sell-off-and-usd1-depeg)
+- [CoinMarketCap — World Liberty Financial (WLFI) latest updates](https://coinmarketcap.com/cmc-ai/world-liberty-financial-wlfi/latest-updates/)
 - [The Block — OCC will examine World Liberty's USD1 stablecoin after depegging and Dolomite concerns](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
 - [CoinDesk — Crypto Markets Today, December 2](https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades)
 - [crypto.news — Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%](https://crypto.news/justin-sun-wlfi-usd1-delisting/)

@@ -2,10 +2,12 @@
 title: Perché WLFI crolla? Il token di World Liberty perde il 50% e USD1 scende a 0,94 $
 description: Perché WLFI crolla: il token di World Liberty ha perso oltre il 50% il 28 novembre dopo una vendita di ETH, USD1 è sceso a 0,94 $ e Justin Sun parla di frode.
 date: 2026-11-28 06:30
-updated: 2026-12-02 12:45
+updated: 2026-12-05 18:40
 tags: movers, defi, markets
 assets: wlfi, eth, btc
 ---
+**Aggiornamento 5 dicembre, 18:40 UTC:** WLFI ha toccato nuovi minimi con il crollo di tutto il mercato cripto, cancellando il rimbalzo seguito al rimborso del prestito. Alle 14:30 UTC valeva circa 0,0073 $, circa il 28% in meno in 24 ore e il 61% in meno in una settimana, con un valore di mercato di circa 194 milioni di dollari (CoinPaprika). Cresce la pressione politica: il 4 dicembre quattro democratici della commissione Servizi finanziari della Camera, guidati da Sam Liccardo, hanno chiesto a OCC e CFTC di indagare sulla svendita di WLFI e sul calo della stablecoin USD1 a circa 0,94 $ del 28 novembre, e all'OCC di rinviare l'approvazione definitiva della licenza di banca fiduciaria nazionale di World Liberty. Vogliono risposte scritte entro il 18 dicembre; sono richieste, non accertamenti di illeciti. USD1 è rimasta vicina a 1 $. Il crollo generale: [perché il bitcoin crolla oggi]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+
 **Aggiornamento 2 dicembre, 12:45 UTC:** WLFI rimbalza. Martedì 1° dicembre World Liberty Financial ha comunicato di aver rimborsato per intero il prestito residuo garantito da WLFI sulla piattaforma di lending Dolomite e di aver ritirato tutto il collaterale: ad aprile aveva impegnato circa 5 miliardi di WLFI per prendere in prestito 75 milioni di dollari in USD1 e USDC. Resta aperto un debito più piccolo, circa 7,4 milioni di dollari in USD1 garantiti da USDC. Dopo la notizia WLFI è salito di oltre il 30%, secondo The Block, e mercoledì era ancora in rialzo di circa il 16% in 24 ore, anche se CoinDesk ricorda che sta recuperando da un crollo di quasi il 70% in una settimana. Ora la pressione arriva dai regolatori: il Comptroller of the Currency statunitense Jonathan Gould ha detto in un'audizione alla Camera il 1° dicembre che l'OCC intende esaminare l'emittente di USD1 dopo che nel fine settimana è sceso sotto 1 $. L'approvazione di World Liberty per una banca fiduciaria nazionale è ancora solo preliminare.
 
 **Aggiornamento 28 novembre, 18:30 UTC:** World Liberty Financial ha finalmente risposto, puntando il dito contro Binance. In una nota il progetto afferma che il sistema di riduzione automatica della leva di Binance ha chiuso nella notte posizioni sia long sia short sui futures WLFI, così alcuni trader in guadagno sono finiti in perdita; WLF dice di non avere alcun ruolo nei mercati futures di Binance e invita gli utenti colpiti a contattare l'assistenza dell'exchange. Non abbiamo trovato una risposta di Binance. Verso le 16:00 UTC WLFI restava vicino a 0,0176 $, circa il 54% in meno in 24 ore, e l'open interest sui futures WLFI era sceso di circa il 58%. Anche la memecoin TRUMP, legata a Trump, ha perso circa il 12% in 24 ore.
@@ -34,6 +36,8 @@ Chi ha messo 10 $ al giorno in WLFI nell'ultimo anno ha investito {{dcainv:1}} e
 
 ## Fonti
 
+- [KuCoin News — US House Democrats call for probe into WLFI sell-off and USD1 depeg](https://www.kucoin.com/news/flash/us-house-democrats-call-for-probe-into-wlfi-sell-off-and-usd1-depeg)
+- [CoinMarketCap — World Liberty Financial (WLFI) latest updates](https://coinmarketcap.com/cmc-ai/world-liberty-financial-wlfi/latest-updates/)
 - [The Block — OCC will examine World Liberty's USD1 stablecoin after depegging and Dolomite concerns](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
 - [CoinDesk — Crypto Markets Today, December 2](https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades)
 - [crypto.news — Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%](https://crypto.news/justin-sun-wlfi-usd1-delisting/)

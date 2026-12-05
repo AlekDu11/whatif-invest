@@ -2,10 +2,12 @@
 title: WLFI क्यों गिर रहा है? World Liberty टोकन −50%, स्टेबलकॉइन USD1 फिसलकर $0.94 पर
 description: WLFI क्यों गिर रहा है: ETH बिक्री के बाद World Liberty टोकन 28 नवंबर को 50% से ज़्यादा टूटा, USD1 $0.94 तक फिसला और Justin Sun ने धोखाधड़ी का आरोप लगाया।
 date: 2026-11-28 06:30
-updated: 2026-12-02 12:45
+updated: 2026-12-05 18:40
 tags: movers, defi, markets
 assets: wlfi, eth, btc
 ---
+**अपडेट 5 दिसंबर, 18:40 UTC:** पूरे क्रिप्टो बाज़ार की गिरावट के बीच WLFI नए निचले स्तर पर पहुँच गया और कर्ज़ चुकाने के बाद आई तेज़ी मिट गई। 14:30 UTC पर यह करीब $0.0073 पर था — 24 घंटे में करीब 28% और एक हफ़्ते में 61% नीचे, मार्केट वैल्यू करीब $19.4 करोड़ (CoinPaprika)। राजनीतिक दबाव बढ़ रहा है: 4 दिसंबर को अमेरिकी संसद की हाउस फ़ाइनेंशियल सर्विसेज़ कमेटी के चार डेमोक्रेट सदस्यों ने, Sam Liccardo के नेतृत्व में, OCC और CFTC से WLFI की बिकवाली और 28 नवंबर को स्टेबलकॉइन USD1 के करीब $0.94 तक फिसलने की जाँच करने को कहा, और OCC से World Liberty के नेशनल ट्रस्ट बैंक लाइसेंस की अंतिम मंज़ूरी रोकने को कहा। वे 18 दिसंबर तक लिखित जवाब चाहते हैं; ये अनुरोध हैं, गड़बड़ी का निष्कर्ष नहीं। USD1 खुद करीब $1 पर टिका रहा। पूरी गिरावट: [बिटकॉइन आज क्यों क्रैश हो रहा है]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/)।
+
 **अपडेट 2 दिसंबर, 12:45 UTC:** WLFI फिर उछल रहा है। मंगलवार, 1 दिसंबर को World Liberty Financial ने कहा कि उसने लेंडिंग प्लेटफॉर्म Dolomite पर WLFI गिरवी रखकर लिया गया बाकी कर्ज पूरा चुका दिया है और सारी गिरवी वापस निकाल ली है — अप्रैल में उसने करीब 5 अरब WLFI गिरवी रखकर USD1 और USDC में $75 मिलियन उधार लिए थे। USDC के बदले करीब $7.4 मिलियन का एक छोटा USD1 कर्ज अभी बाकी है। The Block के मुताबिक खबर के बाद WLFI 30% से ज्यादा उछला और बुधवार को भी 24 घंटे में करीब 16% ऊपर था, हालांकि CoinDesk का कहना है कि यह एक हफ्ते में करीब 70% गिरावट के बाद की वापसी है। अब दबाव नियामकों की ओर है: अमेरिका के मुद्रा नियंत्रक (OCC) Jonathan Gould ने 1 दिसंबर को संसद की सुनवाई में कहा कि वीकेंड पर $1 से नीचे फिसले USD1 के जारीकर्ता की OCC जांच करने की योजना बना रहा है। World Liberty के नेशनल ट्रस्ट बैंक चार्टर की मंजूरी अभी सिर्फ प्रारंभिक है।
 
 **अपडेट 28 नवंबर, 18:30 UTC:** World Liberty Financial ने आखिरकार जवाब दिया — और उंगली Binance पर उठाई। बयान में प्रोजेक्ट ने कहा कि Binance के ऑटो-डीलीवरेजिंग सिस्टम ने रात में WLFI फ्यूचर्स की लॉन्ग और शॉर्ट दोनों पोज़िशन बंद कर दीं, जिससे मुनाफे में चल रहे कुछ ट्रेडरों को नुकसान हुआ; WLF का कहना है कि Binance के फ्यूचर्स बाज़ार में उसकी कोई भूमिका नहीं है और प्रभावित लोग Binance सपोर्ट से संपर्क करें। हमें Binance का कोई जवाब नहीं मिला। करीब 16:00 UTC पर WLFI अब भी लगभग $0.0176 पर था, यानी 24 घंटे में करीब 54% नीचे, और WLFI फ्यूचर्स का ओपन इंटरेस्ट करीब 58% घट गया। Trump से जुड़ा TRUMP मीमकॉइन भी 24 घंटे में करीब 12% गिरा।
@@ -34,6 +36,8 @@ WLFI का भाव {{price:wlfi}} है (12 महीने में {{chg1
 
 ## स्रोत
 
+- [KuCoin News — US House Democrats call for probe into WLFI sell-off and USD1 depeg](https://www.kucoin.com/news/flash/us-house-democrats-call-for-probe-into-wlfi-sell-off-and-usd1-depeg)
+- [CoinMarketCap — World Liberty Financial (WLFI) latest updates](https://coinmarketcap.com/cmc-ai/world-liberty-financial-wlfi/latest-updates/)
 - [The Block — OCC will examine World Liberty's USD1 stablecoin after depegging and Dolomite concerns](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
 - [CoinDesk — Crypto Markets Today, December 2](https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades)
 - [crypto.news — Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%](https://crypto.news/justin-sun-wlfi-usd1-delisting/)

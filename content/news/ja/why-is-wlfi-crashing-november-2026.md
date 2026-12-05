@@ -2,10 +2,12 @@
 title: WLFIはなぜ暴落？World Libertyのトークンが50%下落、USD1も0.94ドルに
 description: WLFIが暴落した理由：World Libertyのトークンが11月28日、2000万ドル分のETH売却後に50%超下落。ステーブルコインUSD1は0.94ドルに下がり、Justin Sunは詐欺を主張。
 date: 2026-11-28 06:30
-updated: 2026-12-02 12:45
+updated: 2026-12-05 18:40
 tags: movers, defi, markets
 assets: wlfi, eth, btc
 ---
+**12月5日 18:40 UTC 更新：** 暗号資産市場全体の急落でWLFIは安値を更新し、ローン返済後の反発は帳消しになった。14:30 UTC時点で約0.0073ドル、24時間で約28%安、1週間で61%安、時価総額は約1.94億ドル（CoinPaprika）。政治的な圧力も強まっている。12月4日、下院金融サービス委員会の民主党議員4人（サム・リッカルド議員ら）が、WLFIの売り崩しと11月28日にステーブルコインUSD1が約0.94ドルまで下がった件を調べるようOCCとCFTCに要請し、World Libertyの国法信託銀行免許の最終承認を保留するようOCCに求めた。12月18日までの書面回答を求めているが、これは要請であり不正の認定ではない。USD1自体は1ドル近辺を維持した。市場全体の急落：[ビットコインが今日暴落している理由]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/)。
+
 **更新 12月2日 12:45 UTC：** WLFIが反発しています。World Liberty Financialは12月1日（火）、レンディングプラットフォームDolomiteでWLFIを担保にした残りの借り入れを全額返済し、担保をすべて引き出したと発表しました。同社は4月に約50億WLFIを担保に、USD1とUSDCで7500万ドルを借りていました。USDCを担保にした約740万ドルのUSD1建ての小さな借り入れはまだ残っています。The Blockによると、WLFIはこの発表後に30%超上昇し、水曜日も24時間で約16%高でしたが、CoinDeskは1週間で約70%下げた後の回復だと指摘しています。焦点は規制当局に移っています。米通貨監督庁（OCC）のジョナサン・グールド長官は12月1日の下院公聴会で、週末に1ドルを割り込んだUSD1の発行体を調べる方針を示しました。World Libertyの国法信託銀行の認可はまだ予備承認にすぎません。
 
 **更新 11月28日 18:30 UTC：** World Liberty Financialがようやく声明を出し、Binanceを名指ししました。BinanceのADL（自動ポジション縮小）が夜間にWLFI先物のロングとショートの両方を強制的に決済し、含み益のあったトレーダーの一部が損失を被ったと説明。同プロジェクトはBinanceの先物市場には一切関与していないとして、影響を受けた人にはBinanceのサポートへの問い合わせを求めました。Binance側の反応は見つかっていません。WLFIは16:00 UTCごろも約0.0176ドルと24時間で約54%安く、WLFI先物の建玉は約58%減りました。トランプ氏関連のミームコインTRUMPも24時間で約12%下落しています。
@@ -34,6 +36,8 @@ WLFIは{{price:wlfi}}（12カ月で{{chg1y:wlfi}}）。最高値は{{ath:wlfi}}�
 
 ## 出典
 
+- [KuCoin News — US House Democrats call for probe into WLFI sell-off and USD1 depeg](https://www.kucoin.com/news/flash/us-house-democrats-call-for-probe-into-wlfi-sell-off-and-usd1-depeg)
+- [CoinMarketCap — World Liberty Financial (WLFI) latest updates](https://coinmarketcap.com/cmc-ai/world-liberty-financial-wlfi/latest-updates/)
 - [The Block — OCC will examine World Liberty's USD1 stablecoin after depegging and Dolomite concerns](https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986)
 - [CoinDesk — Crypto Markets Today, December 2](https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades)
 - [crypto.news — Justin Sun calls for WLFI and USD1 delistings as WLFI sinks 53%](https://crypto.news/justin-sun-wlfi-usd1-delisting/)
