@@ -2,10 +2,12 @@
 title: 比特币今天为什么暴跌？量子恐慌叠加OpenAI传闻，BTC跌至41700美元
 description: 比特币今天为什么暴跌？12月4日至5日，在量子恐慌和已被否认的OpenAI传闻冲击下，BTC跌至约41700美元，创2024年1月以来新低。
 date: 2026-12-03 12:20
-updated: 2026-12-05 12:30
+updated: 2026-12-05 18:45
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12月5日 18:40 UTC 更新：** OpenAI和Anthropic出面为加密恐慌降温。两家AI公司周六发表联合声明称，其研究人员在互联网所用的部分加密算法中发现了数学上的弱点，但这些缺陷早已存在，不影响美国标准机构NIST的新后量子标准，也不会对公众构成直接威胁。OpenAI的Dan Roberts和研究负责人Mark Chen再次否认了Martin Shkreli关于向美国情报部门秘密汇报的说法。据CoinDesk，比特币从约41,400美元的低点（Bitstamp上一度跌至40,782美元）反弹，18:00 UTC前回到约44,600美元。不过本周仍下跌约25%，比2025年10月的历史高点低约三分之二。24小时内超过44亿美元的杠杆仓位被强平，其中约37亿美元为多单（CoinGlass）。渣打银行的Geoff Kendrick估计，约200万枚BTC存放在公钥已暴露的钱包中。XRP是跌幅最大的大型币种之一——请看[XRP今天为什么下跌]({lang}/news/why-is-xrp-down-today-december-2026/)；与特朗普相关的WLFI代币也再度下跌：[WLFI为何暴跌]({lang}/news/why-is-wlfi-crashing-november-2026/)。
+
 **12月5日 12:30 UTC 更新：** 周六上午比特币企稳，报价约44,500–44,800美元，较夜间低点41,689美元（CoinGlass）回升约7%，但仍比24小时前低约12%。24小时内约22亿美元的加密杠杆仓位被清算，其中83%为看涨仓位。美国现货比特币ETF周四流出7.156亿美元，周五再流出5.357亿美元，两天合计超过12.5亿美元，约四分之三来自贝莱德的IBIT（Farside Investors）。日本Metaplanet表示可能出售约15%的比特币持仓——阅读[Metaplanet的计划]({lang}/news/metaplanet-may-sell-15-percent-bitcoin-december-2026/)。主流币中门罗币跌得最惨：[门罗币为什么下跌]({lang}/news/why-is-monero-down-today-december-2026/)。下一个关键日期是12月8–9日的美联储会议。
 
 **12月5日 06:30 UTC 更新：** 周五深夜，下跌演变为暴跌。欧洲时间午夜前后，比特币在币安约30分钟内从约47500美元跌至42000美元，并触及约41700美元，为2024年1月以来最低，随后在05:00 UTC前反弹至约45000美元。比特币一周下跌约25%，较2025年10月的历史高点低约65%。导火索是Martin Shkreli在X上发帖称，OpenAI已向美国情报机构通报一项量子计算领域的重大数学成果（「P=BQP」证明）；OpenAI科学家Dan Roberts予以否认，称公司并未取得这一成果。24小时内约39亿美元的加密货币杠杆仓位被强平，其中33亿美元为做多仓位。以太坊跌破1400美元——见[以太坊今天为什么下跌]({lang}/news/why-is-ethereum-down-today-november-28-2026/)。渣打银行将2026年底比特币目标价从10万美元下调至6万美元；据路透社报道，Trump Media因一笔比特币抵押贷款被追加保证金，支付了2500万美元。Strategy（MSTR）和Coinbase周五收于52周低点。
@@ -41,6 +43,8 @@ assets: btc, eth
 5年来每天定投10美元比特币的人，共投入{{dcainv:5}}，现在持有{{dca:btc:5}}（{{dcaroi:btc:5}}）。这样的日子会拉低定投者的平均成本，但也显示了比特币的跌幅可以有多深，而量子问题没有快速的答案。这是历史，不是预测——在[定投计算器]({lang}/compare/)中把比特币与股票和黄金对比。
 
 ## 来源
+- [CoinDesk — Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat](https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat)
+- [Bitcoin.com News — Bitcoin nears $40K as crypto liquidations swell to $4.34 billion](https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/)
 - [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
 - [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
 - [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)

@@ -2,10 +2,12 @@
 title: ビットコイン 暴落 理由：BTCが4万1700ドルまで急落、量子リスクとOpenAIのうわさ
 description: ビットコイン暴落の理由：12月4〜5日、量子リスクへの不安と否定されたOpenAIのうわさでBTCは約4万1700ドルと2024年1月以来の安値に。
 date: 2026-12-03 12:20
-updated: 2026-12-05 12:30
+updated: 2026-12-05 18:45
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12月5日 18:40 UTC 更新：** OpenAIとAnthropicが暗号をめぐる不安の沈静化に動いた。両社は土曜の共同声明で、研究者がインターネットで使われる一部の暗号に数学的な弱点を見つけたと説明したうえで、この弱点は以前から存在するもので、米国の標準機関NISTが定めた新しい耐量子暗号の規格には影響せず、一般の人々への差し迫った脅威ではないとした。OpenAIのダン・ロバーツ氏と研究責任者のマーク・チェン氏は、米情報機関に秘密裏に報告したというマーティン・シュクレリ氏の主張を改めて否定した。CoinDeskによると、ビットコインは安値の約41,400ドル（Bitstampでは40,782ドル）から18:00 UTCまでに約44,600ドルへ反発した。それでも週間では約25%安で、2025年10月の最高値を約3分の2下回る。24時間で44億ドル超のレバレッジ取引が強制決済され、うち約37億ドルが買いポジションだった（CoinGlass）。スタンダードチャータードのジェフ・ケンドリック氏は、公開鍵がすでに見えているウォレットに約200万BTCがあると試算している。大型銘柄ではXRPの下げが特に大きい——[XRPが今日下落している理由]({lang}/news/why-is-xrp-down-today-december-2026/)——また、トランプ氏関連のWLFIも再び下落した：[WLFIが暴落している理由]({lang}/news/why-is-wlfi-crashing-november-2026/)。
+
 **12月5日 12:30 UTC 更新：** 土曜の朝、ビットコインは落ち着きを取り戻しました。価格は約4万4500〜4万4800ドルで、夜間の安値4万1689ドル（CoinGlass）から約7%戻したものの、24時間前と比べるとなお約12%安い水準です。24時間で約22億ドルのレバレッジ取引が清算され、その83%は上昇に賭けたポジションでした。米国の現物ビットコインETFからは木曜に7億1560万ドル、金曜に5億3570万ドルが流出し、2日間で12億5000万ドルを超えました。約4分の3はBlackRockのIBITからです（Farside Investors）。日本のメタプラネットは保有ビットコインの約15%を売却する可能性を示しました — [メタプラネットの計画]({lang}/news/metaplanet-may-sell-15-percent-bitcoin-december-2026/)。主要コインで最も大きく下げたのはMonero（モネロ）です：[モネロ 暴落 理由]({lang}/news/why-is-monero-down-today-december-2026/)。次の大きな日程は12月8〜9日のFRB会合です。
 
 **12月5日 06:30 UTC 更新：** 金曜夜、下落は暴落に変わりました。欧州時間の深夜0時ごろ、ビットコインはBinanceで約30分のうちに約4万7500ドルから4万2000ドルへ下げ、2024年1月以来の安値となる約4万1700ドルをつけた後、05:00 UTCには約4万5000ドルまで戻しました。1週間の下落率は約25%で、2025年10月の最高値を約65%下回っています。きっかけは、OpenAIが量子計算に関する重要な数学的成果（「P=BQP」の証明）を米情報機関に伝えたとするMartin ShkreliのX投稿でした。OpenAIの研究者Dan Roberts氏は否定し、同社はその成果を得ていないと述べました。24時間でレバレッジ取引約39億ドルが強制決済され、うち33億ドルが買いポジションでした。イーサは1400ドルを割り込みました（[イーサリアム 下落 理由]({lang}/news/why-is-ethereum-down-today-november-28-2026/)）。スタンダードチャータードは2026年末のビットコイン予想を10万ドルから6万ドルに引き下げ、ロイターによるとトランプ・メディアはビットコイン担保ローンの追証で2500万ドルを支払いました。ストラテジー（MSTR）とコインベースは金曜、52週安値で引けました。
@@ -41,6 +43,8 @@ assets: btc, eth
 5年間毎日10ドルずつビットコインを買った人は{{dcainv:5}}を投じ、現在{{dca:btc:5}}（{{dcaroi:btc:5}}）を保有しています。こうした日は積立の平均取得価格を下げますが、ビットコインの下落がどれほど深くなり得るかも示しており、量子の問題にすぐ答えは出ません。これは過去の実績であり予測ではありません。ビットコインを株や金と[積立計算ツール]({lang}/compare/)で比べてみてください。
 
 ## 出典
+- [CoinDesk — Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat](https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat)
+- [Bitcoin.com News — Bitcoin nears $40K as crypto liquidations swell to $4.34 billion](https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/)
 - [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
 - [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
 - [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)

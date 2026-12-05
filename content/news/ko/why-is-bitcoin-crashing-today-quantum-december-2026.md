@@ -2,10 +2,12 @@
 title: 비트코인 폭락 이유는? BTC 4만1700달러까지 급락…양자 공포와 OpenAI 루머
 description: 비트코인 폭락 이유는? 12월 4~5일 BTC가 양자 공포와 부인된 OpenAI 루머 속에 약 4만1700달러까지 떨어져 2024년 1월 이후 최저를 기록했다.
 date: 2026-12-03 12:20
-updated: 2026-12-05 12:30
+updated: 2026-12-05 18:45
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12월 5일 18:40 UTC 업데이트:** OpenAI와 Anthropic이 암호화 공포 진화에 나섰다. 두 AI 기업은 토요일 공동 성명에서 연구진이 인터넷에서 쓰이는 일부 암호화에서 수학적 약점을 찾았지만, 이 결함은 오래전부터 있던 것이고 미국 표준기관 NIST의 새 양자내성 표준에는 영향이 없으며 일반인에게 당장 위협이 되지 않는다고 밝혔다. OpenAI의 댄 로버츠와 연구 책임자 마크 첸은 미국 정보기관에 비밀 브리핑을 했다는 마틴 슈크렐리의 주장을 다시 부인했다. CoinDesk에 따르면 비트코인은 약 41,400달러 저점(Bitstamp에서는 40,782달러)에서 18:00 UTC까지 약 44,600달러로 반등했다. 그래도 이번 주 약 25% 하락했고 2025년 10월 최고가보다 약 3분의 2 낮다. 24시간 동안 44억 달러가 넘는 레버리지 포지션이 청산됐고, 이 중 약 37억 달러가 상승 베팅이었다(CoinGlass). 스탠다드차타드의 제프 켄드릭은 공개키가 이미 드러난 지갑에 약 200만 BTC가 있다고 추정한다. 대형 코인 가운데 XRP의 낙폭이 특히 컸다 — [XRP 오늘 하락 이유]({lang}/news/why-is-xrp-down-today-december-2026/) — 트럼프 관련 토큰 WLFI도 다시 떨어졌다: [WLFI 폭락 이유]({lang}/news/why-is-wlfi-crashing-november-2026/).
+
 **12월 5일 12:30 UTC 업데이트:** 토요일 아침 비트코인은 진정세를 보였습니다. 가격은 약 44,500~44,800달러로, 밤사이 저점 41,689달러(CoinGlass)보다 약 7% 높지만 24시간 전보다는 여전히 약 12% 낮습니다. 24시간 동안 약 22억 달러의 레버리지 포지션이 청산됐고, 그중 83%가 상승 베팅이었습니다. 미국 현물 비트코인 ETF에서는 목요일 7억 1,560만 달러, 금요일 5억 3,570만 달러가 빠져나가 이틀 동안 12억 5,000만 달러를 넘었고, 약 4분의 3이 BlackRock의 IBIT에서 나왔습니다(Farside Investors). 일본 메타플래닛은 보유 비트코인의 약 15%를 팔 수 있다고 밝혔습니다 — [메타플래닛의 계획]({lang}/news/metaplanet-may-sell-15-percent-bitcoin-december-2026/). 주요 코인 중에서는 모네로가 가장 크게 떨어졌습니다: [모네로 오늘 하락 이유]({lang}/news/why-is-monero-down-today-december-2026/). 다음 주요 일정은 12월 8~9일 연준 회의입니다.
 
 **12월 5일 06:30 UTC 업데이트:** 금요일 밤 하락이 폭락으로 바뀌었습니다. 유럽 시간 자정 무렵 비트코인은 바이낸스에서 약 30분 만에 약 4만7500달러에서 4만2000달러로 밀렸고, 2024년 1월 이후 최저인 약 4만1700달러를 찍은 뒤 05:00 UTC까지 약 4만5000달러로 반등했습니다. 한 주 동안 약 25% 하락했으며 2025년 10월 최고가보다 약 65% 낮습니다. 계기는 OpenAI가 양자 컴퓨팅 관련 중대한 수학적 성과(「P=BQP」 증명)를 미국 정보기관에 전달했다는 Martin Shkreli의 X 게시물이었고, OpenAI 연구원 Dan Roberts는 회사가 그런 결과를 얻지 못했다고 부인했습니다. 24시간 동안 약 39억 달러 규모의 레버리지 포지션이 청산됐고 그중 33억 달러가 상승 베팅이었습니다. 이더는 1400달러 아래로 떨어졌습니다 — [이더리움 하락 이유]({lang}/news/why-is-ethereum-down-today-november-28-2026/)를 참고하세요. 스탠다드차타드는 2026년 말 비트코인 목표가를 10만 달러에서 6만 달러로 낮췄고, 로이터에 따르면 트럼프 미디어는 비트코인 담보 대출의 마진콜로 2500만 달러를 납입했습니다. 스트래티지(MSTR)와 코인베이스는 금요일 52주 최저가로 마감했습니다.
@@ -41,6 +43,8 @@ assets: btc, eth
 5년 동안 매일 10달러씩 비트코인을 산 사람은 {{dcainv:5}}를 넣었고 지금 {{dca:btc:5}}({{dcaroi:btc:5}})를 갖고 있습니다. 이런 날은 적립식 투자자의 평균 매입가를 낮추지만, 비트코인 하락이 얼마나 깊을 수 있는지도 보여 주며 양자 문제에는 빠른 답이 없습니다. 이것은 과거 기록이지 예측이 아닙니다. [적립식 계산기]({lang}/compare/)에서 비트코인을 주식, 금과 비교해 보세요.
 
 ## 출처
+- [CoinDesk — Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat](https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat)
+- [Bitcoin.com News — Bitcoin nears $40K as crypto liquidations swell to $4.34 billion](https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/)
 - [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
 - [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
 - [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
