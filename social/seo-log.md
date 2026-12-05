@@ -130,3 +130,12 @@ Rule (owner 2026-11-25): each URL is requested ONCE — never request a URL that
 | 2026-12-03 | https://whatifstack.com/ko/blog/most-profitable-companies-in-the-world/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
 | 2026-12-04 | https://whatifstack.com/es/blog/how-to-buy-bitcoin-in-mexico/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
 | 2026-12-04 | https://whatifstack.com/en/blog/how-to-buy-bitcoin-in-mexico/ | not indexed (URL unknown to Google) | quota exceeded («Квота превышена») — not sent; stopped |
+| 2026-12-05 | https://whatifstack.com/pt/blog/how-to-buy-bitcoin-in-brazil/ | not indexed (discovered, not indexed) | requested («Отправлен запрос на индексирование») |
+| 2026-12-05 | https://whatifstack.com/en/blog/how-to-buy-bitcoin-in-brazil/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-05 | https://whatifstack.com/en/blog/how-to-buy-bitcoin-in-mexico/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») — first real request (4.12 row was quota, not sent) |
+| 2026-12-05 | https://whatifstack.com/ja/blog/largest-us-companies/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») (result dialog not read on 1st click, re-inspected and requested again → confirmed) |
+| 2026-12-05 | https://whatifstack.com/hi/blog/dogecoin-to-inr/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-05 | https://whatifstack.com/en/blog/apple-nvidia-microsoft-market-cap/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-05 | https://whatifstack.com/it/blog/1-bitcoin-in-euro/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-05 | https://whatifstack.com/ja/blog/usdt-vs-usdc/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-05 | https://whatifstack.com/en/blog/copper-price-today/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
