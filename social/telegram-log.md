@@ -64,3 +64,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-03 20:32 | 📰 Best of the day | auto: article "Support and resistance: the simplest chart idea, step by step" (backup bot) | whatifstack.com/en/blog/support-and-resistance/ | |
 | 2026-12-04 14:29 | 💵 $10 a day | auto: 5 years of $10/day: Solana +27.7%, Bitcoin +18.8%, Ethereum −27.8% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-04 20:33 | 📰 Best of the day | auto: article "Volume and RSI explained: two indicators a beginner can understand" (backup bot) | whatifstack.com/en/blog/volume-and-rsi-explained/ | |
+| 2026-12-05 14:32 | 💵 $10 a day | auto: 5 years of $10/day: Nvidia +209%, Apple +74.9%, Microsoft +27.3% (backup bot) | whatifstack.com/en/compare/ | |
