@@ -1,7 +1,7 @@
 ---
 title: Allstate (ALL) stock: ang insurer ng kotse at bahay na tatlong beses lumaki ang bayarin sa bagyo
 description: Allstate sa simpleng salita: $17.3 bilyong kita kada quarter, $1.65 bilyong lugi sa bagyo, malalaking buyback, panganib at dapat malaman ng regular na bumibili.
-date: 2026-11-20
+date: 2026-12-05
 kind: analysis
 ---
 Ang **Allstate** ay isa sa pinakamalalaking insurer ng kotse at bahay sa Estados Unidos: nagbabayad ka ng premium buwan-buwan, at ito ang magbabayad kapag nabangga ang kotse mo o tinangay ng bagyo ang bubong mo. Nakasalalay ang kita nito sa dalawang bagay: maningil ng mas malaking premium kaysa sa ibinabayad nito sa mga claim, at i-invest ang perang hawak nito habang hindi pa dumarating ang mga claim. Nagbebenta rin ito ng device protection plan, tulong sa daan (roadside assistance) at proteksyon ng pagkakakilanlan.
@@ -26,7 +26,7 @@ Sa unang siyam na buwan, tumalon nang 47.5% sa $6.69 bilyon ang underwriting inc
 
 ## Ang kuwento ng stock
 
-Mabagal at matatag na stock ang Allstate, pero may ilang malalalim na lubak. Noong 2008 financial crisis, bumagsak ito nang 78.6% mula sa rurok nito noong Disyembre 2006 hanggang Marso 2009 at nakabalik lang sa antas na iyon noong Nobyembre 2014. Bumagsak ito nang 41.7% sa Covid crash noong Marso 2020 at halos 30% mula Abril 2022 hanggang Hulyo 2023, nang mas mabilis tumaas ang gastos sa pagpapaayos ng kotse kaysa sa kayang itaas ng mga insurer sa presyo. Nang makahabol ang presyo, bumalik ang tubo: nagtala ang stock ng record na $275.11 noong Agosto 2026 at nagsara sa $267.64 noong 13 Nobyembre 2026.
+Mabagal at matatag na stock ang Allstate, pero may ilang malalalim na lubak. Noong 2008 financial crisis, bumagsak ito nang 78.6% mula sa rurok nito noong Disyembre 2006 hanggang Marso 2009 at nakabalik lang sa antas na iyon noong Nobyembre 2014. Bumagsak ito nang 41.7% sa Covid crash noong Marso 2020 at halos 30% mula Abril 2022 hanggang Hulyo 2023, nang mas mabilis tumaas ang gastos sa pagpapaayos ng kotse kaysa sa kayang itaas ng mga insurer sa presyo. Nang makahabol ang presyo, bumalik ang tubo: nagtala ang stock ng record na $275.11 noong Agosto 2026 at nagsara sa $267.64 noong 13 Nobyembre 2026. Hanggang unang bahagi ng Disyembre 2026, nanatiling malapit sa mga antas na ito ang presyo ng stock.
 
 - Presyo ngayon: {{price:all}}
 - $10 kada araw sa loob ng 10 taon: {{dca:all:10}} mula sa {{dcainv:10}} na inilagay ({{dcaroi:all:10}})

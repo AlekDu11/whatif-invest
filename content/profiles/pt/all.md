@@ -1,7 +1,7 @@
 ---
 title: Allstate (ALL) explicada: a seguradora de carros e casas cuja conta de tempestades triplicou
 description: Allstate sem complicação: US$ 17,3 bilhões de receita no trimestre, US$ 1,65 bilhão em perdas com tempestades, recompras, riscos e o que saber se você compra.
-date: 2026-11-20
+date: 2026-12-05
 kind: analysis
 ---
 A **Allstate** é uma das maiores seguradoras de carros e residências dos Estados Unidos: você paga um prêmio todo mês, e ela paga quando batem no seu carro ou uma tempestade arranca o seu telhado. O lucro depende de duas coisas: cobrar mais em prêmios do que paga em sinistros e investir o dinheiro que guarda até esses sinistros chegarem. Ela também vende planos de proteção de aparelhos, assistência na estrada e proteção de identidade.
@@ -26,7 +26,7 @@ Nos primeiros nove meses, o resultado de subscrição — o lucro do próprio se
 
 ## A história da ação
 
-A Allstate é uma ação lenta e estável, com alguns buracos fundos. Na crise financeira de 2008, caiu 78,6% do pico de dezembro de 2006 até março de 2009 e só voltou a esse nível em novembro de 2014. Despencou 41,7% no crash da Covid em março de 2020 e quase 30% entre abril de 2022 e julho de 2023, quando os custos de conserto de carros subiram mais rápido do que as seguradoras conseguiam reajustar preços. Quando os preços alcançaram os custos, o lucro voltou: a ação bateu o recorde de US$ 275,11 em agosto de 2026 e fechou a US$ 267,64 em 13 de novembro de 2026.
+A Allstate é uma ação lenta e estável, com alguns buracos fundos. Na crise financeira de 2008, caiu 78,6% do pico de dezembro de 2006 até março de 2009 e só voltou a esse nível em novembro de 2014. Despencou 41,7% no crash da Covid em março de 2020 e quase 30% entre abril de 2022 e julho de 2023, quando os custos de conserto de carros subiram mais rápido do que as seguradoras conseguiam reajustar preços. Quando os preços alcançaram os custos, o lucro voltou: a ação bateu o recorde de US$ 275,11 em agosto de 2026 e fechou a US$ 267,64 em 13 de novembro de 2026. No início de dezembro de 2026 a ação seguia sendo negociada perto desses níveis.
 
 - Preço hoje: {{price:all}}
 - US$ 10 por dia durante 10 anos: {{dca:all:10}} com {{dcainv:10}} investidos ({{dcaroi:all:10}})

@@ -1,7 +1,7 @@
 ---
 title: Allstate (ALL) explicada: la aseguradora de coches y hogares cuya factura por tormentas se triplicó
 description: Allstate explicada fácil: 17.300 millones de ingresos al trimestre, 1.650 millones en pérdidas por tormentas, grandes recompras, riesgos y qué saber si compras.
-date: 2026-11-20
+date: 2026-12-05
 kind: analysis
 ---
 **Allstate** es una de las mayores aseguradoras de coches y hogares de Estados Unidos: pagas una prima cada mes y ella paga cuando chocan tu coche o una tormenta te arranca el tejado. Su beneficio depende de dos cosas: cobrar más en primas de lo que paga en siniestros e invertir el dinero que guarda hasta que llegan esos siniestros. También vende planes de protección de dispositivos, asistencia en carretera y protección de identidad.
@@ -26,7 +26,7 @@ En los primeros nueve meses, el resultado técnico —el beneficio del propio ne
 
 ## La historia de la acción
 
-Allstate es una acción lenta y estable, con algunos baches profundos. En la crisis financiera de 2008 cayó un 78,6% desde su máximo de diciembre de 2006 hasta marzo de 2009 y no recuperó ese nivel hasta noviembre de 2014. Se desplomó un 41,7% en el crac del Covid de marzo de 2020 y casi un 30% entre abril de 2022 y julio de 2023, cuando los costes de reparación de coches subieron más rápido de lo que las aseguradoras podían subir precios. Cuando las tarifas se pusieron al día, volvieron los beneficios: la acción marcó un récord de 275,11 dólares en agosto de 2026 y cerró a 267,64 dólares el 13 de noviembre de 2026.
+Allstate es una acción lenta y estable, con algunos baches profundos. En la crisis financiera de 2008 cayó un 78,6% desde su máximo de diciembre de 2006 hasta marzo de 2009 y no recuperó ese nivel hasta noviembre de 2014. Se desplomó un 41,7% en el crac del Covid de marzo de 2020 y casi un 30% entre abril de 2022 y julio de 2023, cuando los costes de reparación de coches subieron más rápido de lo que las aseguradoras podían subir precios. Cuando las tarifas se pusieron al día, volvieron los beneficios: la acción marcó un récord de 275,11 dólares en agosto de 2026 y cerró a 267,64 dólares el 13 de noviembre de 2026. A principios de diciembre de 2026 la acción seguía cotizando cerca de esos niveles.
 
 - Precio actual: {{price:all}}
 - 10 $ al día durante 10 años: {{dca:all:10}} con {{dcainv:10}} invertidos ({{dcaroi:all:10}})

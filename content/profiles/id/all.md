@@ -1,7 +1,7 @@
 ---
 title: Allstate (ALL) dijelaskan: perusahaan asuransi mobil dan rumah yang tagihan badainya naik tiga kali lipat
 description: Allstate secara sederhana: pendapatan $17,3 miliar per kuartal, kerugian badai $1,65 miliar, buyback besar, risiko dan yang perlu diketahui pembeli rutin.
-date: 2026-11-20
+date: 2026-12-05
 kind: analysis
 ---
 **Allstate** adalah salah satu perusahaan asuransi mobil dan rumah terbesar di Amerika Serikat: Anda membayar premi setiap bulan, dan perusahaan membayar ketika mobil Anda ditabrak atau badai menerbangkan atap rumah. Labanya bergantung pada dua hal: menagih premi lebih besar daripada klaim yang dibayar, dan menginvestasikan uang yang dipegangnya sampai klaim itu datang. Allstate juga menjual perlindungan perangkat, bantuan darurat di jalan, dan perlindungan identitas.
@@ -26,7 +26,7 @@ Selama sembilan bulan pertama, laba underwriting — laba dari bisnis asuransi i
 
 ## Kisah sahamnya
 
-Allstate adalah saham yang lambat dan stabil, tetapi pernah jatuh dalam. Pada krisis keuangan 2008, sahamnya anjlok 78,6% dari puncak Desember 2006 hingga Maret 2009 dan baru kembali ke level itu pada November 2014. Saham ini turun 41,7% dalam kejatuhan Covid Maret 2020 dan hampir 30% antara April 2022 dan Juli 2023, ketika biaya perbaikan mobil naik lebih cepat daripada kemampuan perusahaan asuransi menaikkan harga. Setelah tarif menyusul biaya, laba kembali: saham mencetak rekor $275,11 pada Agustus 2026 dan ditutup di $267,64 pada 13 November 2026.
+Allstate adalah saham yang lambat dan stabil, tetapi pernah jatuh dalam. Pada krisis keuangan 2008, sahamnya anjlok 78,6% dari puncak Desember 2006 hingga Maret 2009 dan baru kembali ke level itu pada November 2014. Saham ini turun 41,7% dalam kejatuhan Covid Maret 2020 dan hampir 30% antara April 2022 dan Juli 2023, ketika biaya perbaikan mobil naik lebih cepat daripada kemampuan perusahaan asuransi menaikkan harga. Setelah tarif menyusul biaya, laba kembali: saham mencetak rekor $275,11 pada Agustus 2026 dan ditutup di $267,64 pada 13 November 2026. Hingga awal Desember 2026 saham ini masih diperdagangkan di dekat level tersebut.
 
 - Harga hari ini: {{price:all}}
 - $10 per hari selama 10 tahun: {{dca:all:10}} dari {{dcainv:10}} yang diinvestasikan ({{dcaroi:all:10}})

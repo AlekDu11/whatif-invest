@@ -1,7 +1,7 @@
 ---
 title: Allstate (ALL) hissesi: fırtına faturası üç katına çıkan araç ve konut sigortacısı
 description: Allstate sade dille: çeyrekte 17,3 milyar $ gelir, 1,65 milyar $ fırtına zararı, büyük hisse geri alımları, riskler ve düzenli alıcıların bilmesi gerekenler.
-date: 2026-11-20
+date: 2026-12-05
 kind: analysis
 ---
 **Allstate**, ABD'nin en büyük araç ve konut sigortacılarından biri: her ay prim ödersiniz, arabanıza çarpıldığında ya da fırtına çatınızı uçurduğunda şirket öder. Kârı iki şeye bağlı: hasarlar için ödediğinden daha fazla prim toplamak ve hasarlar gelene kadar elinde tuttuğu parayı yatırıma yönlendirmek. Ayrıca cihaz koruma planları, yol yardımı ve kimlik koruma hizmetleri de satıyor.
@@ -26,7 +26,7 @@ Temel iş mal ve sorumluluk sigortası: 39,3 milyon poliçe, bunların 26,2 mily
 
 ## Hissenin hikâyesi
 
-Allstate yavaş ve istikrarlı bir hisse, ama bazı derin çukurları var. 2008 finansal krizinde Aralık 2006'daki zirvesinden Mart 2009'a kadar %78,6 düştü ve bu seviyeye ancak Kasım 2014'te geri döndü. Mart 2020'deki Covid çöküşünde %41,7, Nisan 2022 ile Temmuz 2023 arasında ise araç tamir maliyetleri sigortacıların fiyat artırabildiğinden daha hızlı yükseldiği için yaklaşık %30 değer kaybetti. Fiyatlar maliyetlere yetişince kâr da geri geldi: hisse Ağustos 2026'da 275,11 $ ile rekor kırdı ve 13 Kasım 2026'da 267,64 $'dan kapandı.
+Allstate yavaş ve istikrarlı bir hisse, ama bazı derin çukurları var. 2008 finansal krizinde Aralık 2006'daki zirvesinden Mart 2009'a kadar %78,6 düştü ve bu seviyeye ancak Kasım 2014'te geri döndü. Mart 2020'deki Covid çöküşünde %41,7, Nisan 2022 ile Temmuz 2023 arasında ise araç tamir maliyetleri sigortacıların fiyat artırabildiğinden daha hızlı yükseldiği için yaklaşık %30 değer kaybetti. Fiyatlar maliyetlere yetişince kâr da geri geldi: hisse Ağustos 2026'da 275,11 $ ile rekor kırdı ve 13 Kasım 2026'da 267,64 $'dan kapandı. Aralık 2026 başında hisse hâlâ bu seviyelerin yakınında işlem görüyordu.
 
 - Bugünkü fiyat: {{price:all}}
 - 10 yıl boyunca günde 10 $: {{dca:all:10}}, yatırılan {{dcainv:10}} ({{dcaroi:all:10}})

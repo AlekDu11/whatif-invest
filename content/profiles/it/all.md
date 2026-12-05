@@ -1,7 +1,7 @@
 ---
 title: Allstate (ALL) spiegata: l'assicuratore di auto e case il cui conto per le tempeste è triplicato
 description: Allstate in parole semplici: 17,3 miliardi $ di ricavi a trimestre, 1,65 miliardi $ di danni da tempeste, grandi riacquisti, rischi e cosa sapere se compri.
-date: 2026-11-20
+date: 2026-12-05
 kind: analysis
 ---
 **Allstate** è uno dei maggiori assicuratori di auto e abitazioni degli Stati Uniti: paghi un premio ogni mese e la compagnia paga quando ti tamponano l'auto o una tempesta ti scoperchia il tetto. I suoi profitti dipendono da due cose: incassare più premi di quanto paga in sinistri e investire il denaro che tiene finché quei sinistri non arrivano. Vende anche piani di protezione per dispositivi, assistenza stradale e protezione dell'identità.
@@ -26,7 +26,7 @@ Nei primi nove mesi il risultato tecnico — il profitto dell'attività assicura
 
 ## La storia del titolo
 
-Allstate è un titolo lento e costante, con qualche buca profonda. Nella crisi finanziaria del 2008 è sceso del 78,6% dal picco di dicembre 2006 a marzo 2009 ed è tornato a quel livello solo a novembre 2014. Ha perso il 41,7% nel crollo del Covid di marzo 2020 e quasi il 30% tra aprile 2022 e luglio 2023, quando i costi di riparazione delle auto sono saliti più in fretta di quanto gli assicuratori potessero alzare i prezzi. Quando le tariffe hanno recuperato, sono tornati i profitti: il titolo ha segnato un record di 275,11 $ ad agosto 2026 e ha chiuso a 267,64 $ il 13 novembre 2026.
+Allstate è un titolo lento e costante, con qualche buca profonda. Nella crisi finanziaria del 2008 è sceso del 78,6% dal picco di dicembre 2006 a marzo 2009 ed è tornato a quel livello solo a novembre 2014. Ha perso il 41,7% nel crollo del Covid di marzo 2020 e quasi il 30% tra aprile 2022 e luglio 2023, quando i costi di riparazione delle auto sono saliti più in fretta di quanto gli assicuratori potessero alzare i prezzi. Quando le tariffe hanno recuperato, sono tornati i profitti: il titolo ha segnato un record di 275,11 $ ad agosto 2026 e ha chiuso a 267,64 $ il 13 novembre 2026. All'inizio di dicembre 2026 il titolo trattava ancora vicino a quei livelli.
 
 - Prezzo oggi: {{price:all}}
 - 10 $ al giorno per 10 anni: {{dca:all:10}} con {{dcainv:10}} investiti ({{dcaroi:all:10}})

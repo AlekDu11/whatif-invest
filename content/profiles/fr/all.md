@@ -1,7 +1,7 @@
 ---
 title: Allstate (ALL) expliquée : l'assureur auto et habitation dont la facture des tempêtes a triplé
 description: Allstate en clair : 17,3 Md$ de CA par trimestre, 1,65 Md$ de pertes dues aux tempêtes, gros rachats, risques et conseils aux acheteurs réguliers.
-date: 2026-11-20
+date: 2026-12-05
 kind: analysis
 ---
 **Allstate** est l'un des plus grands assureurs auto et habitation des États-Unis : vous payez une prime chaque mois, et l'assureur paie quand votre voiture est percutée ou qu'une tempête arrache votre toit. Ses bénéfices reposent sur deux choses : encaisser plus de primes qu'il ne verse d'indemnités, et placer l'argent qu'il détient en attendant que ces sinistres arrivent. Il vend aussi des garanties pour appareils, de l'assistance routière et de la protection d'identité.
@@ -26,7 +26,7 @@ Sur les neuf premiers mois, le résultat technique — le bénéfice de l'assura
 
 ## L'histoire de l'action
 
-Allstate est une valeur lente et régulière, avec quelques trous profonds. Lors de la crise financière de 2008, elle a chuté de 78,6 % entre son sommet de décembre 2006 et mars 2009, et n'a retrouvé ce niveau qu'en novembre 2014. Elle a perdu 41,7 % lors du krach du Covid en mars 2020 et près de 30 % entre avril 2022 et juillet 2023, quand le coût des réparations automobiles a grimpé plus vite que les assureurs ne pouvaient relever leurs tarifs. Une fois les prix rattrapés, les bénéfices sont revenus : l'action a atteint un record de 275,11 $ en août 2026 et a clôturé à 267,64 $ le 13 novembre 2026.
+Allstate est une valeur lente et régulière, avec quelques trous profonds. Lors de la crise financière de 2008, elle a chuté de 78,6 % entre son sommet de décembre 2006 et mars 2009, et n'a retrouvé ce niveau qu'en novembre 2014. Elle a perdu 41,7 % lors du krach du Covid en mars 2020 et près de 30 % entre avril 2022 et juillet 2023, quand le coût des réparations automobiles a grimpé plus vite que les assureurs ne pouvaient relever leurs tarifs. Une fois les prix rattrapés, les bénéfices sont revenus : l'action a atteint un record de 275,11 $ en août 2026 et a clôturé à 267,64 $ le 13 novembre 2026. Début décembre 2026, l'action s'échangeait toujours près de ces niveaux.
 
 - Cours actuel : {{price:all}}
 - 10 $ par jour pendant 10 ans : {{dca:all:10}} pour {{dcainv:10}} investis ({{dcaroi:all:10}})

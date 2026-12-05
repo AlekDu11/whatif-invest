@@ -1,7 +1,7 @@
 ---
 title: Allstate (ALL) explained: the car and home insurer whose storm bill tripled
 description: Allstate in plain language: $17.3 billion of revenue a quarter, storm losses of $1.65 billion, big buybacks, the risks and what regular buyers should know.
-date: 2026-11-20
+date: 2026-12-05
 kind: analysis
 ---
 **Allstate** is one of the biggest car and home insurers in the United States: you pay a monthly premium, and it pays when your car is hit or a storm takes your roof off. Its profit depends on two things: charging more in premiums than it pays out in claims, and investing the money it holds until those claims come in. It also sells device protection plans, roadside help and identity protection.
@@ -26,7 +26,7 @@ For the first nine months, underwriting income — profit from insurance itself 
 
 ## The stock's story
 
-Allstate is a slow-and-steady stock with some deep holes. In the 2008 financial crisis it fell 78.6% from its December 2006 peak to March 2009 and did not regain that level until November 2014. It dropped 41.7% in the March 2020 Covid crash and almost 30% between April 2022 and July 2023, when car repair costs jumped faster than insurers could raise prices. As prices caught up, profits returned: the stock set a record of $275.11 in August 2026 and closed at $267.64 on 13 November 2026.
+Allstate is a slow-and-steady stock with some deep holes. In the 2008 financial crisis it fell 78.6% from its December 2006 peak to March 2009 and did not regain that level until November 2014. It dropped 41.7% in the March 2020 Covid crash and almost 30% between April 2022 and July 2023, when car repair costs jumped faster than insurers could raise prices. As prices caught up, profits returned: the stock set a record of $275.11 in August 2026 and closed at $267.64 on 13 November 2026. Into early December 2026 the shares kept trading close to those levels.
 
 - Price today: {{price:all}}
 - $10 a day for 10 years: {{dca:all:10}} from {{dcainv:10}} invested ({{dcaroi:all:10}})

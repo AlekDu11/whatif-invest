@@ -1,7 +1,7 @@
 ---
 title: Allstate (ALL) w prostych słowach: ubezpieczyciel aut i domów, którego rachunek za burze wzrósł trzykrotnie
 description: Allstate w prostych słowach: 17,3 mld $ przychodu w kwartale, 1,65 mld $ strat po burzach, duże skupy akcji, ryzyka i co powinni wiedzieć regularnie kupujący.
-date: 2026-11-20
+date: 2026-12-05
 kind: analysis
 ---
 **Allstate** to jeden z największych ubezpieczycieli samochodów i domów w Stanach Zjednoczonych: płacisz co miesiąc składkę, a firma płaci, gdy ktoś uderzy w twoje auto albo burza zerwie dach. Jej zysk zależy od dwóch rzeczy: pobierać więcej składek, niż wypłaca odszkodowań, i inwestować pieniądze, zanim te wypłaty nadejdą. Sprzedaje też ochronę urządzeń, pomoc drogową i ochronę tożsamości.
@@ -26,7 +26,7 @@ W pierwszych dziewięciu miesiącach wynik techniczny — zysk z samego ubezpiec
 
 ## Historia akcji
 
-Allstate to spokojna i stabilna spółka, ale z kilkoma głębokimi dołkami. W kryzysie finansowym 2008 roku akcje spadły o 78,6% od szczytu z grudnia 2006 do marca 2009 i wróciły na ten poziom dopiero w listopadzie 2014. W covidowym krachu w marcu 2020 roku straciły 41,7%, a między kwietniem 2022 a lipcem 2023 — prawie 30%, gdy koszty napraw aut rosły szybciej, niż ubezpieczyciele zdążali podnosić ceny. Gdy taryfy dogoniły koszty, wróciły zyski: w sierpniu 2026 roku akcje ustanowiły rekord 275,11 $, a 13 listopada 2026 roku zamknęły się na 267,64 $.
+Allstate to spokojna i stabilna spółka, ale z kilkoma głębokimi dołkami. W kryzysie finansowym 2008 roku akcje spadły o 78,6% od szczytu z grudnia 2006 do marca 2009 i wróciły na ten poziom dopiero w listopadzie 2014. W covidowym krachu w marcu 2020 roku straciły 41,7%, a między kwietniem 2022 a lipcem 2023 — prawie 30%, gdy koszty napraw aut rosły szybciej, niż ubezpieczyciele zdążali podnosić ceny. Gdy taryfy dogoniły koszty, wróciły zyski: w sierpniu 2026 roku akcje ustanowiły rekord 275,11 $, a 13 listopada 2026 roku zamknęły się na 267,64 $. Na początku grudnia 2026 roku akcje nadal notowano w pobliżu tych poziomów.
 
 - Cena teraz: {{price:all}}
 - 10 $ dziennie przez 10 lat: {{dca:all:10}} przy wpłaconych {{dcainv:10}} ({{dcaroi:all:10}})

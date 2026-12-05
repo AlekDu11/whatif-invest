@@ -1,7 +1,7 @@
 ---
 title: Allstate (ALL) uitgelegd: de auto- en woningverzekeraar wiens stormrekening verdrievoudigde
 description: Allstate in gewone taal: $17,3 miljard omzet per kwartaal, $1,65 miljard stormschade, grote inkopen, risico's en wat je moet weten als je regelmatig koopt.
-date: 2026-11-20
+date: 2026-12-05
 kind: analysis
 ---
 **Allstate** is een van de grootste auto- en woningverzekeraars van de Verenigde Staten: je betaalt elke maand premie, en Allstate betaalt als iemand tegen je auto rijdt of een storm je dak eraf blaast. De winst hangt af van twee dingen: meer premie binnenhalen dan er aan schades wordt uitgekeerd, en het geld beleggen tot die schades binnenkomen. Daarnaast verkoopt het bedrijf apparaatbescherming, pechhulp en identiteitsbescherming.
@@ -26,7 +26,7 @@ In de eerste negen maanden sprong het technisch resultaat — de winst uit het v
 
 ## Het verhaal van het aandeel
 
-Allstate is een rustig en stabiel aandeel, met een paar diepe gaten. In de financiële crisis van 2008 zakte het 78,6% van de top in december 2006 tot maart 2009 en kwam het pas in november 2014 terug op dat niveau. Het verloor 41,7% in de coronacrash van maart 2020 en bijna 30% tussen april 2022 en juli 2023, toen autoreparaties sneller duurder werden dan verzekeraars hun prijzen konden verhogen. Toen de tarieven bijgetrokken waren, kwam de winst terug: het aandeel zette in augustus 2026 een record van $275,11 neer en sloot op 13 november 2026 op $267,64.
+Allstate is een rustig en stabiel aandeel, met een paar diepe gaten. In de financiële crisis van 2008 zakte het 78,6% van de top in december 2006 tot maart 2009 en kwam het pas in november 2014 terug op dat niveau. Het verloor 41,7% in de coronacrash van maart 2020 en bijna 30% tussen april 2022 en juli 2023, toen autoreparaties sneller duurder werden dan verzekeraars hun prijzen konden verhogen. Toen de tarieven bijgetrokken waren, kwam de winst terug: het aandeel zette in augustus 2026 een record van $275,11 neer en sloot op 13 november 2026 op $267,64. Begin december 2026 noteerde het aandeel nog steeds rond die niveaus.
 
 - Koers nu: {{price:all}}
 - $10 per dag gedurende 10 jaar: {{dca:all:10}} bij {{dcainv:10}} ingelegd ({{dcaroi:all:10}})

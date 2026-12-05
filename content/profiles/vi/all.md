@@ -1,7 +1,7 @@
 ---
 title: Allstate (ALL) giải thích: hãng bảo hiểm ô tô và nhà ở có hóa đơn bão tăng gấp ba
 description: Allstate bằng ngôn ngữ đơn giản: doanh thu 17,3 tỷ USD mỗi quý, thiệt hại bão 1,65 tỷ USD, mua lại cổ phiếu lớn, rủi ro và điều người mua định kỳ cần biết.
-date: 2026-11-20
+date: 2026-12-05
 kind: analysis
 ---
 **Allstate** là một trong những hãng bảo hiểm ô tô và nhà ở lớn nhất nước Mỹ: bạn đóng phí hằng tháng, còn hãng sẽ chi trả khi xe bạn bị tông hoặc bão thổi bay mái nhà. Lợi nhuận của hãng dựa vào hai điều: thu phí bảo hiểm nhiều hơn số tiền bồi thường, và đầu tư khoản tiền đang giữ cho đến khi các yêu cầu bồi thường đến. Hãng còn bán gói bảo vệ thiết bị, cứu hộ trên đường và bảo vệ danh tính.
@@ -26,7 +26,7 @@ Trong chín tháng đầu năm, lợi nhuận nghiệp vụ bảo hiểm — lã
 
 ## Câu chuyện của cổ phiếu
 
-Allstate là cổ phiếu chậm mà chắc, nhưng có vài cú sụt sâu. Trong khủng hoảng tài chính 2008, cổ phiếu giảm 78,6% từ đỉnh tháng 12/2006 đến tháng 3/2009 và mãi đến tháng 11/2014 mới lấy lại mức đó. Nó mất 41,7% trong cú sập Covid tháng 3/2020 và gần 30% từ tháng 4/2022 đến tháng 7/2023, khi chi phí sửa xe tăng nhanh hơn tốc độ các hãng bảo hiểm tăng giá. Khi giá phí bắt kịp chi phí, lợi nhuận quay lại: cổ phiếu lập kỷ lục 275,11 USD vào tháng 8/2026 và đóng cửa ở 267,64 USD ngày 13/11/2026.
+Allstate là cổ phiếu chậm mà chắc, nhưng có vài cú sụt sâu. Trong khủng hoảng tài chính 2008, cổ phiếu giảm 78,6% từ đỉnh tháng 12/2006 đến tháng 3/2009 và mãi đến tháng 11/2014 mới lấy lại mức đó. Nó mất 41,7% trong cú sập Covid tháng 3/2020 và gần 30% từ tháng 4/2022 đến tháng 7/2023, khi chi phí sửa xe tăng nhanh hơn tốc độ các hãng bảo hiểm tăng giá. Khi giá phí bắt kịp chi phí, lợi nhuận quay lại: cổ phiếu lập kỷ lục 275,11 USD vào tháng 8/2026 và đóng cửa ở 267,64 USD ngày 13/11/2026. Đến đầu tháng 12/2026, cổ phiếu vẫn giao dịch quanh các mức này.
 
 - Giá hôm nay: {{price:all}}
 - 10 USD mỗi ngày trong 10 năm: {{dca:all:10}} từ {{dcainv:10}} đã đầu tư ({{dcaroi:all:10}})

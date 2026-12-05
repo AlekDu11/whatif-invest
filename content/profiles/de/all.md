@@ -1,7 +1,7 @@
 ---
 title: Allstate (ALL) Aktie erklärt: der Auto- und Hausversicherer, dessen Sturmrechnung sich verdreifachte
 description: Allstate einfach erklärt: 17,3 Mrd. $ Umsatz im Quartal, 1,65 Mrd. $ Sturmschäden, hohe Aktienrückkäufe, Risiken und was regelmäßige Käufer wissen sollten.
-date: 2026-11-20
+date: 2026-12-05
 kind: analysis
 ---
 **Allstate** ist einer der größten Auto- und Hausversicherer der USA: Du zahlst jeden Monat eine Prämie, und Allstate zahlt, wenn dein Auto angefahren wird oder ein Sturm das Dach abdeckt. Der Gewinn hängt an zwei Dingen: mehr Prämien einnehmen, als für Schäden ausgezahlt wird, und das Geld anlegen, bis diese Schäden fällig werden. Dazu verkauft das Unternehmen Geräteschutz, Pannenhilfe und Identitätsschutz.
@@ -26,7 +26,7 @@ In den ersten neun Monaten sprang das versicherungstechnische Ergebnis – der G
 
 ## Die Geschichte der Aktie
 
-Allstate ist eine ruhige, beständige Aktie – mit ein paar tiefen Löchern. In der Finanzkrise 2008 fiel sie vom Hoch im Dezember 2006 bis März 2009 um 78,6 % und erreichte dieses Niveau erst im November 2014 wieder. Im Corona-Crash im März 2020 verlor sie 41,7 % und zwischen April 2022 und Juli 2023 fast 30 %, als die Kosten für Autoreparaturen schneller stiegen, als Versicherer die Preise anheben konnten. Als die Tarife aufholten, kehrten die Gewinne zurück: Im August 2026 erreichte die Aktie ein Rekordhoch von 275,11 $ und schloss am 13. November 2026 bei 267,64 $.
+Allstate ist eine ruhige, beständige Aktie – mit ein paar tiefen Löchern. In der Finanzkrise 2008 fiel sie vom Hoch im Dezember 2006 bis März 2009 um 78,6 % und erreichte dieses Niveau erst im November 2014 wieder. Im Corona-Crash im März 2020 verlor sie 41,7 % und zwischen April 2022 und Juli 2023 fast 30 %, als die Kosten für Autoreparaturen schneller stiegen, als Versicherer die Preise anheben konnten. Als die Tarife aufholten, kehrten die Gewinne zurück: Im August 2026 erreichte die Aktie ein Rekordhoch von 275,11 $ und schloss am 13. November 2026 bei 267,64 $. Anfang Dezember 2026 notierte die Aktie weiter in der Nähe dieser Marken.
 
 - Kurs aktuell: {{price:all}}
 - 10 $ pro Tag über 10 Jahre: {{dca:all:10}} bei {{dcainv:10}} Einsatz ({{dcaroi:all:10}})
