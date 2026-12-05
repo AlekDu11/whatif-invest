@@ -1048,6 +1048,143 @@
      "a": "K"
     }
    ]
+  },
+  "id": {
+   "flag": "🇮🇩",
+   "name": {
+    "en": "Indonesia",
+    "id": "Indonesia",
+    "uk": "Індонезія",
+    "ru": "Индонезия"
+   },
+   "tz": [
+    "Asia/Jakarta",
+    "Asia/Pontianak",
+    "Asia/Makassar",
+    "Asia/Jayapura"
+   ],
+   "items": [
+    {
+     "id": "pintu-id",
+     "go": null,
+     "url": "https://pintu.co.id/faq/pintu-referral-program-cara-kerja-komisi-klaim",
+     "kind": "crypto",
+     "v": 0,
+     "cur": "Rp",
+     "until": null,
+     "checked": "2026-12-05",
+     "name": "Pintu",
+     "you": {
+      "en": "0.005% of the value of your own buy and sell trades (5% of the fee on Pintu Pro) when you sign up with a friend's referral code",
+      "id": "0,005% dari nilai transaksi beli dan jualmu sendiri (5% dari fee di Pintu Pro) kalau daftar dengan kode referral teman"
+     },
+     "friend": {
+      "en": "The friend who invited you gets 0.025% of your trade value (20% of your Pintu Pro fees), for as long as the programme runs; levels 2–3 get less",
+      "id": "Teman yang mengundang dapat 0,025% dari nilai transaksimu (20% dari fee Pintu Pro) selama program berjalan; level 2–3 lebih kecil"
+     },
+     "need": {
+      "en": "A KYC-verified Pintu account; enter the code (the friend's username) within 7 days of e-mail verification. Pintu is on OJK's licensed whitelist",
+      "id": "Akun Pintu terverifikasi KYC; masukkan kode (username teman) maksimal 7 hari setelah verifikasi e-mail. Pintu ada di whitelist berizin OJK"
+     },
+     "cash": {
+      "en": "It's a small commission on trading, not a sign-up gift: you need your own money to trade, and the 0.21% tax applies when you sell",
+      "id": "Ini komisi kecil dari transaksi, bukan hadiah pendaftaran: kamu perlu uang sendiri untuk bertransaksi, dan saat menjual tetap kena pajak 0,21%"
+     },
+     "src": [
+      [
+       "Pintu — Referral Program: cara kerja, komisi & klaim (06.08.2026)",
+       "https://pintu.co.id/faq/pintu-referral-program-cara-kerja-komisi-klaim"
+      ]
+     ],
+     "c": "#0a68f4",
+     "a": "P"
+    }
+   ]
+  },
+  "vn": {
+   "flag": "🇻🇳",
+   "name": {
+    "en": "Vietnam",
+    "vi": "Việt Nam",
+    "uk": "В'єтнам",
+    "ru": "Вьетнам"
+   },
+   "tz": [
+    "Asia/Ho_Chi_Minh",
+    "Asia/Saigon"
+   ],
+   "items": [
+    {
+     "id": "finhay-vn",
+     "go": null,
+     "url": "https://www.finhay.com.vn/chuong-trinh-moi-them-ban-nhan-qua-tu-50k",
+     "kind": "invest",
+     "v": 0,
+     "cur": "₫",
+     "until": null,
+     "checked": "2026-12-05",
+     "name": "Finhay",
+     "you": {
+      "en": "6,868 HayPoint when you confirm a friend's invitation to Finhay Securities",
+      "vi": "6.868 HayPoint khi xác nhận lời mời của bạn bè vào Chứng khoán Finhay"
+     },
+     "friend": {
+      "en": "The inviter gets 6,868 + 16,868 + 26,868 HayPoint as you verify, deposit VND 1 million and make your first trade, plus 35% of your base trading fee",
+      "vi": "Người mời nhận 6.868 + 16.868 + 26.868 HayPoint khi bạn xác thực, nạp 1 triệu đồng lần đầu và giao dịch lần đầu, cộng 35% phí giao dịch cơ bản của bạn"
+     },
+     "need": {
+      "en": "New to Finhay Securities; the inviter needs an active securities account. Runs from 14.01.2026 until a new notice",
+      "vi": "Chưa từng đăng ký dịch vụ của Chứng khoán Finhay; người mời cần tài khoản chứng khoán đang hoạt động. Áp dụng từ 14/01/2026 đến khi có thông báo mới"
+     },
+     "cash": {
+      "en": "Paid in HayPoint (Finhay's points), not cash; the terms don't give a cash value. Rewards may carry personal income tax",
+      "vi": "Thưởng bằng HayPoint (điểm của Finhay), không phải tiền mặt; thể lệ không nêu giá trị quy đổi. Thưởng có thể chịu thuế TNCN"
+     },
+     "src": [
+      [
+       "Finhay — Mời thêm bạn, nhận quà từ 50K (từ 14.01.2026)",
+       "https://www.finhay.com.vn/chuong-trinh-moi-them-ban-nhan-qua-tu-50k"
+      ]
+     ],
+     "c": "#00a76f",
+     "a": "F"
+    },
+    {
+     "id": "tcbs-vn",
+     "go": null,
+     "url": "https://www.tcbs.com.vn/ve-chung-toi/gioi-thieu-ban-be/the-le-ctr",
+     "kind": "invest",
+     "v": 50000,
+     "cur": "₫",
+     "until": null,
+     "checked": "2026-12-05",
+     "name": "TCBS",
+     "you": {
+      "en": "50 iXu (1 iXu = VND 1,000) for a referred account opening, once the new customer buys stocks, bonds or fund certificates",
+      "vi": "50 iXu (1 iXu = 1.000 đồng) cho mỗi lượt giới thiệu mở tài khoản, khi khách hàng mới mua cổ phiếu, trái phiếu hoặc chứng chỉ quỹ"
+     },
+     "friend": {
+      "en": "Extra iXu for the first iBond purchase (0.1% of its value) and the first month of margin (1% a year). The terms don't clearly say which side gets each reward",
+      "vi": "Thêm iXu cho lần mua iBond đầu tiên (0,1% giá trị) và tháng đầu dùng margin (1%/năm). Thể lệ không nêu rõ bên nào nhận từng khoản"
+     },
+     "need": {
+      "en": "Account activated at VSD and a purchase of at least VND 10 million within one month of opening. Referrer must be a Vietnamese individual. Terms from 20.07.2026 until replaced",
+      "vi": "Tài khoản kích hoạt tại VSD và mua tối thiểu 10 triệu đồng trong một tháng kể từ khi mở. Người giới thiệu là cá nhân Việt Nam. Thể lệ từ 20/07/2026 đến khi có thông báo thay thế"
+     },
+     "cash": {
+      "en": "Needs your own VND 10 million invested; iXu are credited to the securities account on the 15th of the next month, and TCBS withholds tax where required",
+      "vi": "Cần tự bỏ 10 triệu đồng đầu tư; iXu được cộng vào tài khoản chứng khoán ngày 15 tháng sau, TCBS khấu trừ thuế nếu có"
+     },
+     "src": [
+      [
+       "TCBS — Thể lệ chương trình Giới thiệu bạn bè (20.07.2026)",
+       "https://www.tcbs.com.vn/ve-chung-toi/gioi-thieu-ban-be/the-le-ctr"
+      ]
+     ],
+     "c": "#e31e24",
+     "a": "T"
+    }
+   ]
   }
  },
  "exchanges": [
