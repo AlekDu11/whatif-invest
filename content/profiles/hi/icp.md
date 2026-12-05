@@ -34,7 +34,7 @@ DFINITY की स्थापना 2016 में हुई और लॉन�
 
 ## विकल्प
 
-ऐप्स के लिए एक आम प्लेटफ़ॉर्म के रूप में ICP का मुक़ाबला [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) और [Polkadot]({lang}/dot/) से है। विकेंद्रीकृत स्टोरेज और कंप्यूटिंग में यह [Filecoin]({lang}/fil/), [Arweave]({lang}/ar/) और [Akash Network]({lang}/akt/) से टकराता है — और सबसे बढ़कर Amazon Web Services और Google Cloud जैसे आम क्लाउड प्रदाताओं से।
+ऐप्स के लिए एक आम प्लेटफ़ॉर्म के रूप में ICP का मुक़ाबला [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) और [Polkadot]({lang}/dot/) से है। विकेंद्रीकृत स्टोरेज और कंप्यूटिंग में यह [Filecoin]({lang}/fil-crypto/), [Arweave]({lang}/ar-crypto/) और [Akash Network]({lang}/akt/) से टकराता है — और सबसे बढ़कर Amazon Web Services और Google Cloud जैसे आम क्लाउड प्रदाताओं से।
 
 ## मुख्य जोखिम
 

@@ -34,7 +34,7 @@ DFINITY成立于2016年，上线前从早期支持者和风险投资基金那里
 
 ## 替代选择
 
-作为通用应用平台，ICP与[以太坊]({lang}/eth/)、[Solana]({lang}/sol/)、[NEAR]({lang}/near/)和[波卡]({lang}/dot/)竞争。在去中心化存储和计算方面，它与[Filecoin]({lang}/fil/)、[Arweave]({lang}/ar/)和[Akash Network]({lang}/akt/)有重叠——而最主要的对手，是亚马逊云科技（AWS）和谷歌云这样的普通云服务商。
+作为通用应用平台，ICP与[以太坊]({lang}/eth/)、[Solana]({lang}/sol/)、[NEAR]({lang}/near/)和[波卡]({lang}/dot/)竞争。在去中心化存储和计算方面，它与[Filecoin]({lang}/fil-crypto/)、[Arweave]({lang}/ar-crypto/)和[Akash Network]({lang}/akt/)有重叠——而最主要的对手，是亚马逊云科技（AWS）和谷歌云这样的普通云服务商。
 
 ## 主要风险
 

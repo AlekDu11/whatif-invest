@@ -34,7 +34,7 @@ Protocol Labs, założone przez Juana Beneta, opublikowało whitepaper Filecoin 
 
 ## Alternatywy
 
-W zdecentralizowanym przechowywaniu głównymi rywalami są [Arweave]({lang}/ar/), gdzie za stałe przechowanie płaci się raz, a także [Storj]({lang}/storj/) i [Siacoin]({lang}/sc/), które — jak Filecoin — wynajmują miejsce. Największą konkurencją są jednak zwykłe chmury, takie jak Amazon S3 i Google Cloud: tanie, szybkie i znane firmom.
+W zdecentralizowanym przechowywaniu głównymi rywalami są [Arweave]({lang}/ar-crypto/), gdzie za stałe przechowanie płaci się raz, a także [Storj]({lang}/storj/) i [Siacoin]({lang}/sc/), które — jak Filecoin — wynajmują miejsce. Największą konkurencją są jednak zwykłe chmury, takie jak Amazon S3 i Google Cloud: tanie, szybkie i znane firmom.
 
 ## Główne ryzyka
 

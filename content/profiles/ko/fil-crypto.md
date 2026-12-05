@@ -34,7 +34,7 @@ FIL은 네트워크의 저장료와 거래 수수료를 내는 데 쓰입니다.
 
 ## 대안
 
-분산형 저장소의 주요 경쟁자는 한 번만 내면 영구 저장되는 [Arweave]({lang}/ar/), 그리고 파일코인처럼 공간을 빌려주는 [Storj]({lang}/storj/)와 [Siacoin]({lang}/sc/)입니다. 하지만 가장 큰 경쟁자는 Amazon S3나 Google Cloud 같은 일반 클라우드입니다. 저렴하고 빠르며 기업에 익숙합니다.
+분산형 저장소의 주요 경쟁자는 한 번만 내면 영구 저장되는 [Arweave]({lang}/ar-crypto/), 그리고 파일코인처럼 공간을 빌려주는 [Storj]({lang}/storj/)와 [Siacoin]({lang}/sc/)입니다. 하지만 가장 큰 경쟁자는 Amazon S3나 Google Cloud 같은 일반 클라우드입니다. 저렴하고 빠르며 기업에 익숙합니다.
 
 ## 주요 위험
 

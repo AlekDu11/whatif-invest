@@ -34,7 +34,7 @@ DFINITY 2016'da kuruldu ve lansmandan önce ilk destekçilerden ve risk sermayes
 
 ## Alternatifler
 
-Genel bir uygulama platformu olarak ICP; [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) ve [Polkadot]({lang}/dot/) ile rekabet ediyor. Merkeziyetsiz depolama ve hesaplamada [Filecoin]({lang}/fil/), [Arweave]({lang}/ar/) ve [Akash Network]({lang}/akt/) ile örtüşüyor — ve her şeyden önce Amazon Web Services ve Google Cloud gibi sıradan bulut sağlayıcılarıyla.
+Genel bir uygulama platformu olarak ICP; [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) ve [Polkadot]({lang}/dot/) ile rekabet ediyor. Merkeziyetsiz depolama ve hesaplamada [Filecoin]({lang}/fil-crypto/), [Arweave]({lang}/ar-crypto/) ve [Akash Network]({lang}/akt/) ile örtüşüyor — ve her şeyden önce Amazon Web Services ve Google Cloud gibi sıradan bulut sağlayıcılarıyla.
 
 ## Başlıca riskler
 

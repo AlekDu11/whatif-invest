@@ -34,7 +34,7 @@ Inilathala ng Protocol Labs, na itinatag ni Juan Benet, ang whitepaper ng Fileco
 
 ## Mga alternatibo
 
-Sa desentralisadong storage, ang pangunahing karibal ay ang [Arweave]({lang}/ar/), na minsanang singil para sa permanenteng storage, pati ang [Storj]({lang}/storj/) at [Siacoin]({lang}/sc/), na nagpapaupa ng espasyo gaya ng Filecoin. Pero ang pinakamalalaking kakumpitensiya ay ang karaniwang cloud gaya ng Amazon S3 at Google Cloud: mura, mabilis at kilala na ng mga negosyo.
+Sa desentralisadong storage, ang pangunahing karibal ay ang [Arweave]({lang}/ar-crypto/), na minsanang singil para sa permanenteng storage, pati ang [Storj]({lang}/storj/) at [Siacoin]({lang}/sc/), na nagpapaupa ng espasyo gaya ng Filecoin. Pero ang pinakamalalaking kakumpitensiya ay ang karaniwang cloud gaya ng Amazon S3 at Google Cloud: mura, mabilis at kilala na ng mga negosyo.
 
 ## Pangunahing panganib
 

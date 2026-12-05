@@ -34,7 +34,7 @@ DFINITY được thành lập năm 2016 và gọi vốn từ những người �
 
 ## Các lựa chọn thay thế
 
-Là nền tảng chung cho ứng dụng, ICP cạnh tranh với [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) và [Polkadot]({lang}/dot/). Về lưu trữ và tính toán phi tập trung, nó trùng lĩnh vực với [Filecoin]({lang}/fil/), [Arweave]({lang}/ar/) và [Akash Network]({lang}/akt/) — và trên hết là với các nhà cung cấp đám mây thông thường như Amazon Web Services và Google Cloud.
+Là nền tảng chung cho ứng dụng, ICP cạnh tranh với [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) và [Polkadot]({lang}/dot/). Về lưu trữ và tính toán phi tập trung, nó trùng lĩnh vực với [Filecoin]({lang}/fil-crypto/), [Arweave]({lang}/ar-crypto/) và [Akash Network]({lang}/akt/) — và trên hết là với các nhà cung cấp đám mây thông thường như Amazon Web Services và Google Cloud.
 
 ## Rủi ro chính
 

@@ -34,7 +34,7 @@ Protocol Labs, fundada por Juan Benet, publicó el whitepaper de Filecoin en 201
 
 ## Alternativas
 
-En almacenamiento descentralizado, los principales rivales son [Arweave]({lang}/ar/), que cobra una sola vez por guardar datos para siempre, y [Storj]({lang}/storj/) y [Siacoin]({lang}/sc/), que alquilan espacio como Filecoin. Pero los competidores más grandes son las nubes de siempre, como Amazon S3 y Google Cloud: baratas, rápidas y conocidas por las empresas.
+En almacenamiento descentralizado, los principales rivales son [Arweave]({lang}/ar-crypto/), que cobra una sola vez por guardar datos para siempre, y [Storj]({lang}/storj/) y [Siacoin]({lang}/sc/), que alquilan espacio como Filecoin. Pero los competidores más grandes son las nubes de siempre, como Amazon S3 y Google Cloud: baratas, rápidas y conocidas por las empresas.
 
 ## Principales riesgos
 

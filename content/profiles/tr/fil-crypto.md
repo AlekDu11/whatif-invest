@@ -34,7 +34,7 @@ Juan Benet'nin kurduğu Protocol Labs, Filecoin whitepaper'ını 2014'te yayıml
 
 ## Alternatifler
 
-Merkeziyetsiz depolamada başlıca rakipler, kalıcı depolama için tek seferlik ücret alan [Arweave]({lang}/ar/) ile Filecoin gibi alan kiralayan [Storj]({lang}/storj/) ve [Siacoin]({lang}/sc/)'dir. Ancak en büyük rakipler Amazon S3 ve Google Cloud gibi klasik bulutlardır: ucuz, hızlı ve şirketlerin alışık olduğu hizmetler.
+Merkeziyetsiz depolamada başlıca rakipler, kalıcı depolama için tek seferlik ücret alan [Arweave]({lang}/ar-crypto/) ile Filecoin gibi alan kiralayan [Storj]({lang}/storj/) ve [Siacoin]({lang}/sc/)'dir. Ancak en büyük rakipler Amazon S3 ve Google Cloud gibi klasik bulutlardır: ucuz, hızlı ve şirketlerin alışık olduğu hizmetler.
 
 ## Başlıca riskler
 

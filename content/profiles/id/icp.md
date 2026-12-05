@@ -34,7 +34,7 @@ DFINITY didirikan pada 2016 dan mengumpulkan dana dari pendukung awal dan dana v
 
 ## Alternatif
 
-Sebagai platform umum untuk aplikasi, ICP bersaing dengan [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) dan [Polkadot]({lang}/dot/). Untuk penyimpanan dan komputasi terdesentralisasi, ICP beririsan dengan [Filecoin]({lang}/fil/), [Arweave]({lang}/ar/) dan [Akash Network]({lang}/akt/) — dan terutama dengan penyedia cloud biasa seperti Amazon Web Services dan Google Cloud.
+Sebagai platform umum untuk aplikasi, ICP bersaing dengan [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) dan [Polkadot]({lang}/dot/). Untuk penyimpanan dan komputasi terdesentralisasi, ICP beririsan dengan [Filecoin]({lang}/fil-crypto/), [Arweave]({lang}/ar-crypto/) dan [Akash Network]({lang}/akt/) — dan terutama dengan penyedia cloud biasa seperti Amazon Web Services dan Google Cloud.
 
 ## Risiko utama
 

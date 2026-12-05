@@ -34,7 +34,7 @@ DFINITY ก่อตั้งในปี 2016 และระดมทุนจ
 
 ## ทางเลือกอื่น
 
-ในฐานะแพลตฟอร์มทั่วไปสำหรับแอป ICP แข่งกับ [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) และ [Polkadot]({lang}/dot/) ส่วนด้านพื้นที่จัดเก็บและการประมวลผลแบบกระจายศูนย์ ทับซ้อนกับ [Filecoin]({lang}/fil/), [Arweave]({lang}/ar/) และ [Akash Network]({lang}/akt/) และที่สำคัญที่สุดคือผู้ให้บริการคลาวด์ทั่วไปอย่าง Amazon Web Services และ Google Cloud
+ในฐานะแพลตฟอร์มทั่วไปสำหรับแอป ICP แข่งกับ [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) และ [Polkadot]({lang}/dot/) ส่วนด้านพื้นที่จัดเก็บและการประมวลผลแบบกระจายศูนย์ ทับซ้อนกับ [Filecoin]({lang}/fil-crypto/), [Arweave]({lang}/ar-crypto/) และ [Akash Network]({lang}/akt/) และที่สำคัญที่สุดคือผู้ให้บริการคลาวด์ทั่วไปอย่าง Amazon Web Services และ Google Cloud
 
 ## ความเสี่ยงหลัก
 

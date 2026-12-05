@@ -34,7 +34,7 @@ Protocol Labs, yang didirikan Juan Benet, menerbitkan whitepaper Filecoin pada 2
 
 ## Alternatif
 
-Di penyimpanan terdesentralisasi, pesaing utamanya adalah [Arweave]({lang}/ar/), yang memungut biaya sekali untuk penyimpanan permanen, serta [Storj]({lang}/storj/) dan [Siacoin]({lang}/sc/), yang menyewakan ruang seperti Filecoin. Namun pesaing terbesarnya adalah cloud biasa seperti Amazon S3 dan Google Cloud: murah, cepat, dan sudah dikenal oleh perusahaan.
+Di penyimpanan terdesentralisasi, pesaing utamanya adalah [Arweave]({lang}/ar-crypto/), yang memungut biaya sekali untuk penyimpanan permanen, serta [Storj]({lang}/storj/) dan [Siacoin]({lang}/sc/), yang menyewakan ruang seperti Filecoin. Namun pesaing terbesarnya adalah cloud biasa seperti Amazon S3 dan Google Cloud: murah, cepat, dan sudah dikenal oleh perusahaan.
 
 ## Risiko utama
 

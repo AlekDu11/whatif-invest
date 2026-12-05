@@ -34,7 +34,7 @@ Protocol Labs, opgericht door Juan Benet, publiceerde de whitepaper van Filecoin
 
 ## Alternatieven
 
-In gedecentraliseerde opslag zijn de belangrijkste rivalen [Arweave]({lang}/ar/), waar je één keer betaalt voor permanente opslag, en [Storj]({lang}/storj/) en [Siacoin]({lang}/sc/), die net als Filecoin ruimte verhuren. De grootste concurrenten zijn echter gewone clouds zoals Amazon S3 en Google Cloud: goedkoop, snel en vertrouwd voor bedrijven.
+In gedecentraliseerde opslag zijn de belangrijkste rivalen [Arweave]({lang}/ar-crypto/), waar je één keer betaalt voor permanente opslag, en [Storj]({lang}/storj/) en [Siacoin]({lang}/sc/), die net als Filecoin ruimte verhuren. De grootste concurrenten zijn echter gewone clouds zoals Amazon S3 en Google Cloud: goedkoop, snel en vertrouwd voor bedrijven.
 
 ## Belangrijkste risico's
 

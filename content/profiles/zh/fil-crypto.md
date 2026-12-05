@@ -34,7 +34,7 @@ FIL用于支付网络上的存储费和交易费。提供者在出租空间前�
 
 ## 替代选择
 
-在去中心化存储领域，主要对手是一次付费即可永久存储的[Arweave]({lang}/ar/)，以及像Filecoin一样出租空间的[Storj]({lang}/storj/)和[Siacoin]({lang}/sc/)。不过最大的竞争者仍是Amazon S3、Google Cloud等传统云服务：便宜、快速，而且企业早已熟悉。
+在去中心化存储领域，主要对手是一次付费即可永久存储的[Arweave]({lang}/ar-crypto/)，以及像Filecoin一样出租空间的[Storj]({lang}/storj/)和[Siacoin]({lang}/sc/)。不过最大的竞争者仍是Amazon S3、Google Cloud等传统云服务：便宜、快速，而且企业早已熟悉。
 
 ## 主要风险
 

@@ -34,7 +34,7 @@ DFINITYは2016年に設立され、上場前に初期の支援者やベンチャ
 
 ## 代わりになるもの
 
-アプリのための汎用プラットフォームとして、ICPは[イーサリアム]({lang}/eth/)、[ソラナ]({lang}/sol/)、[NEAR]({lang}/near/)、[ポルカドット]({lang}/dot/)と競合します。分散型のストレージや計算では[ファイルコイン]({lang}/fil/)、[Arweave]({lang}/ar/)、[Akash Network]({lang}/akt/)と重なり、そして何より、Amazon Web ServicesやGoogle Cloudのような普通のクラウド企業と競い合っています。
+アプリのための汎用プラットフォームとして、ICPは[イーサリアム]({lang}/eth/)、[ソラナ]({lang}/sol/)、[NEAR]({lang}/near/)、[ポルカドット]({lang}/dot/)と競合します。分散型のストレージや計算では[ファイルコイン]({lang}/fil-crypto/)、[Arweave]({lang}/ar-crypto/)、[Akash Network]({lang}/akt/)と重なり、そして何より、Amazon Web ServicesやGoogle Cloudのような普通のクラウド企業と競い合っています。
 
 ## 主なリスク
 

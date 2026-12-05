@@ -34,7 +34,7 @@ kind: analysis
 
 ## البدائل
 
-بوصفه منصة عامة للتطبيقات، ينافس ICP كلًا من [إيثريوم]({lang}/eth/) و[سولانا]({lang}/sol/) و[NEAR]({lang}/near/) و[بولكادوت]({lang}/dot/). وفي التخزين والحوسبة اللامركزيين يتداخل مع [فايلكوين]({lang}/fil/) و[Arweave]({lang}/ar/) و[Akash Network]({lang}/akt/)، وقبل كل شيء مع مزودي السحابة التقليديين مثل Amazon Web Services وGoogle Cloud.
+بوصفه منصة عامة للتطبيقات، ينافس ICP كلًا من [إيثريوم]({lang}/eth/) و[سولانا]({lang}/sol/) و[NEAR]({lang}/near/) و[بولكادوت]({lang}/dot/). وفي التخزين والحوسبة اللامركزيين يتداخل مع [فايلكوين]({lang}/fil-crypto/) و[Arweave]({lang}/ar-crypto/) و[Akash Network]({lang}/akt/)، وقبل كل شيء مع مزودي السحابة التقليديين مثل Amazon Web Services وGoogle Cloud.
 
 ## المخاطر الرئيسية
 

@@ -34,7 +34,7 @@ DFINITY se fundó en 2016 y reunió dinero de los primeros patrocinadores y de f
 
 ## Alternativas
 
-Como plataforma general para aplicaciones, ICP compite con [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) y [Polkadot]({lang}/dot/). En almacenamiento y computación descentralizados se solapa con [Filecoin]({lang}/fil/), [Arweave]({lang}/ar/) y [Akash Network]({lang}/akt/) y, sobre todo, con los proveedores de nube tradicionales como Amazon Web Services y Google Cloud.
+Como plataforma general para aplicaciones, ICP compite con [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) y [Polkadot]({lang}/dot/). En almacenamiento y computación descentralizados se solapa con [Filecoin]({lang}/fil-crypto/), [Arweave]({lang}/ar-crypto/) y [Akash Network]({lang}/akt/) y, sobre todo, con los proveedores de nube tradicionales como Amazon Web Services y Google Cloud.
 
 ## Principales riesgos
 

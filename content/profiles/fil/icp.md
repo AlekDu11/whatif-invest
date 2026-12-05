@@ -34,7 +34,7 @@ Itinatag ang DFINITY noong 2016 at nakalikom ito ng pera mula sa mga unang tagas
 
 ## Mga alternatibo
 
-Bilang pangkalahatang platform para sa mga app, kakumpitensya ng ICP ang [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) at [Polkadot]({lang}/dot/). Sa desentralisadong storage at computing, kahati nito sa larangan ang [Filecoin]({lang}/fil/), [Arweave]({lang}/ar/) at [Akash Network]({lang}/akt/) — at higit sa lahat, ang mga karaniwang cloud provider gaya ng Amazon Web Services at Google Cloud.
+Bilang pangkalahatang platform para sa mga app, kakumpitensya ng ICP ang [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) at [Polkadot]({lang}/dot/). Sa desentralisadong storage at computing, kahati nito sa larangan ang [Filecoin]({lang}/fil-crypto/), [Arweave]({lang}/ar-crypto/) at [Akash Network]({lang}/akt/) — at higit sa lahat, ang mga karaniwang cloud provider gaya ng Amazon Web Services at Google Cloud.
 
 ## Pangunahing panganib
 

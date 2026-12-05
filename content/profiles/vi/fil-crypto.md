@@ -34,7 +34,7 @@ Protocol Labs, do Juan Benet sáng lập, công bố whitepaper Filecoin năm 20
 
 ## Các lựa chọn thay thế
 
-Trong lưu trữ phi tập trung, đối thủ chính là [Arweave]({lang}/ar/) — trả một lần để lưu vĩnh viễn — cùng [Storj]({lang}/storj/) và [Siacoin]({lang}/sc/), vốn cho thuê dung lượng giống Filecoin. Nhưng đối thủ lớn nhất vẫn là các dịch vụ đám mây quen thuộc như Amazon S3 và Google Cloud: rẻ, nhanh và quen thuộc với doanh nghiệp.
+Trong lưu trữ phi tập trung, đối thủ chính là [Arweave]({lang}/ar-crypto/) — trả một lần để lưu vĩnh viễn — cùng [Storj]({lang}/storj/) và [Siacoin]({lang}/sc/), vốn cho thuê dung lượng giống Filecoin. Nhưng đối thủ lớn nhất vẫn là các dịch vụ đám mây quen thuộc như Amazon S3 và Google Cloud: rẻ, nhanh và quen thuộc với doanh nghiệp.
 
 ## Rủi ro chính
 

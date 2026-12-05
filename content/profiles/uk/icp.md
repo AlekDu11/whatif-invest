@@ -34,7 +34,7 @@ DFINITY заснували 2016 року, і до запуску він залу
 
 ## Альтернативи
 
-Як універсальна платформа для застосунків ICP конкурує з [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) і [Polkadot]({lang}/dot/). У децентралізованому зберіганні й обчисленнях він перетинається з [Filecoin]({lang}/fil/), [Arweave]({lang}/ar/) і [Akash Network]({lang}/akt/) — і насамперед зі звичайними хмарними провайдерами, як-от Amazon Web Services і Google Cloud.
+Як універсальна платформа для застосунків ICP конкурує з [Ethereum]({lang}/eth/), [Solana]({lang}/sol/), [NEAR]({lang}/near/) і [Polkadot]({lang}/dot/). У децентралізованому зберіганні й обчисленнях він перетинається з [Filecoin]({lang}/fil-crypto/), [Arweave]({lang}/ar-crypto/) і [Akash Network]({lang}/akt/) — і насамперед зі звичайними хмарними провайдерами, як-от Amazon Web Services і Google Cloud.
 
 ## Головні ризики
 
