@@ -1,11 +1,13 @@
 ---
-title: ทำไมบิทคอยน์ร่วงวันนี้? BTC หลุด 50,000 ดอลลาร์ เพราะกลัวควอนตัมและเฟด
-description: ทำไมบิทคอยน์ร่วงวันนี้? 3 ธ.ค. BTC ร่วงราว 11% ใกล้ 52,000 ดอลลาร์ หลัง NSA เตือนเรื่องการเข้ารหัส และมีกระแสเฟดอาจขึ้นดอกเบี้ยแรง
+title: ทำไมบิทคอยน์ร่วงวันนี้? BTC ดิ่งถึง 41,700 ดอลลาร์ จากความกลัวควอนตัมและข่าวลือ OpenAI
+description: ทำไมบิทคอยน์ร่วงวันนี้? วันที่ 4–5 ธ.ค. BTC ดิ่งลงราว 41,700 ดอลลาร์ ต่ำสุดตั้งแต่ ม.ค. 2024 จากความกลัวควอนตัมและข่าวลือ OpenAI ที่ถูกปฏิเสธ
 date: 2026-12-03 12:20
-updated: 2026-12-04 18:10
+updated: 2026-12-05 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**อัปเดต 5 ธ.ค. 06:30 UTC:** การปรับลงกลายเป็นการร่วงหนักในคืนวันศุกร์ ราวเที่ยงคืนตามเวลายุโรป บิทคอยน์บน Binance ดิ่งจากราว 47,500 ดอลลาร์ลงไป 42,000 ดอลลาร์ภายในราว 30 นาที และแตะราว 41,700 ดอลลาร์ ต่ำสุดตั้งแต่มกราคม 2024 ก่อนเด้งกลับมาราว 45,000 ดอลลาร์เมื่อ 05:00 UTC สัปดาห์นี้ลดลงราว 25% และต่ำกว่าสถิติสูงสุดเดือนตุลาคม 2025 ราว 65% ชนวนคือโพสต์ของ Martin Shkreli บน X ที่อ้างว่า OpenAI ส่งผลลัพธ์ทางคณิตศาสตร์สำคัญด้านคอมพิวเตอร์ควอนตัม (การพิสูจน์ «P=BQP») ให้หน่วยข่าวกรองสหรัฐฯ แต่ Dan Roberts นักวิทยาศาสตร์ของ OpenAI ปฏิเสธว่าบริษัทยังไม่ได้ผลลัพธ์นั้น ภายใน 24 ชั่วโมงสถานะใช้เลเวอเรจราว 3.9 พันล้านดอลลาร์ถูกล้างพอร์ต ในนั้น 3.3 พันล้านดอลลาร์เป็นฝั่งเดิมพันขาขึ้น อีเธอร์หลุด 1,400 ดอลลาร์ อ่าน [ทำไม Ethereum ร่วงวันนี้]({lang}/news/why-is-ethereum-down-today-december-2026/) ขณะที่ Standard Chartered ลดเป้าบิทคอยน์ปลายปี 2026 จาก 100,000 เหลือ 60,000 ดอลลาร์ และ Reuters รายงานว่า Trump Media จ่าย 25 ล้านดอลลาร์หลังถูกเรียกหลักประกันเพิ่มสำหรับเงินกู้ที่ค้ำด้วยบิทคอยน์ หุ้น Strategy (MSTR) และ Coinbase ปิดวันศุกร์ที่จุดต่ำสุดรอบ 52 สัปดาห์
+
 **อัปเดต 4 ธ.ค. 18:10 UTC:** บิทคอยน์หลุดต่ำกว่า 50,000 ดอลลาร์เมื่อราว 18:00 UTC เป็นครั้งแรกนับตั้งแต่สิงหาคม 2024 และไม่กี่นาทีต่อมาแตะราว 49,300 ดอลลาร์ สัปดาห์นี้ราคาร่วงไปราว 17% และต่ำกว่าสถิติสูงสุดเมื่อตุลาคม 2025 กว่า 60% กองทุน ETF บิทคอยน์สปอตในสหรัฐฯ มีเงินไหลออก 715.6 ล้านดอลลาร์ในวันพฤหัสบดี มากที่สุดในวันเดียวนับตั้งแต่พฤษภาคม และในวันศุกร์มีสถานะเลเวอเรจบนบิทคอยน์ถูกล้างราว 491 ล้านดอลลาร์ หุ้น Strategy (MSTR) ร่วงราว 9% ลงไปทำจุดต่ำสุดในรอบ 52 สัปดาห์ใหม่ใกล้ 64.6 ดอลลาร์ ส่วน Coinbase ลดลงราว 6% ตลาดหุ้นก็ร่วงเช่นกัน: Nasdaq ลดลงราว 2.4% และ Nvidia ราว 8% หลังข่าวรายได้ของ OpenAI ขณะที่เศรษฐกิจสหรัฐฯ สูญเสียตำแหน่งงาน 6,000 ตำแหน่งในเดือนพฤศจิกายนแบบเหนือความคาดหมาย — อ่าน [รายงานการจ้างงานหมายความว่าอย่างไร]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)
 
 **อัปเดต 4 ธ.ค. 12:55 UTC:** เช้าวันศุกร์บิตคอยน์แตะ 50,000 ดอลลาร์บน Bitstamp ซึ่งเป็นราคาต่ำสุดนับตั้งแต่สิงหาคม 2024 และร่วงไปแล้วกว่า 15% นับตั้งแต่ 1 ธันวาคม ตามข้อมูลของ CoinGlass ค่าเฉลี่ยเจ็ดวันของการขาดทุนที่เกิดขึ้นจริงบนบล็อกเชน หรือเหรียญที่ถูกย้ายในราคาต่ำกว่าครั้งล่าสุดที่เคลื่อนไหว ทำสถิติสูงสุดราว 2.8 พันล้านดอลลาร์เมื่อวันพฤหัสบดี ตามข้อมูลของ Checkonchain สะท้อนว่าผู้ถือจำนวนมากกำลังยอมแพ้ Chainalysis ระบุว่าการเคลื่อนย้ายบิตคอยน์ยุคก่อนปี 2011 กว่า 2,300 เหรียญเป็นครั้งใหญ่ที่สุดในรอบอย่างน้อยสองปี ส่วนอีเธอร์ยืนอยู่แถว 1,550–1,600 ดอลลาร์ ฟิวเจอร์ส Nasdaq ร่วงกว่า 2% หลังรายงานเรื่องรายได้ของ OpenAI อ่าน[ทำไมหุ้น Nvidia ร่วงวันนี้]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) และรายงานการจ้างงานสหรัฐฯ เดือนพฤศจิกายนจะออกเวลา 13:30 UTC
@@ -37,6 +39,11 @@ assets: btc, eth
 ใครลงทุนบิทคอยน์วันละ 10 ดอลลาร์ต่อเนื่อง 5 ปี ลงเงินไป {{dcainv:5}} และตอนนี้มีมูลค่า {{dca:btc:5}} ({{dcaroi:btc:5}}) วันแบบนี้ช่วยลดต้นทุนเฉลี่ยของคนที่ซื้อสม่ำเสมอ แต่ก็แสดงให้เห็นว่าบิทคอยน์ร่วงได้ลึกแค่ไหน และคำถามเรื่องควอนตัมยังไม่มีคำตอบเร็ว ๆ นี่คือประวัติศาสตร์ ไม่ใช่การพยากรณ์ — เปรียบเทียบบิทคอยน์กับหุ้นและทองคำได้ใน[เครื่องคำนวณ DCA]({lang}/compare/)
 
 ## แหล่งที่มา
+- [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor after bitcoin flash drop](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
+- [BigGo Finance — Trump Media hit with margin call, pays $25 million (citing Reuters)](https://finance.biggo.com/news/bc02c51e-5382-4468-bfd7-e0b6eb0f83ac)
 - [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)

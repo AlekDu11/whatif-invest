@@ -1,11 +1,13 @@
 ---
-title: Vì sao bitcoin giảm hôm nay? BTC xuống dưới 50.000 USD vì lo ngại lượng tử và Fed
-description: Vì sao bitcoin giảm hôm nay? Ngày 3/12, BTC mất khoảng 11% về gần 52.000 USD sau cảnh báo của NSA về mã hóa và đồn đoán Fed tăng lãi suất mạnh.
+title: Vì sao bitcoin giảm mạnh hôm nay? BTC về 41.700 USD vì lo ngại lượng tử và tin đồn OpenAI
+description: Vì sao bitcoin giảm mạnh hôm nay? Ngày 4–5/12 BTC rơi về khoảng 41.700 USD, thấp nhất từ tháng 1/2024, do lo ngại lượng tử và một tin đồn về OpenAI đã bị bác bỏ.
 date: 2026-12-03 12:20
-updated: 2026-12-04 18:10
+updated: 2026-12-05 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Cập nhật 5/12, 06:30 UTC:** đà giảm biến thành cú sập vào tối thứ Sáu. Khoảng nửa đêm giờ châu Âu, bitcoin trên Binance rơi từ khoảng 47.500 USD xuống 42.000 USD trong chừng 30 phút và chạm khoảng 41.700 USD — thấp nhất từ tháng 1/2024 — trước khi hồi lên khoảng 45.000 USD lúc 05:00 UTC. Trong một tuần bitcoin mất khoảng 25% và thấp hơn đỉnh tháng 10/2025 khoảng 65%. Ngòi nổ là bài đăng của Martin Shkreli trên X cho rằng OpenAI đã chia sẻ với tình báo Mỹ một kết quả toán học lớn về điện toán lượng tử (chứng minh «P=BQP»); nhà khoa học Dan Roberts của OpenAI đã bác bỏ, nói công ty chưa đạt được kết quả đó. Khoảng 3,9 tỷ USD vị thế đòn bẩy bị thanh lý trong 24 giờ, 3,3 tỷ USD trong đó là lệnh đặt cược tăng giá. Ether rơi dưới 1.400 USD — đọc [vì sao Ethereum giảm hôm nay]({lang}/news/why-is-ethereum-down-today-december-2026/). Standard Chartered hạ mục tiêu bitcoin cuối 2026 từ 100.000 USD xuống 60.000 USD, còn Trump Media đã nộp 25 triệu USD sau lệnh gọi ký quỹ cho khoản vay thế chấp bằng bitcoin, theo Reuters. Cổ phiếu Strategy (MSTR) và Coinbase đóng cửa thứ Sáu ở mức thấp nhất 52 tuần.
+
 **Cập nhật 4/12, 18:10 UTC:** bitcoin rơi xuống dưới 50.000 USD vào khoảng 18:00 UTC, lần đầu tiên kể từ tháng 8/2024, và vài phút sau chạm khoảng 49.300 USD. Trong tuần, giá đã giảm khoảng 17% và hiện thấp hơn hơn 60% so với kỷ lục tháng 10/2025. Các quỹ ETF bitcoin giao ngay tại Mỹ bị rút 715,6 triệu USD vào thứ Năm, mức rút ròng trong một ngày lớn nhất kể từ tháng 5, và khoảng 491 triệu USD vị thế bitcoin dùng đòn bẩy bị thanh lý vào thứ Sáu. Cổ phiếu Strategy (MSTR) giảm khoảng 9% xuống đáy 52 tuần mới quanh 64,6 USD, Coinbase giảm khoảng 6%. Chứng khoán cũng giảm: Nasdaq mất khoảng 2,4% và Nvidia khoảng 8% sau tin về doanh thu của OpenAI, trong khi kinh tế Mỹ bất ngờ mất 6.000 việc làm trong tháng 11 — xem [báo cáo việc làm có ý nghĩa gì]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
 
 **Cập nhật 4/12, 12:55 UTC:** sáng thứ Sáu bitcoin chạm 50.000 USD trên Bitstamp, mức giá thấp nhất kể từ tháng 8/2024, và đã giảm hơn 15% kể từ ngày 1/12, theo CoinGlass. Trung bình bảy ngày của khoản lỗ đã hiện thực hóa trên blockchain — những đồng coin được chuyển ở mức giá thấp hơn lần di chuyển trước — lập kỷ lục khoảng 2,8 tỷ USD hôm thứ Năm, theo Checkonchain, dấu hiệu cho thấy nhiều người nắm giữ đang buông xuôi. Chainalysis gọi việc hơn 2.300 bitcoin từ trước năm 2011 được di chuyển là đợt lớn nhất trong ít nhất hai năm. Ether giữ quanh 1.550–1.600 USD. Hợp đồng tương lai Nasdaq giảm hơn 2% sau tin về doanh thu của OpenAI — xem [vì sao cổ phiếu Nvidia giảm hôm nay]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — và báo cáo việc làm tháng 11 của Mỹ sẽ công bố lúc 13:30 UTC.
@@ -37,6 +39,11 @@ Các trader lớn nhất đang làm gì? Vị thế long và short của cá voi
 Ai bỏ 10 USD mỗi ngày vào bitcoin trong 5 năm đã đầu tư {{dcainv:5}} và hiện có {{dca:btc:5}} ({{dcaroi:btc:5}}). Những ngày như hôm nay kéo giá vốn trung bình của người mua đều xuống, nhưng cũng cho thấy bitcoin có thể giảm sâu thế nào, và câu hỏi lượng tử chưa có lời đáp nhanh. Đây là lịch sử, không phải dự báo — so sánh bitcoin với cổ phiếu và vàng bằng [công cụ tính DCA]({lang}/compare/).
 
 ## Nguồn
+- [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor after bitcoin flash drop](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
+- [BigGo Finance — Trump Media hit with margin call, pays $25 million (citing Reuters)](https://finance.biggo.com/news/bc02c51e-5382-4468-bfd7-e0b6eb0f83ac)
 - [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)

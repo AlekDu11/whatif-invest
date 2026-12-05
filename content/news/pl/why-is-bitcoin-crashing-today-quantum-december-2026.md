@@ -1,11 +1,13 @@
 ---
-title: Dlaczego bitcoin spada dziś? BTC poniżej 50 000 $ przez strach kwantowy i Fed
-description: Dlaczego bitcoin spada dziś? 3 grudnia BTC stracił ok. 11%, do około 52 000 $, po ostrzeżeniu NSA w sprawie szyfrowania i spekulacjach o podwyżce stóp przez Fed.
+title: Dlaczego bitcoin spada dzisiaj? BTC po 41 700 $ przez obawy kwantowe i plotkę o OpenAI
+description: Dlaczego bitcoin spada dzisiaj? 4–5 grudnia BTC zjechał do ok. 41 700 $, najniżej od stycznia 2024 r., przez obawy kwantowe i zdementowaną plotkę o OpenAI.
 date: 2026-12-03 12:20
-updated: 2026-12-04 18:10
+updated: 2026-12-05 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Aktualizacja 5 grudnia, 06:30 UTC:** w piątek wieczorem spadek zamienił się w krach. Około północy czasu europejskiego bitcoin na Binance w mniej więcej 30 minut potaniał z ok. 47 500 $ do 42 000 $ i dotknął ok. 41 700 $ — najniżej od stycznia 2024 r. — po czym do 05:00 UTC odbił do ok. 45 000 $. W tydzień stracił ok. 25% i jest ok. 65% poniżej rekordu z października 2025 r. Iskrą był wpis Martina Shkreliego na X, że OpenAI miało przekazać wywiadowi USA przełomowy wynik w obliczeniach kwantowych (dowód «P=BQP»); naukowiec OpenAI Dan Roberts zaprzeczył — firma takiego wyniku nie osiągnęła. W 24 godziny zlikwidowano ok. 3,9 mld $ lewarowanych zakładów, z czego 3,3 mld $ na wzrosty. Ether spadł poniżej 1 400 $ — przeczytaj, [dlaczego Ethereum spada dzisiaj]({lang}/news/why-is-ethereum-down-today-december-2026/). Standard Chartered obniżył cel dla bitcoina na koniec 2026 r. ze 100 000 $ do 60 000 $, a Trump Media według Reutersa wpłaciła 25 mln $ po wezwaniu do uzupełnienia depozytu przy kredycie zabezpieczonym bitcoinem. Akcje Strategy (MSTR) i Coinbase zakończyły piątek na 52-tygodniowych minimach.
+
 **Aktualizacja 4 grudnia, 18:10 UTC:** bitcoin spadł poniżej 50 000 $ około 18:00 UTC — po raz pierwszy od sierpnia 2024 roku — a kilka minut później dotknął ok. 49 300 $. W tym tygodniu traci ok. 17% i jest ponad 60% poniżej rekordu z października 2025 roku. Z amerykańskich spotowych ETF-ów na bitcoina w czwartek odpłynęło 715,6 mln $ — najwięcej w jeden dzień od maja — a w piątek zlikwidowano ok. 491 mln $ lewarowanych zakładów na bitcoina. Akcje Strategy (MSTR) spadły o ok. 9% do nowego 52-tygodniowego dołka w okolicy 64,6 $, Coinbase o ok. 6%. Spadały też akcje: Nasdaq stracił ok. 2,4%, a Nvidia ok. 8% po doniesieniach o przychodach OpenAI, zaś gospodarka USA niespodziewanie straciła 6 000 miejsc pracy w listopadzie — zobacz, [co oznacza raport z rynku pracy]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
 
 **Aktualizacja 4 grudnia, 12:55 UTC:** w piątek rano bitcoin dotknął 50 000 dolarów na Bitstampie — to najniższa cena od sierpnia 2024 r. — i od 1 grudnia stracił ponad 15%, według CoinGlass. Siedmiodniowa średnia zrealizowanych strat w blockchainie — monet przenoszonych po niższej cenie niż przy ich poprzednim ruchu — osiągnęła w czwartek rekord około 2,8 mld dolarów, według Checkonchain, co świadczy o tym, że wielu posiadaczy się poddaje. Chainalysis nazwał przeniesienie ponad 2300 bitcoinów sprzed 2011 r. największym od co najmniej dwóch lat. Ether utrzymał się w okolicach 1550–1600 dolarów. Kontrakty na Nasdaq spadły o ponad 2% po doniesieniach o przychodach OpenAI — zobacz, [dlaczego akcje Nvidii spadają dziś]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — a o 13:30 UTC poznamy listopadowy raport z amerykańskiego rynku pracy.
@@ -37,6 +39,11 @@ Co robią najwięksi traderzy? Pozycje długie i krótkie wielorybów na BTC na 
 Kto przez 5 lat wkładał 10 $ dziennie w bitcoina, zainwestował {{dcainv:5}} i ma teraz {{dca:btc:5}} ({{dcaroi:btc:5}}). Takie dni obniżają średnią cenę regularnym kupującym, ale pokazują też, jak głębokie bywają spadki bitcoina, a na pytanie o komputery kwantowe nie ma szybkiej odpowiedzi. To historia, nie prognoza — porównaj bitcoina z akcjami i złotem w [kalkulatorze DCA]({lang}/compare/).
 
 ## Źródła
+- [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor after bitcoin flash drop](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
+- [BigGo Finance — Trump Media hit with margin call, pays $25 million (citing Reuters)](https://finance.biggo.com/news/bc02c51e-5382-4468-bfd7-e0b6eb0f83ac)
 - [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)

@@ -1,11 +1,13 @@
 ---
-title: ビットコイン 暴落 理由：BTCが5万ドル割れ、量子リスクとFRB利上げ懸念
-description: ビットコイン暴落の理由：12月3日、NSAの暗号に関する警告とFRBの大幅利上げ観測を受け、BTCは約11%下落し5万2000ドル近くに。
+title: ビットコイン 暴落 理由：BTCが4万1700ドルまで急落、量子リスクとOpenAIのうわさ
+description: ビットコイン暴落の理由：12月4〜5日、量子リスクへの不安と否定されたOpenAIのうわさでBTCは約4万1700ドルと2024年1月以来の安値に。
 date: 2026-12-03 12:20
-updated: 2026-12-04 18:10
+updated: 2026-12-05 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12月5日 06:30 UTC 更新：** 金曜夜、下落は暴落に変わりました。欧州時間の深夜0時ごろ、ビットコインはBinanceで約30分のうちに約4万7500ドルから4万2000ドルへ下げ、2024年1月以来の安値となる約4万1700ドルをつけた後、05:00 UTCには約4万5000ドルまで戻しました。1週間の下落率は約25%で、2025年10月の最高値を約65%下回っています。きっかけは、OpenAIが量子計算に関する重要な数学的成果（「P=BQP」の証明）を米情報機関に伝えたとするMartin ShkreliのX投稿でした。OpenAIの研究者Dan Roberts氏は否定し、同社はその成果を得ていないと述べました。24時間でレバレッジ取引約39億ドルが強制決済され、うち33億ドルが買いポジションでした。イーサは1400ドルを割り込みました（[イーサリアム 下落 理由]({lang}/news/why-is-ethereum-down-today-december-2026/)）。スタンダードチャータードは2026年末のビットコイン予想を10万ドルから6万ドルに引き下げ、ロイターによるとトランプ・メディアはビットコイン担保ローンの追証で2500万ドルを支払いました。ストラテジー（MSTR）とコインベースは金曜、52週安値で引けました。
+
 **12月4日 18:10 UTC 更新：** ビットコインは18:00 UTCごろ、2024年8月以来初めて5万ドルを割り込み、数分後に約4万9300ドルをつけました。今週の下落率は約17%で、2025年10月の最高値からは60%以上下にあります。米国の現物ビットコインETFからは木曜に7億1560万ドルが流出し、5月以来最大の1日流出額となりました。金曜にはビットコインのレバレッジ取引約4億9100万ドルが強制決済されています。Strategy（MSTR）は約9%下げ、約64.6ドルと52週安値を更新、Coinbaseも約6%安。株式も下落し、OpenAIの売上報道を受けてナスダックは約2.4%、エヌビディアは約8%下落しました。一方、米国の11月雇用者数は予想外に6000人減少しています。詳しくは[雇用統計が意味すること]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)へ。
 
 **12月4日 12:55 UTC 更新:** ビットコインは金曜朝、Bitstampで5万ドルまで下落し、2024年8月以来の安値をつけました。CoinGlassによると12月1日からの下落率は15%を超えています。Checkonchainによると、ブロックチェーン上の実現損失（前回動いた時より安い価格で移動したコイン）の7日平均は木曜に約28億ドルと過去最大に達し、多くの保有者が投げ売りしていることを示しています。Chainalysisは、2011年以前の2,300 BTC超の移動を少なくとも2年ぶりの規模と指摘しました。イーサは1,550〜1,600ドル付近で持ちこたえています。OpenAIの売上に関する報道でナスダック先物は2%超下落しました（[エヌビディア株が今日下落している理由]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/)）。米11月雇用統計は13:30 UTCに発表されます。
@@ -37,6 +39,11 @@ assets: btc, eth
 5年間毎日10ドルずつビットコインを買った人は{{dcainv:5}}を投じ、現在{{dca:btc:5}}（{{dcaroi:btc:5}}）を保有しています。こうした日は積立の平均取得価格を下げますが、ビットコインの下落がどれほど深くなり得るかも示しており、量子の問題にすぐ答えは出ません。これは過去の実績であり予測ではありません。ビットコインを株や金と[積立計算ツール]({lang}/compare/)で比べてみてください。
 
 ## 出典
+- [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor after bitcoin flash drop](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
+- [BigGo Finance — Trump Media hit with margin call, pays $25 million (citing Reuters)](https://finance.biggo.com/news/bc02c51e-5382-4468-bfd7-e0b6eb0f83ac)
 - [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)

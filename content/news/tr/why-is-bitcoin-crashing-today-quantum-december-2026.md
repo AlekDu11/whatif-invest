@@ -1,11 +1,13 @@
 ---
-title: Bitcoin bugün neden düşüyor? BTC kuantum ve Fed korkusuyla 50.000 doların altında
-description: Bitcoin bugün neden düşüyor? 3 Aralık'ta BTC, NSA'nın şifreleme uyarısı ve Fed faiz artırımı konuşmaları sonrası yaklaşık %11 düşerek 52.000 dolara indi.
+title: Bitcoin neden düşüyor? BTC kuantum korkusu ve OpenAI söylentisiyle 41.700 dolara indi
+description: Bitcoin neden düşüyor? BTC 4–5 Aralık'ta kuantum korkusu ve yalanlanan bir OpenAI söylentisiyle yaklaşık 41.700 dolara, Ocak 2024'ten bu yana en düşüğe indi.
 date: 2026-12-03 12:20
-updated: 2026-12-04 18:10
+updated: 2026-12-05 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Güncelleme 5 Aralık, 06:30 UTC:** düşüş cuma gecesi çöküşe dönüştü. Avrupa saatiyle gece yarısı civarında bitcoin Binance'te yaklaşık 30 dakikada 47.500 dolardan 42.000 dolara indi ve yaklaşık 41.700 doları görerek Ocak 2024'ten bu yana en düşük seviyeye geriledi; 05:00 UTC'ye kadar yaklaşık 45.000 dolara toparlandı. Bir haftada yaklaşık %25 kaybetti ve Ekim 2025 rekorunun yaklaşık %65 altında. Kıvılcım, Martin Shkreli'nin X'te OpenAI'ın büyük bir kuantum hesaplama sonucunu («P=BQP» ispatı) ABD istihbaratıyla paylaştığını iddia eden paylaşımıydı; OpenAI bilim insanı Dan Roberts bunu yalanladı ve şirketin böyle bir sonuca ulaşmadığını söyledi. 24 saatte yaklaşık 3,9 milyar dolarlık kaldıraçlı pozisyon tasfiye edildi, bunun 3,3 milyar doları yükseliş yönlüydü. Ether 1.400 doların altına indi — [Ethereum neden düşüyor]({lang}/news/why-is-ethereum-down-today-december-2026/) yazımızı okuyun. Standard Chartered 2026 sonu bitcoin hedefini 100.000 dolardan 60.000 dolara indirdi; Reuters'a göre Trump Media, bitcoin teminatlı bir kredideki teminat çağrısı sonrası 25 milyon dolar ödedi. Strategy (MSTR) ve Coinbase cumayı 52 haftanın en düşüğünde kapattı.
+
 **Güncelleme 4 Aralık, 18:10 UTC:** bitcoin, Ağustos 2024'ten bu yana ilk kez saat 18:00 UTC civarında 50.000 doların altına indi ve birkaç dakika sonra yaklaşık 49.300 doları gördü. Bu hafta yaklaşık %17 değer kaybetti ve Ekim 2025 rekorunun %60'tan fazla altında. ABD'deki spot bitcoin ETF'lerinden perşembe günü 715,6 milyon dolar çıktı; bu, Mayıs'tan bu yana en büyük günlük çıkış. Cuma günü ise yaklaşık 491 milyon dolarlık kaldıraçlı bitcoin pozisyonu tasfiye edildi. Strategy (MSTR) yaklaşık %9 düşerek 64,6 dolar civarında yeni 52 haftalık dibini gördü, Coinbase ise yaklaşık %6 geriledi. Borsalar da düştü: OpenAI gelir haberinin ardından Nasdaq yaklaşık %2,4, Nvidia yaklaşık %8 kaybetti; ABD ekonomisi Kasım'da beklenmedik biçimde 6.000 iş kaybetti — bkz. [istihdam raporu ne anlama geliyor]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
 
 **Güncelleme 4 Aralık, 12:55 UTC:** bitcoin cuma sabahı Bitstamp'te 50.000 doları gördü; bu, Ağustos 2024'ten bu yana en düşük fiyatı. CoinGlass'a göre 1 Aralık'tan bu yana kaybı %15'i aştı. Checkonchain'e göre zincir üzerindeki gerçekleşmiş zararların yedi günlük ortalaması — son hareket ettikleri fiyattan daha düşük fiyatla el değiştiren coinler — perşembe günü yaklaşık 2,8 milyar dolarla rekor kırdı; bu, pek çok yatırımcının pes ettiğinin işareti. Chainalysis, 2011 öncesine ait 2.300'den fazla bitcoinin hareketini en az iki yılın en büyüğü olarak nitelendirdi. Ether 1.550–1.600 dolar civarında tutundu. OpenAI'ın gelirleriyle ilgili bir haberin ardından Nasdaq vadelileri %2'den fazla düştü — [Nvidia hissesi bugün neden düşüyor]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) okuyun — ABD'nin kasım ayı istihdam raporu ise 13:30 UTC'de açıklanacak.
@@ -37,6 +39,11 @@ En büyük trader'lar ne yapıyor? Balinaların BTC'deki long ve short pozisyonl
 5 yıl boyunca her gün bitcoine 10 dolar koyan biri {{dcainv:5}} yatırdı ve şu an {{dca:btc:5}} değerinde varlığa sahip ({{dcaroi:btc:5}}). Böyle günler düzenli alıcıların ortalama maliyetini düşürür, ama bitcoinin ne kadar derin düşebileceğini de gösterir; kuantum sorusunun da hızlı bir cevabı yok. Bu geçmiş, tahmin değil — bitcoini hisse ve altınla [DCA hesaplayıcısında]({lang}/compare/) karşılaştırın.
 
 ## Kaynaklar
+- [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor after bitcoin flash drop](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
+- [BigGo Finance — Trump Media hit with margin call, pays $25 million (citing Reuters)](https://finance.biggo.com/news/bc02c51e-5382-4468-bfd7-e0b6eb0f83ac)
 - [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)

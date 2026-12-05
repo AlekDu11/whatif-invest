@@ -1,11 +1,13 @@
 ---
-title: Чому падає біткоїн сьогодні? BTC нижче $50 000 через квантові страхи і ФРС
-description: Чому падає біткоїн сьогодні? 3 грудня BTC втратив близько 11% і опустився майже до $52 000 після попередження NSA про шифрування та розмов про підвищення ставки ФРС.
+title: Чому падає біткоїн сьогодні? BTC впав до $41 700 через квантові страхи і чутку про OpenAI
+description: Чому падає біткоїн сьогодні? 4–5 грудня BTC опустився приблизно до $41 700 — мінімуму з січня 2024 року — через квантові страхи і спростовану чутку про OpenAI.
 date: 2026-12-03 12:20
-updated: 2026-12-04 18:10
+updated: 2026-12-05 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Оновлення 5 грудня, 06:30 UTC:** у п'ятницю ввечері падіння перейшло в обвал. Близько півночі за європейським часом біткоїн на Binance за приблизно 30 хвилин подешевшав з $47 500 до $42 000 і торкнувся близько $41 700 — мінімуму з січня 2024 року, — а до 05:00 UTC відскочив приблизно до $45 000. За тиждень він втратив близько 25% і тепер приблизно на 65% нижчий за рекорд жовтня 2025 року. Поштовхом став допис Мартіна Шкреллі в X: нібито OpenAI передала розвідці США великий результат у квантових обчисленнях (доведення «P=BQP»). Науковець OpenAI Ден Робертс це спростував: компанія такого результату не отримала. За добу ліквідовано близько $3,9 млрд кредитних ставок, з них $3,3 млрд — ставки на зростання. Ефір опустився нижче $1 400 — читайте, [чому падає Ethereum сьогодні]({lang}/news/why-is-ethereum-down-today-december-2026/). Standard Chartered знизив прогноз біткоїна на кінець 2026 року зі $100 000 до $60 000, а Trump Media, за даними Reuters, внесла $25 млн після маржин-колу за кредитом під заставу біткоїна. Акції Strategy (MSTR) і Coinbase закрили п'ятницю на 52-тижневих мінімумах.
+
 **Оновлення 4 грудня, 18:10 UTC:** біткоїн опустився нижче $50 000 близько 18:00 UTC — уперше з серпня 2024 року — і за кілька хвилин торкнувся приблизно $49 300. За тиждень він втратив близько 17% і тепер більш ніж на 60% нижче за рекорд жовтня 2025 року. Із біржових фондів (ETF) на спотовий біткоїн у США в четвер вивели $715,6 млн — найбільший денний відтік із травня, а в п'ятницю ліквідували близько $491 млн ставок з плечем на біткоїн. Акції Strategy (MSTR) упали приблизно на 9% до нового мінімуму за 52 тижні біля $64,6, Coinbase — приблизно на 6%. Падав і фондовий ринок: Nasdaq втратив близько 2,4%, Nvidia — близько 8% після звіту про виручку OpenAI, а економіка США несподівано втратила 6 000 робочих місць у листопаді — див. [що означає звіт про зайнятість]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
 
 **Оновлення 4 грудня, 12:55 UTC:** у п'ятницю вранці біткоїн торкнувся $50 000 на Bitstamp — найнижчої ціни з серпня 2024 року — і, за даними CoinGlass, подешевшав більш ніж на 15% з 1 грудня. Семиденне середнє реалізованих збитків у блокчейні — монет, що переміщуються за нижчою ціною, ніж під час попереднього руху, — у четвер сягнуло рекордних близько $2,8 млрд, за даними Checkonchain: ознака того, що багато власників здаються. Chainalysis назвала переміщення понад 2 300 біткоїнів, здобутих до 2011 року, найбільшим щонайменше за два роки. Ефір тримався біля $1 550–1 600. Ф'ючерси на Nasdaq упали більш ніж на 2% після новини про виручку OpenAI — дивіться, [чому падають акції Nvidia сьогодні]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/), — а о 13:30 UTC виходить звіт про ринок праці США за листопад.
@@ -37,6 +39,11 @@ assets: btc, eth
 Хто вкладав $10 на день у біткоїн 5 років, вніс {{dcainv:5}} і зараз має {{dca:btc:5}} ({{dcaroi:btc:5}}). Такі дні знижують середню ціну для регулярних покупців, але й показують, якими глибокими бувають падіння біткоїна, а на квантове питання швидкої відповіді немає. Це історія, а не прогноз — порівняйте біткоїн з акціями й золотом у [калькуляторі DCA]({lang}/compare/).
 
 ## Джерела
+- [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor after bitcoin flash drop](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
+- [BigGo Finance — Trump Media hit with margin call, pays $25 million (citing Reuters)](https://finance.biggo.com/news/bc02c51e-5382-4468-bfd7-e0b6eb0f83ac)
 - [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)

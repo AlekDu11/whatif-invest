@@ -1,11 +1,13 @@
 ---
-title: ¿Por qué cae bitcoin hoy? BTC baja de 50.000 $ por miedo cuántico y la Fed
-description: ¿Por qué cae bitcoin hoy? El 3 de diciembre BTC cayó cerca de un 11%, hasta unos 52.000 $, tras un aviso de la NSA sobre cifrado y rumores de subida de tipos de la Fed.
+title: ¿Por qué cae el bitcoin hoy? BTC toca $41.700 por miedo cuántico y un rumor de OpenAI
+description: ¿Por qué cae el bitcoin hoy? El 4 y 5 de diciembre BTC bajó a unos $41.700, mínimo desde enero de 2024, por el miedo cuántico y un rumor desmentido sobre OpenAI.
 date: 2026-12-03 12:20
-updated: 2026-12-04 18:10
+updated: 2026-12-05 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Actualización 5 de diciembre, 06:30 UTC:** la caída se convirtió en desplome el viernes por la noche. Hacia la medianoche europea, el bitcoin pasó de unos $47.500 a $42.000 en Binance en unos 30 minutos y tocó cerca de $41.700, su nivel más bajo desde enero de 2024, antes de rebotar a unos $45.000 a las 05:00 UTC. Pierde cerca de un 25% en la semana y está un 65% por debajo de su récord de octubre de 2025. La chispa fue un mensaje de Martin Shkreli en X según el cual OpenAI habría compartido con la inteligencia de EE. UU. un gran resultado matemático de computación cuántica (una prueba de «P=BQP»); el científico de OpenAI Dan Roberts lo desmintió y dijo que la empresa no ha logrado ese resultado. Unos $3.900 millones en apuestas apalancadas se liquidaron en 24 horas, $3.300 millones de ellas al alza. El ether cayó por debajo de $1.400: lee [por qué cae Ethereum hoy]({lang}/news/why-is-ethereum-down-today-december-2026/). Standard Chartered recortó su objetivo para el bitcoin a fin de 2026 de $100.000 a $60.000, y Trump Media pagó $25 millones tras una llamada de margen en un préstamo respaldado por bitcoin, según Reuters. Strategy (MSTR) y Coinbase cerraron el viernes en mínimos de 52 semanas.
+
 **Actualización 4 de diciembre, 18:10 UTC:** bitcoin cayó por debajo de 50.000 $ hacia las 18:00 UTC por primera vez desde agosto de 2024 y minutos después tocó unos 49.300 $. Pierde cerca de un 17% en la semana y está más de un 60% por debajo de su récord de octubre de 2025. Los ETF de bitcoin al contado de EE. UU. sufrieron salidas de 715,6 millones de dólares el jueves, las mayores en un día desde mayo, y el viernes se liquidaron unos 491 millones en apuestas apalancadas sobre bitcoin. Strategy (MSTR) se hundió alrededor de un 9%, a un nuevo mínimo de 52 semanas cerca de 64,6 $, y Coinbase cerca de un 6%. La bolsa también cayó: el Nasdaq perdió cerca de un 2,4% y Nvidia un 8% tras el informe sobre los ingresos de OpenAI, mientras que EE. UU. perdió inesperadamente 6.000 empleos en noviembre: mira [qué significa el informe de empleo]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
 
 **Actualización 4 de diciembre, 12:55 UTC:** bitcoin tocó los 50.000 dólares en Bitstamp el viernes por la mañana, su precio más bajo desde agosto de 2024, y acumula una caída de más del 15 % desde el 1 de diciembre, según CoinGlass. La media de siete días de las pérdidas realizadas en la cadena —monedas que se mueven a un precio más bajo que la última vez que se movieron— marcó un récord de unos 2.800 millones de dólares el jueves, según Checkonchain, señal de que muchos tenedores tiran la toalla. Chainalysis calificó el movimiento de más de 2.300 bitcoins anteriores a 2011 como el mayor en al menos dos años. Ether se mantuvo cerca de 1.550–1.600 dólares. Los futuros del Nasdaq cayeron más de un 2 % tras un informe sobre los ingresos de OpenAI —mira [por qué cae la acción de Nvidia hoy]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/)— y el informe de empleo de EE. UU. de noviembre se publica a las 13:30 UTC.
@@ -37,6 +39,11 @@ Bitcoin cotiza a {{price:btc}}, {{chg1y:btc}} en 12 meses. Su récord es {{ath:b
 Quien metió 10 $ al día en bitcoin durante 5 años ha invertido {{dcainv:5}} y hoy tiene {{dca:btc:5}} ({{dcaroi:btc:5}}). Días así bajan el precio medio de quien compra de forma periódica, pero también muestran lo profundas que pueden ser las caídas de bitcoin, y la cuestión cuántica no tiene una respuesta rápida. Es historia, no un pronóstico: compara bitcoin con acciones y oro en la [calculadora DCA]({lang}/compare/).
 
 ## Fuentes
+- [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor after bitcoin flash drop](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
+- [BigGo Finance — Trump Media hit with margin call, pays $25 million (citing Reuters)](https://finance.biggo.com/news/bc02c51e-5382-4468-bfd7-e0b6eb0f83ac)
 - [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)

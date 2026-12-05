@@ -1,11 +1,13 @@
 ---
-title: Waarom daalt bitcoin vandaag? BTC onder $50.000 door kwantumangst en Fed
-description: Waarom daalt bitcoin vandaag? Op 3 december verloor BTC zo'n 11% tot bijna $52.000, na een NSA-waarschuwing over encryptie en speculatie over een renteverhoging van de Fed.
+title: Waarom daalt bitcoin vandaag? BTC zakt naar $41.700 door kwantumangst en OpenAI-gerucht
+description: Waarom daalt bitcoin vandaag? BTC zakte op 4–5 december naar zo'n $41.700, het laagste sinds januari 2024, door kwantumangst en een ontkend OpenAI-gerucht.
 date: 2026-12-03 12:20
-updated: 2026-12-04 18:10
+updated: 2026-12-05 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update 5 december, 06:30 UTC:** vrijdagavond werd de daling een crash. Rond middernacht Europese tijd zakte bitcoin op Binance in ongeveer 30 minuten van circa $47.500 naar $42.000 en raakte zo'n $41.700 — het laagste sinds januari 2024 — voordat hij tegen 05:00 UTC terugveerde naar ongeveer $45.000. In een week verloor hij zo'n 25% en hij staat ongeveer 65% onder zijn record van oktober 2025. De vonk was een bericht van Martin Shkreli op X dat OpenAI een groot wiskundig resultaat over kwantumcomputers (een bewijs van «P=BQP») met de Amerikaanse inlichtingendiensten zou hebben gedeeld; OpenAI-wetenschapper Dan Roberts ontkende: het bedrijf heeft dat resultaat niet bereikt. In 24 uur werd zo'n $3,9 miljard aan hefboomposities geliquideerd, waarvan $3,3 miljard gokken op een stijging. Ether zakte onder $1.400 — lees [waarom Ethereum vandaag daalt]({lang}/news/why-is-ethereum-down-today-december-2026/). Standard Chartered verlaagde zijn bitcoindoel voor eind 2026 van $100.000 naar $60.000, en Trump Media betaalde volgens Reuters $25 miljoen na een margin call op een lening met bitcoin als onderpand. Strategy (MSTR) en Coinbase sloten vrijdag op 52-weekse dieptepunten.
+
 **Update 4 december, 18:10 UTC:** bitcoin zakte rond 18:00 UTC voor het eerst sinds augustus 2024 onder $50.000 en raakte enkele minuten later zo'n $49.300. Deze week staat er een verlies van ongeveer 17% op de teller en de koers ligt ruim 60% onder het record van oktober 2025. Uit Amerikaanse spot-bitcoin-ETF's vloeide donderdag $715,6 miljoen weg, de grootste dagelijkse uitstroom sinds mei, en vrijdag werd ongeveer $491 miljoen aan bitcoinposities met hefboom geliquideerd. Strategy (MSTR) zakte zo'n 9% naar een nieuw 52-weekdieptepunt rond $64,6 en Coinbase circa 6%. Ook aandelen daalden: de Nasdaq verloor ongeveer 2,4% en Nvidia circa 8% na het bericht over de omzet van OpenAI, terwijl de Amerikaanse economie in november onverwacht 6.000 banen verloor — lees [wat het banenrapport betekent]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
 
 **Update 4 december, 12:55 UTC:** bitcoin raakte vrijdagochtend $50.000 op Bitstamp, de laagste koers sinds augustus 2024, en staat volgens CoinGlass sinds 1 december ruim 15% lager. Het zevendaags gemiddelde van gerealiseerde verliezen op de blockchain — munten die tegen een lagere koers worden verplaatst dan bij hun vorige beweging — bereikte donderdag volgens Checkonchain een record van zo'n $2,8 miljard, een teken dat veel houders de handdoek in de ring gooien. Chainalysis noemde de verplaatsing van ruim 2.300 bitcoins van vóór 2011 de grootste in minstens twee jaar. Ether hield stand rond $1.550–1.600. De Nasdaq-futures zakten ruim 2% na een bericht over de omzet van OpenAI — zie [waarom het aandeel Nvidia vandaag daalt]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — en om 13:30 UTC verschijnt het Amerikaanse banenrapport over november.
@@ -37,6 +39,11 @@ Wat doen de grootste traders? Long- en shortposities van walvissen op BTC, live:
 Wie 5 jaar lang $10 per dag in bitcoin stopte, legde {{dcainv:5}} in en heeft nu {{dca:btc:5}} ({{dcaroi:btc:5}}). Zulke dagen verlagen de gemiddelde aankoopprijs voor periodieke kopers, maar laten ook zien hoe diep bitcoin kan vallen, en op de kwantumvraag is er geen snel antwoord. Dat is geschiedenis, geen voorspelling — vergelijk bitcoin met aandelen en goud in de [DCA-calculator]({lang}/compare/).
 
 ## Bronnen
+- [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor after bitcoin flash drop](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
+- [BigGo Finance — Trump Media hit with margin call, pays $25 million (citing Reuters)](https://finance.biggo.com/news/bc02c51e-5382-4468-bfd7-e0b6eb0f83ac)
 - [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)

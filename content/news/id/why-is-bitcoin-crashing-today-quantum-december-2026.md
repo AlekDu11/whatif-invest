@@ -1,11 +1,13 @@
 ---
-title: Kenapa bitcoin turun hari ini? BTC di bawah $50.000 karena ketakutan kuantum dan The Fed
-description: Kenapa bitcoin turun hari ini? Pada 3 Desember BTC anjlok sekitar 11% ke dekat $52.000 setelah peringatan NSA soal enkripsi dan isu kenaikan suku bunga The Fed.
+title: Kenapa bitcoin anjlok hari ini? BTC ke $41.700 karena ketakutan kuantum dan rumor OpenAI
+description: Kenapa bitcoin anjlok hari ini? Pada 4–5 Desember BTC turun ke sekitar $41.700, terendah sejak Januari 2024, karena ketakutan kuantum dan rumor OpenAI yang dibantah.
 date: 2026-12-03 12:20
-updated: 2026-12-04 18:10
+updated: 2026-12-05 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Pembaruan 5 Desember, 06:30 UTC:** penurunan berubah menjadi anjlok pada Jumat malam. Sekitar tengah malam waktu Eropa, bitcoin di Binance turun dari sekitar $47.500 ke $42.000 dalam kira-kira 30 menit dan menyentuh sekitar $41.700 — terendah sejak Januari 2024 — sebelum memantul ke sekitar $45.000 pada 05:00 UTC. Dalam sepekan bitcoin turun sekitar 25% dan kini sekitar 65% di bawah rekor Oktober 2025. Pemicunya adalah unggahan Martin Shkreli di X yang mengklaim OpenAI telah membagikan hasil matematika besar soal komputasi kuantum (bukti «P=BQP») kepada intelijen AS; ilmuwan OpenAI Dan Roberts membantahnya dan mengatakan perusahaan belum mencapai hasil itu. Sekitar $3,9 miliar posisi kripto berleverage dilikuidasi dalam 24 jam, $3,3 miliar di antaranya taruhan naik. Ether turun di bawah $1.400 — baca [kenapa Ethereum turun hari ini]({lang}/news/why-is-ethereum-down-today-december-2026/). Standard Chartered memangkas target bitcoin akhir 2026 dari $100.000 menjadi $60.000, dan Trump Media membayar $25 juta setelah margin call pada pinjaman berjaminan bitcoin, menurut Reuters. Saham Strategy (MSTR) dan Coinbase ditutup Jumat di level terendah 52 minggu.
+
 **Pembaruan 4 Desember, 18:10 UTC:** bitcoin turun di bawah $50.000 sekitar pukul 18:00 UTC, pertama kalinya sejak Agustus 2024, dan beberapa menit kemudian menyentuh sekitar $49.300. Dalam seminggu harganya turun sekitar 17% dan kini lebih dari 60% di bawah rekor Oktober 2025. ETF bitcoin spot AS mencatat arus keluar $715,6 juta pada Kamis, terbesar dalam sehari sejak Mei, dan sekitar $491 juta posisi bitcoin dengan leverage terlikuidasi pada Jumat. Saham Strategy (MSTR) merosot sekitar 9% ke titik terendah 52 minggu baru di dekat $64,6, sementara Coinbase turun sekitar 6%. Saham juga melemah: Nasdaq turun sekitar 2,4% dan Nvidia sekitar 8% setelah laporan pendapatan OpenAI, sedangkan ekonomi AS secara tak terduga kehilangan 6.000 lapangan kerja pada November — baca [arti laporan tenaga kerja]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
 
 **Pembaruan 4 Desember, 12.55 UTC:** bitcoin menyentuh US$50.000 di Bitstamp pada Jumat pagi, harga terendahnya sejak Agustus 2024, dan sudah turun lebih dari 15% sejak 1 Desember, menurut CoinGlass. Rata-rata tujuh hari kerugian terealisasi di blockchain — koin yang berpindah pada harga lebih rendah dibanding saat terakhir berpindah — mencetak rekor sekitar US$2,8 miliar pada Kamis, menurut Checkonchain, tanda banyak pemegang mulai menyerah. Chainalysis menyebut perpindahan lebih dari 2.300 bitcoin dari era sebelum 2011 sebagai yang terbesar dalam setidaknya dua tahun. Ether bertahan di kisaran US$1.550–1.600. Kontrak berjangka Nasdaq turun lebih dari 2% setelah laporan soal pendapatan OpenAI — lihat [kenapa saham Nvidia turun hari ini]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — dan laporan ketenagakerjaan AS untuk November rilis pukul 13.30 UTC.
@@ -37,6 +39,11 @@ Apa yang dilakukan trader terbesar? Posisi long dan short paus di BTC, langsung:
 Orang yang menaruh $10 sehari di bitcoin selama 5 tahun sudah menyetor {{dcainv:5}} dan kini memegang {{dca:btc:5}} ({{dcaroi:btc:5}}). Hari seperti ini menurunkan harga rata-rata pembeli rutin, tetapi juga menunjukkan seberapa dalam bitcoin bisa jatuh, dan soal kuantum belum punya jawaban cepat. Ini sejarah, bukan ramalan — bandingkan bitcoin dengan saham dan emas di [kalkulator DCA]({lang}/compare/).
 
 ## Sumber
+- [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor after bitcoin flash drop](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
+- [BigGo Finance — Trump Media hit with margin call, pays $25 million (citing Reuters)](https://finance.biggo.com/news/bc02c51e-5382-4468-bfd7-e0b6eb0f83ac)
 - [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)

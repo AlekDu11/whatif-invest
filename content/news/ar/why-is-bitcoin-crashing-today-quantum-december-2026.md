@@ -1,11 +1,13 @@
 ---
-title: لماذا ينهار البيتكوين اليوم؟ BTC دون 50,000 دولار وسط مخاوف الكم والفيدرالي
-description: لماذا ينهار البيتكوين اليوم؟ في 3 ديسمبر هبط BTC نحو 11% إلى قرب 52,000 دولار بعد تحذير NSA بشأن التشفير وحديث عن رفع كبير للفائدة من الفيدرالي.
+title: لماذا ينهار البيتكوين اليوم؟ BTC يهبط إلى 41,700 دولار بسبب مخاوف الكم وشائعة OpenAI
+description: لماذا ينهار البيتكوين اليوم؟ في 4–5 ديسمبر هبط BTC إلى نحو 41,700 دولار، أدنى مستوى منذ يناير 2024، وسط مخاوف الكم وشائعة عن OpenAI جرى نفيها.
 date: 2026-12-03 12:20
-updated: 2026-12-04 18:10
+updated: 2026-12-05 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**تحديث 5 ديسمبر، 06:30 بتوقيت UTC:** تحوّل الهبوط إلى انهيار مساء الجمعة. قرابة منتصف الليل بتوقيت أوروبا هبط البيتكوين على Binance من نحو 47,500 إلى 42,000 دولار في نحو 30 دقيقة، ولامس نحو 41,700 دولار — أدنى مستوى منذ يناير 2024 — قبل أن يرتد إلى نحو 45,000 دولار بحلول 05:00 UTC. خسر نحو 25% خلال أسبوع وبات أدنى بنحو 65% من ذروته في أكتوبر 2025. الشرارة كانت منشورًا لـ Martin Shkreli على X زعم فيه أن OpenAI أطلعت الاستخبارات الأمريكية على نتيجة رياضية كبرى في الحوسبة الكمية (إثبات «P=BQP»)، لكن عالم OpenAI دان روبرتس نفى ذلك وقال إن الشركة لم تحقق هذه النتيجة. صُفّيت رهانات مشفرة برافعة مالية بنحو 3.9 مليار دولار خلال 24 ساعة، منها 3.3 مليار رهانات على الصعود. وهبط الإيثر دون 1,400 دولار — اقرأ [لماذا ينخفض الإيثريوم اليوم]({lang}/news/why-is-ethereum-down-today-december-2026/). وخفّض ستاندرد تشارترد هدفه للبيتكوين بنهاية 2026 من 100,000 إلى 60,000 دولار، ودفعت Trump Media بحسب رويترز 25 مليون دولار بعد نداء هامش على قرض مضمون بالبيتكوين. وأغلق سهما Strategy (MSTR) وCoinbase الجمعة عند أدنى مستوى في 52 أسبوعًا.
+
 **تحديث 4 ديسمبر، 18:10 بتوقيت UTC:** هبط البيتكوين دون 50,000 دولار نحو الساعة 18:00 UTC لأول مرة منذ أغسطس 2024، ولامس نحو 49,300 دولار بعد دقائق. خسر نحو 17% هذا الأسبوع وبات أدنى من رقمه القياسي في أكتوبر 2025 بأكثر من 60%. وشهدت صناديق البيتكوين الفورية المتداولة (ETF) في الولايات المتحدة تدفقات خارجة بقيمة 715.6 مليون دولار يوم الخميس، وهي الأكبر في يوم واحد منذ مايو، كما صُفّيت يوم الجمعة رهانات بالرافعة المالية على البيتكوين بنحو 491 مليون دولار. وتراجع سهم Strategy (MSTR) نحو 9% إلى أدنى مستوى في 52 أسبوعاً قرب 64.6 دولار، وCoinbase نحو 6%. وهبطت الأسهم أيضاً: خسر مؤشر ناسداك نحو 2.4% وNvidia نحو 8% بعد تقرير إيرادات OpenAI، بينما فقد الاقتصاد الأمريكي على غير المتوقع 6,000 وظيفة في نوفمبر — اقرأ [ماذا يعني تقرير الوظائف]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
 
 **تحديث 4 ديسمبر، 12:55 بتوقيت UTC:** لامس البيتكوين 50,000 دولار على منصة Bitstamp صباح الجمعة، وهو أدنى سعر له منذ أغسطس 2024، وقد تراجع بأكثر من 15% منذ 1 ديسمبر، بحسب CoinGlass. وبلغ متوسط سبعة أيام للخسائر المحققة على البلوكشين — أي العملات التي تنتقل بسعر أقل من سعر آخر انتقال لها — مستوى قياسيًا عند نحو 2.8 مليار دولار يوم الخميس، بحسب Checkonchain، في إشارة إلى أن كثيرًا من الحائزين يستسلمون. ووصفت Chainalysis انتقال أكثر من 2,300 بيتكوين تعود إلى ما قبل 2011 بأنه الأكبر منذ عامين على الأقل. وصمد الإيثر قرب 1,550–1,600 دولار. وتراجعت عقود ناسداك الآجلة بأكثر من 2% بعد تقرير عن إيرادات OpenAI — اقرأ [لماذا ينخفض سهم Nvidia اليوم]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — ويصدر تقرير الوظائف الأمريكي لشهر نوفمبر عند 13:30 بتوقيت UTC.
@@ -37,6 +39,11 @@ assets: btc, eth
 من استثمر 10 دولارات يوميًا في البيتكوين لمدة 5 سنوات دفع {{dcainv:5}} ويملك الآن {{dca:btc:5}} ({{dcaroi:btc:5}}). أيام كهذه تخفض متوسط سعر الشراء لمن يشتري بانتظام، لكنها تُظهر أيضًا مدى عمق هبوط البيتكوين، ولا جواب سريعًا على مسألة الكم. هذا تاريخ وليس توقعًا — قارن البيتكوين بالأسهم والذهب في [حاسبة الاستثمار الدوري]({lang}/compare/).
 
 ## المصادر
+- [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor after bitcoin flash drop](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
+- [BigGo Finance — Trump Media hit with margin call, pays $25 million (citing Reuters)](https://finance.biggo.com/news/bc02c51e-5382-4468-bfd7-e0b6eb0f83ac)
 - [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)

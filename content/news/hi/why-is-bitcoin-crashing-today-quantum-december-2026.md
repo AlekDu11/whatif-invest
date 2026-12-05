@@ -1,11 +1,13 @@
 ---
-title: बिटकॉइन आज क्यों गिर रहा है? क्वांटम और फेड के डर से BTC 50,000 डॉलर के नीचे
-description: बिटकॉइन आज क्यों गिर रहा है? 3 दिसंबर को NSA की एन्क्रिप्शन चेतावनी और फेड की ब्याज दर बढ़ोतरी की चर्चा के बाद BTC करीब 11% टूटकर लगभग 52,000 डॉलर पर आया।
+title: बिटकॉइन आज क्यों गिर रहा है? क्वांटम डर और OpenAI अफवाह से BTC $41,700 तक लुढ़का
+description: बिटकॉइन आज क्यों गिर रहा है? 4–5 दिसंबर को BTC करीब $41,700 तक गिरा, जनवरी 2024 के बाद सबसे नीचे — क्वांटम डर और OpenAI की खंडित अफवाह के बाद।
 date: 2026-12-03 12:20
-updated: 2026-12-04 18:10
+updated: 2026-12-05 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**अपडेट 5 दिसंबर, 06:30 UTC:** शुक्रवार रात गिरावट क्रैश में बदल गई। यूरोपीय समय से आधी रात के आसपास Binance पर बिटकॉइन करीब 30 मिनट में लगभग $47,500 से $42,000 पर आ गया और करीब $41,700 छू गया — जनवरी 2024 के बाद सबसे निचला स्तर — फिर 05:00 UTC तक लगभग $45,000 पर लौटा। एक हफ्ते में यह करीब 25% टूटा है और अक्टूबर 2025 के रिकॉर्ड से लगभग 65% नीचे है। चिंगारी बनी X पर Martin Shkreli की पोस्ट, जिसमें दावा था कि OpenAI ने क्वांटम कंप्यूटिंग से जुड़ा बड़ा गणितीय नतीजा («P=BQP» का प्रमाण) अमेरिकी खुफिया एजेंसियों को बताया है; OpenAI के वैज्ञानिक Dan Roberts ने इसका खंडन किया और कहा कि कंपनी ने ऐसा नतीजा हासिल नहीं किया। 24 घंटे में करीब $3.9 अरब के लीवरेज वाले क्रिप्टो दांव लिक्विडेट हुए, जिनमें $3.3 अरब तेजी के दांव थे। ईथर $1,400 से नीचे फिसला — पढ़ें [Ethereum आज क्यों गिर रहा है]({lang}/news/why-is-ethereum-down-today-december-2026/)। Standard Chartered ने 2026 के अंत का बिटकॉइन लक्ष्य $100,000 से घटाकर $60,000 किया, और Reuters के मुताबिक Trump Media ने बिटकॉइन गिरवी वाले लोन पर मार्जिन कॉल के बाद $25 मिलियन चुकाए। Strategy (MSTR) और Coinbase शुक्रवार को 52 हफ्ते के निचले स्तर पर बंद हुए।
+
 **अपडेट 4 दिसंबर, 18:10 UTC:** बिटकॉइन लगभग 18:00 UTC पर अगस्त 2024 के बाद पहली बार 50,000 डॉलर के नीचे गया और कुछ मिनट बाद करीब 49,300 डॉलर तक पहुंचा। इस हफ्ते यह लगभग 17% गिर चुका है और अक्टूबर 2025 के रिकॉर्ड से 60% से ज़्यादा नीचे है। अमेरिका के स्पॉट बिटकॉइन ETF से गुरुवार को 715.6 मिलियन डॉलर निकले, जो मई के बाद एक दिन की सबसे बड़ी निकासी है, और शुक्रवार को बिटकॉइन पर लगभग 491 मिलियन डॉलर के लीवरेज वाले दांव लिक्विडेट हुए। Strategy (MSTR) का शेयर लगभग 9% गिरकर करीब 64.6 डॉलर के नए 52-हफ्ते के निचले स्तर पर आया और Coinbase लगभग 6% गिरा। शेयर बाज़ार भी गिरा: OpenAI की आय वाली रिपोर्ट के बाद Nasdaq लगभग 2.4% और Nvidia लगभग 8% नीचे आए, जबकि अमेरिकी अर्थव्यवस्था ने नवंबर में अप्रत्याशित रूप से 6,000 नौकरियां गंवाईं — पढ़ें [जॉब्स रिपोर्ट का मतलब क्या है]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)।
 
 **अपडेट 4 दिसंबर, 12:55 UTC:** शुक्रवार सुबह Bitstamp पर बिटकॉइन $50,000 तक गिरा — अगस्त 2024 के बाद इसका सबसे निचला भाव — और CoinGlass के मुताबिक 1 दिसंबर से अब तक यह 15% से ज़्यादा टूट चुका है। Checkonchain के अनुसार, ब्लॉकचेन पर रियलाइज़्ड लॉस — यानी पिछली बार से कम कीमत पर हिले कॉइन — का सात दिन का औसत गुरुवार को रिकॉर्ड लगभग $2.8 अरब पर पहुंचा, जो दिखाता है कि कई होल्डर्स हार मान रहे हैं। Chainalysis ने 2011 से पहले के 2,300 से ज़्यादा बिटकॉइन की हलचल को कम से कम दो साल में सबसे बड़ी बताया। ईथर $1,550–1,600 के आसपास टिका रहा। OpenAI की आय पर एक रिपोर्ट के बाद Nasdaq फ्यूचर्स 2% से ज़्यादा गिरे — देखें [Nvidia का शेयर आज क्यों गिरा]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — और अमेरिका की नवंबर की जॉब्स रिपोर्ट 13:30 UTC पर आनी है।
@@ -37,6 +39,11 @@ assets: btc, eth
 जिसने 5 साल तक रोज 10 डॉलर बिटकॉइन में लगाए, उसने {{dcainv:5}} निवेश किए और अब उसके पास {{dca:btc:5}} ({{dcaroi:btc:5}}) हैं। ऐसे दिन नियमित खरीदारों की औसत लागत घटाते हैं, पर यह भी दिखाते हैं कि बिटकॉइन कितना गहरा गिर सकता है, और क्वांटम सवाल का कोई जल्दी जवाब नहीं है। यह इतिहास है, भविष्यवाणी नहीं — बिटकॉइन की तुलना शेयरों और सोने से [DCA कैलकुलेटर]({lang}/compare/) में करें।
 
 ## स्रोत
+- [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor after bitcoin flash drop](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
+- [BigGo Finance — Trump Media hit with margin call, pays $25 million (citing Reuters)](https://finance.biggo.com/news/bc02c51e-5382-4468-bfd7-e0b6eb0f83ac)
 - [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)

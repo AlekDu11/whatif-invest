@@ -1,11 +1,13 @@
 ---
-title: Why is bitcoin crashing today? BTC falls below $50,000 on quantum and Fed fears
-description: Why is bitcoin crashing today? BTC fell about 11% to near $52,000 on December 3 after an NSA warning on encryption and talk of a half-point Fed rate hike.
+title: Why is bitcoin crashing today? BTC hits $41,700 on quantum fears and an OpenAI rumour
+description: Why is bitcoin crashing today? BTC fell to about $41,700 on December 4–5, its lowest since January 2024, on quantum fears and a denied OpenAI rumour.
 date: 2026-12-03 12:20
-updated: 2026-12-04 18:10
+updated: 2026-12-05 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update December 5, 06:30 UTC:** the fall turned into a crash late on Friday. Around midnight European time bitcoin dropped from about $47,500 to $42,000 on Binance in roughly 30 minutes and touched about $41,700 — its lowest since January 2024 — before bouncing to about $45,000 by 05:00 UTC. It has lost about 25% in a week and is roughly 65% below its October 2025 record. The spark was a post on X by Martin Shkreli claiming OpenAI had shared a major quantum-computing math result (a «P=BQP» proof) with US intelligence; OpenAI scientist Dan Roberts denied it, saying the company has not achieved that result. About $3.9 billion of leveraged crypto bets were wiped out in 24 hours, $3.3 billion of them bets on a rise. Ether fell below $1,400 — read [why ethereum is down today]({lang}/news/why-is-ethereum-down-today-december-2026/). Standard Chartered cut its end-2026 bitcoin target to $60,000 from $100,000, and Trump Media paid $25 million after a margin call on a bitcoin-backed loan, per Reuters. Strategy (MSTR) and Coinbase closed Friday at 52-week lows.
+
 **Update December 4, 18:10 UTC:** bitcoin fell below $50,000 at about 18:00 UTC for the first time since August 2024 and touched about $49,300 minutes later. It is down about 17% this week and more than 60% below its October 2025 record. US spot bitcoin ETFs lost $715.6 million on Thursday, the biggest daily outflow since May, and about $491 million of leveraged bitcoin bets were wiped out on Friday. Strategy (MSTR) slid about 9% to a new 52-week low near $64.6 and Coinbase about 6%. Stocks fell too: the Nasdaq lost about 2.4% and Nvidia about 8% after the OpenAI revenue report, while the US economy unexpectedly lost 6,000 jobs in November — see [what the jobs report means]({lang}/news/us-jobs-report-november-2026-payrolls-fall/).
 
 **Update December 4, 12:55 UTC:** bitcoin touched $50,000 on Bitstamp on Friday morning, its lowest price since August 2024, and is down more than 15% since December 1, per CoinGlass. The seven-day average of realised losses on the blockchain — coins moving at a lower price than when they last moved — hit a record of about $2.8 billion on Thursday, per Checkonchain, a sign that many holders are giving up. Chainalysis called the move of more than 2,300 pre-2011 bitcoins the biggest in at least two years. Ether held near $1,550–1,600. Nasdaq futures fell more than 2% after a report on OpenAI's revenue — see [why Nvidia stock is down today]({lang}/news/why-is-nvidia-stock-down-today-openai-december-2026/) — and the US November jobs report is due at 13:30 UTC.
@@ -38,6 +40,11 @@ Someone who put $10 a day into bitcoin for 5 years has invested {{dcainv:5}} and
 
 ## Sources
 
+- [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor after bitcoin flash drop](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
+- [BigGo Finance — Trump Media hit with margin call, pays $25 million (citing Reuters)](https://finance.biggo.com/news/bc02c51e-5382-4468-bfd7-e0b6eb0f83ac)
 - [Bitcoin Magazine — Bitcoin price falls below $50,000, first time since 2024](https://bitcoinmagazine.com/markets/bitcoin-price-below-50000)
 - [Cointelegraph — Bitcoin realized losses hit record as BTC drops to $50,000](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals)
 - [Bitcoin.com News — 9 Bitcoin developers make joint statement prioritizing quantum defense](https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/)
