@@ -1,11 +1,20 @@
 ---
-title: Why is Ethereum down today? ETH near $1,650, about 66% below its record
-description: Why is Ethereum down today? Ether fell about 4–5% to near $1,650 on Nov 28 as ETF outflows continued, ETH piled up on exchanges and WLFI's reserve sold ether.
+title: Why is Ethereum down today? ETH falls below $1,400 on quantum fears and ETF outflows
+description: Why is Ethereum down today? ETH slid below $1,400 on December 5, its lowest since April 2025, as quantum fears, ETF outflows and bitcoin's crash hit crypto.
 date: 2026-11-28 12:30
-updated: 2026-12-03 18:30
+updated: 2026-12-05 06:45
 tags: movers, ethereum, etf
 assets: eth, btc
 ---
+**Update December 5, 06:45 UTC:** Ethereum is down today because the wave that is crushing bitcoin hit it too: fears about quantum computers and encryption, steady selling by US ether ETFs and billions in forced liquidations. Ether fell about 12% to near $1,400 early on Saturday, December 5 — its lowest price since April 2025 — and is about 15% lower than a week ago.
+
+- **Quantum fears (since December 2).** US security agencies urged a faster move to quantum-resistant encryption. Ethereum wallets use the same kind of elliptic-curve signatures as bitcoin, so the worry hit ETH too, although no attack on Ethereum has been shown.
+- **ETF outflows.** US spot ether ETFs lost about $1.49 billion in November and about $155 million more on December 3 — 13 trading days of outflows in a row, per IG.
+- **An OpenAI rumour.** Late on Friday an unconfirmed post on X claimed OpenAI had a major quantum-math result; an OpenAI scientist denied it, but bitcoin had already dropped to about $41,700 — read [why bitcoin is crashing]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+- **Forced selling.** About $3.9 billion of leveraged crypto bets were liquidated in 24 hours, most of them bets on a rise.
+
+Vitalik Buterin wrote on December 4 about how Ethereum's transaction signatures could be upgraded, and the Ethereum Foundation doubled its protocol security team in November. The crypto Fear & Greed index fell to 13, «extreme fear».
+
 **Update December 3, 18:30 UTC:** ether is down sharply again today. It fell below $1,500 for the first time since April 2025, touching about $1,477 on Coinbase at 12:10 UTC — roughly 12% down in 24 hours and about 70% below its August 2025 record near $4,956 — before bouncing back above $1,500. The trigger was the market-wide sell-off after a US government warning on encryption, which also sent bitcoin to a two-year low. US spot ether ETFs have now seen 12 straight days of outflows, about $732 million in total. The Ethereum Foundation has published a plan to make the network quantum-resistant by December 2029; no practical quantum attack on Ethereum has been reported.
 
 Ethereum is down today because selling keeps outweighing buying: ether fell about 4–5% in 24 hours to near $1,650 on Saturday, November 28, as money kept leaving US spot ether ETFs, more ETH moved onto exchanges and a Trump-linked project's reserve dumped about 12,000 ETH. At around $1,650, ether is roughly 66% below its August 2025 record near $4,950.
@@ -35,6 +44,11 @@ $10 a day in ether for 5 years means {{dcainv:5}} invested, now worth {{dca:eth:
 
 ## Sources
 
+- [IG — Ether price crashes as quantum computing fears and ETF outflows hit Ethereum](https://www.ig.com/uk/news-and-trade-ideas/ether-price-crashes-as-quantum-computing-fears-and-etf-outflows-hit-ethereum-261204)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [CryptoTicker — Ethereum crash: NSA warning pushes ether below $1,500](https://cryptoticker.io/en/ethereum-crash-nsa-warning-below-1500/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
 - [CryptoTicker — Ether −4% to $1,659, Fear & Greed at 10](https://cryptoticker.io/en/crypto-news-ether-4-percent-fear-greed-10/)
 - [crypto.news — Ethereum slides below $1,650 as ETF outflows top $523M](https://crypto.news/ethereum-price-below-1650-1605-support/)
 - [CoinGabbar — Ethereum slips: WLFI sale, ETF outflows](https://www.coingabbar.com/en/ethereum-slips-wlfi-sale-etf-outflows-vitalik-glamsterdam-pace)

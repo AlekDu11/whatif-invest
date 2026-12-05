@@ -1,11 +1,20 @@
 ---
-title: イーサリアム 下落 理由：ETHはなぜ今日下がる？1650ドル前後、最高値から約66%安
-description: イーサリアム下落の理由：11月28日、ETHは4〜5%下げ1650ドル前後に。ETFからの資金流出、取引所へのETH流入、WLFI準備金のイーサ売却が重なった。
+title: イーサリアム 下落 理由：ETHが1400ドル割れ、量子リスクとETF資金流出
+description: イーサリアム下落の理由：12月5日、量子リスクへの不安、ETFからの資金流出、ビットコイン暴落を受けてETHは1400ドルを割り、2025年4月以来の安値に。
 date: 2026-11-28 12:30
-updated: 2026-12-03 18:30
+updated: 2026-12-05 06:45
 tags: movers, ethereum, etf
 assets: eth, btc
 ---
+**12月5日 06:45 UTC 更新：** イーサリアムが下落しているのは、ビットコインを押し下げている波がETHにも及んだためです。量子コンピューターと暗号への不安、米国のイーサETFからの売りの継続、数十億ドル規模の強制決済が重なりました。12月5日（土）、イーサは約12%下げて1400ドル近くとなり、2025年4月以来の安値をつけました。1週間前より約15%安い水準です。
+
+- **量子リスクへの不安（12月2日以降）。** 米国の安全保障機関が、量子コンピューターに耐える暗号への移行を急ぐよう呼びかけました。イーサリアムのウォレットもビットコインと同じ楕円曲線署名を使うため、不安はETHにも広がりました。ただしイーサリアムへの攻撃は示されていません。
+- **ETFからの資金流出。** IGによると、米国の現物イーサETFからは11月に約14億9000万ドル、12月3日にもさらに約1億5500万ドルが流出し、13営業日連続の流出となりました。
+- **OpenAIのうわさ。** 金曜深夜、OpenAIが量子数学の大きな成果を得たとする未確認の投稿がXに出ました。OpenAIの研究者が否定しましたが、ビットコインはすでに約4万1700ドルまで下げていました（[ビットコイン 暴落 理由]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/)）。
+- **強制的な売り。** 24時間で約39億ドルのレバレッジ取引が強制決済され、その多くは買いポジションでした。
+
+ヴィタリック・ブテリン氏は12月4日、イーサリアムの取引署名をどうアップグレードできるかについて書き、イーサリアム財団は11月にプロトコルのセキュリティチームを倍増させました。暗号資産の恐怖・強欲指数は13の「極度の恐怖」まで下がりました。
+
 **12月3日 18:30 UTC 更新：** イーサは今日も大きく下げています。2025年4月以来初めて1,500ドルを割り込み、12:10 UTCにCoinbaseで約1,477ドルをつけました。24時間で約12%安、2025年8月の最高値（約4,956ドル）からは約70%安です。その後1,500ドル台を回復しました。きっかけは、暗号化をめぐる米政府の警告を受けた市場全体の売りで、ビットコインも2年ぶりの安値をつけました。米国の現物イーサETFからは12日連続で資金が流出し、合計は約7億3,200万ドル。イーサリアム財団は2029年12月までにネットワークを量子耐性にする計画を公表しており、イーサリアムへの実用的な量子攻撃は報告されていません。
 
 イーサリアムが今日下がっているのは、売りが買いを上回り続けているためです。11月28日（土）、イーサ（ETH）は24時間で約4〜5%下落し、1650ドル前後となりました。米国の現物イーサETFからの資金流出が続き、取引所に移されるETHが増え、トランプ氏に関係するプロジェクトの準備金が約1万2000 ETHを売却しました。1650ドル前後のイーサは、2025年8月につけた最高値（約4950ドル）を約66%下回っています。
@@ -35,6 +44,11 @@ assets: eth, btc
 
 ## 出典
 
+- [IG — Ether price crashes as quantum computing fears and ETF outflows hit Ethereum](https://www.ig.com/uk/news-and-trade-ideas/ether-price-crashes-as-quantum-computing-fears-and-etf-outflows-hit-ethereum-261204)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [CryptoTicker — Ethereum crash: NSA warning pushes ether below $1,500](https://cryptoticker.io/en/ethereum-crash-nsa-warning-below-1500/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
 - [CryptoTicker — Ether −4% to $1,659, Fear & Greed at 10](https://cryptoticker.io/en/crypto-news-ether-4-percent-fear-greed-10/)
 - [crypto.news — Ethereum slides below $1,650 as ETF outflows top $523M](https://crypto.news/ethereum-price-below-1650-1605-support/)
 - [CoinGabbar — Ethereum slips: WLFI sale, ETF outflows](https://www.coingabbar.com/en/ethereum-slips-wlfi-sale-etf-outflows-vitalik-glamsterdam-pace)

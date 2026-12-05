@@ -1,11 +1,20 @@
 ---
-title: Vì sao Ethereum giảm hôm nay? ETH quanh 1.650 USD, thấp hơn đỉnh khoảng 66%
-description: Vì sao Ethereum giảm hôm nay? Ngày 28/11 ether mất 4–5% về quanh 1.650 USD do dòng tiền rút khỏi ETF, ETH dồn lên sàn và quỹ dự trữ WLFI bán ether.
+title: Vì sao Ethereum giảm hôm nay? ETH dưới 1.400 USD vì lo ngại lượng tử và rút vốn ETF
+description: Vì sao Ethereum giảm hôm nay? Ngày 5/12 ETH rơi dưới 1.400 USD, thấp nhất từ tháng 4/2025, do lo ngại lượng tử, dòng tiền rút khỏi ETF và cú sập của bitcoin.
 date: 2026-11-28 12:30
-updated: 2026-12-03 18:30
+updated: 2026-12-05 06:45
 tags: movers, ethereum, etf
 assets: eth, btc
 ---
+**Cập nhật 5/12, 06:45 UTC:** Ethereum giảm hôm nay vì làn sóng đang nhấn chìm bitcoin cũng ập vào nó: nỗi lo về máy tính lượng tử và mã hóa, các quỹ ETF ether ở Mỹ bán ra liên tục và hàng tỷ USD bị thanh lý bắt buộc. Ether giảm khoảng 12% xuống gần 1.400 USD vào thứ Bảy, 5/12 — mức giá thấp nhất từ tháng 4/2025 — và thấp hơn khoảng 15% so với một tuần trước.
+
+- **Lo ngại lượng tử (từ 2/12).** Các cơ quan an ninh Mỹ kêu gọi chuyển nhanh hơn sang mã hóa chống lượng tử. Ví Ethereum dùng cùng loại chữ ký đường cong elliptic như bitcoin, nên nỗi lo cũng đánh vào ETH, dù chưa có cuộc tấn công nào vào Ethereum được chứng minh.
+- **Dòng tiền rút khỏi ETF.** Các ETF ether giao ngay tại Mỹ mất khoảng 1,49 tỷ USD trong tháng 11 và thêm khoảng 155 triệu USD ngày 3/12 — 13 phiên rút ròng liên tiếp, theo IG.
+- **Tin đồn về OpenAI.** Tối thứ Sáu, một bài đăng chưa được xác nhận trên X cho rằng OpenAI có kết quả toán học lượng tử lớn; một nhà khoa học của OpenAI đã bác bỏ, nhưng bitcoin khi đó đã rơi về khoảng 41.700 USD — đọc [vì sao bitcoin giảm mạnh]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+- **Bán tháo bắt buộc.** Khoảng 3,9 tỷ USD vị thế crypto dùng đòn bẩy bị thanh lý trong 24 giờ, phần lớn là lệnh đặt cược tăng.
+
+Ngày 4/12 Vitalik Buterin viết về cách nâng cấp chữ ký giao dịch của Ethereum, còn Ethereum Foundation đã tăng gấp đôi đội bảo mật giao thức vào tháng 11. Chỉ số sợ hãi và tham lam của thị trường crypto giảm xuống 13, «sợ hãi tột độ».
+
 **Cập nhật ngày 3/12, 18:30 UTC:** ether hôm nay lại giảm mạnh. Lần đầu tiên kể từ tháng 4/2025, giá rơi xuống dưới 1.500 USD, chạm khoảng 1.477 USD trên Coinbase lúc 12:10 UTC — giảm khoảng 12% trong 24 giờ và thấp hơn khoảng 70% so với đỉnh tháng 8/2025 gần 4.956 USD — trước khi hồi lên trên 1.500 USD. Ngòi nổ là đợt bán tháo toàn thị trường sau cảnh báo của chính phủ Mỹ về mã hóa, cũng khiến bitcoin xuống đáy hai năm. Các quỹ ETF ether giao ngay ở Mỹ đã bị rút vốn 12 ngày liên tiếp, tổng cộng khoảng 732 triệu USD. Ethereum Foundation đã công bố kế hoạch giúp mạng lưới chống được máy tính lượng tử trước tháng 12/2029; chưa có báo cáo nào về tấn công lượng tử thực tế nhắm vào Ethereum.
 
 Ethereum giảm hôm nay vì lực bán vẫn lấn át lực mua: thứ Bảy, 28/11, ether mất khoảng 4–5% trong 24 giờ, về quanh 1.650 USD. Tiền tiếp tục rút khỏi các quỹ ETF ether giao ngay tại Mỹ, ngày càng nhiều ETH được chuyển lên sàn và quỹ dự trữ của một dự án liên quan đến ông Trump bán ra khoảng 12.000 ETH. Ở mức khoảng 1.650 USD, ether thấp hơn khoảng 66% so với đỉnh tháng 8/2025 gần 4.950 USD.
@@ -35,6 +44,11 @@ Mỗi ngày 10 USD vào ether trong 5 năm là {{dcainv:5}} tiền vốn, nay tr
 
 ## Nguồn
 
+- [IG — Ether price crashes as quantum computing fears and ETF outflows hit Ethereum](https://www.ig.com/uk/news-and-trade-ideas/ether-price-crashes-as-quantum-computing-fears-and-etf-outflows-hit-ethereum-261204)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [CryptoTicker — Ethereum crash: NSA warning pushes ether below $1,500](https://cryptoticker.io/en/ethereum-crash-nsa-warning-below-1500/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
 - [CryptoTicker — Ether −4% to $1,659, Fear & Greed at 10](https://cryptoticker.io/en/crypto-news-ether-4-percent-fear-greed-10/)
 - [crypto.news — Ethereum slides below $1,650 as ETF outflows top $523M](https://crypto.news/ethereum-price-below-1650-1605-support/)
 - [CoinGabbar — Ethereum slips: WLFI sale, ETF outflows](https://www.coingabbar.com/en/ethereum-slips-wlfi-sale-etf-outflows-vitalik-glamsterdam-pace)

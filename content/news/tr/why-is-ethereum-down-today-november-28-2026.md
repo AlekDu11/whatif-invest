@@ -1,11 +1,20 @@
 ---
-title: Ethereum neden düşüyor? Bugün ETH 1.650 $ civarında, rekorunun %66 altında
-description: Ethereum neden düşüyor? Ether 28 Kasım'da ETF çıkışları, borsalarda biriken ETH ve WLFI rezervinin ether satışıyla %4–5 gerileyip yaklaşık 1.650 $'a indi.
+title: Ethereum neden düşüyor? ETH kuantum korkusu ve ETF çıkışlarıyla 1.400 doların altında
+description: Ethereum neden düşüyor? ETH 5 Aralık'ta kuantum korkusu, ETF çıkışları ve bitcoin çöküşüyle 1.400 doların altına, Nisan 2025'ten bu yana en düşüğe indi.
 date: 2026-11-28 12:30
-updated: 2026-12-03 18:30
+updated: 2026-12-05 06:45
 tags: movers, ethereum, etf
 assets: eth, btc
 ---
+**Güncelleme 5 Aralık, 06:45 UTC:** Ethereum bugün düşüyor çünkü bitcoini ezen dalga onu da vurdu: kuantum bilgisayarlar ve şifrelemeyle ilgili korkular, ABD'deki ether ETF'lerinden süren satışlar ve milyarlarca dolarlık zorunlu tasfiyeler. Ether 5 Aralık cumartesi sabahı yaklaşık %12 düşerek 1.400 dolar civarına, Nisan 2025'ten bu yana en düşük fiyatına indi ve bir haftada yaklaşık %15 kaybetti.
+
+- **Kuantum korkusu (2 Aralık'tan beri).** ABD güvenlik kurumları kuantuma dayanıklı şifrelemeye daha hızlı geçilmesi çağrısı yaptı. Ethereum cüzdanları bitcoinle aynı tür eliptik eğri imzaları kullanıyor; bu yüzden endişe ETH'yi de vurdu, ancak Ethereum'a yönelik bir saldırı gösterilmedi.
+- **ETF çıkışları.** ABD'deki spot ether ETF'leri kasımda yaklaşık 1,49 milyar dolar, 3 Aralık'ta da yaklaşık 155 milyon dolar kaybetti — IG'ye göre art arda 13 işlem günü çıkış.
+- **OpenAI söylentisi.** Cuma gecesi X'teki doğrulanmamış bir paylaşım OpenAI'ın büyük bir kuantum matematik sonucuna ulaştığını iddia etti; bir OpenAI bilim insanı bunu yalanladı, ama bitcoin çoktan yaklaşık 41.700 dolara inmişti — [bitcoin neden düşüyor]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/) yazımızı okuyun.
+- **Zorunlu satışlar.** 24 saatte yaklaşık 3,9 milyar dolarlık kaldıraçlı kripto pozisyonu tasfiye edildi; çoğu yükseliş yönlüydü.
+
+Vitalik Buterin 4 Aralık'ta Ethereum işlem imzalarının nasıl yükseltilebileceğini yazdı; Ethereum Foundation da kasımda protokol güvenlik ekibini iki katına çıkardı. Kripto korku ve açgözlülük endeksi 13'e, «aşırı korku» seviyesine indi.
+
 **Güncelleme 3 Aralık, 18:30 UTC:** ether bugün yine sert düşüyor. Nisan 2025'ten bu yana ilk kez 1.500 doların altına indi ve 12:10 UTC'de Coinbase'te yaklaşık 1.477 dolarla dibi gördü — 24 saatte yaklaşık %12 düşüş ve Ağustos 2025'teki yaklaşık 4.956 dolarlık rekorunun yaklaşık %70 altı — ardından yeniden 1.500 doların üzerine çıktı. Tetikleyici, ABD hükümetinin şifreleme uyarısının ardından gelen ve bitcoin'i de iki yılın en düşüğüne indiren genel satıştı. ABD'deki spot ether ETF'lerinden 12 gündür kesintisiz çıkış var, toplamda yaklaşık 732 milyon dolar. Ethereum Foundation, ağı Aralık 2029'a kadar kuantuma dayanıklı hale getirme planını yayımladı; Ethereum'a karşı pratik bir kuantum saldırısı bildirilmedi.
 
 Ethereum bugün düşüyor çünkü satışlar alımlardan ağır basmaya devam ediyor: ether 28 Kasım Cumartesi günü 24 saatte yaklaşık %4–5 gerileyerek 1.650 $ civarına indi. ABD'deki spot ether ETF'lerinden para çıkışı sürdü, borsalara daha fazla ETH aktı ve Trump bağlantılı bir projenin rezervi yaklaşık 12.000 ETH sattı. Yaklaşık 1.650 $ seviyesinde ether, Ağustos 2025'teki 4.950 $ civarındaki rekorunun kabaca %66 altında.
@@ -35,6 +44,11 @@ Ether {{price:eth}} seviyesinde ({{chg1y:eth}} 12 ayda). Rekoru {{ath:eth}} ({{a
 
 ## Kaynaklar
 
+- [IG — Ether price crashes as quantum computing fears and ETF outflows hit Ethereum](https://www.ig.com/uk/news-and-trade-ideas/ether-price-crashes-as-quantum-computing-fears-and-etf-outflows-hit-ethereum-261204)
+- [The National — Bitcoin nears three-year low under $42,000 as AI encryption fears grow](https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/)
+- [Crypto News Flash — Bitcoin down 25% this week, StanChart cuts 2026 call to $60K](https://www.crypto-news-flash.com/bitcoin-down-25-stanchart-60k/)
+- [CryptoTicker — Ethereum crash: NSA warning pushes ether below $1,500](https://cryptoticker.io/en/ethereum-crash-nsa-warning-below-1500/)
+- [Phemex News — OpenAI scientist denies P=BQP proof rumor](https://phemex.com/news/article/openai-scientist-denies-pbqp-proof-rumor-after-bitcoin-flash-drop-105703)
 - [CryptoTicker — Ether −4% to $1,659, Fear & Greed at 10](https://cryptoticker.io/en/crypto-news-ether-4-percent-fear-greed-10/)
 - [crypto.news — Ethereum slides below $1,650 as ETF outflows top $523M](https://crypto.news/ethereum-price-below-1650-1605-support/)
 - [CoinGabbar — Ethereum slips: WLFI sale, ETF outflows](https://www.coingabbar.com/en/ethereum-slips-wlfi-sale-etf-outflows-vitalik-glamsterdam-pace)
