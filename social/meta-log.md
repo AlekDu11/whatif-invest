@@ -114,3 +114,7 @@ Note (2026-12-03 run): video from GitHub raw by commit SHA (113ec0f2) via the x-
 | 2026-12-04 11:5x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
 
 Note (2026-12-04 run): video from GitHub raw by commit SHA (9c347085) via the x-relay hash hand-off; floating pencil (130,432) did nothing → `find "пост"` generic «Новий пост» ref opened the composer; one synthetic paste attached the video once; language «англійська». Bluesky likes, posts of the last 7 days: 11-28, 11-29 videos and 12-02 «$10 a day» 1 like each, all others 0; reposts 0.
+| 2026-12-05 11:49 | Bluesky | Race video: $100/mo since Jan 2000 Eli Lilly vs Pfizer (Eli Lilly $964.5K +2,877%, Pfizer $65.6K +102%, $32,400 in each; same as X 2026-12-05 11:30) + link /en/lly/ (langs en) | https://bsky.app/profile/whatifstack.bsky.social/post/3n3vzo7npps22 | 0 likes (2026-12-05 11:5x) |
+| 2026-12-05 11:4x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
+
+Note (2026-12-05 run): video from GitHub raw by commit SHA (0c3f3579) via the x-relay hash hand-off; «Новий пост» generic ref did nothing → floating pencil (130,432) opened the composer; one synthetic paste attached the video once; language «англійська». Bluesky likes, posts of the last 7 days: 11-29 video and 12-02 «$10 a day» 1 like each, all others 0; reposts 0.
