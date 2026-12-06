@@ -1,11 +1,13 @@
 ---
-title: 比特币今天为什么暴跌？量子恐慌叠加OpenAI传闻，BTC跌至41700美元
-description: 比特币今天为什么暴跌？12月4日至5日，在量子恐慌和已被否认的OpenAI传闻冲击下，BTC跌至约41700美元，创2024年1月以来新低。
+title: 比特币今天为什么暴跌？量子恐慌叠加OpenAI传闻，BTC跌至40800美元
+description: 比特币今天为什么暴跌？12月4日至5日，在量子恐慌和已被否认的OpenAI传闻冲击下，BTC跌至约40800美元，创2024年1月以来新低。
 date: 2026-12-03 12:20
-updated: 2026-12-05 18:45
+updated: 2026-12-06 06:55
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12月6日 06:55 UTC 更新：** 周末没有出现新的冲击，但也没有真正反弹。比特币周六13:09 UTC在币安创下约40,830美元的新低，为2024年1月以来最低；周日早盘在44,000美元附近交易，比一周前低约27%。周五收盘约45,300美元，自2023年1月以来首次跌破“实现价格”（所有比特币最后一次转移时的平均价格，约52,000–53,000美元）。持有者周五亏损卖出约50亿美元、周四约40亿美元，是Glassnode数据中最大的两天。《富爸爸穷爸爸》作者罗伯特·清崎称已卖出全部加密货币：[清崎卖出比特币了吗？]({lang}/news/kiyosaki-sells-all-crypto-december-2026/)。富达仍然申请了新的加密基金：[富达申请NEAR和Hyperliquid ETF]({lang}/news/fidelity-files-near-hyperliquid-etfs-december-2026/)。恐惧与贪婪指数约为8（满分100），处于“极度恐惧”——见我们的[恐惧与贪婪指数页面]({lang}/fear-and-greed/)。接下来关注周一的美国现货ETF资金流向，以及美联储12月9日的利率决议。
+
 **12月5日 18:40 UTC 更新：** OpenAI和Anthropic出面为加密恐慌降温。两家AI公司周六发表联合声明称，其研究人员在互联网所用的部分加密算法中发现了数学上的弱点，但这些缺陷早已存在，不影响美国标准机构NIST的新后量子标准，也不会对公众构成直接威胁。OpenAI的Dan Roberts和研究负责人Mark Chen再次否认了Martin Shkreli关于向美国情报部门秘密汇报的说法。据CoinDesk，比特币从约41,400美元的低点（Bitstamp上一度跌至40,782美元）反弹，18:00 UTC前回到约44,600美元。不过本周仍下跌约25%，比2025年10月的历史高点低约三分之二。24小时内超过44亿美元的杠杆仓位被强平，其中约37亿美元为多单（CoinGlass）。渣打银行的Geoff Kendrick估计，约200万枚BTC存放在公钥已暴露的钱包中。XRP是跌幅最大的大型币种之一——请看[XRP今天为什么下跌]({lang}/news/why-is-xrp-down-today-december-2026/)；与特朗普相关的WLFI代币也再度下跌：[WLFI为何暴跌]({lang}/news/why-is-wlfi-crashing-november-2026/)。
 
 **12月5日 12:30 UTC 更新：** 周六上午比特币企稳，报价约44,500–44,800美元，较夜间低点41,689美元（CoinGlass）回升约7%，但仍比24小时前低约12%。24小时内约22亿美元的加密杠杆仓位被清算，其中83%为看涨仓位。美国现货比特币ETF周四流出7.156亿美元，周五再流出5.357亿美元，两天合计超过12.5亿美元，约四分之三来自贝莱德的IBIT（Farside Investors）。日本Metaplanet表示可能出售约15%的比特币持仓——阅读[Metaplanet的计划]({lang}/news/metaplanet-may-sell-15-percent-bitcoin-december-2026/)。主流币中门罗币跌得最惨：[门罗币为什么下跌]({lang}/news/why-is-monero-down-today-december-2026/)。下一个关键日期是12月8–9日的美联储会议。
@@ -43,6 +45,9 @@ assets: btc, eth
 5年来每天定投10美元比特币的人，共投入{{dcainv:5}}，现在持有{{dca:btc:5}}（{{dcaroi:btc:5}}）。这样的日子会拉低定投者的平均成本，但也显示了比特币的跌幅可以有多深，而量子问题没有快速的答案。这是历史，不是预测——在[定投计算器]({lang}/compare/)中把比特币与股票和黄金对比。
 
 ## 来源
+- [NewsBTC via TradingView — Bitcoin realized losses hit $5 billion in a single day](https://www.tradingview.com/news/newsbtc:2db66167c094b:0-bitcoin-realized-losses-hit-5-billion-in-a-single-day-can-btc-recover/)
+- [Bitcoin World — Bitcoin closes at $45,316, first breach of realized price since 2023](https://bitcoinworld.co.in/bitcoin-realized-price-breach-2026/)
+- [The Library — Bitcoin steadies above $44,000 after Saturday's $40,833 low](https://thelibraryestate.com/cryptocurrency-markets-overnight-report-bitcoin-steadies-above-44000-into-early-asia-after-saturdays-40833-low-with-no-new-shock-reported-dec-5-2026/)
 - [CoinDesk — Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat](https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat)
 - [Bitcoin.com News — Bitcoin nears $40K as crypto liquidations swell to $4.34 billion](https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/)
 - [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)

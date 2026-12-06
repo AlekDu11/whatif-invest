@@ -1,11 +1,13 @@
 ---
-title: 비트코인 폭락 이유는? BTC 4만1700달러까지 급락…양자 공포와 OpenAI 루머
-description: 비트코인 폭락 이유는? 12월 4~5일 BTC가 양자 공포와 부인된 OpenAI 루머 속에 약 4만1700달러까지 떨어져 2024년 1월 이후 최저를 기록했다.
+title: 비트코인 폭락 이유는? BTC 4만800달러까지 급락…양자 공포와 OpenAI 루머
+description: 비트코인 폭락 이유는? 12월 4~5일 BTC가 양자 공포와 부인된 OpenAI 루머 속에 약 4만800달러까지 떨어져 2024년 1월 이후 최저를 기록했다.
 date: 2026-12-03 12:20
-updated: 2026-12-05 18:45
+updated: 2026-12-06 06:55
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12월 6일 06:55 UTC 업데이트:** 주말 동안 새로운 충격은 없었지만 제대로 된 반등도 없었다. 비트코인은 토요일 13:09 UTC 바이낸스에서 약 40,830달러로 새 저점을 찍었고(2024년 1월 이후 최저), 일요일 새벽에는 44,000달러 부근에서 거래돼 일주일 전보다 약 27% 낮다. 금요일에는 약 45,300달러로 마감해 2023년 1월 이후 처음으로 '실현 가격'(모든 비트코인이 마지막으로 이동한 평균 가격, 약 52,000~53,000달러) 아래로 내려갔다. 보유자들은 금요일 약 50억 달러, 목요일 약 40억 달러의 손실을 보며 팔았는데, Glassnode 데이터상 가장 큰 이틀이다. 『부자 아빠 가난한 아빠』 저자 로버트 기요사키는 암호화폐를 모두 팔았다고 밝혔다: [기요사키는 비트코인을 팔았을까?]({lang}/news/kiyosaki-sells-all-crypto-december-2026/). 그래도 피델리티는 새 암호화폐 펀드를 신청했다: [피델리티, 니어·하이퍼리퀴드 ETF 신청]({lang}/news/fidelity-files-near-hyperliquid-etfs-december-2026/). 공포·탐욕 지수는 100점 만점에 약 8로 '극단적 공포' 상태다. [공포·탐욕 지수 페이지]({lang}/fear-and-greed/)를 참고하라. 다음 관심사는 월요일 미국 현물 ETF 자금 흐름과 12월 9일 연준 금리 결정이다.
+
 **12월 5일 18:40 UTC 업데이트:** OpenAI와 Anthropic이 암호화 공포 진화에 나섰다. 두 AI 기업은 토요일 공동 성명에서 연구진이 인터넷에서 쓰이는 일부 암호화에서 수학적 약점을 찾았지만, 이 결함은 오래전부터 있던 것이고 미국 표준기관 NIST의 새 양자내성 표준에는 영향이 없으며 일반인에게 당장 위협이 되지 않는다고 밝혔다. OpenAI의 댄 로버츠와 연구 책임자 마크 첸은 미국 정보기관에 비밀 브리핑을 했다는 마틴 슈크렐리의 주장을 다시 부인했다. CoinDesk에 따르면 비트코인은 약 41,400달러 저점(Bitstamp에서는 40,782달러)에서 18:00 UTC까지 약 44,600달러로 반등했다. 그래도 이번 주 약 25% 하락했고 2025년 10월 최고가보다 약 3분의 2 낮다. 24시간 동안 44억 달러가 넘는 레버리지 포지션이 청산됐고, 이 중 약 37억 달러가 상승 베팅이었다(CoinGlass). 스탠다드차타드의 제프 켄드릭은 공개키가 이미 드러난 지갑에 약 200만 BTC가 있다고 추정한다. 대형 코인 가운데 XRP의 낙폭이 특히 컸다 — [XRP 오늘 하락 이유]({lang}/news/why-is-xrp-down-today-december-2026/) — 트럼프 관련 토큰 WLFI도 다시 떨어졌다: [WLFI 폭락 이유]({lang}/news/why-is-wlfi-crashing-november-2026/).
 
 **12월 5일 12:30 UTC 업데이트:** 토요일 아침 비트코인은 진정세를 보였습니다. 가격은 약 44,500~44,800달러로, 밤사이 저점 41,689달러(CoinGlass)보다 약 7% 높지만 24시간 전보다는 여전히 약 12% 낮습니다. 24시간 동안 약 22억 달러의 레버리지 포지션이 청산됐고, 그중 83%가 상승 베팅이었습니다. 미국 현물 비트코인 ETF에서는 목요일 7억 1,560만 달러, 금요일 5억 3,570만 달러가 빠져나가 이틀 동안 12억 5,000만 달러를 넘었고, 약 4분의 3이 BlackRock의 IBIT에서 나왔습니다(Farside Investors). 일본 메타플래닛은 보유 비트코인의 약 15%를 팔 수 있다고 밝혔습니다 — [메타플래닛의 계획]({lang}/news/metaplanet-may-sell-15-percent-bitcoin-december-2026/). 주요 코인 중에서는 모네로가 가장 크게 떨어졌습니다: [모네로 오늘 하락 이유]({lang}/news/why-is-monero-down-today-december-2026/). 다음 주요 일정은 12월 8~9일 연준 회의입니다.
@@ -43,6 +45,9 @@ assets: btc, eth
 5년 동안 매일 10달러씩 비트코인을 산 사람은 {{dcainv:5}}를 넣었고 지금 {{dca:btc:5}}({{dcaroi:btc:5}})를 갖고 있습니다. 이런 날은 적립식 투자자의 평균 매입가를 낮추지만, 비트코인 하락이 얼마나 깊을 수 있는지도 보여 주며 양자 문제에는 빠른 답이 없습니다. 이것은 과거 기록이지 예측이 아닙니다. [적립식 계산기]({lang}/compare/)에서 비트코인을 주식, 금과 비교해 보세요.
 
 ## 출처
+- [NewsBTC via TradingView — Bitcoin realized losses hit $5 billion in a single day](https://www.tradingview.com/news/newsbtc:2db66167c094b:0-bitcoin-realized-losses-hit-5-billion-in-a-single-day-can-btc-recover/)
+- [Bitcoin World — Bitcoin closes at $45,316, first breach of realized price since 2023](https://bitcoinworld.co.in/bitcoin-realized-price-breach-2026/)
+- [The Library — Bitcoin steadies above $44,000 after Saturday's $40,833 low](https://thelibraryestate.com/cryptocurrency-markets-overnight-report-bitcoin-steadies-above-44000-into-early-asia-after-saturdays-40833-low-with-no-new-shock-reported-dec-5-2026/)
 - [CoinDesk — Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat](https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat)
 - [Bitcoin.com News — Bitcoin nears $40K as crypto liquidations swell to $4.34 billion](https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/)
 - [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)

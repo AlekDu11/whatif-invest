@@ -1,11 +1,13 @@
 ---
-title: Why is bitcoin crashing today? BTC hits $41,700 on quantum fears and an OpenAI rumour
-description: Why is bitcoin crashing today? BTC fell to about $41,700 on December 4–5, its lowest since January 2024, on quantum fears and a denied OpenAI rumour.
+title: Why is bitcoin crashing today? BTC hits $40,800 on quantum fears and an OpenAI rumour
+description: Why is bitcoin crashing today? BTC fell to about $40,800 on December 4–5, its lowest since January 2024, on quantum fears and a denied OpenAI rumour.
 date: 2026-12-03 12:20
-updated: 2026-12-05 18:45
+updated: 2026-12-06 06:55
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update December 6, 06:55 UTC:** the weekend brought no new shock, but no real rebound either. Bitcoin set a fresh low of about $40,830 on Binance at 13:09 UTC on Saturday — its lowest since January 2024 — and traded near $44,000 early on Sunday, about 27% lower than a week ago. On Friday it closed at about $45,300, below its «realised price» (the average price at which all bitcoins last moved, about $52,000–53,000) for the first time since January 2023. Holders sold at a loss of about $5 billion on Friday and $4 billion on Thursday — the biggest two days in Glassnode's data. «Rich Dad Poor Dad» author Robert Kiyosaki said he had sold all his crypto: [did Kiyosaki sell his bitcoin?]({lang}/news/kiyosaki-sells-all-crypto-december-2026/). Fidelity still filed for new crypto funds: [Fidelity files for NEAR and Hyperliquid ETFs]({lang}/news/fidelity-files-near-hyperliquid-etfs-december-2026/). The Fear & Greed index sits at about 8 out of 100, «extreme fear» — see our [Fear & Greed page]({lang}/fear-and-greed/). Next: US spot ETF flows on Monday and the Fed's rate decision on December 9.
+
 **Update December 5, 18:40 UTC:** OpenAI and Anthropic tried to calm the encryption scare. In a joint statement on Saturday the two AI companies said their researchers had found mathematical weaknesses in some encryption used across the internet, but that the flaws have existed for a long time, do not affect the new post-quantum standards from the US standards body NIST and are not an immediate threat to the public. OpenAI's Dan Roberts and research chief Mark Chen again denied Martin Shkreli's claim of a secret briefing to US intelligence. Bitcoin rebounded to about $44,600 by 18:00 UTC, per CoinDesk, from a low near $41,400 (Bitstamp printed as low as $40,782). It is still about 25% down for the week and roughly two-thirds below its October 2025 record. More than $4.4 billion of leveraged crypto bets were wiped out in 24 hours, about $3.7 billion of them bets on a rise (CoinGlass). Standard Chartered's Geoff Kendrick estimates that about 2 million BTC sit in wallets whose public keys are already visible. XRP was among the hardest-hit big coins — read [why XRP is down today]({lang}/news/why-is-xrp-down-today-december-2026/) — and the Trump-linked WLFI token fell again: [why WLFI is crashing]({lang}/news/why-is-wlfi-crashing-november-2026/).
 
 **Update December 5, 12:30 UTC:** bitcoin steadied on Saturday morning. It traded near $44,500–44,800, about 7% above the night's low of $41,689 (CoinGlass) but still about 12% lower than 24 hours earlier. About $2.2 billion of leveraged crypto bets were wiped out in 24 hours, 83% of them bets on a rise. US spot bitcoin ETFs lost $535.7 million on Friday after $715.6 million on Thursday — over $1.25 billion in two days, about three quarters of it from BlackRock's IBIT, per Farside Investors. Japan's Metaplanet said it may sell about 15% of its bitcoin — read [what Metaplanet plans]({lang}/news/metaplanet-may-sell-15-percent-bitcoin-december-2026/). Monero was hit hardest among the top coins: [why Monero is down today]({lang}/news/why-is-monero-down-today-december-2026/). The next big date is the Fed meeting on December 8–9.
@@ -44,6 +46,9 @@ Someone who put $10 a day into bitcoin for 5 years has invested {{dcainv:5}} and
 
 ## Sources
 
+- [NewsBTC via TradingView — Bitcoin realized losses hit $5 billion in a single day](https://www.tradingview.com/news/newsbtc:2db66167c094b:0-bitcoin-realized-losses-hit-5-billion-in-a-single-day-can-btc-recover/)
+- [Bitcoin World — Bitcoin closes at $45,316, first breach of realized price since 2023](https://bitcoinworld.co.in/bitcoin-realized-price-breach-2026/)
+- [The Library — Bitcoin steadies above $44,000 after Saturday's $40,833 low](https://thelibraryestate.com/cryptocurrency-markets-overnight-report-bitcoin-steadies-above-44000-into-early-asia-after-saturdays-40833-low-with-no-new-shock-reported-dec-5-2026/)
 - [CoinDesk — Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat](https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat)
 - [Bitcoin.com News — Bitcoin nears $40K as crypto liquidations swell to $4.34 billion](https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/)
 - [Yahoo Finance — Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)
