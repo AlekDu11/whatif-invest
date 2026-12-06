@@ -3,8 +3,11 @@ title: Bakit tumataas ang quantum-resistant na crypto? Starknet +43%, Algorand +
 description: Bakit tumataas ang quantum-resistant na crypto? Noong Disyembre 3, umakyat ng mga 43% ang Starknet at 20% ang Algorand habang bumagsak ang bitcoin sa 2-taong low.
 date: 2026-12-04 06:40
 tags: movers, markets
+updated: 2026-12-06 18:30
 assets: strk, algo, qrl, btc
 ---
+**Update Disyembre 6, 18:30 UTC:** tuloy ang rally ng Starknet. Noong Linggo, nasa mga $0.064 ang STRK, mga 62% na mas mataas kaysa 24 oras bago nito, at umabot sa high na mga $0.073 — halos 2.6 beses ng low nito noong unang bahagi ng Disyembre na mga $0.0245 (TokenPost). Walang bagong anunsyo: patuloy na binibili ng mga trader ang plano noong Disyembre 3 para sa isang quantum-resistant na layer 1. Sabi ng StarkWare, lalabas sa mga susunod na linggo ang mga technical paper tungkol sa disenyo, mga patakaran sa supply at mga governance vote, at kailangan pa ng governance vote para sa mainnet. Bumawi rin ang buong merkado noong Linggo — tingnan ang [bakit bumabagsak ang bitcoin]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/) — at dahil sa parehong takot sa quantum, sinabi ng Ethereum Foundation na hindi ligtas ang BN254 curve: [ligtas ba ang Ethereum?]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/).
+
 Tumataas ang mga quantum-resistant na coin dahil ang parehong takot sa encryption na nagbagsak sa bitcoin sa pinakamababang presyo mula Agosto 2024 ang nagtulak sa mga trader papunta sa mga blockchain na gumagamit na — o balak gumamit — ng mga signature na hindi kayang basagin ng quantum computer. Noong Huwebes, Disyembre 3, tumaas ng mga 43% ang Starknet (STRK) matapos ianunsyo ang sarili nitong quantum-resistant na blockchain, mga 20% ang Algorand (ALGO), at halos 40% ang Quantum Resistant Ledger (QRL).
 
 ## Ano ang nangyari
@@ -30,6 +33,7 @@ Ano ang ginagawa ng pinakamalalaking trader? Long at short na posisyon ng mga wh
 $10 kada araw sa loob ng 2 taon ay {{dcainv:2}} na naipuhunan. Sa Starknet, {{dca:strk:2}} ({{dcaroi:strk:2}}) na iyon ngayon; sa Algorand, {{dca:algo:2}} ({{dcaroi:algo:2}}); sa bitcoin, {{dca:btc:2}} ({{dcaroi:btc:2}}). Kaunti lang ang sinasabi ng isang araw na pagtalon dahil sa mainit na tema tungkol sa pangmatagalan. Kasaysayan ito, hindi hula — ikumpara sa [DCA calculator]({lang}/compare/).
 
 ## Mga pinagkunan
+- [Wisevoter — Starknet token STRK rebounds sharply on layer 1 plan](https://wisevoter.com/world/2026/12/06/strk-rallies-starknet-standalone-layer-plan)
 - [TokenPost — STRK jumps 43.6% as Starknet plans quantum-resistant L1](https://www.tokenpost.com/news/technology/67870)
 - [Yahoo Finance — Algorand rallies double digits as fears of AI threat to encryption rattle crypto](https://finance.yahoo.com/markets/crypto/articles/algorand-rallies-double-digits-fears-111140973.html)
 - [CoinCodex — Starknet price jumps 39% as quantum-resistant security plans draw attention](https://coincodex.com/article/96418/starknet-price-jumps-39-as-quantum-resistant-security-plans-draw-market-attention)

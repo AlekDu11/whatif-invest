@@ -3,8 +3,11 @@ title: Почему растут квантово-устойчивые моне�
 description: Почему растут квантово-устойчивые монеты? 3 декабря Starknet подскочил примерно на 43%, Algorand на 20%, пока квантовые страхи обвалили биткоин к минимуму за два года.
 date: 2026-12-04 06:40
 tags: movers, markets
+updated: 2026-12-06 18:30
 assets: strk, algo, qrl, btc
 ---
+**Обновление 6 декабря, 18:30 UTC:** ралли Starknet продолжилось. В воскресенье STRK торговался около $0,064 — примерно на 62% выше, чем 24 часа назад, — с максимумом около $0,073, а это примерно в 2,6 раза выше минимума начала декабря около $0,0245 (TokenPost). Новых объявлений не было: трейдеры продолжали покупать под план от 3 декабря — квантово-устойчивый блокчейн первого уровня (layer 1). StarkWare обещает в ближайшие недели опубликовать технические документы о дизайне, правилах эмиссии и голосованиях по управлению, а для запуска основной сети ещё нужно голосование по управлению. В воскресенье отскочил и весь рынок — смотрите [почему падает биткоин]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/), — а тот же квантовый переполох заставил Ethereum Foundation признать кривую BN254 ненадёжной: [безопасен ли Ethereum?]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/).
+
 Квантово-устойчивые монеты растут, потому что тот же переполох вокруг шифрования, который опустил биткоин к самой низкой цене с августа 2024 года, заставил трейдеров искать блокчейны, которые уже используют — или собираются использовать — подписи, не поддающиеся квантовому компьютеру. В четверг, 3 декабря, Starknet (STRK) вырос примерно на 43% после анонса собственного квантово-устойчивого блокчейна, Algorand (ALGO) — примерно на 20%, а Quantum Resistant Ledger (QRL) — почти на 40%.
 
 ## Что произошло
@@ -30,6 +33,7 @@ Starknet стоит {{price:strk}} ({{chg1y:strk}} за 12 месяцев; ре�
 $10 в день в течение 2 лет — это {{dcainv:2}} вложений. В Starknet это сейчас {{dca:strk:2}} ({{dcaroi:strk:2}}); в Algorand — {{dca:algo:2}} ({{dcaroi:algo:2}}); в биткоине — {{dca:btc:2}} ({{dcaroi:btc:2}}). Однодневный скачок на горячей теме мало говорит о долгом сроке. Это история, а не прогноз — сравните в [DCA-калькуляторе]({lang}/compare/).
 
 ## Источники
+- [Wisevoter — Starknet token STRK rebounds sharply on layer 1 plan](https://wisevoter.com/world/2026/12/06/strk-rallies-starknet-standalone-layer-plan)
 - [TokenPost — STRK jumps 43.6% as Starknet plans quantum-resistant L1](https://www.tokenpost.com/news/technology/67870)
 - [Yahoo Finance — Algorand rallies double digits as fears of AI threat to encryption rattle crypto](https://finance.yahoo.com/markets/crypto/articles/algorand-rallies-double-digits-fears-111140973.html)
 - [CoinCodex — Starknet price jumps 39% as quantum-resistant security plans draw attention](https://coincodex.com/article/96418/starknet-price-jumps-39-as-quantum-resistant-security-plans-draw-market-attention)

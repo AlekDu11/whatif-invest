@@ -2,10 +2,12 @@
 title: ビットコイン 暴落 理由：BTCが4万800ドルまで急落、量子リスクとOpenAIのうわさ
 description: ビットコイン暴落の理由：12月4〜5日、量子リスクへの不安と否定されたOpenAIのうわさでBTCは約4万800ドルと2024年1月以来の安値に。
 date: 2026-12-03 12:20
-updated: 2026-12-06 06:55
+updated: 2026-12-06 18:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12月6日 18:30 UTC 更新：** 日曜日、ビットコインは大きく反発しました。12:45 UTCごろに再び4万7000ドルを上回り、土曜日の安値（約4万800ドル）から約15%上昇。下落に賭けたポジション約1億1500万ドルが15分間で清算され（Crypto Briefing）、4時間では約1億7400万ドルに達しました。イーサは約10%上昇して約1450ドル、Solanaは約11%上昇。Fear & Greed指数はなお100のうち約8の「極度の恐怖」で、心理の変化というよりショートスクイーズとみられます。量子とAIへの不安はイーサリアムのアプリにも及びました。Ethereum FoundationはBN254の暗号は安全でないとしてTornado Cash利用者に引き出しを求めましたが、通常のウォレットにあるETHは対応不要です — [イーサリアムは安全？]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/)をご覧ください。次の注目点は月曜日の米国現物ETFの資金フローと、12月9日のFRBの金利決定です。
+
 **12月6日 06:55 UTC 更新：** 週末に新たなショックはありませんでしたが、本格的な反発もありません。ビットコインは土曜13:09 UTCにBinanceで約4万830ドルの新安値をつけ（2024年1月以来の安値）、日曜早朝は4万4000ドル近辺で取引され、1週間前より約27%安い水準です。金曜の終値は約4万5300ドルで、2023年1月以来初めて「実現価格」（すべてのビットコインが最後に動いたときの平均価格、約5万2000〜5万3000ドル）を下回りました。保有者は金曜に約50億ドル、木曜に約40億ドルの損失を出して売却しており、Glassnodeのデータで最大の2日間となりました。『金持ち父さん 貧乏父さん』の著者ロバート・キヨサキ氏は仮想通貨をすべて売ったと表明しました：[キヨサキはビットコインを売ったのか？]({lang}/news/kiyosaki-sells-all-crypto-december-2026/)。それでもフィデリティは新たな仮想通貨ファンドを申請しました：[フィデリティ、NEARとHyperliquidのETFを申請]({lang}/news/fidelity-files-near-hyperliquid-etfs-december-2026/)。恐怖・強欲指数は100点中約8と「極度の恐怖」です（[恐怖・強欲指数のページ]({lang}/fear-and-greed/)）。次の焦点は月曜の米国現物ETFの資金フローと、12月9日のFRBの金利決定です。
 
 **12月5日 18:40 UTC 更新：** OpenAIとAnthropicが暗号をめぐる不安の沈静化に動いた。両社は土曜の共同声明で、研究者がインターネットで使われる一部の暗号に数学的な弱点を見つけたと説明したうえで、この弱点は以前から存在するもので、米国の標準機関NISTが定めた新しい耐量子暗号の規格には影響せず、一般の人々への差し迫った脅威ではないとした。OpenAIのダン・ロバーツ氏と研究責任者のマーク・チェン氏は、米情報機関に秘密裏に報告したというマーティン・シュクレリ氏の主張を改めて否定した。CoinDeskによると、ビットコインは安値の約41,400ドル（Bitstampでは40,782ドル）から18:00 UTCまでに約44,600ドルへ反発した。それでも週間では約25%安で、2025年10月の最高値を約3分の2下回る。24時間で44億ドル超のレバレッジ取引が強制決済され、うち約37億ドルが買いポジションだった（CoinGlass）。スタンダードチャータードのジェフ・ケンドリック氏は、公開鍵がすでに見えているウォレットに約200万BTCがあると試算している。大型銘柄ではXRPの下げが特に大きい——[XRPが今日下落している理由]({lang}/news/why-is-xrp-down-today-december-2026/)——また、トランプ氏関連のWLFIも再び下落した：[WLFIが暴落している理由]({lang}/news/why-is-wlfi-crashing-november-2026/)。
@@ -45,6 +47,7 @@ assets: btc, eth
 5年間毎日10ドルずつビットコインを買った人は{{dcainv:5}}を投じ、現在{{dca:btc:5}}（{{dcaroi:btc:5}}）を保有しています。こうした日は積立の平均取得価格を下げますが、ビットコインの下落がどれほど深くなり得るかも示しており、量子の問題にすぐ答えは出ません。これは過去の実績であり予測ではありません。ビットコインを株や金と[積立計算ツール]({lang}/compare/)で比べてみてください。
 
 ## 出典
+- [Crypto Briefing — Bitcoin climbs to $47,000 as $115 million in shorts get wiped out](https://cryptobriefing.com/bitcoin-47000-115-million-shorts-liquidated/)
 - [NewsBTC via TradingView — Bitcoin realized losses hit $5 billion in a single day](https://www.tradingview.com/news/newsbtc:2db66167c094b:0-bitcoin-realized-losses-hit-5-billion-in-a-single-day-can-btc-recover/)
 - [Bitcoin World — Bitcoin closes at $45,316, first breach of realized price since 2023](https://bitcoinworld.co.in/bitcoin-realized-price-breach-2026/)
 - [The Library — Bitcoin steadies above $44,000 after Saturday's $40,833 low](https://thelibraryestate.com/cryptocurrency-markets-overnight-report-bitcoin-steadies-above-44000-into-early-asia-after-saturdays-40833-low-with-no-new-shock-reported-dec-5-2026/)

@@ -3,8 +3,11 @@ title: لماذا ترتفع العملات المقاومة للحوسبة ال
 description: لماذا ترتفع العملات المقاومة للحوسبة الكمية؟ في 3 ديسمبر قفزت Starknet نحو 43% وAlgorand نحو 20% بينما هبطت مخاوف الكم بالبيتكوين إلى أدنى مستوى في عامين.
 date: 2026-12-04 06:40
 tags: movers, markets
+updated: 2026-12-06 18:30
 assets: strk, algo, qrl, btc
 ---
+**تحديث 6 ديسمبر، 18:30 بتوقيت UTC:** تواصل صعود Starknet. ففي يوم الأحد تداول STRK قرب 0.064 دولار، أعلى بنحو 62% مما كان عليه قبل 24 ساعة، مع قمة عند نحو 0.073 دولار — أي قرابة 2.6 ضعف قاعه في مطلع ديسمبر عند نحو 0.0245 دولار (TokenPost). لم يصدر أي إعلان جديد: واصل المتداولون شراء خطة 3 ديسمبر لإطلاق شبكة طبقة أولى مقاومة للحوسبة الكمية. وتقول StarkWare إن أوراقًا تقنية عن التصميم وقواعد المعروض وتصويتات الحوكمة ستصدر في الأسابيع المقبلة، ولا تزال الشبكة الرئيسية بحاجة إلى تصويت حوكمة. وارتد السوق كله يوم الأحد أيضًا — راجع [لماذا ينهار البيتكوين]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/) — ودفع الذعر الكمي نفسه Ethereum Foundation إلى وصف منحنى BN254 بأنه غير آمن: [هل الإيثريوم آمن؟]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/).
+
 ترتفع العملات المقاومة للحوسبة الكمية لأن الذعر نفسه بشأن التشفير، الذي دفع البيتكوين إلى أدنى سعر له منذ أغسطس 2024، وجّه المتداولين نحو شبكات بلوكشين تستخدم بالفعل — أو تخطط لاستخدام — توقيعات لا يستطيع الحاسوب الكمي كسرها. يوم الخميس 3 ديسمبر ارتفعت Starknet (STRK) بنحو 43% بعد إعلانها عن بلوكشين خاص مقاوم للحوسبة الكمية، وAlgorand (ALGO) بنحو 20%، وQuantum Resistant Ledger (QRL) بنحو 40%.
 
 ## ماذا حدث
@@ -30,6 +33,7 @@ assets: strk, algo, qrl, btc
 10 دولارات يوميًا لمدة عامين تعني استثمار {{dcainv:2}}. في Starknet تساوي الآن {{dca:strk:2}} ({{dcaroi:strk:2}})؛ وفي Algorand {{dca:algo:2}} ({{dcaroi:algo:2}})؛ وفي البيتكوين {{dca:btc:2}} ({{dcaroi:btc:2}}). القفزة ليوم واحد بسبب موضوع رائج لا تقول الكثير عن المدى الطويل. هذا تاريخ وليس توقعًا — قارن في [حاسبة الشراء المنتظم]({lang}/compare/).
 
 ## المصادر
+- [Wisevoter — Starknet token STRK rebounds sharply on layer 1 plan](https://wisevoter.com/world/2026/12/06/strk-rallies-starknet-standalone-layer-plan)
 - [TokenPost — STRK jumps 43.6% as Starknet plans quantum-resistant L1](https://www.tokenpost.com/news/technology/67870)
 - [Yahoo Finance — Algorand rallies double digits as fears of AI threat to encryption rattle crypto](https://finance.yahoo.com/markets/crypto/articles/algorand-rallies-double-digits-fears-111140973.html)
 - [CoinCodex — Starknet price jumps 39% as quantum-resistant security plans draw attention](https://coincodex.com/article/96418/starknet-price-jumps-39-as-quantum-resistant-security-plans-draw-market-attention)

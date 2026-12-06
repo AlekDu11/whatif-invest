@@ -3,8 +3,11 @@ title: 抗量子加密货币为何上涨？Starknet 涨 43%、Algorand 涨 20%�
 description: 抗量子加密货币为何上涨？12月3日量子担忧把比特币压到两年低点，Starknet 却上涨约 43%，Algorand 上涨约 20%。
 date: 2026-12-04 06:40
 tags: movers, markets
+updated: 2026-12-06 18:30
 assets: strk, algo, qrl, btc
 ---
+**12月6日 18:30 UTC 更新：** Starknet的涨势仍在延续。周日STRK交易价约为0.064美元，比24小时前高约62%，最高约0.073美元——约为12月初低点（约0.0245美元）的2.6倍（TokenPost）。期间没有新的公告：交易员继续追捧12月3日公布的抗量子Layer 1计划。StarkWare表示，关于设计、供应规则和治理投票的技术文件将在未来几周陆续发布，主网仍需经过治理投票。周日整个市场也出现反弹——见[比特币为什么暴跌]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/)——同一场量子恐慌还促使Ethereum Foundation宣布BN254曲线不安全：[以太坊安全吗？]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/)。
+
 抗量子加密货币上涨，是因为同一场加密安全恐慌——它把比特币推到 2024 年 8 月以来的最低价——让交易员转向那些已经使用、或计划使用量子计算机难以破解的签名的区块链。12 月 3 日（周四），Starknet（STRK）宣布打造自己的抗量子区块链后上涨约 43%，Algorand（ALGO）上涨约 20%，Quantum Resistant Ledger（QRL）上涨近 40%。
 
 ## 发生了什么
@@ -30,6 +33,7 @@ Starknet 现价 {{price:strk}}（12 个月 {{chg1y:strk}}；历史最高 {{ath:s
 每天 10 美元、坚持 2 年，共投入 {{dcainv:2}}。投在 Starknet 现在是 {{dca:strk:2}}（{{dcaroi:strk:2}}）；投在 Algorand 是 {{dca:algo:2}}（{{dcaroi:algo:2}}）；投在比特币是 {{dca:btc:2}}（{{dcaroi:btc:2}}）。热门题材带来的单日暴涨，对长期结果说明不了什么。这是历史数据，不是预测——可在[定投计算器]({lang}/compare/)中比较。
 
 ## 来源
+- [Wisevoter — Starknet token STRK rebounds sharply on layer 1 plan](https://wisevoter.com/world/2026/12/06/strk-rallies-starknet-standalone-layer-plan)
 - [TokenPost — STRK jumps 43.6% as Starknet plans quantum-resistant L1](https://www.tokenpost.com/news/technology/67870)
 - [Yahoo Finance — Algorand rallies double digits as fears of AI threat to encryption rattle crypto](https://finance.yahoo.com/markets/crypto/articles/algorand-rallies-double-digits-fears-111140973.html)
 - [CoinCodex — Starknet price jumps 39% as quantum-resistant security plans draw attention](https://coincodex.com/article/96418/starknet-price-jumps-39-as-quantum-resistant-security-plans-draw-market-attention)

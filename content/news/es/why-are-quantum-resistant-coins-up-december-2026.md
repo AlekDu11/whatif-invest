@@ -3,8 +3,11 @@ title: ¿Por qué suben las criptomonedas resistentes a la cuántica? Starknet +
 description: ¿Por qué suben las criptos resistentes a la computación cuántica? El 3 de diciembre Starknet subió un 43 % y Algorand un 20 % mientras bitcoin tocaba mínimos de dos años.
 date: 2026-12-04 06:40
 tags: movers, markets
+updated: 2026-12-06 18:30
 assets: strk, algo, qrl, btc
 ---
+**Actualización 6 de diciembre, 18:30 UTC:** el rally de Starknet continuó. El domingo STRK cotizaba cerca de 0,064 dólares, alrededor de un 62 % más que 24 horas antes, con un máximo de unos 0,073 dólares, unas 2,6 veces su mínimo de principios de diciembre, de unos 0,0245 dólares (TokenPost). No hubo ningún anuncio nuevo: los traders siguieron comprando por el plan del 3 de diciembre de una layer 1 resistente a la cuántica. StarkWare dice que en las próximas semanas publicará documentos técnicos sobre el diseño, las reglas de emisión y las votaciones de gobernanza, y la red principal aún necesita una votación de gobernanza. Todo el mercado rebotó también el domingo —consulta [por qué cae el bitcoin]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/)— y el mismo susto cuántico llevó a la Ethereum Foundation a declarar insegura la curva BN254: [¿es seguro Ethereum?]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/).
+
 Las criptomonedas resistentes a la computación cuántica suben porque el mismo susto con el cifrado que llevó a bitcoin a su precio más bajo desde agosto de 2024 empujó a los traders hacia blockchains que ya usan —o planean usar— firmas que un ordenador cuántico no podría romper. El jueves 3 de diciembre, Starknet (STRK) subió cerca de un 43 % tras anunciar su propia blockchain resistente a la cuántica, Algorand (ALGO) alrededor de un 20 % y Quantum Resistant Ledger (QRL) casi un 40 %.
 
 ## Qué pasó
@@ -30,6 +33,7 @@ Starknet cotiza a {{price:strk}} ({{chg1y:strk}} en 12 meses; récord {{ath:strk
 10 dólares al día durante 2 años suman {{dcainv:2}} invertidos. En Starknet hoy serían {{dca:strk:2}} ({{dcaroi:strk:2}}); en Algorand, {{dca:algo:2}} ({{dcaroi:algo:2}}); en bitcoin, {{dca:btc:2}} ({{dcaroi:btc:2}}). Un salto de un día por un tema de moda dice poco del largo plazo. Es historia, no un pronóstico: compara en la [calculadora DCA]({lang}/compare/).
 
 ## Fuentes
+- [Wisevoter — Starknet token STRK rebounds sharply on layer 1 plan](https://wisevoter.com/world/2026/12/06/strk-rallies-starknet-standalone-layer-plan)
 - [TokenPost — STRK jumps 43.6% as Starknet plans quantum-resistant L1](https://www.tokenpost.com/news/technology/67870)
 - [Yahoo Finance — Algorand rallies double digits as fears of AI threat to encryption rattle crypto](https://finance.yahoo.com/markets/crypto/articles/algorand-rallies-double-digits-fears-111140973.html)
 - [CoinCodex — Starknet price jumps 39% as quantum-resistant security plans draw attention](https://coincodex.com/article/96418/starknet-price-jumps-39-as-quantum-resistant-security-plans-draw-market-attention)

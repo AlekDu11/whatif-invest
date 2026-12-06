@@ -3,8 +3,11 @@ title: Kuantuma dayanıklı coinler neden yükseliyor? Starknet %43, Algorand %2
 description: Kuantuma dayanıklı coinler neden yükseliyor? 3 Aralık'ta kuantum korkusu bitcoini iki yılın dibine çekerken Starknet yaklaşık %43, Algorand %20 yükseldi.
 date: 2026-12-04 06:40
 tags: movers, markets
+updated: 2026-12-06 18:30
 assets: strk, algo, qrl, btc
 ---
+**Güncelleme 6 Aralık, 18:30 UTC:** Starknet'in yükselişi sürdü. STRK pazar günü yaklaşık 0,064 dolardan, 24 saat öncesine göre yaklaşık %62 yukarıda işlem gördü; gün içi zirve yaklaşık 0,073 dolardı — aralık başındaki yaklaşık 0,0245 dolarlık dibin kabaca 2,6 katı (TokenPost). Yeni bir duyuru yoktu: yatırımcılar 3 Aralık'ta açıklanan kuantuma dayanıklı layer 1 planı üzerine alım yapmayı sürdürdü. StarkWare, tasarım, arz kuralları ve yönetişim oylamalarına dair teknik belgelerin önümüzdeki haftalarda geleceğini söylüyor; ana ağ için ise hâlâ bir yönetişim oylaması gerekiyor. Pazar günü tüm piyasa da toparlandı — [bitcoin neden düşüyor]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/) yazımıza bakın — ve aynı kuantum korkusu Ethereum Foundation'ı BN254 eğrisini güvensiz ilan etmeye yöneltti: [Ethereum güvenli mi?]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/).
+
 Kuantuma dayanıklı coinler yükseliyor, çünkü bitcoini Ağustos 2024'ten bu yana en düşük fiyatına iten şifreleme korkusu, yatırımcıları bir kuantum bilgisayarın kıramayacağı imzaları zaten kullanan ya da kullanmayı planlayan blokzincirlere yöneltti. 3 Aralık Perşembe günü Starknet (STRK) kendi kuantuma dayanıklı blokzincirini duyurduktan sonra yaklaşık %43, Algorand (ALGO) yaklaşık %20 ve Quantum Resistant Ledger (QRL) yaklaşık %40 yükseldi.
 
 ## Ne oldu?
@@ -30,6 +33,7 @@ En büyük yatırımcılar ne yapıyor? Balinaların long ve short pozisyonları
 2 yıl boyunca günde 10 dolar, toplam {{dcainv:2}} yatırım demek. Starknet'te bu bugün {{dca:strk:2}} ({{dcaroi:strk:2}}); Algorand'da {{dca:algo:2}} ({{dcaroi:algo:2}}); bitcoinde {{dca:btc:2}} ({{dcaroi:btc:2}}). Popüler bir temayla gelen tek günlük sıçrama uzun vade hakkında pek bir şey söylemez. Bu geçmiş, tahmin değil — [DCA hesaplayıcıda]({lang}/compare/) karşılaştırın.
 
 ## Kaynaklar
+- [Wisevoter — Starknet token STRK rebounds sharply on layer 1 plan](https://wisevoter.com/world/2026/12/06/strk-rallies-starknet-standalone-layer-plan)
 - [TokenPost — STRK jumps 43.6% as Starknet plans quantum-resistant L1](https://www.tokenpost.com/news/technology/67870)
 - [Yahoo Finance — Algorand rallies double digits as fears of AI threat to encryption rattle crypto](https://finance.yahoo.com/markets/crypto/articles/algorand-rallies-double-digits-fears-111140973.html)
 - [CoinCodex — Starknet price jumps 39% as quantum-resistant security plans draw attention](https://coincodex.com/article/96418/starknet-price-jumps-39-as-quantum-resistant-security-plans-draw-market-attention)

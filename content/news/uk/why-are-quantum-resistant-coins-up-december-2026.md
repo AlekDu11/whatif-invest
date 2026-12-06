@@ -3,8 +3,11 @@ title: Чому ростуть квантово-стійкі монети? Stark
 description: Чому ростуть квантово-стійкі монети? 3 грудня Starknet злетів приблизно на 43%, Algorand — на 20%, тоді як квантові страхи обвалили біткоїн до мінімуму за два роки.
 date: 2026-12-04 06:40
 tags: movers, markets
+updated: 2026-12-06 18:30
 assets: strk, algo, qrl, btc
 ---
+**Оновлення 6 грудня, 18:30 UTC:** ралі Starknet тривало. У неділю STRK торгувався біля $0,064 — приблизно на 62% вище, ніж 24 години тому, — з максимумом близько $0,073, а це приблизно в 2,6 раза більше за мінімум початку грудня близько $0,0245 (TokenPost). Нових оголошень не було: трейдери й далі купували під план від 3 грудня — квантово-стійкий блокчейн першого рівня (layer 1). StarkWare обіцяє в найближчі тижні опублікувати технічні документи про дизайн, правила емісії та голосування щодо управління, а для запуску основної мережі ще потрібне голосування щодо управління. У неділю відскочив і весь ринок — дивіться [чому падає біткоїн]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/), — а той самий квантовий переполох змусив Ethereum Foundation визнати криву BN254 ненадійною: [чи безпечний Ethereum?]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/).
+
 Квантово-стійкі монети ростуть, бо той самий переполох навколо шифрування, що опустив біткоїн до найнижчої ціни з серпня 2024 року, змусив трейдерів шукати блокчейни, які вже використовують — або планують використовувати — підписи, яких квантовий комп'ютер не зламає. У четвер, 3 грудня, Starknet (STRK) подорожчав приблизно на 43% після анонсу власного квантово-стійкого блокчейну, Algorand (ALGO) — приблизно на 20%, а Quantum Resistant Ledger (QRL) — майже на 40%.
 
 ## Що сталося
@@ -30,6 +33,7 @@ Starknet коштує {{price:strk}} ({{chg1y:strk}} за 12 місяців; р�
 $10 на день протягом 2 років — це {{dcainv:2}} вкладень. У Starknet це зараз {{dca:strk:2}} ({{dcaroi:strk:2}}); в Algorand — {{dca:algo:2}} ({{dcaroi:algo:2}}); у біткоїні — {{dca:btc:2}} ({{dcaroi:btc:2}}). Одноденний стрибок на гарячій темі мало що каже про довгий строк. Це історія, а не прогноз — порівняйте в [DCA-калькуляторі]({lang}/compare/).
 
 ## Джерела
+- [Wisevoter — Starknet token STRK rebounds sharply on layer 1 plan](https://wisevoter.com/world/2026/12/06/strk-rallies-starknet-standalone-layer-plan)
 - [TokenPost — STRK jumps 43.6% as Starknet plans quantum-resistant L1](https://www.tokenpost.com/news/technology/67870)
 - [Yahoo Finance — Algorand rallies double digits as fears of AI threat to encryption rattle crypto](https://finance.yahoo.com/markets/crypto/articles/algorand-rallies-double-digits-fears-111140973.html)
 - [CoinCodex — Starknet price jumps 39% as quantum-resistant security plans draw attention](https://coincodex.com/article/96418/starknet-price-jumps-39-as-quantum-resistant-security-plans-draw-market-attention)

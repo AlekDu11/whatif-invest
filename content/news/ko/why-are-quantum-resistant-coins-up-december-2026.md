@@ -3,8 +3,11 @@ title: 양자내성 코인 왜 오르나? 스타크넷 43%·알고랜드 20% 급
 description: 양자내성 코인은 왜 오를까? 12월 3일 양자 공포로 비트코인이 2년 만의 최저로 떨어지는 동안 스타크넷은 약 43%, 알고랜드는 약 20% 올랐습니다.
 date: 2026-12-04 06:40
 tags: movers, markets
+updated: 2026-12-06 18:30
 assets: strk, algo, qrl, btc
 ---
+**12월 6일 18:30 UTC 업데이트:** Starknet의 랠리가 이어졌다. 일요일 STRK는 약 0.064달러에 거래돼 24시간 전보다 약 62% 높았고, 고점은 약 0.073달러로 12월 초 저점(약 0.0245달러)의 약 2.6배였다(TokenPost). 새로운 발표는 없었다. 트레이더들은 12월 3일 공개된 양자내성 레이어1 계획을 계속 사들였다. StarkWare는 설계, 공급 규칙, 거버넌스 투표에 관한 기술 문서를 앞으로 몇 주 안에 내놓겠다고 밝혔으며, 메인넷은 아직 거버넌스 투표를 거쳐야 한다. 일요일에는 시장 전체도 반등했다 — [비트코인 폭락 이유]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/) 참고. 같은 양자 공포 속에 Ethereum Foundation은 BN254 곡선이 안전하지 않다고 밝혔다: [이더리움 안전한가?]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/).
+
 양자내성 코인이 오르는 이유는, 비트코인을 2024년 8월 이후 최저가로 끌어내린 암호화 공포가 양자컴퓨터로도 깨기 어려운 서명을 이미 쓰거나 쓸 계획인 블록체인으로 트레이더들을 이끌었기 때문입니다. 12월 3일(목) 독자적인 양자내성 블록체인을 발표한 스타크넷(STRK)은 약 43%, 알고랜드(ALGO)는 약 20%, 퀀텀 레지스턴트 레저(QRL)는 약 40% 올랐습니다.
 
 ## 무슨 일이 있었나
@@ -30,6 +33,7 @@ assets: strk, algo, qrl, btc
 하루 10달러씩 2년이면 투자금은 {{dcainv:2}}입니다. 스타크넷이라면 지금 {{dca:strk:2}}({{dcaroi:strk:2}}), 알고랜드라면 {{dca:algo:2}}({{dcaroi:algo:2}}), 비트코인이라면 {{dca:btc:2}}({{dcaroi:btc:2}})입니다. 뜨거운 테마로 하루 급등한 것은 장기 성과에 대해 알려주는 바가 거의 없습니다. 과거 기록일 뿐 예측이 아닙니다. [적립식 계산기]({lang}/compare/)에서 비교해 보세요.
 
 ## 출처
+- [Wisevoter — Starknet token STRK rebounds sharply on layer 1 plan](https://wisevoter.com/world/2026/12/06/strk-rallies-starknet-standalone-layer-plan)
 - [TokenPost — STRK jumps 43.6% as Starknet plans quantum-resistant L1](https://www.tokenpost.com/news/technology/67870)
 - [Yahoo Finance — Algorand rallies double digits as fears of AI threat to encryption rattle crypto](https://finance.yahoo.com/markets/crypto/articles/algorand-rallies-double-digits-fears-111140973.html)
 - [CoinCodex — Starknet price jumps 39% as quantum-resistant security plans draw attention](https://coincodex.com/article/96418/starknet-price-jumps-39-as-quantum-resistant-security-plans-draw-market-attention)

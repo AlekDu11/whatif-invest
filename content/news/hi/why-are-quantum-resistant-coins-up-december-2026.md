@@ -3,8 +3,11 @@ title: क्वांटम-प्रतिरोधी कॉइन क्य�
 description: क्वांटम-प्रतिरोधी कॉइन क्यों बढ़ रहे हैं? 3 दिसंबर को Starknet करीब 43% और Algorand 20% उछले, जबकि क्वांटम डर ने बिटकॉइन को दो साल के निचले स्तर पर ला दिया।
 date: 2026-12-04 06:40
 tags: movers, markets
+updated: 2026-12-06 18:30
 assets: strk, algo, qrl, btc
 ---
+**अपडेट 6 दिसंबर, 18:30 UTC:** Starknet की तेजी जारी रही। रविवार को STRK करीब $0.064 पर कारोबार कर रहा था, 24 घंटे पहले से करीब 62% ऊपर, और इसका ऊंचा स्तर करीब $0.073 रहा — दिसंबर की शुरुआत के करीब $0.0245 के निचले स्तर का लगभग 2.6 गुना (TokenPost)। कोई नई घोषणा नहीं हुई: ट्रेडर 3 दिसंबर की क्वांटम-प्रतिरोधी layer 1 योजना पर खरीदारी करते रहे। StarkWare का कहना है कि डिज़ाइन, सप्लाई नियमों और गवर्नेंस वोटिंग पर तकनीकी दस्तावेज आने वाले हफ्तों में जारी होंगे, और मेननेट के लिए अभी गवर्नेंस वोट जरूरी है। रविवार को पूरा बाजार भी उछला — देखें [बिटकॉइन क्यों गिर रहा है]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/) — और इसी क्वांटम डर के चलते Ethereum Foundation ने BN254 कर्व को असुरक्षित बताया: [क्या Ethereum सुरक्षित है?]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/)।
+
 क्वांटम-प्रतिरोधी कॉइन इसलिए बढ़ रहे हैं क्योंकि एन्क्रिप्शन को लेकर वही डर, जिसने बिटकॉइन को अगस्त 2024 के बाद के सबसे निचले भाव पर पहुंचाया, ट्रेडर्स को ऐसे ब्लॉकचेन की ओर ले गया जो ऐसे सिग्नेचर इस्तेमाल करते हैं — या करने की योजना रखते हैं — जिन्हें क्वांटम कंप्यूटर नहीं तोड़ सकता। गुरुवार, 3 दिसंबर को Starknet (STRK) अपने क्वांटम-प्रतिरोधी ब्लॉकचेन की घोषणा के बाद करीब 43% चढ़ा, Algorand (ALGO) करीब 20% और Quantum Resistant Ledger (QRL) लगभग 40%।
 
 ## क्या हुआ
@@ -30,6 +33,7 @@ Starknet का भाव {{price:strk}} है ({{chg1y:strk}} 12 महीन�
 2 साल तक रोज़ $10 यानी कुल {{dcainv:2}} निवेश। Starknet में यह अभी {{dca:strk:2}} ({{dcaroi:strk:2}}) है; Algorand में {{dca:algo:2}} ({{dcaroi:algo:2}}); बिटकॉइन में {{dca:btc:2}} ({{dcaroi:btc:2}})। किसी गर्म थीम पर एक दिन की छलांग लंबी अवधि के बारे में बहुत कम बताती है। यह इतिहास है, पूर्वानुमान नहीं — [DCA कैलकुलेटर]({lang}/compare/) में तुलना करें।
 
 ## स्रोत
+- [Wisevoter — Starknet token STRK rebounds sharply on layer 1 plan](https://wisevoter.com/world/2026/12/06/strk-rallies-starknet-standalone-layer-plan)
 - [TokenPost — STRK jumps 43.6% as Starknet plans quantum-resistant L1](https://www.tokenpost.com/news/technology/67870)
 - [Yahoo Finance — Algorand rallies double digits as fears of AI threat to encryption rattle crypto](https://finance.yahoo.com/markets/crypto/articles/algorand-rallies-double-digits-fears-111140973.html)
 - [CoinCodex — Starknet price jumps 39% as quantum-resistant security plans draw attention](https://coincodex.com/article/96418/starknet-price-jumps-39-as-quantum-resistant-security-plans-draw-market-attention)

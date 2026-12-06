@@ -3,8 +3,11 @@ title: Mengapa koin tahan kuantum naik? Starknet +43%, Algorand +20% saat bitcoi
 description: Mengapa koin tahan kuantum naik? Pada 3 Desember Starknet melonjak sekitar 43% dan Algorand 20%, saat kekhawatiran kuantum menekan bitcoin ke level terendah dua tahun.
 date: 2026-12-04 06:40
 tags: movers, markets
+updated: 2026-12-06 18:30
 assets: strk, algo, qrl, btc
 ---
+**Pembaruan 6 Desember, 18:30 UTC:** reli Starknet berlanjut. Pada hari Minggu STRK diperdagangkan di dekat $0,064, sekitar 62% lebih tinggi dari 24 jam sebelumnya, dengan harga tertinggi sekitar $0,073 — kira-kira 2,6 kali titik terendah awal Desember di sekitar $0,0245 (TokenPost). Tidak ada pengumuman baru: trader terus membeli rencana 3 Desember untuk layer 1 tahan kuantum. StarkWare mengatakan makalah teknis tentang desain, aturan pasokan, dan voting tata kelola akan menyusul dalam beberapa minggu ke depan, dan mainnet masih memerlukan voting tata kelola. Seluruh pasar juga memantul pada hari Minggu — lihat [kenapa bitcoin anjlok]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/) — dan kepanikan kuantum yang sama membuat Ethereum Foundation menyebut kurva BN254 tidak aman: [apakah Ethereum aman?]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/).
+
 Koin tahan kuantum naik karena kepanikan soal enkripsi yang sama — yang mendorong bitcoin ke harga terendah sejak Agustus 2024 — membuat trader mencari blockchain yang sudah memakai, atau berencana memakai, tanda tangan yang tak bisa dibobol komputer kuantum. Pada Kamis, 3 Desember, Starknet (STRK) naik sekitar 43% setelah mengumumkan blockchain tahan kuantum miliknya sendiri, Algorand (ALGO) sekitar 20%, dan Quantum Resistant Ledger (QRL) hampir 40%.
 
 ## Apa yang terjadi
@@ -30,6 +33,7 @@ Apa yang dilakukan trader terbesar? Posisi long dan short paus secara langsung: 
 US$10 per hari selama 2 tahun berarti {{dcainv:2}} diinvestasikan. Di Starknet nilainya kini {{dca:strk:2}} ({{dcaroi:strk:2}}); di Algorand {{dca:algo:2}} ({{dcaroi:algo:2}}); di bitcoin {{dca:btc:2}} ({{dcaroi:btc:2}}). Lonjakan sehari karena tema yang sedang ramai tak banyak bercerita soal jangka panjang. Ini sejarah, bukan ramalan — bandingkan di [kalkulator DCA]({lang}/compare/).
 
 ## Sumber
+- [Wisevoter — Starknet token STRK rebounds sharply on layer 1 plan](https://wisevoter.com/world/2026/12/06/strk-rallies-starknet-standalone-layer-plan)
 - [TokenPost — STRK jumps 43.6% as Starknet plans quantum-resistant L1](https://www.tokenpost.com/news/technology/67870)
 - [Yahoo Finance — Algorand rallies double digits as fears of AI threat to encryption rattle crypto](https://finance.yahoo.com/markets/crypto/articles/algorand-rallies-double-digits-fears-111140973.html)
 - [CoinCodex — Starknet price jumps 39% as quantum-resistant security plans draw attention](https://coincodex.com/article/96418/starknet-price-jumps-39-as-quantum-resistant-security-plans-draw-market-attention)

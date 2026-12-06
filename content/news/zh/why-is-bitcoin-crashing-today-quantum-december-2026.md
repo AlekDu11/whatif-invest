@@ -2,10 +2,12 @@
 title: 比特币今天为什么暴跌？量子恐慌叠加OpenAI传闻，BTC跌至40800美元
 description: 比特币今天为什么暴跌？12月4日至5日，在量子恐慌和已被否认的OpenAI传闻冲击下，BTC跌至约40800美元，创2024年1月以来新低。
 date: 2026-12-03 12:20
-updated: 2026-12-06 06:55
+updated: 2026-12-06 18:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**12月6日 18:30 UTC 更新：** 比特币周日强劲反弹。12:45 UTC左右重新站上47,000美元，比周六约40,800美元的低点高出约15%；期间约1.15亿美元的看跌押注在15分钟内被清算（Crypto Briefing），四小时内约1.74亿美元。以太币上涨约10%至约1,450美元，Solana上涨约11%。恐惧与贪婪指数仍约为8（满分100），处于“极度恐惧”，因此这更像是一次轧空，而不是情绪转向。量子与AI恐慌也波及以太坊应用：Ethereum Foundation表示BN254密码学已不安全，呼吁Tornado Cash用户取回资金，而普通钱包里的ETH无需任何操作——阅读[以太坊安全吗？]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/)。接下来关注周一的美国现货ETF资金流向，以及美联储12月9日的利率决议。
+
 **12月6日 06:55 UTC 更新：** 周末没有出现新的冲击，但也没有真正反弹。比特币周六13:09 UTC在币安创下约40,830美元的新低，为2024年1月以来最低；周日早盘在44,000美元附近交易，比一周前低约27%。周五收盘约45,300美元，自2023年1月以来首次跌破“实现价格”（所有比特币最后一次转移时的平均价格，约52,000–53,000美元）。持有者周五亏损卖出约50亿美元、周四约40亿美元，是Glassnode数据中最大的两天。《富爸爸穷爸爸》作者罗伯特·清崎称已卖出全部加密货币：[清崎卖出比特币了吗？]({lang}/news/kiyosaki-sells-all-crypto-december-2026/)。富达仍然申请了新的加密基金：[富达申请NEAR和Hyperliquid ETF]({lang}/news/fidelity-files-near-hyperliquid-etfs-december-2026/)。恐惧与贪婪指数约为8（满分100），处于“极度恐惧”——见我们的[恐惧与贪婪指数页面]({lang}/fear-and-greed/)。接下来关注周一的美国现货ETF资金流向，以及美联储12月9日的利率决议。
 
 **12月5日 18:40 UTC 更新：** OpenAI和Anthropic出面为加密恐慌降温。两家AI公司周六发表联合声明称，其研究人员在互联网所用的部分加密算法中发现了数学上的弱点，但这些缺陷早已存在，不影响美国标准机构NIST的新后量子标准，也不会对公众构成直接威胁。OpenAI的Dan Roberts和研究负责人Mark Chen再次否认了Martin Shkreli关于向美国情报部门秘密汇报的说法。据CoinDesk，比特币从约41,400美元的低点（Bitstamp上一度跌至40,782美元）反弹，18:00 UTC前回到约44,600美元。不过本周仍下跌约25%，比2025年10月的历史高点低约三分之二。24小时内超过44亿美元的杠杆仓位被强平，其中约37亿美元为多单（CoinGlass）。渣打银行的Geoff Kendrick估计，约200万枚BTC存放在公钥已暴露的钱包中。XRP是跌幅最大的大型币种之一——请看[XRP今天为什么下跌]({lang}/news/why-is-xrp-down-today-december-2026/)；与特朗普相关的WLFI代币也再度下跌：[WLFI为何暴跌]({lang}/news/why-is-wlfi-crashing-november-2026/)。
@@ -45,6 +47,7 @@ assets: btc, eth
 5年来每天定投10美元比特币的人，共投入{{dcainv:5}}，现在持有{{dca:btc:5}}（{{dcaroi:btc:5}}）。这样的日子会拉低定投者的平均成本，但也显示了比特币的跌幅可以有多深，而量子问题没有快速的答案。这是历史，不是预测——在[定投计算器]({lang}/compare/)中把比特币与股票和黄金对比。
 
 ## 来源
+- [Crypto Briefing — Bitcoin climbs to $47,000 as $115 million in shorts get wiped out](https://cryptobriefing.com/bitcoin-47000-115-million-shorts-liquidated/)
 - [NewsBTC via TradingView — Bitcoin realized losses hit $5 billion in a single day](https://www.tradingview.com/news/newsbtc:2db66167c094b:0-bitcoin-realized-losses-hit-5-billion-in-a-single-day-can-btc-recover/)
 - [Bitcoin World — Bitcoin closes at $45,316, first breach of realized price since 2023](https://bitcoinworld.co.in/bitcoin-realized-price-breach-2026/)
 - [The Library — Bitcoin steadies above $44,000 after Saturday's $40,833 low](https://thelibraryestate.com/cryptocurrency-markets-overnight-report-bitcoin-steadies-above-44000-into-early-asia-after-saturdays-40833-low-with-no-new-shock-reported-dec-5-2026/)

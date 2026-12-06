@@ -3,8 +3,11 @@ title: Vì sao các đồng coin kháng lượng tử tăng giá? Starknet +43%,
 description: Vì sao coin kháng lượng tử tăng? Ngày 3/12, Starknet tăng khoảng 43% và Algorand 20% trong khi nỗi lo lượng tử đẩy bitcoin xuống đáy hai năm.
 date: 2026-12-04 06:40
 tags: movers, markets
+updated: 2026-12-06 18:30
 assets: strk, algo, qrl, btc
 ---
+**Cập nhật 6/12, 18:30 UTC:** đà tăng của Starknet vẫn tiếp tục. Chủ nhật, STRK giao dịch quanh 0,064 USD, cao hơn khoảng 62% so với 24 giờ trước, với mức cao nhất khoảng 0,073 USD — gần gấp 2,6 lần đáy đầu tháng 12 khoảng 0,0245 USD (TokenPost). Không có thông báo mới nào: giới giao dịch tiếp tục mua theo kế hoạch ngày 3/12 về một layer 1 kháng lượng tử. StarkWare cho biết các tài liệu kỹ thuật về thiết kế, quy tắc nguồn cung và các cuộc bỏ phiếu quản trị sẽ được công bố trong vài tuần tới, và mainnet vẫn cần một cuộc bỏ phiếu quản trị. Toàn thị trường cũng hồi phục hôm Chủ nhật — xem [vì sao bitcoin giảm mạnh]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/) — và chính nỗi lo lượng tử đó đã khiến Ethereum Foundation gọi đường cong BN254 là không an toàn: [Ethereum có an toàn không?]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/).
+
 Các đồng coin kháng lượng tử tăng giá vì chính nỗi lo về mã hóa đã đẩy bitcoin xuống mức thấp nhất kể từ tháng 8/2024 khiến giới giao dịch tìm đến những blockchain đã dùng — hoặc định dùng — chữ ký mà máy tính lượng tử không phá được. Thứ Năm 3/12, Starknet (STRK) tăng khoảng 43% sau khi công bố blockchain kháng lượng tử của riêng mình, Algorand (ALGO) tăng khoảng 20% và Quantum Resistant Ledger (QRL) gần 40%.
 
 ## Chuyện gì đã xảy ra
@@ -30,6 +33,7 @@ Các trader lớn nhất đang làm gì? Vị thế long và short của cá voi
 10 USD mỗi ngày trong 2 năm là {{dcainv:2}} đã đầu tư. Với Starknet, số tiền đó giờ là {{dca:strk:2}} ({{dcaroi:strk:2}}); với Algorand là {{dca:algo:2}} ({{dcaroi:algo:2}}); với bitcoin là {{dca:btc:2}} ({{dcaroi:btc:2}}). Một cú tăng trong ngày nhờ chủ đề nóng nói lên rất ít về dài hạn. Đây là lịch sử, không phải dự báo — hãy so sánh trong [công cụ tính DCA]({lang}/compare/).
 
 ## Nguồn
+- [Wisevoter — Starknet token STRK rebounds sharply on layer 1 plan](https://wisevoter.com/world/2026/12/06/strk-rallies-starknet-standalone-layer-plan)
 - [TokenPost — STRK jumps 43.6% as Starknet plans quantum-resistant L1](https://www.tokenpost.com/news/technology/67870)
 - [Yahoo Finance — Algorand rallies double digits as fears of AI threat to encryption rattle crypto](https://finance.yahoo.com/markets/crypto/articles/algorand-rallies-double-digits-fears-111140973.html)
 - [CoinCodex — Starknet price jumps 39% as quantum-resistant security plans draw attention](https://coincodex.com/article/96418/starknet-price-jumps-39-as-quantum-resistant-security-plans-draw-market-attention)
