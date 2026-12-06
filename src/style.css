@@ -1399,3 +1399,11 @@ a.storec .frn{color:var(--muted,#9aa)}a.storec .frn small{font-weight:500;font-s
 .fngbox{position:relative}.fngtip{position:absolute;top:8px;width:170px;background:var(--card,var(--bg));border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:.8rem;display:flex;flex-direction:column;gap:3px;box-shadow:0 6px 20px rgba(0,0,0,.18);pointer-events:none}
 .fngtip i,.fnglg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}.fnglg{display:flex;flex-wrap:wrap;gap:12px;font-size:.78rem;color:var(--muted);margin-top:6px}
 .wd.fng .wt a{color:inherit;text-decoration:none}.stfng{color:inherit;text-decoration:none}.stfng:hover{text-decoration:underline}
+/* support chat button (owner 2026-12-06) — sits left of «Ask AI» */
+.supbtn{position:fixed;right:150px;bottom:18px;z-index:45;display:flex;align-items:center;gap:6px;padding:11px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--text);font:700 14px var(--fb);cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.14)}
+.supbtn.on{opacity:0;pointer-events:none}
+.supp .ainote{text-align:center}.suph{border:1px solid var(--line);background:none;color:var(--text);border-radius:999px;padding:6px 12px;font:600 13px var(--fb);cursor:pointer}
+.suf .sutg{display:block;text-align:center;margin:6px 0 10px;background:#229ed9;color:#fff;border:0}
+.suf input{width:100%;box-sizing:border-box;margin-bottom:8px}
+.aichips .supgo{background:var(--accent);color:#fff;border-color:transparent}
+@media (max-width:640px){.supbtn span{display:none}.supbtn{padding:11px}}

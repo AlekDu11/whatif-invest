@@ -258,7 +258,7 @@ module.exports = async (req, res) => {
       return say(m.supok, { reply_markup: menu(lang, chat) }).then(() => done(200));
     }
     if (!text) return done(200);
-    if (/^\/support/.test(text)) { await kv([['SET', `tg:sup:${chat}`, '1', 'EX', 3600]]); return say(m.supask, { reply_markup: { force_reply: true } }).then(() => done(200)); }
+    if (/^\/support/.test(text) || text === '/start support') { await kv([['SET', `tg:sup:${chat}`, '1', 'EX', 3600], ['SADD', 'tg:users', String(chat)]]);   // + deep link from the site's support chat return say(m.supask, { reply_markup: { force_reply: true } }).then(() => done(200)); }
     if (/^\/lang/.test(text)) return say(m.lng, { reply_markup: { inline_keyboard: [LANGS.slice(0, 4), LANGS.slice(4)].map(r => r.map(([c, n]) => ({ text: n, callback_data: 'l:' + c }))) } }).then(() => done(200));
     if (/^\/myid/.test(text)) return say(String(chat)).then(() => done(200));
     if (/^\/start x_/.test(text)) {                           // DEX memecoin alert from /memes/token/: x_<net code><address>_<u|d>_<price e.g. 937e-8>_<lang>

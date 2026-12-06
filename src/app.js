@@ -1352,6 +1352,53 @@ document.addEventListener('click',async e=>{
   document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!P.hidden){ open(false); btn.focus() } });
 })();
 
+/* ---------- Support chat next to «Ask AI» (owner 2026-12-06): AI answers site questions; «write to a manager» → Telegram bot or e-mail form (api/forms?k=sup) ---------- */
+(function(){
+  const host=$('#aiw'); if(!host) return; let C; try{ C=JSON.parse(host.dataset.cfg).sup }catch(e){ return } if(!C) return;
+  const KEY='wi_sup_'+lang; let H=[]; try{ H=JSON.parse(sessionStorage.getItem(KEY)||'[]') }catch(e){}
+  const save=()=>{ try{ sessionStorage.setItem(KEY,JSON.stringify(H.slice(-16))) }catch(e){} };
+  const md=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(https:\/\/(?:www\.)?(?:whatifstack\.com|t\.me)[^\s<)"]*)/g,'<a href="$1">$1</a>').replace(/([\w.+-]+@whatifstack\.com)/g,'<a href="mailto:$1">$1</a>').split(/\n{2,}/).map(p=>'<p>'+p.replace(/\n/g,'<br>')+'</p>').join('');
+  const btn=document.createElement('button'); btn.type='button'; btn.className='supbtn'; btn.setAttribute('aria-haspopup','dialog'); btn.setAttribute('aria-label',C.btn);
+  btn.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a8 8 0 0 0-8 8v4a3 3 0 0 0 3 3h1v-6H6v-1a6 6 0 0 1 12 0v1h-2v6h1.6A3 3 0 0 1 14 20h-2v2h2a5 5 0 0 0 4.9-4H17a3 3 0 0 0 3-3v-4a8 8 0 0 0-8-8z"/></svg><span>'+esc(C.btn)+'</span>';
+  const tgUrl=C.bot?`https://t.me/${C.bot}?start=support`:'';
+  const P=document.createElement('section'); P.className='aip supp'; P.hidden=true; P.setAttribute('role','dialog'); P.setAttribute('aria-label',C.title);
+  P.innerHTML=`<header><b>🎧 ${esc(C.title)}</b><button type="button" class="aix" aria-label="×">×</button></header>
+    <div class="aimsgs" aria-live="polite"></div>
+    <form class="aiform"><textarea rows="1" maxlength="600" placeholder="${esc(C.ph)}" aria-label="${esc(C.ph)}"></textarea><button type="submit" aria-label="➤">➤</button></form>
+    <p class="ainote"><button type="button" class="suph">${esc(C.human)}</button></p>
+    <form class="aifb suf" hidden><b>${esc(C.hh)}</b><p>${esc(C.hd)}</p>
+      ${tgUrl?`<a class="btn sutg" href="${tgUrl}" target="_blank" rel="noopener">✈️ ${esc(C.tg)}</a>`:''}
+      <input type="email" maxlength="120" required placeholder="${esc(C.em)}" autocomplete="email"><textarea rows="4" maxlength="3000" required placeholder="${esc(C.msg)}"></textarea>
+      <div><button type="button" class="aifbx">${esc(C.back)}</button><button type="submit" class="btn">${esc(C.sendm)}</button></div>
+      <p class="muted small">✉️ <a href="mailto:${esc(C.mail)}">${esc(C.mail)}</a></p><p class="aifbm" aria-live="polite"></p></form>`;
+  document.body.append(btn,P);
+  const box=$('.aimsgs',P), form=$('.aiform',P), ta=$('textarea',form), F=$('.suf',P), hb=$('.suph',P);
+  const render=()=>{ box.innerHTML=`<div class="aim a">${md(C.hi)}</div>`+(H.length?H.map(m=>`<div class="aim ${m.r}">${m.r==='a'?md(m.t):esc(m.t)}</div>`).join(''):`<div class="aichips">${[C.q1,C.q2,C.q3].map(q=>`<button type="button">${esc(q)}</button>`).join('')}</div>`); box.scrollTop=box.scrollHeight };
+  let fT=0; const human=v=>{ F.hidden=!v; box.hidden=v; form.hidden=v; hb.hidden=v; if(v){ fT=Date.now(); $('input',F).focus() } else ta.focus() };
+  let busy=false;
+  const ask=async q=>{ q=q.trim(); if(!q||busy) return; busy=true; H.push({r:'u',t:q}); render(); ta.value='';
+    box.insertAdjacentHTML('beforeend','<div class="aim a typing"><i></i><i></i><i></i></div>'); box.scrollTop=box.scrollHeight;
+    let j=null; try{ const r=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q,lang,m:'sup',ctx:[location.pathname,document.title].join('\n'),hist:H.slice(-7,-1)})}); if(r.ok) j=await r.json() }catch(e){}
+    if(j&&j.a){ H.push({r:'a',t:j.a}); save(); render(); if(j.h){ box.insertAdjacentHTML('beforeend',`<div class="aichips"><button type="button" class="supgo">${esc(C.human)}</button></div>`); box.scrollTop=box.scrollHeight } }
+    else { H.pop(); render(); human(true) }   // AI unavailable → straight to a person
+    busy=false };
+  const open=v=>{ P.hidden=!v; btn.classList.toggle('on',v); const ai=$('.aibtn'); if(ai) ai.style.visibility=v?'hidden':''; if(v){ render(); ta.focus() } };
+  btn.onclick=()=>open(P.hidden); $('.aix',P).onclick=()=>{ open(false); btn.focus() };
+  hb.onclick=()=>human(true); $('.aifbx',F).onclick=()=>human(false);
+  box.addEventListener('click',e=>{ const b=e.target.closest('.aichips button'); if(!b) return; if(b.classList.contains('supgo')) human(true); else ask(b.textContent) });
+  form.onsubmit=e=>{ e.preventDefault(); ask(ta.value) };
+  ta.addEventListener('keydown',e=>{ if(e.key==='Enter'&&!e.shiftKey){ e.preventDefault(); ask(ta.value) } });
+  F.onsubmit=async e=>{ e.preventDefault(); const em=$('input',F).value.trim(), t=$('textarea',F).value.trim(), m=$('.aifbm',F); if(t.length<5) return;
+    const sb=$('[type=submit]',F); sb.disabled=true;
+    try{ const r=await fetch('/api/forms?k=sup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({em,t,l:lang,p:location.pathname,w:Date.now()-fT,h:H.slice(-6).map(x=>(x.r==='u'?'Q: ':'A: ')+x.t).join('\n')})});
+      if(!r.ok) throw 0; m.textContent=C.ok; m.className='aifbm good'; $('textarea',F).value='' }
+    catch(x){ m.innerHTML=esc(C.err); m.className='aifbm bad' } sb.disabled=false };
+  document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!P.hidden){ open(false); btn.focus() } });
+  const place=()=>{ const ai=$('.aibtn'); if(!ai) return; const r=ai.getBoundingClientRect(); btn.style.right=(innerWidth-r.left+8)+'px'; btn.style.bottom=(innerHeight-r.bottom)+'px' };
+  place(); addEventListener('resize',place); setTimeout(place,500);
+  if(location.hash==='#support') open(true);
+})();
+
 /* ---------- own daily chart: Lightweight Charts (Apache-2.0, TradingView) where the TradingView embed is not allowed ---------- */
 (function(){
   const sec=$('.ownchart[data-lw]'); if(!sec) return; let C; try{ C=JSON.parse(sec.dataset.lw) }catch(e){ return } if(!C.y) return;
@@ -2291,3 +2338,4 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   // needle: animate from 0 on load
   const nd=document.getElementById('fngnd'); if(nd){ const to=nd.style.transform; nd.style.transition='none'; nd.style.transform='rotate(-90deg)'; requestAnimationFrame(()=>requestAnimationFrame(()=>{ nd.style.transition='transform 1.2s cubic-bezier(.2,.9,.2,1)'; nd.style.transform=to })) }
 })();
+

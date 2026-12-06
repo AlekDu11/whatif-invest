@@ -62,6 +62,7 @@ from i18n_lcw import LCW  # noqa: E402
 from i18n_xc import XC  # noqa: E402
 from i18n_cv import CV, CV_CCY  # noqa: E402
 from i18n_fb import FB  # noqa: E402
+from i18n_sup import SUP  # noqa: E402
 from i18n_sm import SM, SM_LANGS, SM_KINDS  # noqa: E402
 from i18n_al import AL  # noqa: E402
 from i18n_nl import NL  # noqa: E402
@@ -663,7 +664,7 @@ AHREFS = ('<meta name="ahrefs-site-verification" content="f5a16ec7b7cfa87b5d531c
 
 
 def ai_widget(lang, cfg):
-    t = dict(AIC[lang], fb=FB[lang])
+    t = dict(AIC[lang], fb=FB[lang], sup=dict(SUP[lang], bot=TG_BOT, mail='support@whatifstack.com'))   # support chat next to «Ask AI» (owner 2026-12-06)
     aid = cfg.get('asset')
     if aid and aid in A:
         t['n'] = nm(A[aid], lang)
