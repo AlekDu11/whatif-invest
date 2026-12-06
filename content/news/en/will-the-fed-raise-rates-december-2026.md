@@ -4,7 +4,10 @@ description: Will the Fed raise rates in December? Futures price a 95–98% chan
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
+updated: 2026-12-06 13:00
 ---
+**Update December 6, 13:00 UTC:** the jobs report did not change the picture. US employers cut 6,000 jobs in November against forecasts of about +86,000–90,000, and unemployment dipped to 4.0% only because fewer people were looking for work ([our brief]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). CME FedWatch still priced a 92.6–94.6% chance of a quarter-point hike during Friday's session; the prediction market Kalshi shows about 96–97%, with about 2% for no change. Bets on a half-point move have almost vanished, and futures now see two more hikes in 2027 instead of three. The decision comes on Wednesday, December 9, at 19:00 UTC (2 p.m. in New York), with Chair Kevin Warsh's press conference half an hour later; November inflation (CPI) follows on December 10. Bitcoin, meanwhile, fell to about $40,800 on Saturday — read [why bitcoin is crashing]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+
 Almost certainly, if markets are right: CME FedWatch put the odds of a quarter-point Fed rate hike at the December 8–9 meeting at about 98% on Friday, November 27, and around 95% by Sunday. A hike would lift the target range from 3.75–4.00% to 4.00–4.25%, the second increase since September. The last big number that could change minds is the US jobs report on Friday, December 4.
 
 ## What happened
@@ -28,5 +31,8 @@ $10 a day for 5 years means {{dcainv:5}} invested: in the S&P 500 that is now {{
 - [Economics for Investors — Friday's jobs report is the last data that could change the Fed's mind](https://economicsforinvestors.substack.com/p/applied-economics-fridays-jobs-report)
 - [CryptoTicker — Fed rate hike odds hit 95%](https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price)
 - [Rio Times — Key market events, week of Nov 30 to Dec 4, 2026](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/)
+- [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
+- [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
+- [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
 
 *Not investment advice.*

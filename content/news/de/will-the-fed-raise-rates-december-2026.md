@@ -4,7 +4,10 @@ description: Erhöht die Fed im Dezember die Zinsen? Futures preisen eine Zinser
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
+updated: 2026-12-06 13:00
 ---
+**Update 6. Dezember, 13:00 UTC:** Der Arbeitsmarktbericht hat das Bild nicht verändert. US-Arbeitgeber strichen im November 6.000 Stellen, erwartet waren rund +86.000–90.000; die Arbeitslosenquote sank nur deshalb auf 4,0 %, weil weniger Menschen Arbeit suchten ([unser Bericht]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). CME FedWatch sah während des Handels am Freitag weiter eine Wahrscheinlichkeit von 92,6–94,6 % für eine Erhöhung um einen Viertelpunkt; der Prognosemarkt Kalshi zeigt rund 96–97 %, für unveränderte Zinsen etwa 2 %. Wetten auf einen halben Punkt sind fast verschwunden, und die Futures preisen für 2027 nun zwei weitere Erhöhungen statt drei ein. Die Entscheidung fällt am Mittwoch, 9. Dezember, um 19:00 UTC (20:00 MEZ), die Pressekonferenz von Fed-Chef Kevin Warsh folgt eine halbe Stunde später; die Inflationsdaten für November (CPI) kommen am 10. Dezember. Bitcoin fiel am Samstag derweil auf rund 40.800 $ – lesen Sie, [warum Bitcoin einbricht]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+
 So gut wie sicher, wenn die Märkte recht behalten: Laut CME FedWatch lag die Wahrscheinlichkeit einer Zinserhöhung der Fed um einen Viertelpunkt auf der Sitzung am 8. und 9. Dezember am Freitag, dem 27. November, bei rund 98 % und am Sonntag bei etwa 95 %. Eine Erhöhung höbe das Zielband von 3,75–4,00 % auf 4,00–4,25 % – die zweite Anhebung seit September. Die letzte große Zahl, die die Erwartungen noch drehen könnte, ist der US-Arbeitsmarktbericht am Freitag, dem 4. Dezember.
 
 ## Was passiert ist
@@ -28,5 +31,8 @@ Höhere Zinsen lassen Tagesgeld und Anleihen mehr abwerfen und belasten meist Ak
 - [Economics for Investors — Der Arbeitsmarktbericht am Freitag ist die letzte Zahl, die die Fed noch umstimmen könnte](https://economicsforinvestors.substack.com/p/applied-economics-fridays-jobs-report)
 - [CryptoTicker — Wahrscheinlichkeit einer Fed-Zinserhöhung erreicht 95 %](https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price)
 - [Rio Times — Wichtige Markttermine in der Woche vom 30. November bis 4. Dezember 2026](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/)
+- [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
+- [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
+- [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
 
 *Keine Anlageberatung.*

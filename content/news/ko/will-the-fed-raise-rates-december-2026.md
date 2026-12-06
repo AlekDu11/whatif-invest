@@ -4,7 +4,10 @@ description: 연준이 12월에 금리를 인상할까? 선물시장은 12월 9�
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
+updated: 2026-12-06 13:00
 ---
+**업데이트 12월 6일 13:00 UTC:** 고용 보고서는 판도를 바꾸지 못했습니다. 미국 고용주들은 11월에 일자리를 6,000개 줄였고(예상은 약 8만 6,000~9만 개 증가), 실업률이 4.0%로 내려간 것은 구직자가 줄었기 때문일 뿐입니다([관련 기사]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). 금요일 장중 CME FedWatch는 여전히 0.25%포인트 인상 확률을 92.6~94.6%로 봤고, 예측 시장 칼시(Kalshi)는 약 96~97%, 동결은 약 2%를 가리킵니다. 0.5%포인트 인상 베팅은 거의 사라졌고, 선물 시장은 이제 2027년 추가 인상을 세 번이 아닌 두 번으로 봅니다. 결정은 12월 9일(수) 19:00 UTC(한국 시간 10일 오전 4시)에 발표되고, 30분 뒤 케빈 워시 연준 의장의 기자회견이 열립니다. 11월 소비자물가지수(CPI)는 12월 10일 나옵니다. 한편 비트코인은 토요일 약 4만 800달러까지 떨어졌습니다. [비트코인 폭락 이유]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/)를 읽어 보세요.
+
 시장이 맞다면 거의 확실하다. CME 페드워치에 따르면 12월 8~9일 회의에서 연준이 기준금리를 0.25%p 인상할 확률은 11월 27일(금) 약 98%, 일요일에는 약 95%였다. 인상되면 목표 범위는 3.75~4.00%에서 4.00~4.25%로 올라가며, 9월 이후 두 번째 인상이 된다. 판단을 바꿀 수 있는 마지막 큰 지표는 12월 4일(금) 발표되는 미국 고용보고서다.
 
 ## 무슨 일이 있었나
@@ -28,5 +31,8 @@ assets: spy, btc
 - [Economics for Investors — 금요일 고용보고서는 연준의 생각을 바꿀 수 있는 마지막 데이터](https://economicsforinvestors.substack.com/p/applied-economics-fridays-jobs-report)
 - [CryptoTicker — 연준 금리 인상 확률 95% 도달](https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price)
 - [Rio Times — 주요 시장 일정, 2026년 11월 30일~12월 4일 주간](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/)
+- [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
+- [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
+- [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
 
 *투자 조언이 아닙니다.*

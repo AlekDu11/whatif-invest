@@ -4,7 +4,10 @@ description: Verhoogt de Fed de rente in december? Futures prijzen 95–98% kans
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
+updated: 2026-12-06 13:00
 ---
+**Update 6 december, 13:00 UTC:** het banenrapport veranderde het beeld niet. Amerikaanse werkgevers schrapten in november 6.000 banen tegen verwachtingen van zo'n +86.000–90.000, en de werkloosheid daalde alleen naar 4,0% omdat minder mensen werk zochten ([ons bericht]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). CME FedWatch gaf tijdens de handel op vrijdag nog steeds 92,6–94,6% kans op een renteverhoging van een kwart procentpunt; voorspellingsmarkt Kalshi toont zo'n 96–97%, en ongeveer 2% voor ongewijzigde rente. Weddenschappen op een half procentpunt zijn bijna verdwenen, en futures rekenen nu op nog twee verhogingen in 2027 in plaats van drie. Het besluit volgt woensdag 9 december om 19:00 UTC (20:00 in Nederland), met een half uur later de persconferentie van Fed-voorzitter Kevin Warsh; de inflatie over november (CPI) komt op 10 december. Bitcoin zakte zaterdag intussen naar zo'n $40.800: lees [waarom bitcoin crasht]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+
 Vrijwel zeker, als de markten gelijk hebben: volgens CME FedWatch lag de kans op een renteverhoging van een kwart procentpunt door de Fed op de vergadering van 8 en 9 december op vrijdag 27 november rond 98%, en zondag rond 95%. Een verhoging tilt de doelbandbreedte van 3,75–4,00% naar 4,00–4,25%, de tweede sinds september. Het laatste grote cijfer dat de verwachtingen nog kan doen kantelen, is het Amerikaanse banenrapport van vrijdag 4 december.
 
 ## Wat er gebeurde
@@ -28,5 +31,8 @@ $10 per dag gedurende 5 jaar is {{dcainv:5}} ingelegd: in de S&P 500 is dat nu {
 - [Economics for Investors — Het banenrapport van vrijdag is het laatste cijfer dat de Fed nog van gedachten kan doen veranderen](https://economicsforinvestors.substack.com/p/applied-economics-fridays-jobs-report)
 - [CryptoTicker — Kans op renteverhoging door de Fed bereikt 95%](https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price)
 - [Rio Times — Belangrijke marktgebeurtenissen, week van 30 november tot 4 december 2026](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/)
+- [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
+- [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
+- [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
 
 *Geen beleggingsadvies.*

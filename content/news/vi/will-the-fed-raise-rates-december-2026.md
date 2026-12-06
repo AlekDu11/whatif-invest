@@ -4,7 +4,10 @@ description: Fed có tăng lãi suất tháng 12 không? Hợp đồng tương l
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
+updated: 2026-12-06 13:00
 ---
+**Cập nhật 6/12, 13:00 UTC:** báo cáo việc làm không làm thay đổi bức tranh. Các nhà tuyển dụng Mỹ cắt 6.000 việc làm trong tháng 11 so với dự báo khoảng +86.000–90.000, còn tỷ lệ thất nghiệp giảm xuống 4,0% chỉ vì ít người tìm việc hơn ([bài của chúng tôi]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). Trong phiên thứ Sáu, CME FedWatch vẫn định giá khả năng tăng 0,25 điểm phần trăm ở mức 92,6–94,6%; thị trường dự đoán Kalshi cho thấy khoảng 96–97%, và khoảng 2% cho việc giữ nguyên. Các cược tăng 0,5 điểm gần như biến mất, và hợp đồng tương lai giờ dự kiến thêm hai lần tăng trong năm 2027 thay vì ba. Quyết định được công bố thứ Tư, 9/12, lúc 19:00 UTC (2:00 sáng thứ Năm giờ Việt Nam), họp báo của Chủ tịch Fed Kevin Warsh nửa giờ sau đó; lạm phát tháng 11 (CPI) công bố ngày 10/12. Trong khi đó, bitcoin rơi về khoảng 40.800 USD hôm thứ Bảy — đọc [vì sao bitcoin sập]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+
 Gần như chắc chắn, nếu thị trường đúng: theo CME FedWatch, xác suất Fed tăng lãi suất 0,25 điểm phần trăm tại cuộc họp 8–9/12 là khoảng 98% vào thứ Sáu 27/11 và khoảng 95% vào Chủ nhật. Đợt tăng này sẽ nâng biên độ mục tiêu từ 3,75–4,00% lên 4,00–4,25%, lần tăng thứ hai kể từ tháng 9. Con số lớn cuối cùng có thể làm thay đổi quan điểm là báo cáo việc làm Mỹ vào thứ Sáu, 4/12.
 
 ## Chuyện gì đã xảy ra
@@ -28,5 +31,8 @@ $10 mỗi ngày trong 5 năm nghĩa là đã đầu tư {{dcainv:5}}: vào S&P 5
 - [Economics for Investors — Báo cáo việc làm thứ Sáu là dữ liệu cuối cùng có thể khiến Fed đổi ý](https://economicsforinvestors.substack.com/p/applied-economics-fridays-jobs-report)
 - [CryptoTicker — Xác suất Fed tăng lãi suất lên 95%](https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price)
 - [Rio Times — Các sự kiện thị trường chính tuần 30/11–4/12/2026](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/)
+- [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
+- [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
+- [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
 
 *Không phải lời khuyên đầu tư.*

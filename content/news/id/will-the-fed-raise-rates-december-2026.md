@@ -4,7 +4,10 @@ description: Apakah The Fed akan menaikkan suku bunga Desember? Futures memperki
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
+updated: 2026-12-06 13:00
 ---
+**Pembaruan 6 Desember, 13:00 UTC:** laporan ketenagakerjaan tidak mengubah gambaran. Pemberi kerja AS memangkas 6.000 pekerjaan pada November, padahal perkiraan sekitar +86.000–90.000, dan pengangguran turun ke 4,0% hanya karena lebih sedikit orang mencari kerja ([berita kami]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). CME FedWatch masih memperkirakan peluang kenaikan seperempat poin 92,6–94,6% selama sesi Jumat; pasar prediksi Kalshi menunjukkan sekitar 96–97%, dan sekitar 2% untuk suku bunga tetap. Taruhan kenaikan setengah poin hampir hilang, dan pasar berjangka kini melihat dua kenaikan lagi pada 2027, bukan tiga. Keputusan diumumkan Rabu, 9 Desember, pukul 19:00 UTC (Kamis 02:00 WIB), disusul konferensi pers Ketua The Fed Kevin Warsh setengah jam kemudian; inflasi November (CPI) rilis 10 Desember. Sementara itu bitcoin jatuh ke sekitar $40.800 pada Sabtu — baca [kenapa bitcoin anjlok]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+
 Hampir pasti, jika pasar benar: CME FedWatch menunjukkan peluang kenaikan suku bunga The Fed sebesar seperempat poin pada rapat 8–9 Desember sekitar 98% pada Jumat, 27 November, dan sekitar 95% pada Minggu. Kenaikan ini akan mengangkat kisaran target dari 3,75–4,00% menjadi 4,00–4,25%, kenaikan kedua sejak September. Angka besar terakhir yang bisa mengubah pandangan adalah laporan ketenagakerjaan AS pada Jumat, 4 Desember.
 
 ## Apa yang terjadi
@@ -28,5 +31,8 @@ $10 sehari selama 5 tahun berarti {{dcainv:5}} diinvestasikan: di S&P 500 kini m
 - [Economics for Investors — Laporan kerja Jumat adalah data terakhir yang bisa mengubah sikap The Fed](https://economicsforinvestors.substack.com/p/applied-economics-fridays-jobs-report)
 - [CryptoTicker — Peluang kenaikan suku bunga The Fed capai 95%](https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price)
 - [Rio Times — Peristiwa pasar utama, pekan 30 Nov–4 Des 2026](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/)
+- [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
+- [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
+- [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
 
 *Bukan saran investasi.*

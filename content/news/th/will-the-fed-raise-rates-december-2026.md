@@ -4,7 +4,10 @@ description: เฟดจะขึ้นดอกเบี้ยเดือน�
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
+updated: 2026-12-06 13:00
 ---
+**อัปเดต 6 ธันวาคม 13:00 UTC:** รายงานการจ้างงานไม่ได้เปลี่ยนภาพรวม นายจ้างสหรัฐฯ ลดการจ้างงาน 6,000 ตำแหน่งในเดือนพฤศจิกายน เทียบกับคาดการณ์ราว +86,000–90,000 ตำแหน่ง และอัตราว่างงานลดลงเหลือ 4.0% เพียงเพราะคนหางานน้อยลง ([ข่าวของเรา]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)) ระหว่างการซื้อขายวันศุกร์ CME FedWatch ยังให้โอกาสขึ้นดอกเบี้ย 0.25% ที่ 92.6–94.6% ตลาดคาดการณ์ Kalshi แสดงราว 96–97% และราว 2% สำหรับการคงดอกเบี้ย การเดิมพันขึ้น 0.5% แทบหายไป และสัญญาฟิวเจอร์สตอนนี้มองว่าจะขึ้นอีกสองครั้งในปี 2027 แทนที่จะเป็นสามครั้ง การตัดสินใจจะประกาศวันพุธที่ 9 ธันวาคม เวลา 19:00 UTC (02:00 น. วันพฤหัสฯ เวลาไทย) และประธานเฟด Kevin Warsh จะแถลงข่าวครึ่งชั่วโมงต่อมา ส่วนเงินเฟ้อเดือนพฤศจิกายน (CPI) ออกวันที่ 10 ธันวาคม ขณะเดียวกันบิตคอยน์ร่วงไปราว 40,800 ดอลลาร์เมื่อวันเสาร์ — อ่าน[ทำไมบิตคอยน์ร่วง]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/)
+
 แทบจะแน่นอน หากตลาดคาดถูก: CME FedWatch ให้โอกาสที่เฟดจะขึ้นดอกเบี้ย 0.25 จุดในการประชุมวันที่ 8–9 ธันวาคมราว 98% เมื่อวันศุกร์ที่ 27 พฤศจิกายน และราว 95% ในวันอาทิตย์ การขึ้นครั้งนี้จะยกกรอบเป้าหมายจาก 3.75–4.00% เป็น 4.00–4.25% ซึ่งเป็นการขึ้นครั้งที่สองนับตั้งแต่เดือนกันยายน ตัวเลขสำคัญสุดท้ายที่อาจเปลี่ยนความคิดตลาดคือรายงานการจ้างงานสหรัฐฯ วันศุกร์ที่ 4 ธันวาคม
 
 ## เกิดอะไรขึ้น
@@ -28,5 +31,8 @@ assets: spy, btc
 - [Economics for Investors — รายงานการจ้างงานวันศุกร์คือข้อมูลสุดท้ายที่อาจเปลี่ยนใจเฟด](https://economicsforinvestors.substack.com/p/applied-economics-fridays-jobs-report)
 - [CryptoTicker — โอกาสเฟดขึ้นดอกเบี้ยแตะ 95%](https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price)
 - [Rio Times — เหตุการณ์สำคัญของตลาด สัปดาห์ 30 พ.ย.–4 ธ.ค. 2026](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/)
+- [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
+- [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
+- [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
 
 *ไม่ใช่คำแนะนำการลงทุน*

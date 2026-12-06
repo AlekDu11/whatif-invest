@@ -4,7 +4,10 @@ description: Чи підвищить ФРС ставку в грудні? Ф'ю�
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
+updated: 2026-12-06 13:00
 ---
+**Оновлення 6 грудня, 13:00 UTC:** звіт про робочі місця картину не змінив. У листопаді роботодавці США скоротили 6 000 робочих місць проти прогнозу близько +86–90 тис., а безробіття знизилося до 4,0% лише тому, що менше людей шукали роботу ([наш огляд]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). CME FedWatch під час п'ятничних торгів і далі оцінював імовірність підвищення на чверть пункту у 92,6–94,6%; ринок прогнозів Kalshi показує близько 96–97% і близько 2% — за те, що ставку не змінять. Ставки на підвищення на пів пункту майже зникли, а ф'ючерси тепер закладають ще два підвищення у 2027 році замість трьох. Рішення оголосять у середу, 9 грудня, о 19:00 UTC (21:00 за Києвом), пресконференція голови ФРС Кевіна Ворша — через пів години; листопадова інфляція (CPI) вийде 10 грудня. Біткоїн тим часом у суботу падав приблизно до $40 800 — читайте, [чому падає біткоїн]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+
 Майже напевно, якщо ринки мають рацію: за CME FedWatch, у п'ятницю, 27 листопада, імовірність підвищення ставки ФРС на чверть пункта на засіданні 8–9 грудня становила близько 98%, а в неділю — близько 95%. Підвищення підніме цільовий діапазон з 3,75–4,00% до 4,00–4,25% — це буде друге підвищення з вересня. Останні великі дані, які можуть змінити думку ринку, — звіт про зайнятість у США в п'ятницю, 4 грудня.
 
 ## Що сталося
@@ -28,5 +31,8 @@ $10 на день протягом 5 років — це {{dcainv:5}} вклад
 - [Economics for Investors — п'ятничний звіт про ринок праці — останні дані, що можуть змінити думку ФРС](https://economicsforinvestors.substack.com/p/applied-economics-fridays-jobs-report)
 - [CryptoTicker — шанси на підвищення ставки ФРС сягнули 95%](https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price)
 - [Rio Times — ключові події на ринках, тиждень 30 листопада — 4 грудня 2026](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/)
+- [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
+- [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
+- [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
 
 *Не є інвестиційною порадою.*

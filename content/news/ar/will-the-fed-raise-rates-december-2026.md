@@ -4,7 +4,10 @@ description: هل يرفع الفيدرالي الفائدة في ديسمبر؟
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
+updated: 2026-12-06 13:00
 ---
+**تحديث 6 ديسمبر، 13:00 UTC:** لم يغيّر تقرير الوظائف الصورة. ألغى أصحاب العمل في الولايات المتحدة 6,000 وظيفة في نوفمبر مقابل توقعات بزيادة نحو 86–90 ألفًا، وانخفضت البطالة إلى 4.0% فقط لأن عدد الباحثين عن عمل تراجع ([خبرنا]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). وظل CME FedWatch خلال جلسة الجمعة يسعّر احتمال رفع الفائدة ربع نقطة عند 92.6–94.6%، ويُظهر سوق التوقعات Kalshi نحو 96–97% ونحو 2% لتثبيت الفائدة. وتلاشت تقريبًا الرهانات على رفع نصف نقطة، وباتت العقود الآجلة تتوقع رفعتين إضافيتين في 2027 بدلًا من ثلاث. يصدر القرار يوم الأربعاء 9 ديسمبر الساعة 19:00 UTC (22:00 بتوقيت مكة)، ويعقد رئيس الاحتياطي الفيدرالي كيفن وارش مؤتمره الصحفي بعد نصف ساعة، وتصدر بيانات تضخم نوفمبر (CPI) في 10 ديسمبر. في الأثناء هبطت بيتكوين إلى نحو 40,800 دولار يوم السبت — اقرأ [لماذا تنهار بيتكوين]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+
 شبه مؤكد إن صدقت الأسواق: قدّرت أداة CME FedWatch احتمال رفع الاحتياطي الفيدرالي سعر الفائدة ربع نقطة في اجتماع 8–9 ديسمبر بنحو 98% يوم الجمعة 27 نوفمبر، ونحو 95% بحلول الأحد. سيرفع القرار النطاق المستهدف من 3.75–4.00% إلى 4.00–4.25%، في ثاني زيادة منذ سبتمبر. آخر رقم كبير قد يغيّر التوقعات هو تقرير الوظائف الأمريكي يوم الجمعة 4 ديسمبر.
 
 ## ماذا حدث
@@ -28,5 +31,8 @@ assets: spy, btc
 - [Economics for Investors — تقرير الوظائف يوم الجمعة آخر بيانات قد تغيّر رأي الفيدرالي](https://economicsforinvestors.substack.com/p/applied-economics-fridays-jobs-report)
 - [CryptoTicker — احتمالات رفع الفيدرالي للفائدة تصل إلى 95%](https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price)
 - [Rio Times — أبرز أحداث الأسواق، أسبوع 30 نوفمبر إلى 4 ديسمبر 2026](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/)
+- [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
+- [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
+- [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
 
 *ليست نصيحة استثمارية.*

@@ -4,7 +4,10 @@ description: O Fed vai subir os juros em dezembro? Os futuros apontam 95–98% d
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
+updated: 2026-12-06 13:00
 ---
+**Atualização 6 de dezembro, 13:00 UTC:** o relatório de emprego não mudou o quadro. Os empregadores dos EUA cortaram 6.000 vagas em novembro, contra previsões de cerca de +86.000–90.000, e o desemprego caiu para 4,0% só porque menos pessoas procuravam trabalho ([nossa nota]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). O CME FedWatch ainda apontava 92,6–94,6% de chance de alta de um quarto de ponto no pregão de sexta; o mercado de previsões Kalshi mostra cerca de 96–97%, com uns 2% para manutenção. As apostas em meio ponto quase sumiram, e os futuros agora projetam mais duas altas em 2027, em vez de três. A decisão sai na quarta-feira, 9 de dezembro, às 19:00 UTC (16:00 em Brasília), com a entrevista do presidente Kevin Warsh meia hora depois; a inflação de novembro (CPI) sai em 10 de dezembro. O bitcoin, enquanto isso, caiu para cerca de US$ 40.800 no sábado — leia [por que o bitcoin está caindo]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+
 Quase certamente, se o mercado estiver certo: o CME FedWatch apontava cerca de 98% de chance de o Fed subir os juros em um quarto de ponto na reunião de 8 e 9 de dezembro na sexta-feira, 27 de novembro, e cerca de 95% no domingo. A alta levaria a faixa-alvo de 3,75–4,00% para 4,00–4,25%, a segunda desde setembro. O último grande dado que pode mudar as apostas é o relatório de emprego dos EUA da sexta-feira, 4 de dezembro.
 
 ## O que aconteceu
@@ -28,5 +31,8 @@ US$ 10 por dia durante 5 anos somam {{dcainv:5}} investidos: no S&P 500 isso val
 - [Economics for Investors — O relatório de emprego de sexta é o último dado que pode mudar a cabeça do Fed](https://economicsforinvestors.substack.com/p/applied-economics-fridays-jobs-report)
 - [CryptoTicker — Chances de alta de juros do Fed chegam a 95%](https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price)
 - [Rio Times — Principais eventos do mercado, semana de 30 de novembro a 4 de dezembro de 2026](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/)
+- [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
+- [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
+- [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
 
 *Não é recomendação de investimento.*

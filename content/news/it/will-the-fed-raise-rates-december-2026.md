@@ -4,7 +4,10 @@ description: La Fed alzerà i tassi a dicembre? I future prezzano al 95–98% un
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
+updated: 2026-12-06 13:00
 ---
+**Aggiornamento 6 dicembre, 13:00 UTC:** il rapporto sul lavoro non ha cambiato il quadro. A novembre i datori di lavoro USA hanno tagliato 6.000 posti contro previsioni di circa +86.000–90.000, e la disoccupazione è scesa al 4,0% solo perché meno persone cercavano lavoro ([la nostra notizia]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). Durante la seduta di venerdì CME FedWatch indicava ancora il 92,6–94,6% di probabilità di un rialzo di un quarto di punto; il mercato delle previsioni Kalshi segna circa il 96–97%, e circa il 2% per tassi invariati. Le scommesse su mezzo punto sono quasi sparite e i future ora vedono altri due rialzi nel 2027 invece di tre. La decisione arriva mercoledì 9 dicembre alle 19:00 UTC (20:00 in Italia), con la conferenza stampa del presidente Kevin Warsh mezz'ora dopo; l'inflazione di novembre (CPI) esce il 10 dicembre. Bitcoin intanto sabato è sceso a circa 40.800 $: leggi [perché bitcoin sta crollando]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+
 Quasi certamente, se i mercati hanno ragione: secondo CME FedWatch, venerdì 27 novembre la probabilità di un rialzo dei tassi della Fed di un quarto di punto alla riunione dell'8–9 dicembre era di circa il 98%, e domenica di circa il 95%. Un rialzo porterebbe la forchetta obiettivo dal 3,75–4,00% al 4,00–4,25%, il secondo da settembre. L'ultimo grande dato che potrebbe far cambiare idea è il report sull'occupazione USA di venerdì 4 dicembre.
 
 ## Cosa è successo
@@ -28,5 +31,8 @@ Con tassi più alti, liquidità e obbligazioni rendono di più, mentre azioni e 
 - [Economics for Investors — Il report sul lavoro di venerdì è l'ultimo dato che potrebbe far cambiare idea alla Fed](https://economicsforinvestors.substack.com/p/applied-economics-fridays-jobs-report)
 - [CryptoTicker — Le probabilità di un rialzo della Fed salgono al 95%](https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price)
 - [Rio Times — Gli eventi chiave dei mercati, settimana dal 30 novembre al 4 dicembre 2026](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/)
+- [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
+- [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
+- [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
 
 *Non è un consiglio di investimento.*

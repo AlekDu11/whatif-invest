@@ -4,7 +4,10 @@ description: FRBの12月利上げはあるのか。先物市場は12月9日の0.
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
+updated: 2026-12-06 13:00
 ---
+**更新 12月6日 13:00 UTC：** 雇用統計で構図は変わりませんでした。11月の米雇用者数は予想の約8.6万〜9万人増に対し6,000人減で、失業率が4.0%に下がったのは職探しをする人が減ったためにすぎません（[解説記事]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)）。金曜の取引中もCME FedWatchは0.25ポイント利上げの確率を92.6〜94.6%と見ており、予測市場Kalshiでは約96〜97%、据え置きは約2%です。0.5ポイント利上げへの賭けはほぼ消え、先物市場は2027年の追加利上げを3回から2回に織り込み直しました。決定は12月9日（水）19:00 UTC（日本時間10日午前4時）に発表され、30分後にウォーシュFRB議長の記者会見があります。11月の消費者物価指数（CPI）は12月10日に公表予定です。一方、ビットコインは土曜に約4万800ドルまで下落しました。[ビットコイン急落の理由]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/)もご覧ください。
+
 市場の見方が正しければ、ほぼ確実だ。CMEフェドウォッチによると、12月8〜9日の会合でFRB（米連邦準備制度理事会）が0.25%の利上げに踏み切る確率は、11月27日（金）時点で約98%、日曜日時点で約95%だった。利上げとなれば誘導目標レンジは3.75〜4.00%から4.00〜4.25%に引き上げられ、9月以来2回目の利上げとなる。見方を変えうる最後の大きな指標は、12月4日（金）発表の米雇用統計だ。
 
 ## 何が起きたか
@@ -28,5 +31,8 @@ assets: spy, btc
 - [Economics for Investors — 金曜の雇用統計はFRBの考えを変えうる最後のデータ](https://economicsforinvestors.substack.com/p/applied-economics-fridays-jobs-report)
 - [CryptoTicker — FRB利上げ確率が95%に](https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price)
 - [Rio Times — 主要マーケットイベント（2026年11月30日〜12月4日の週）](https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/)
+- [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
+- [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
+- [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
 
 *投資助言ではありません。*
