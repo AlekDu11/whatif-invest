@@ -301,7 +301,9 @@ def main():
             d.text((W - 60 - d.textlength(sub, font=fX), y + 4), sub, font=fX, fill=MUTED)
             y += 60
             vmax = max(S[i][-1] for i in ids)
-            rowh = 290 if len(ids) == 2 else (190 if len(ids) == 3 else 150)
+            rowh = 290 if len(ids) == 2 else (215 if len(ids) == 3 else 150)
+            # 3 rows: smaller profit figure so it never runs into the bar
+            bdy, pdy, boff = (100, 128, 46) if len(ids) == 2 else ((96, 104, 36) if len(ids) == 3 else (70, 84, 46))
             for r, i in enumerate(rank):
                 v, pr = S[i][-1], S[i][-1] - inv[-1]
                 im.paste(lg_fin[i] if rowh > 160 else lg_head[i], (60, int(y)), lg_fin[i] if rowh > 160 else lg_head[i])
@@ -309,11 +311,11 @@ def main():
                 vn = f'Value now {money(v)}'
                 d.text((W - 60 - d.textlength(vn, font=fS), y + 26), vn, font=fS, fill=MUTED)
                 big = f'{money(pr * k, sign=True)}'
-                fb = f_huge if rowh > 160 else fT
-                d.text((60, y + (100 if rowh > 160 else 70)), big, font=fb, fill=col[i] if pr >= 0 else RED)
+                fb = f_huge if len(ids) == 2 else fT
+                d.text((60, y + bdy), big, font=fb, fill=col[i] if pr >= 0 else RED)
                 pct = f'{(v / inv[-1] - 1) * 100:+.1f}%'
-                d.text((W - 60 - d.textlength(pct, font=fH), y + (128 if rowh > 160 else 84)), pct, font=fH, fill=ACC if pr >= 0 else RED)
-                by = y + (rowh - 46)
+                d.text((W - 60 - d.textlength(pct, font=fH), y + pdy), pct, font=fH, fill=ACC if pr >= 0 else RED)
+                by = y + (rowh - boff)
                 d.rounded_rectangle((60, by, W - 60, by + 26), radius=13, fill=LINE)
                 d.rounded_rectangle((60, by, 60 + max(26, (W - 120) * v / vmax * k), by + 26), radius=13, fill=col[i])
                 y += rowh + 30
