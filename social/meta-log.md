@@ -118,3 +118,7 @@ Note (2026-12-04 run): video from GitHub raw by commit SHA (9c347085) via the x-
 | 2026-12-05 11:4x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
 
 Note (2026-12-05 run): video from GitHub raw by commit SHA (0c3f3579) via the x-relay hash hand-off; «Новий пост» generic ref did nothing → floating pencil (130,432) opened the composer; one synthetic paste attached the video once; language «англійська». Bluesky likes, posts of the last 7 days: 11-29 video and 12-02 «$10 a day» 1 like each, all others 0; reposts 0.
+| 2026-12-06 11:49 | Bluesky | Race video: $100/mo since Sep 2023 AMD vs Intel vs Arm (AMD $10,432 +161%, Intel $6,903 +73%, Arm $5,151 +29%, $4,000 in each; same as X 2026-12-06 11:30) + link /en/amd/ (langs en) | https://bsky.app/profile/whatifstack.bsky.social/post/3n3yk52xctc2z | 0 likes (2026-12-06 11:5x) |
+| 2026-12-06 11:4x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
+
+Note (2026-12-06 run): video from GitHub raw by commit SHA (41a59f28) via the x-relay hash hand-off (the decode script got cut off by the navigation — re-run it on bsky.app, the hash was still there); «Новий пост» generic ref did nothing → floating pencil (128,428 in the 800-wide frame) opened the composer; one synthetic paste attached the video once; language «англійська». Bluesky likes, posts of the last 7 days: 11-29 video and 12-02 «$10 a day» 1 like each, all others 0; reposts 0.
