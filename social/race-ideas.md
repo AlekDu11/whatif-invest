@@ -69,8 +69,8 @@ Owner 2026-12-04: one folder for TikTok / Instagram / YouTube — `C:\Users\Vali
 - ✅ 2026-12-05 (v3) brk-b spy (since Jan 2000) | Buffett vs the index
 - copper silver gold | industrial vs precious metals (2026-12-06: no real logos for metals — skipped like coffee cocoa sugar)
 - ✅ 2026-12-06 (v3) amd intc arm (ARM starts Sep 2023, so since Sep 2023) | CPU rivals
-- btc gold --since 2014-09 | digital vs physical gold
-- msft googl amzn | cloud giants
+- btc gold --since 2014-09 | digital vs physical gold (2026-12-06: rendered in v3, gold shows an «XAU» text badge — no real logo; skipped until a gold logo exists)
+- ✅ 2026-12-06 (v3) msft googl amzn (GOOGL starts Aug 2004, so since Aug 2004) | cloud giants
 - doge shib bonk | dog coins
 - spy efa eem | US vs developed vs emerging ETFs
 - xom cvx bp | oil majors (no Shell)
@@ -99,21 +99,22 @@ Owner 2026-12-04: one folder for TikTok / Instagram / YouTube — `C:\Users\Vali
 | 2026-11-24 18:30 | schd spy (since 2014-01) | https://x.com/WhatIfStack/status/2125250410118361290 | msg 1504 | X 25 (2026-12-06 11:35) · TG 418 (2026-11-27 18:45) |
 | 2026-11-25 11:36 | xrp xlm hbar (since 2019-09) | https://x.com/WhatIfStack/status/2125522302678815122 | — | X 23 (2026-12-06 11:35) |
 | 2026-11-25 18:33 | meta nflx amzn (since May 2012) | https://x.com/WhatIfStack/status/2125612912735920536 | msg 1508 | X 15 (2026-12-06 11:35) · TG 267 (2026-11-27 18:45) |
-| 2026-11-26 11:30 | btc spy wti (since 2014-09) | https://x.com/WhatIfStack/status/2125884916575748434 | — | X 25 (2026-12-06 11:35) |
-| 2026-11-26 18:33 | jpm bac gs (since 2000-01) | https://x.com/WhatIfStack/status/2125975547045896350 | msg 1511 | X 27 (2026-12-06 11:35) · TG 122 (2026-11-29 17:40) |
-| 2026-11-27 11:29 | sol avax near (since 2020-10) | https://x.com/WhatIfStack/status/2126247126342500665 | — | X 18 (2026-12-06 11:35) |
-| 2026-11-27 18:38 | ko pep (since 2000-01) | https://x.com/WhatIfStack/status/2126337965001707852 | msg 1514 | X 26 (2026-12-06 11:35) · TG 66 (2026-11-29 17:40) |
-| 2026-11-28 11:31 | btc eth (since 2017-08) | https://x.com/WhatIfStack/status/2126609507136540678 | — | X 29 (2026-12-06 11:35) |
-| 2026-11-28 18:30 | pltr crwd orcl (since 2020-09) | https://x.com/WhatIfStack/status/2126700303562977735 | msg 1517 | X 29 (2026-12-06 11:35) · TG 46 (2026-12-04 15:35) |
-| 2026-11-29 11:30 | ltc bch etc (since 2019-11) | https://x.com/WhatIfStack/status/2126971935573614703 | — | X 42 (2026-12-06 11:35) |
-| 2026-11-29 17:31 | ma v axp (since 2008-03) | https://x.com/WhatIfStack/status/2127062575724548276 | msg 1520 | X 28 (2026-12-06 11:35) · TG 39 (2026-12-04 15:35) |
-| 2026-12-02 02:23 | nvda tsm asml (since 2000-01) | https://x.com/WhatIfStack/status/2127921547281383427 | — | X 22 (2026-12-06 11:35) |
-| 2026-12-02 11:30 | wmt cost tgt (since 2000-01) | https://x.com/WhatIfStack/status/2128059283073868112 | — | X 10 (2026-12-06 11:35) |
-| 2026-12-02 17:30 | sui apt sei (since 2023-08) | https://x.com/WhatIfStack/status/2128149728965632374 | msg 1524 | X 12 (2026-12-06 11:35) · TG 24 (2026-12-04 15:35) |
-| 2026-12-03 16:23 | op pol mnt (since 2024-09) | https://x.com/WhatIfStack/status/2128495430527037784 | — | X 6 (2026-12-06 11:35) |
-| 2026-12-03 17:31 | mcd sbux cmg (since 2006-01) | https://x.com/WhatIfStack/status/2128512382251241794 | msg 1528 | X 11 (2026-12-06 11:35) · TG 26 (2026-12-05 17:35) |
-| 2026-12-04 11:32 | voo gld (since 2010-09) | https://x.com/WhatIfStack/status/2128784410870964730 | — | X 10 (2026-12-06 11:35) |
-| 2026-12-04 15:29 | dot atom kas (since 2023-03) | https://x.com/WhatIfStack/status/2128874350073798889 | msg 1531 | X 23 (2026-12-06 11:35) · TG 16 (2026-12-05 17:35) |
-| 2026-12-05 11:30 | lly pfe (since 2000-01) v3 | https://x.com/WhatIfStack/status/2129146287564148818 | — | X 26 (2026-12-06 11:35) |
-| 2026-12-05 17:29 | brk-b spy (since 2000-01) v3 | https://x.com/WhatIfStack/status/2129236757887815700 | msg 1534 | X 14 (2026-12-06 11:35) |
-| 2026-12-06 11:30 | amd intc arm (since 2023-09) v3 | https://x.com/WhatIfStack/status/2129508748343627954 | — | |
+| 2026-11-26 11:30 | btc spy wti (since 2014-09) | https://x.com/WhatIfStack/status/2125884916575748434 | — | X 26 (2026-12-06 17:35) |
+| 2026-11-26 18:33 | jpm bac gs (since 2000-01) | https://x.com/WhatIfStack/status/2125975547045896350 | msg 1511 | X 28 (2026-12-06 17:35) · TG 122 (2026-11-29 17:40) |
+| 2026-11-27 11:29 | sol avax near (since 2020-10) | https://x.com/WhatIfStack/status/2126247126342500665 | — | X 19 (2026-12-06 17:35) |
+| 2026-11-27 18:38 | ko pep (since 2000-01) | https://x.com/WhatIfStack/status/2126337965001707852 | msg 1514 | X 27 (2026-12-06 17:35) · TG 66 (2026-11-29 17:40) |
+| 2026-11-28 11:31 | btc eth (since 2017-08) | https://x.com/WhatIfStack/status/2126609507136540678 | — | X 30 (2026-12-06 17:35) |
+| 2026-11-28 18:30 | pltr crwd orcl (since 2020-09) | https://x.com/WhatIfStack/status/2126700303562977735 | msg 1517 | X 30 (2026-12-06 17:35) · TG 46 (2026-12-04 15:35) |
+| 2026-11-29 11:30 | ltc bch etc (since 2019-11) | https://x.com/WhatIfStack/status/2126971935573614703 | — | X 45 (2026-12-06 17:35) |
+| 2026-11-29 17:31 | ma v axp (since 2008-03) | https://x.com/WhatIfStack/status/2127062575724548276 | msg 1520 | X 28 (2026-12-06 17:35) · TG 39 (2026-12-04 15:35) |
+| 2026-12-02 02:23 | nvda tsm asml (since 2000-01) | https://x.com/WhatIfStack/status/2127921547281383427 | — | X 24 (2026-12-06 17:35) |
+| 2026-12-02 11:30 | wmt cost tgt (since 2000-01) | https://x.com/WhatIfStack/status/2128059283073868112 | — | X 11 (2026-12-06 17:35) |
+| 2026-12-02 17:30 | sui apt sei (since 2023-08) | https://x.com/WhatIfStack/status/2128149728965632374 | msg 1524 | X 13 (2026-12-06 17:35) · TG 24 (2026-12-04 15:35) |
+| 2026-12-03 16:23 | op pol mnt (since 2024-09) | https://x.com/WhatIfStack/status/2128495430527037784 | — | X 7 (2026-12-06 17:35) |
+| 2026-12-03 17:31 | mcd sbux cmg (since 2006-01) | https://x.com/WhatIfStack/status/2128512382251241794 | msg 1528 | X 12 (2026-12-06 17:35) · TG 26 (2026-12-05 17:35) |
+| 2026-12-04 11:32 | voo gld (since 2010-09) | https://x.com/WhatIfStack/status/2128784410870964730 | — | X 11 (2026-12-06 17:35) |
+| 2026-12-04 15:29 | dot atom kas (since 2023-03) | https://x.com/WhatIfStack/status/2128874350073798889 | msg 1531 | X 24 (2026-12-06 17:35) · TG 16 (2026-12-05 17:35) |
+| 2026-12-05 11:30 | lly pfe (since 2000-01) v3 | https://x.com/WhatIfStack/status/2129146287564148818 | — | X 27 (2026-12-06 17:35) |
+| 2026-12-05 17:29 | brk-b spy (since 2000-01) v3 | https://x.com/WhatIfStack/status/2129236757887815700 | msg 1534 | X 17 (2026-12-06 17:35) · TG 22 (2026-12-06 17:35) |
+| 2026-12-06 11:30 | amd intc arm (since 2023-09) v3 | https://x.com/WhatIfStack/status/2129508748343627954 | — | X 39 (2026-12-06 17:35) |
+| 2026-12-06 17:30 | msft googl amzn (since 2004-08) v3 | https://x.com/WhatIfStack/status/2129599215106220444 | msg 1537 | |
