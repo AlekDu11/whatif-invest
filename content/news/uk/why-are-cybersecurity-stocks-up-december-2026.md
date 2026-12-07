@@ -4,7 +4,10 @@ description: Чому ростуть акції кібербезпеки сьо�
 date: 2026-12-03 13:40
 tags: movers, ai, markets
 assets: net-etf, panw, crwd
+updated: 2026-12-07 12:30
 ---
+**Оновлення 7 грудня, 12:30 UTC:** ралі перейшло на новий тиждень. До відкриття торгів у понеділок Palo Alto Networks зросла приблизно на 3–4%, до близько $482 — вище за попередній 52-тижневий максимум біля $474; Fortinet додала понад 4%, CrowdStrike і Okta — майже 3%, Cloudflare — близько 2%, за даними TradingKey і Kotak Neo. Новий привід: Reuters повідомив, що NSA готує правила для ШІ-досліджень шифрування, а Google, OpenAI і Anthropic призупинили цю роботу — читайте, [чого хоче NSA]({lang}/news/nsa-ai-cryptography-research-pause-december-2026/). У нотатці Goldman Sachs сказано, що ШІ прискорює пошук вад у шифруванні, і це може запустити новий цикл витрат на безпеку. Акції Anthropic до відкриття впали приблизно на 3%.
+
 Акції компаній з кібербезпеки сьогодні ростуть, бо уряд США та великі технокомпанії закликали організації терміново оновити шифрування — а саме це продають компанії з безпеки. До відкриття торгів у четвер, 3 грудня, Cloudflare зросла майже на 10%, Palo Alto Networks — більш ніж на 8%, CrowdStrike і Zscaler — приблизно на 7%.
 
 ## Чому ростуть акції кібербезпеки сьогодні?
@@ -23,6 +26,7 @@ Cloudflare коштує {{price:net-etf}} (за 12 місяців {{chg1y:net-et
 $10 на день протягом 5 років — це {{dcainv:5}} вкладень. У Cloudflare це зараз {{dca:net-etf:5}} ({{dcaroi:net-etf:5}}); у CrowdStrike — {{dca:crwd:5}} ({{dcaroi:crwd:5}}). Одноденні стрибки на новинах часто згасають, тож довгостроковий результат важливіший за сьогоднішній рух. Це історія, а не прогноз — порівняйте в [калькуляторі DCA]({lang}/compare/).
 
 ## Джерела
+- [Kotak Neo — Palo Alto Networks stock gains over 3% in US pre-market trade](https://www.kotakneo.com/news/global-markets/palo-alto-networks-panw-stock-gains-cybersecurity-demand/)
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)
 - [Stock Analysis — Bitcoin falls 10% and cybersecurity stocks jump](https://stockanalysis.com/news/bitcoin-sinks-cybersecurity-stocks-jump-big-tech-encryption/)
 - [Reuters via KFGO — Wall St futures fall as investors await Huang's Senate hearing](https://kfgo.com/2026/12/03/wall-st-futures-fall-as-investors-await-huangs-senate-hearing/)

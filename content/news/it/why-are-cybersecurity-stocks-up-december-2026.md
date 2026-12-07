@@ -4,7 +4,10 @@ description: Perché salgono le azioni di cybersicurezza oggi? Cloudflare, Palo 
 date: 2026-12-03 13:40
 tags: movers, ai, markets
 assets: net-etf, panw, crwd
+updated: 2026-12-07 12:30
 ---
+**Aggiornamento 7 dicembre, 12:30 UTC:** il rally è proseguito nella nuova settimana. Prima dell'apertura di lunedì Palo Alto Networks è salita di circa il 3–4%, a circa 482 $, sopra il precedente massimo a 52 settimane vicino a 474 $; Fortinet ha guadagnato oltre il 4%, CrowdStrike e Okta quasi il 3% e Cloudflare circa il 2%, secondo TradingKey e Kotak Neo. Il nuovo innesco: Reuters ha riferito che la NSA valuta regole per la ricerca sulla crittografia con l'IA e che Google, OpenAI e Anthropic hanno sospeso il lavoro — leggi [cosa vuole la NSA]({lang}/news/nsa-ai-cryptography-research-pause-december-2026/). Una nota di Goldman Sachs dice che l'IA accelera la scoperta di falle nella crittografia, il che potrebbe avviare un nuovo ciclo di spesa per la sicurezza. Anthropic ha perso circa il 3% prima dell'apertura.
+
 Le azioni di cybersicurezza salgono oggi perché il governo USA e le big tech hanno chiesto alle organizzazioni di aggiornare in fretta la crittografia — proprio ciò che vendono queste società. Prima dell'apertura di giovedì 3 dicembre, Cloudflare guadagnava quasi il 10%, Palo Alto Networks oltre l'8%, CrowdStrike e Zscaler circa il 7%.
 
 ## Perché salgono le azioni di cybersicurezza oggi?
@@ -23,6 +26,7 @@ Cloudflare vale {{price:net-etf}} ({{chg1y:net-etf}} in 12 mesi, record {{ath:ne
 10 $ al giorno per 5 anni sono {{dcainv:5}} investiti. In Cloudflare oggi valgono {{dca:net-etf:5}} ({{dcaroi:net-etf:5}}); in CrowdStrike, {{dca:crwd:5}} ({{dcaroi:crwd:5}}). I balzi di un giorno sulle notizie spesso svaniscono, quindi conta di più il risultato di lungo periodo. È storia, non una previsione — confronta nel [calcolatore PAC]({lang}/compare/).
 
 ## Fonti
+- [Kotak Neo — Palo Alto Networks stock gains over 3% in US pre-market trade](https://www.kotakneo.com/news/global-markets/palo-alto-networks-panw-stock-gains-cybersecurity-demand/)
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)
 - [Stock Analysis — Bitcoin falls 10% and cybersecurity stocks jump](https://stockanalysis.com/news/bitcoin-sinks-cybersecurity-stocks-jump-big-tech-encryption/)
 - [Reuters via KFGO — Wall St futures fall as investors await Huang's Senate hearing](https://kfgo.com/2026/12/03/wall-st-futures-fall-as-investors-await-huangs-senate-hearing/)

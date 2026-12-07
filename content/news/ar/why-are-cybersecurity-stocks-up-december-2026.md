@@ -4,7 +4,10 @@ description: لماذا ترتفع أسهم الأمن السيبراني الي
 date: 2026-12-03 13:40
 tags: movers, ai, markets
 assets: net-etf, panw, crwd
+updated: 2026-12-07 12:30
 ---
+**تحديث 7 ديسمبر، 12:30 UTC:** امتد الصعود إلى الأسبوع الجديد. قبل افتتاح يوم الاثنين ارتفع سهم Palo Alto Networks بنحو 3–4% إلى قرابة 482 دولاراً، فوق قمته السابقة في 52 أسبوعاً قرب 474 دولاراً، وصعد Fortinet بأكثر من 4%، وCrowdStrike وOkta بنحو 3%، وCloudflare بنحو 2%، بحسب TradingKey وKotak Neo. المحفز الجديد: أفادت رويترز بأن وكالة الأمن القومي تدرس قواعد لأبحاث التشفير بالذكاء الاصطناعي وأن غوغل وOpenAI وAnthropic أوقفت هذا العمل — اقرأ [ماذا تريد الوكالة]({lang}/news/nsa-ai-cryptography-research-pause-december-2026/). وقالت مذكرة من غولدمان ساكس إن الذكاء الاصطناعي يسرّع اكتشاف ثغرات التشفير، ما قد يطلق دورة جديدة من الإنفاق على الأمن. وتراجع سهم Anthropic بنحو 3% قبل الافتتاح.
+
 ترتفع أسهم الأمن السيبراني اليوم لأن الحكومة الأمريكية وعمالقة التكنولوجيا دعوا المؤسسات إلى تحديث تشفيرها سريعًا، وهذا بالضبط ما تبيعه شركات الأمن. قبل افتتاح السوق الأمريكية يوم الخميس 3 ديسمبر، ارتفع سهم Cloudflare بنحو 10%، وPalo Alto Networks بأكثر من 8%، وCrowdStrike وZscaler بنحو 7%.
 
 ## لماذا ترتفع أسهم الأمن السيبراني اليوم؟
@@ -23,6 +26,7 @@ assets: net-etf, panw, crwd
 10 دولارات يوميًا لمدة 5 سنوات تعني استثمار {{dcainv:5}}. في Cloudflare تساوي اليوم {{dca:net-etf:5}} ({{dcaroi:net-etf:5}})، وفي CrowdStrike {{dca:crwd:5}} ({{dcaroi:crwd:5}}). القفزات اليومية بسبب الأخبار كثيرًا ما تتلاشى، لذا النتيجة طويلة الأجل أهم. هذا تاريخ وليس توقعًا — قارن في [حاسبة الاستثمار الدوري]({lang}/compare/).
 
 ## المصادر
+- [Kotak Neo — Palo Alto Networks stock gains over 3% in US pre-market trade](https://www.kotakneo.com/news/global-markets/palo-alto-networks-panw-stock-gains-cybersecurity-demand/)
 - [Yahoo Finance — Cybersecurity stocks surge as Apple, Google and other tech giants back encryption upgrades](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html)
 - [Stock Analysis — Bitcoin falls 10% and cybersecurity stocks jump](https://stockanalysis.com/news/bitcoin-sinks-cybersecurity-stocks-jump-big-tech-encryption/)
 - [Reuters via KFGO — Wall St futures fall as investors await Huang's Senate hearing](https://kfgo.com/2026/12/03/wall-st-futures-fall-as-investors-await-huangs-senate-hearing/)
