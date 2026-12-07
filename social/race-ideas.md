@@ -16,6 +16,7 @@ Tested 2026-12-06 with msft-googl-amzn (TikTok https://www.tiktok.com/@whatifsta
 - Facebook (profile «Arti Trader», target https://www.facebook.com/): patch `HTMLInputElement.prototype.click` so a file input's click() sets files to __wv; click the «Фото/видео» button via its `find` ref → dialog «Создать публикацию» with the video; audience must read «Доступно всем»; caption = ONE paste event of text/plain into the dialog's [contenteditable=true]; click «Опубликовать» (find ref). It appears as a reel after ~30 s on https://www.facebook.com/arti.trader.39/ (`a[href*="/reel/"]`).
 - YouTube Shorts (channel «Whatifstack», tested 2026-12-06: https://youtube.com/shorts/BB0gdjcb3OE): no hand-off needed — on https://studio.youtube.com/channel/UCarBJLgxVEUKXliQaoj72bA/videos/upload?d=ud the page CAN fetch the raw GitHub MP4 directly; set it on `input[type=file]` + change. Title/description: `ytcp-uploads-dialog #textbox` [0]/[1] — focus, execCommand selectAll + insertText. Click radio `tp-yt-paper-radio-button[name=VIDEO_MADE_FOR_KIDS_NOT_MFK]`. Then go to the «Доступ» step with REAL clicks (JS clicks on #next/#done left it as a draft), expand «Сохранить или опубликовать» if collapsed (do NOT open «Запланировать публикацию»), real click on «Открытый доступ», then the bottom button must read «Опубликовать» — real click. Check the Shorts list shows «Для всех». Owner 2026-12-06: «Опубликовать» can be pressed while YouTube is still checking the video — it finishes the check and goes public by itself; do not wait for the check.
 - Notes 2026-12-07: X hash route landed on /compose/post with a spinner composer — the 2nd attach call (≤38 s wait) found the fileInput. TikTok: the first real Delete after the Range selection did nothing (a screenshot in between?) — re-check innerText and press Delete again; sound volume = set the editor's hidden input[type=range] (first one, dB −60…20) to −15 with the native value setter + input/change; the editor's «Зберегти» is off-screen at 1024 px — JS click on it works; a fresh upload shows «Тільки я / Контент на перевірці» for ~2 min, then «Усі». YouTube: execCommand into #textbox failed this time (title kept the file name) — real click on the title, ctrl+a, type; real click on the description, then execCommand insertText worked; «Проверка видео ещё продолжается» dialog → its «Опубликовать».
+- Notes 2026-12-07 evening: TikTok — the editor's preview kept saying «Оригінальний аудіозапис» after «Зберегти», but reopening «Аудіозаписи» showed the track still on the timeline (saved); the first «Опублікувати» click by find ref only scrolled — a coordinate click on the red button opened the confirm dialog. YouTube: a batch click right after the upload failed («page size changed») — take a screenshot first; a real click on the «Доступ» step header goes straight to the visibility step.
 - Instagram: only when the owner is signed in (instagram.com / studio.youtube.com) — same file + hand-off; if signed out, skip silently and mention it in the final lines. Never type passwords or codes.
 
 ## TikTok / YouTube Shorts copy (owner 2026-11-29)
@@ -82,7 +83,7 @@ Owner 2026-12-04: one folder for TikTok / Instagram / YouTube — `C:\Users\Vali
 - btc gold --since 2014-09 | digital vs physical gold (2026-12-06: rendered in v3, gold shows an «XAU» text badge — no real logo; skipped until a gold logo exists)
 - ✅ 2026-12-06 (v3) msft googl amzn (GOOGL starts Aug 2004, so since Aug 2004) | cloud giants
 - ✅ 2026-12-07 (v3) doge shib bonk (BONK starts Dec 2023, so since Dec 2023; all three negative) | dog coins
-- spy efa eem | US vs developed vs emerging ETFs
+- ✅ 2026-12-07 (v3) spy efa eem (EEM starts Apr 2003, so since Apr 2003; finale shows long fund names as tickers now) | US vs developed vs emerging ETFs
 - xom cvx bp | oil majors (no Shell)
 - jnj pfe mrk | pharma trio
 - bnb sol eth --since 2020-04 | smart-contract chains
@@ -90,6 +91,18 @@ Owner 2026-12-04: one folder for TikTok / Instagram / YouTube — `C:\Users\Vali
 - uber lyft | ride-hailing duel
 - avax dot atom | multichain L1s
 - tsla nvda aapl --since 2010-07 | Mag 7 trio
+- mstr btc --since 2020-08 | Saylor's company vs his coin
+- coin hood | trading apps duel
+- v pypl --since 2015-07 | payments: old guard vs fintech
+- nflx dis | streaming wars
+- hd low | home improvement duel
+- nvda avgo --since 2009-08 | AI chip duel
+- xrp ada | 2017 alt rivals
+- eth sol --since 2020-04 | ETH vs SOL
+- gs ms | Wall Street duel
+- abnb bkng --since 2020-12 | travel booking duel
+- nke lulu --since 2007-07 | sportswear duel
+- pdd amzn --since 2018-07 | Temu owner vs Amazon
 
 ## Log
 | date | ids | X URL | Telegram | views |
@@ -123,10 +136,11 @@ Owner 2026-12-04: one folder for TikTok / Instagram / YouTube — `C:\Users\Vali
 | 2026-12-03 16:23 | op pol mnt (since 2024-09) | https://x.com/WhatIfStack/status/2128495430527037784 | — | X 7 (2026-12-06 17:35) |
 | 2026-12-03 17:31 | mcd sbux cmg (since 2006-01) | https://x.com/WhatIfStack/status/2128512382251241794 | msg 1528 | X 12 (2026-12-06 17:35) · TG 26 (2026-12-05 17:35) |
 | 2026-12-04 11:32 | voo gld (since 2010-09) | https://x.com/WhatIfStack/status/2128784410870964730 | — | X 11 (2026-12-06 17:35) |
-| 2026-12-04 15:29 | dot atom kas (since 2023-03) | https://x.com/WhatIfStack/status/2128874350073798889 | msg 1531 | X 24 (2026-12-06 17:35) · TG 16 (2026-12-05 17:35) |
-| 2026-12-05 11:30 | lly pfe (since 2000-01) v3 | https://x.com/WhatIfStack/status/2129146287564148818 | — | X 35 (2026-12-07 11:40) |
-| 2026-12-05 17:29 | brk-b spy (since 2000-01) v3 | https://x.com/WhatIfStack/status/2129236757887815700 | msg 1534 | X 23 (2026-12-07 11:40) · TG 22 (2026-12-06 17:35) |
-| 2026-12-06 11:30 | amd intc arm (since 2023-09) v3 | https://x.com/WhatIfStack/status/2129508748343627954 | — | X 48 (2026-12-07 11:40) |
-| 2026-12-06 17:30 | msft googl amzn (since 2004-08) v3 | https://x.com/WhatIfStack/status/2129599215106220444 | msg 1537 | X 26 (2026-12-07 11:40) |
-| 2026-12-06 18:55 | msft googl amzn — TikTok + Facebook test | https://www.tiktok.com/@whatifstack/video/7716220336404286740 | FB reel (Arti Trader) | TikTok 98 (2026-12-07 11:40) |
-| 2026-12-07 11:30 | doge shib bonk (since 2023-12) v3 | https://x.com/WhatIfStack/status/2129871187614605659 | — | TikTok https://www.tiktok.com/@whatifstack/video/7716492783204240661 · FB https://www.facebook.com/reel/1443466691203597 · YT https://youtube.com/shorts/VMcjNS-MyNw (IG signed out) | |
+| 2026-12-04 15:29 | dot atom kas (since 2023-03) | https://x.com/WhatIfStack/status/2128874350073798889 | msg 1531 | X 30 · TG 25 (2026-12-07 17:40) |
+| 2026-12-05 11:30 | lly pfe (since 2000-01) v3 | https://x.com/WhatIfStack/status/2129146287564148818 | — | X 35 (2026-12-07 17:40) |
+| 2026-12-05 17:29 | brk-b spy (since 2000-01) v3 | https://x.com/WhatIfStack/status/2129236757887815700 | msg 1534 | X 23 (2026-12-07 17:40) · TG 25 (2026-12-07 17:40) |
+| 2026-12-06 11:30 | amd intc arm (since 2023-09) v3 | https://x.com/WhatIfStack/status/2129508748343627954 | — | X 48 (2026-12-07 17:40) |
+| 2026-12-06 17:30 | msft googl amzn (since 2004-08) v3 | https://x.com/WhatIfStack/status/2129599215106220444 | msg 1537 | X 26 (2026-12-07 17:40) · TG 22 (2026-12-07 17:40) |
+| 2026-12-06 18:55 | msft googl amzn — TikTok + Facebook test | https://www.tiktok.com/@whatifstack/video/7716220336404286740 | FB reel (Arti Trader) | TikTok 110 (2026-12-07 17:40) |
+| 2026-12-07 11:30 | doge shib bonk (since 2023-12) v3 | https://x.com/WhatIfStack/status/2129871187614605659 | — | TikTok https://www.tiktok.com/@whatifstack/video/7716492783204240661 · FB https://www.facebook.com/reel/1443466691203597 · YT https://youtube.com/shorts/VMcjNS-MyNw (IG signed out) | X 38 · TikTok 43 (2026-12-07 17:40) |
+| 2026-12-07 17:29 | spy efa eem (since 2003-04) v3 | https://x.com/WhatIfStack/status/2129961564937884062 | msg 1540 | TikTok https://www.tiktok.com/@whatifstack/video/7716585153832783124 · FB https://www.facebook.com/reel/1258756339996295 · YT https://youtube.com/shorts/gKTkr6wvItc (IG signed out) | |
