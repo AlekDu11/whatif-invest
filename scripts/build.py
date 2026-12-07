@@ -3747,6 +3747,7 @@ def holder_page(lang, fid, ver):
 # ---------------- Telegram price alerts ----------------
 GOOGLE_CLIENT_ID = '930815987991-42dlv5pn1onokham9bcq0dqbo4pstpc3.apps.googleusercontent.com'   # public OAuth client id from Google Cloud (also Vercel env GOOGLE_CLIENT_ID): shows «Sign in with Google» on /me/
 AUTH_EMAIL = False   # True once Vercel env BREVO_KEY (+ AUTH_FROM) is set: shows «sign in by e-mail» on /me/ (api/_auth.js)
+ALERTS_ON = False   # owner 2026-12-08: Telegram price alerts switched off (GitHub ran the checker only ~3×/day) — hides the 🔔 buttons
 TG_BOT = 'WhatIfStack_bot'   # bot username without @ (set when the owner creates it in @BotFather); empty = no alert button
 
 
@@ -3765,7 +3766,7 @@ def alert_src(aid):
 
 
 def alert_btn(lang, aid):
-    if not TG_BOT or not alert_src(aid):
+    if not ALERTS_ON or not TG_BOT or not alert_src(aid):
         return ''
     t = AL[lang]
     cfg = dict(bot=TG_BOT, aid=aid, lang=lang, t=dict(t, h=t['h'].format(tk=A[aid]['tk']), note=t['note'].format(bot=TG_BOT)))
@@ -5212,7 +5213,7 @@ def meme_token_page(lang, ver):
     L['learn'] = dict(h=M3['start_h'], d=M3['start_d'], all=M3['all'], url=url(lang, 'learn'), ls=meme_lessons(lang)[:6])
     L['m6'] = MEM6[lang]
     L['m7'] = MEM7[lang]
-    if TG_BOT:   # 🔔 Telegram price alert for DEX tokens (owner 2026-11-23): t.me/<bot>?start=x_<net code><address>_<u|d>_<price>_<lang>
+    if TG_BOT and ALERTS_ON:   # 🔔 Telegram price alert for DEX tokens (owner 2026-11-23): t.me/<bot>?start=x_<net code><address>_<u|d>_<price>_<lang>
         L['al'] = dict(bot=TG_BOT, t=dict(AL[lang], note=AL[lang]['note'].format(bot=TG_BOT)))
     return shell(lang, 'memes/token', f'{t["h1"]} | {BRAND}', t['d'], body, dict(dexpool=dict(t=L, list=url(lang, 'memes'))), ver).replace(
         '<link rel="canonical"', '<meta name="robots" content="noindex, follow"><link rel="canonical"', 1)
