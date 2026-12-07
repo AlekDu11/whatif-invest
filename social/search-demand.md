@@ -38,6 +38,12 @@ Other big uncovered groups seen 2026-11-20: how to buy bitcoin in ja/es/fr/pt/tr
 - [ ] AI ETFs compared — SMH vs SOXX vs BOTZ vs AIQ vs IGV (holdings, fees, 5-y $10/day each vs S&P 500, how to buy from the EU — UCITS alternatives) — queries: smh 9/44.1; ai etf 5/41.2; beleggen in ai 4/29.5; ai aandelen beleggen belangrijkste aandachtspunten 4/53.5; etf inteligencia artificial 3/65.3; invertir en empresas de ia 5/66.2; invertir en inteligencia artificial 3/70.3 — languages: en, nl, es (how-to-invest-in-ai-stocks exists; this is the ETF head-to-head) (added 2026-12-06 by indexing task)
 - [ ] Largest Mexican companies / empresas más grandes de México — top 10 by market cap (BMV/IPC: Walmex, América Móvil, Banorte, FEMSA, Grupo México…), 5-y $10/day vs S&P 500, how to buy from Mexico (GBM, SIC) — queries: top mexican companies 3/64.0 — languages: es, en (how-to-buy-bitcoin-in-mexico exists; fits the Mexico cluster; no country-companies article yet) (added 2026-12-06 by indexing task)
 
+- [ ] Crypto prices in euro — ETH, LTC, BNB, UNI, OKB, USDT to EUR today (dated table, formula price × EUR/USD, how to convert/cash out in the EU via SEPA, MiCA note; link /converter/<coin>-eur/ pages + 1-bitcoin-in-euro) — queries: litecoin euro 5/48.8; uni to eur 5/28.8; okb to eur 4/29.2; bnb a euro 4/44.5; usdt in euro 4/46.0 — languages: en, it, es, fr (added 2026-12-07 by indexing task)
+- [ ] ASML en AMD koers — waarom bewegen chipaandelen (AI-vraag, exportregels China, orderboek), koersdoel van analisten (dated, no predictions of our own), 5-y $10/dag ASML vs AMD vs Nvidia vs AEX, hoe kopen vanuit NL — queries: amd koers 10/48.7; koers amd 6/36.0; koers asml 6/53.8; asml koers 5/45.2; koersdoel asml 5/58.0; koers palantir 4/41.0 — languages: nl, en (added 2026-12-07 by indexing task)
+- [ ] What happened to Marathon Oil stock (MRO) — acquired by ConocoPhillips (all-stock deal, closed Nov 2024: 0.255 COP per MRO share), what holders got, MRO → COP since then, $10/day comparison (check the deal facts at source) — queries: marathon oil koers 11/69.4 — languages: nl, en (added 2026-12-07 by indexing task)
+- [ ] Polkadot (DOT) cours — historique du prix (record 2021 → aujourd'hui via {{ath}}/{{fromath}}), pourquoi DOT a chuté (inflation, unlocks, parachains → JAM/Polkadot 2.0), $10/jour depuis 2021 vs BTC (no price predictions) — queries: polkadot cours 7/72.0; cours polkadot 6/73.5 — languages: fr, en (added 2026-12-07 by indexing task)
+- [ ] XAU/USD и XAU/RUB — цена золота за унцию в долларах и за грамм в рублях (формула унция ÷ 31,1035 × USD/RUB, учётная цена ЦБ vs биржа МосБиржи GLDRUB_TOM, таблица г/10 г/100 г, как купить золото в России: ОМС, слитки (без НДС с 2022), биржа) — queries: xau rub 5/24.0; xau to usd 9/68.2 — languages: ru, en (added 2026-12-07 by indexing task)
+
 ## Log
 date | topic | queries (impr / pos) | languages | slugs | status
 ---|---|---|---|---|---
@@ -127,3 +133,6 @@ New/grown vs 12-02: marathon oil koers 11/69.4, amd koers 10/48.7, smh 9/44.1, x
 
 ### 2026-12-04 (last 28 days: 93 clicks, 15.2k impressions, CTR 0.6%, avg pos 23.7; query table ≈ unchanged vs 2026-12-03)
 Queued today (indexing task): crypto in Mexican pesos (es), USDT в рубли (ru), natural gas (en), crypto in AUD / Australia (en), AEX dividend stocks (nl). Indexing quota ran out after 1 request.
+
+### 2026-12-07 (last 28 days: 103 clicks, 15.2k impressions, CTR 0.7%, avg pos 23.6; query table ≈ unchanged vs 2026-12-04; Pages tab did not load in the scripted read)
+Queued today (indexing task): crypto in euro (en it es fr), ASML/AMD koers (nl en), Marathon Oil → ConocoPhillips (nl en), Polkadot cours (fr en), XAU/USD + XAU/RUB (ru en). Indexing: 10 requests, no quota error.
