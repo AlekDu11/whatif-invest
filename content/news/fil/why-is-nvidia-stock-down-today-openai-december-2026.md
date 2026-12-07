@@ -4,8 +4,10 @@ description: Bakit bumababa ang Nvidia stock ngayon? Bumaba ang NVDA nang mga 4%
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 06:40
+updated: 2026-12-07 12:30
 ---
+**Update Disyembre 7, 12:30 UTC:** bumaba ang Nvidia nang mga 3–4% bago magbukas noong Lunes, sa humigit-kumulang $133, matapos ibaba ng Citigroup ang price target nito mula $240 sa $190 habang nananatili ang Buy rating. Binanggit ng analyst na si Atif Malik ang pangamba sa governance dahil sa naantalang 10-Q at ang posibleng mas mahigpit na kontrol ng US sa pagpapadala ng AI chips sa Southeast Asia; ibinaba ng Citi ang 2028 sales estimate nito nang mga 6–7% at ang earnings-per-share forecast nang mga 10%. Bumaba nang mga 0.5% ang Nasdaq-100 futures. Susunod: magpapatotoo si Huang sa House Intelligence Committee sa Martes at magpapasya ang Fed sa rates sa Miyerkoles.
+
 **Update Disyembre 7, 06:40 UTC:** Nagsara ang Nvidia noong Biyernes, Disyembre 4, nang bagsak nang mga 7.8% sa mga $138.8, at bumaba pa nang mga 1% sa mga $137 sa unang gabi ng 23-hour trading noong Linggo ([paano gumagana ang night session]({lang}/news/23-hour-stock-trading-starts-december-2026/)). Noong Biyernes, sinabi ng kumpanya na ipagpapaliban nito ang quarterly report (10-Q), na ngayon ay hanggang Disyembre 9, habang tinatapos ng board ang isang independent review; inamin ng Nvidia ang «material weaknesses» sa internal controls na konektado sa mga personal na relasyon na hindi idineklara ng ilang mataas na opisyal, at sinabing hindi apektado ang mga nakaraang resulta. Noong Linggo, sinabi ni US Attorney General Todd Blanche sa ABC na walang ebidensya ang Justice Department na gumawa ng krimen ang Nvidia o si Jensen Huang; tuloy ang imbestigasyon sa ibang kumpanya gaya ng Megaspeed dahil sa chips na ipinuslit sa China, at nakikipagtulungan ang Nvidia. Susunod: magpapatotoo si Huang sa House Intelligence Committee sa Martes, magpapasya ang Fed sa interest rate sa Miyerkules, at haharap si Commerce Secretary Howard Lutnick sa Senate Banking Committee sa Disyembre 17.
 
 Bumababa ang Nvidia stock ngayon dahil sa ulat ng Wall Street Journal, na lumabas noong gabi ng Huwebes, Disyembre 3, na huminto na sa paglago ang kita ng OpenAI. Muling umusbong ang duda kung kaya ng pinakamalalaking gumagastos sa AI na bayaran ang mga chip na in-order nila. Bumaba nang mga 4% ang NVDA sa premarket trading noong Biyernes, sa mga $144.6 mula sa $150.57 na pagsara nito noong Huwebes.
@@ -34,6 +36,7 @@ Ang naglagay ng $10 kada araw sa Nvidia sa nakalipas na 5 taon ay nakapag-invest
 
 ## Mga pinagkunan
 
+- [Yahoo Finance — Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs](https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html)
 - [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)

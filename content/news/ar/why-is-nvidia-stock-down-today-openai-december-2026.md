@@ -4,8 +4,10 @@ description: لماذا ينخفض سهم Nvidia اليوم؟ هبط NVDA نحو
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 06:40
+updated: 2026-12-07 12:30
 ---
+**تحديث 7 ديسمبر، 12:30 UTC:** تراجع سهم Nvidia بنحو 3–4% قبل افتتاح يوم الاثنين إلى قرابة 133 دولاراً، بعدما خفّض سيتي غروب السعر المستهدف من 240 إلى 190 دولاراً مع الإبقاء على توصية الشراء. وأشار المحلل عاطف مالك إلى مخاوف تتعلق بالحوكمة بسبب تأخر تقرير 10-Q، وإلى احتمال تشديد القيود الأمريكية على شحنات رقائق الذكاء الاصطناعي عبر جنوب شرق آسيا؛ وخفّض سيتي تقديراته لمبيعات 2028 بنحو 6–7% ولربحية السهم بنحو 10%. وتراجعت العقود الآجلة لمؤشر ناسداك 100 بنحو 0.5%. التالي: يدلي هوانغ بشهادته أمام لجنة الاستخبارات في مجلس النواب يوم الثلاثاء، ويقرر الاحتياطي الفيدرالي الفائدة يوم الأربعاء.
+
 **تحديث 7 ديسمبر، 06:40 UTC:** أغلق سهم Nvidia يوم الجمعة 4 ديسمبر منخفضًا نحو 7.8% عند قرابة 138.8 دولارًا، ثم تراجع نحو 1% إضافيًا إلى قرابة 137 دولارًا في الليلة الأولى من التداول على مدار 23 ساعة يوم الأحد ([كيف تعمل الجلسة الليلية]({lang}/news/23-hour-stock-trading-starts-december-2026/)). وأعلنت الشركة يوم الجمعة تأجيل تقريرها الفصلي (10-Q)، المستحق الآن بحلول 9 ديسمبر، ريثما يُنهي مجلس الإدارة مراجعة مستقلة؛ واعترفت بوجود «نقاط ضعف جوهرية» في الرقابة الداخلية ترتبط بعلاقات شخصية لم يُفصح عنها كبار المديرين، وقالت إن النتائج السابقة لم تتأثر. ويوم الأحد قال وزير العدل الأمريكي تود بلانش لشبكة ABC إن الوزارة لا تملك دليلًا على ارتكاب Nvidia أو جنسن هوانغ أي جريمة؛ وتستمر التحقيقات مع شركات أخرى مثل Megaspeed بشأن تهريب رقائق إلى الصين، وتتعاون Nvidia معها. التالي: يدلي هوانغ بشهادته أمام لجنة الاستخبارات في مجلس النواب يوم الثلاثاء، ويقرر الاحتياطي الفيدرالي الفائدة يوم الأربعاء، ويمثل وزير التجارة هوارد لوتنيك أمام لجنة الشؤون المصرفية في مجلس الشيوخ في 17 ديسمبر.
 
 ينخفض سهم Nvidia اليوم بسبب تقرير لصحيفة وول ستريت جورنال نُشر في وقت متأخر من مساء الخميس 3 ديسمبر، أفاد بأن إيرادات OpenAI توقفت عن النمو. وأعاد ذلك الشكوك حول قدرة أكبر المنفقين على الذكاء الاصطناعي على دفع ثمن الرقائق التي طلبوها. وتراجع NVDA بنحو 4% في تداولات ما قبل الافتتاح يوم الجمعة، إلى قرابة 144.6 دولار من إغلاق الخميس عند 150.57 دولار.
@@ -34,6 +36,7 @@ updated: 2026-12-07 06:40
 
 ## المصادر
 
+- [Yahoo Finance — Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs](https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html)
 - [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)

@@ -4,8 +4,10 @@ description: Dlaczego akcje Nvidii spadają dziś? 4 grudnia NVDA traciły ok. 4
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 06:40
+updated: 2026-12-07 12:30
 ---
+**Aktualizacja 7 grudnia, 12:30 UTC:** przed poniedziałkowym otwarciem Nvidia potaniała o ok. 3–4%, do ok. 133 USD, po tym jak Citigroup obniżył cenę docelową z 240 do 190 USD, utrzymując rekomendację «kupuj». Analityk Atif Malik wskazał na obawy o ład korporacyjny w związku z opóźnionym raportem 10-Q i na prawdopodobnie ostrzejsze kontrole USA dostaw chipów AI przez Azję Południowo-Wschodnią; Citi obniżył prognozę sprzedaży na 2028 r. o ok. 6–7%, a zysku na akcję o ok. 10%. Kontrakty na Nasdaq-100 traciły ok. 0,5%. Dalej: we wtorek Huang zeznaje przed komisją wywiadu Izby Reprezentantów, w środę Fed decyduje o stopach.
+
 **Aktualizacja 7 grudnia, 06:40 UTC:** Nvidia zamknęła piątek 4 grudnia spadkiem o około 7,8%, w okolicach 138,8 $, a w pierwszą noc handlu 23 godziny na dobę w niedzielę straciła jeszcze około 1%, do około 137 $ ([jak działa sesja nocna]({lang}/news/23-hour-stock-trading-starts-december-2026/)). W piątek spółka podała, że opóźni raport kwartalny (10-Q), który ma teraz termin do 9 grudnia, aż zarząd zakończy niezależny przegląd; przyznała się do «istotnych słabości» kontroli wewnętrznej związanych z nieujawnionymi osobistymi relacjami menedżerów i zapewnia, że wcześniejsze wyniki nie są nimi dotknięte. W niedzielę prokurator generalny USA Todd Blanche powiedział ABC, że Departament Sprawiedliwości nie ma dowodów przestępstwa Nvidii ani Jensena Huanga; śledztwa wobec firm trzecich, takich jak Megaspeed, w sprawie przemytu chipów do Chin trwają, a Nvidia współpracuje. Dalej: we wtorek Huang zeznaje przed komisją ds. wywiadu Izby Reprezentantów, w środę Fed decyduje o stopach, a 17 grudnia sekretarz handlu Howard Lutnick stanie przed senacką komisją bankową.
 
 Akcje Nvidii spadają dziś przez artykuł „Wall Street Journal”, opublikowany późnym wieczorem w czwartek 3 grudnia, z którego wynika, że przychody OpenAI przestały rosnąć. To odnowiło wątpliwości, czy najwięksi inwestorzy w AI zdołają zapłacić za zamówione chipy. W piątek przed sesją NVDA traciły około 4%, do mniej więcej 144,6 dolara z czwartkowego zamknięcia na poziomie 150,57 dolara.
@@ -34,6 +36,7 @@ Kto przez ostatnie 5 lat wkładał 10 $ dziennie w Nvidię, zainwestował {{dcai
 
 ## Źródła
 
+- [Yahoo Finance — Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs](https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html)
 - [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)

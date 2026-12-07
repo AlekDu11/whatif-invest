@@ -4,8 +4,10 @@ description: ทำไมหุ้น Nvidia ร่วงวันนี้? ว
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 06:40
+updated: 2026-12-07 12:30
 ---
+**อัปเดต 7 ธ.ค. 12:30 UTC:** Nvidia ลดลงราว 3–4% ก่อนตลาดสหรัฐฯ เปิดวันจันทร์ ไปอยู่ราว $133 หลัง Citigroup หั่นราคาเป้าหมายจาก $240 เหลือ $190 แต่ยังคงคำแนะนำ «ซื้อ» นักวิเคราะห์ Atif Malik ชี้ถึงความกังวลด้านธรรมาภิบาลจากรายงาน 10-Q ที่ล่าช้า และการคุมเข้มของสหรัฐฯ ต่อการส่งชิป AI ผ่านเอเชียตะวันออกเฉียงใต้ที่น่าจะเกิดขึ้น Citi ลดประมาณการยอดขายปี 2028 ราว 6–7% และกำไรต่อหุ้นราว 10% สัญญาฟิวเจอร์ส Nasdaq-100 ลดลงราว 0.5% ถัดไป: Huang ให้การต่อคณะกรรมาธิการข่าวกรองสภาผู้แทนฯ วันอังคาร และเฟดตัดสินดอกเบี้ยวันพุธ
+
 **อัปเดต 7 ธ.ค. 06:40 UTC:** Nvidia ปิดวันศุกร์ที่ 4 ธ.ค. ลดลงราว 7.8% ที่ราว 138.8 ดอลลาร์ และลดลงอีกราว 1% สู่ราว 137 ดอลลาร์ในคืนแรกของการซื้อขาย 23 ชั่วโมงเมื่อวันอาทิตย์ ([รอบกลางคืนทำงานอย่างไร]({lang}/news/23-hour-stock-trading-starts-december-2026/)) เมื่อวันศุกร์บริษัทแจ้งเลื่อนส่งรายงานรายไตรมาส (10-Q) ซึ่งตอนนี้ครบกำหนด 9 ธ.ค. ระหว่างที่คณะกรรมการทำการตรวจสอบอิสระให้เสร็จ Nvidia ยอมรับว่ามี «จุดอ่อนที่มีนัยสำคัญ» ในระบบควบคุมภายใน เกี่ยวกับความสัมพันธ์ส่วนตัวที่ผู้บริหารไม่ได้เปิดเผย และระบุว่าผลประกอบการที่ผ่านมาไม่ได้รับผลกระทบ วันอาทิตย์ อัยการสูงสุดสหรัฐ Todd Blanche บอกกับ ABC ว่ากระทรวงยุติธรรมไม่มีหลักฐานว่า Nvidia หรือ Jensen Huang กระทำผิดทางอาญา ส่วนการสอบสวนบริษัทอื่นอย่าง Megaspeed เรื่องลักลอบนำชิปเข้าจีนยังดำเนินต่อ และ Nvidia ให้ความร่วมมือ ถัดไป: Huang ให้การต่อคณะกรรมาธิการข่าวกรองสภาผู้แทนฯ วันอังคาร เฟดตัดสินดอกเบี้ยวันพุธ และรัฐมนตรีพาณิชย์ Howard Lutnick จะชี้แจงต่อคณะกรรมาธิการการธนาคารวุฒิสภาวันที่ 17 ธ.ค.
 
 หุ้น Nvidia ร่วงวันนี้เพราะรายงานของ Wall Street Journal ที่เผยแพร่ช่วงดึกวันพฤหัสบดีที่ 3 ธันวาคม ระบุว่ารายได้ของ OpenAI หยุดเติบโตแล้ว ข่าวนี้ปลุกความสงสัยอีกครั้งว่าผู้ใช้จ่ายด้าน AI รายใหญ่ที่สุดจะมีเงินจ่ายค่าชิปที่สั่งไว้ได้จริงหรือไม่ NVDA ร่วงราว 4% ในการซื้อขายก่อนตลาดเปิดวันศุกร์ ลงมาอยู่แถว 144.6 ดอลลาร์ จากราคาปิดวันพฤหัสบดีที่ 150.57 ดอลลาร์
@@ -34,6 +36,7 @@ Nvidia ซื้อขายที่ {{price:nvda}} เปลี่ยนแป
 
 ## แหล่งที่มา
 
+- [Yahoo Finance — Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs](https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html)
 - [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)

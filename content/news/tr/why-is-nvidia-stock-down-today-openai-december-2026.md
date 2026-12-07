@@ -4,8 +4,10 @@ description: Nvidia hissesi bugün neden düşüyor? NVDA, OpenAI gelirlerinin i
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 06:40
+updated: 2026-12-07 12:30
 ---
+**Güncelleme 7 Aralık, 12:30 UTC:** Citigroup hedef fiyatını 240 dolardan 190 dolara indirip «al» tavsiyesini korumasının ardından Nvidia pazartesi açılış öncesinde yaklaşık %3–4 düşerek 133 dolar civarına geriledi. Analist Atif Malik, ertelenen 10-Q raporu nedeniyle yönetişim kaygılarına ve Güneydoğu Asya üzerinden YZ çipi sevkiyatlarına yönelik olası daha sıkı ABD kontrollerine dikkat çekti; Citi 2028 satış tahminini yaklaşık %6–7, hisse başı kâr tahminini yaklaşık %10 düşürdü. Nasdaq-100 vadelileri yaklaşık %0,5 ekside. Sırada: Huang salı günü Temsilciler Meclisi İstihbarat Komitesi'nde ifade veriyor, Fed çarşamba faiz kararını açıklıyor.
+
 **Güncelleme 7 Aralık, 06:40 UTC:** Nvidia 4 Aralık Cuma gününü yaklaşık %7,8 düşüşle 138,8 dolar civarında kapattı ve Pazar akşamı 23 saatlik işlemin ilk gecesinde yaklaşık %1 daha gerileyerek 137 dolara indi ([gece seansı nasıl işliyor]({lang}/news/23-hour-stock-trading-starts-december-2026/)). Şirket Cuma günü, yönetim kurulunun bağımsız incelemesi sürerken çeyrek raporunu (10-Q) erteleyeceğini açıkladı; rapor artık 9 Aralık'a kadar bekleniyor. Nvidia, üst yöneticilerin bildirmediği kişisel ilişkilerle bağlantılı iç kontrol «önemli zayıflıkları» olduğunu kabul etti ve geçmiş sonuçların etkilenmediğini söyledi. Pazar günü ABD Başsavcısı Todd Blanche ABC'ye, Adalet Bakanlığı'nın Nvidia'nın ya da Jensen Huang'ın suç işlediğine dair kanıtı olmadığını söyledi; Çin'e çip kaçakçılığı nedeniyle Megaspeed gibi üçüncü şirketlere yönelik soruşturmalar sürüyor ve Nvidia iş birliği yapıyor. Sırada: Huang Salı günü Temsilciler Meclisi İstihbarat Komitesi'nde ifade veriyor, Fed Çarşamba faiz kararını açıklıyor, Ticaret Bakanı Howard Lutnick ise 17 Aralık'ta Senato Bankacılık Komitesi'ne çıkıyor.
 
 Nvidia hissesi bugün, Wall Street Journal'ın 3 Aralık Perşembe gecesi yayımladığı ve OpenAI'ın gelirlerinin büyümeyi bıraktığını yazan haberi nedeniyle düşüyor. Bu haber, en büyük yapay zekâ harcamacılarının sipariş ettikleri çiplerin parasını ödeyip ödeyemeyeceği konusundaki şüpheleri yeniden alevlendirdi. NVDA cuma günü açılış öncesi işlemlerde yaklaşık %4 düşerek perşembe kapanışı olan 150,57 dolardan 144,6 dolar civarına indi.
@@ -34,6 +36,7 @@ Son 5 yılda Nvidia'ya günde 10 dolar yatıran biri toplam {{dcainv:5}} yatırd
 
 ## Kaynaklar
 
+- [Yahoo Finance — Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs](https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html)
 - [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)

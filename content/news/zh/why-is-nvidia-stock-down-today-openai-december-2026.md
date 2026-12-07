@@ -4,8 +4,10 @@ description: 英伟达股价今天为什么下跌？12月4日，有报道称Open
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 06:40
+updated: 2026-12-07 12:30
 ---
+**更新 12月7日 12:30 UTC：** 花旗将英伟达目标价从240美元下调至190美元（维持「买入」评级）后，英伟达周一美股盘前下跌约3%–4%至约133美元。分析师Atif Malik指出，10-Q季报推迟引发公司治理担忧，且美国可能收紧经东南亚运送AI芯片的管制；花旗将2028年营收预期下调约6%–7%，每股收益预期下调约10%。纳斯达克100期货下跌约0.5%。接下来：黄仁勋周二在众议院情报委员会作证，美联储周三公布利率决议。
+
 **更新 12月7日 06:40 UTC：** 英伟达12月4日（周五）收跌约7.8%，报约138.8美元；周日晚23小时交易首夜再跌约1%，至约137美元（[夜盘如何运作]({lang}/news/23-hour-stock-trading-starts-december-2026/)）。公司周五表示，在董事会完成独立审查前将推迟提交季度报告（10-Q），截止日期为12月9日；英伟达承认内部控制存在“重大缺陷”，与高管未披露的私人关系有关，并称过往业绩不受影响。周日，美国司法部长托德·布兰奇在ABC节目中表示，司法部没有英伟达或黄仁勋犯罪的证据；针对Megaspeed等第三方公司向中国走私芯片的调查仍在继续，英伟达正在配合。接下来：黄仁勋周二在众议院情报委员会作证，美联储周三公布利率决定，商务部长卢特尼克12月17日出席参议院银行委员会听证。
 
 英伟达（Nvidia）股价今天下跌，是因为《华尔街日报》（WSJ）在 12 月 3 日（周四）深夜发布的一篇报道：OpenAI 的营收已经停止增长。这再次引发市场怀疑，AI 领域最大的投资方能否为自己订购的芯片买单。周五盘前，NVDA 下跌约 4%，从周四收盘的 150.57 美元跌至约 144.6 美元。
@@ -34,6 +36,7 @@ updated: 2026-12-07 06:40
 
 ## 来源
 
+- [Yahoo Finance — Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs](https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html)
 - [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)

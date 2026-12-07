@@ -4,8 +4,10 @@ description: 엔비디아 주가 오늘 왜 하락했나? 12월 4일 OpenAI 매�
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 06:40
+updated: 2026-12-07 12:30
 ---
+**업데이트 12월 7일 12:30 UTC:** 씨티그룹이 엔비디아 목표주가를 240달러에서 190달러로 낮추면서(매수 의견 유지) 엔비디아는 월요일 미국 장 시작 전 약 3~4% 내린 약 133달러를 기록했습니다. 아티프 말리크 애널리스트는 분기보고서(10-Q) 제출 지연에 따른 지배구조 우려와 동남아를 거치는 AI 칩 출하에 대한 미국의 규제 강화 가능성을 들었고, 2028년 매출 전망을 약 6~7%, 주당순이익 전망을 약 10% 낮췄습니다. 나스닥100 선물은 약 0.5% 하락했습니다. 다음 일정: 화요일 황 CEO의 하원 정보위원회 증언, 수요일 연준의 금리 결정.
+
 **업데이트 12월 7일 06:40 UTC:** 엔비디아는 12월 4일(금) 약 7.8% 떨어진 약 138.8달러에 마감했고, 일요일 밤 시작된 23시간 거래 첫날 약 1% 더 내려 약 137달러를 기록했습니다([야간 세션 작동 방식]({lang}/news/23-hour-stock-trading-starts-december-2026/)). 회사는 금요일 이사회의 독립 조사가 끝날 때까지 분기 보고서(10-Q) 제출을 미룬다고 밝혔으며, 기한은 12월 9일입니다. 경영진이 신고하지 않은 개인적 관계와 관련해 내부 통제에 '중대한 취약점'이 있다고 인정했지만, 과거 실적에는 영향이 없다고 했습니다. 일요일 토드 블랑시 미국 법무장관은 ABC에서 법무부가 엔비디아나 젠슨 황의 범죄 증거를 갖고 있지 않다고 말했습니다. 중국으로 칩을 밀반출한 혐의와 관련한 Megaspeed 등 제3자 업체 수사는 계속되며 엔비디아는 협조하고 있습니다. 다음 일정: 화요일 황 CEO의 하원 정보위원회 증언, 수요일 연준 금리 결정, 12월 17일 하워드 러트닉 상무장관의 상원 은행위원회 출석.
 
 엔비디아 주가가 오늘 하락한 것은 12월 3일(목) 밤 늦게 나온 월스트리트저널(WSJ) 보도 때문입니다. OpenAI의 매출 성장이 멈췄다는 내용입니다. 이 보도로 AI에 가장 많은 돈을 쓰는 기업들이 주문한 칩 대금을 감당할 수 있느냐는 의문이 다시 커졌습니다. NVDA는 금요일 프리마켓에서 약 4% 떨어져, 목요일 종가 150.57달러에서 약 144.6달러가 됐습니다.
@@ -34,6 +36,7 @@ updated: 2026-12-07 06:40
 
 ## 출처
 
+- [Yahoo Finance — Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs](https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html)
 - [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)

@@ -4,8 +4,10 @@ description: Kenapa saham Nvidia turun hari ini? NVDA turun sekitar 4% sebelum p
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 06:40
+updated: 2026-12-07 12:30
 ---
+**Pembaruan 7 Desember, 12.30 UTC:** Nvidia turun sekitar 3–4% sebelum pembukaan Senin ke kisaran $133, setelah Citigroup memangkas target harga dari $240 menjadi $190 dengan tetap merekomendasikan beli. Analis Atif Malik menyoroti kekhawatiran tata kelola terkait laporan 10-Q yang tertunda dan kemungkinan kontrol AS yang lebih ketat atas pengiriman chip AI lewat Asia Tenggara; Citi memangkas estimasi penjualan 2028 sekitar 6–7% dan laba per saham sekitar 10%. Kontrak berjangka Nasdaq-100 turun sekitar 0,5%. Berikutnya: Huang bersaksi di Komite Intelijen DPR AS pada Selasa dan The Fed memutuskan suku bunga pada Rabu.
+
 **Pembaruan 7 Desember, 06.40 UTC:** Nvidia ditutup turun sekitar 7,8% di kisaran $138,8 pada Jumat, 4 Desember, lalu turun lagi sekitar 1% ke sekitar $137 pada malam pertama perdagangan 23 jam hari Minggu ([cara kerja sesi malam]({lang}/news/23-hour-stock-trading-starts-december-2026/)). Pada Jumat perusahaan menyatakan menunda laporan kuartalan (10-Q), kini paling lambat 9 Desember, sementara dewan menyelesaikan tinjauan independen; Nvidia mengakui «kelemahan material» dalam pengendalian internal terkait hubungan pribadi yang tidak diungkapkan para petinggi, dan menyebut hasil masa lalu tidak terpengaruh. Pada Minggu, Jaksa Agung AS Todd Blanche mengatakan kepada ABC bahwa Departemen Kehakiman tidak punya bukti kejahatan oleh Nvidia maupun Jensen Huang; penyelidikan terhadap pihak ketiga seperti Megaspeed terkait penyelundupan chip ke Tiongkok berlanjut, dan Nvidia bekerja sama. Berikutnya: Huang bersaksi di Komite Intelijen DPR AS pada Selasa, The Fed memutuskan suku bunga pada Rabu, dan Menteri Perdagangan Howard Lutnick hadir di Komite Perbankan Senat pada 17 Desember.
 
 Saham Nvidia turun hari ini karena laporan Wall Street Journal yang terbit Kamis malam, 3 Desember, bahwa pendapatan OpenAI berhenti tumbuh. Laporan itu menghidupkan lagi keraguan apakah para pembelanja AI terbesar sanggup membayar chip yang sudah mereka pesan. NVDA turun sekitar 4% di perdagangan pra-pasar Jumat, ke kisaran $144,6 dari harga penutupan Kamis $150,57.
@@ -34,6 +36,7 @@ Orang yang menaruh $10 sehari di Nvidia selama 5 tahun terakhir sudah menyetor {
 
 ## Sumber
 
+- [Yahoo Finance — Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs](https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html)
 - [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)

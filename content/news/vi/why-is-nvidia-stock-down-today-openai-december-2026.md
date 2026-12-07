@@ -4,8 +4,10 @@ description: Vì sao cổ phiếu Nvidia giảm hôm nay? Ngày 4/12, NVDA mất
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 06:40
+updated: 2026-12-07 12:30
 ---
+**Cập nhật 7/12, 12:30 UTC:** Nvidia giảm khoảng 3–4% trước giờ mở cửa thứ Hai, xuống quanh $133, sau khi Citigroup hạ giá mục tiêu từ $240 xuống $190 nhưng vẫn giữ khuyến nghị mua. Chuyên gia Atif Malik nêu lo ngại về quản trị quanh báo cáo 10-Q bị hoãn và khả năng Mỹ siết chặt hơn việc vận chuyển chip AI qua Đông Nam Á; Citi hạ dự báo doanh thu năm 2028 khoảng 6–7% và lợi nhuận trên mỗi cổ phiếu khoảng 10%. Hợp đồng tương lai Nasdaq-100 giảm khoảng 0,5%. Tiếp theo: Huang điều trần trước Ủy ban Tình báo Hạ viện hôm thứ Ba và Fed quyết định lãi suất hôm thứ Tư.
+
 **Cập nhật 7/12, 06:40 UTC:** Nvidia đóng cửa thứ Sáu 4/12 giảm khoảng 7,8%, quanh 138,8 USD, rồi giảm thêm khoảng 1% xuống quanh 137 USD trong đêm đầu tiên của giao dịch 23 giờ vào Chủ nhật ([phiên đêm hoạt động thế nào]({lang}/news/23-hour-stock-trading-starts-december-2026/)). Hôm thứ Sáu, công ty cho biết hoãn báo cáo quý (10-Q), hạn mới là 9/12, trong khi hội đồng quản trị hoàn tất cuộc rà soát độc lập; Nvidia thừa nhận có «yếu kém trọng yếu» trong kiểm soát nội bộ liên quan đến các mối quan hệ cá nhân mà lãnh đạo không khai báo, và nói kết quả trước đây không bị ảnh hưởng. Chủ nhật, Bộ trưởng Tư pháp Mỹ Todd Blanche nói với ABC rằng Bộ Tư pháp không có bằng chứng Nvidia hay Jensen Huang phạm tội; các cuộc điều tra với bên thứ ba như Megaspeed về chip buôn lậu sang Trung Quốc vẫn tiếp tục và Nvidia hợp tác. Sắp tới: thứ Ba Huang điều trần trước Ủy ban Tình báo Hạ viện, thứ Tư Fed quyết định lãi suất, và ngày 17/12 Bộ trưởng Thương mại Howard Lutnick ra trước Ủy ban Ngân hàng Thượng viện.
 
 Cổ phiếu Nvidia giảm hôm nay vì một bài báo của Wall Street Journal, đăng tối muộn thứ Năm 3/12, cho biết doanh thu của OpenAI đã ngừng tăng. Tin này khơi lại nghi ngờ liệu những bên chi tiêu lớn nhất cho AI có trả nổi tiền cho số chip đã đặt hay không. Trong phiên trước giờ mở cửa thứ Sáu, NVDA giảm khoảng 4%, xuống quanh 144,6 USD so với mức đóng cửa 150,57 USD hôm thứ Năm.
@@ -34,6 +36,7 @@ Ai bỏ 10 USD mỗi ngày vào Nvidia trong 5 năm qua đã đầu tư {{dcainv
 
 ## Nguồn
 
+- [Yahoo Finance — Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs](https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html)
 - [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)

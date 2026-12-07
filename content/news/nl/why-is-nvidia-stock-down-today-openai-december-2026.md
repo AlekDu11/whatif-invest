@@ -4,8 +4,10 @@ description: Waarom daalt het aandeel Nvidia vandaag? NVDA zakte op 4 december z
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 06:40
+updated: 2026-12-07 12:30
 ---
+**Update 7 december, 12:30 UTC:** Nvidia zakte voor de opening van maandag zo'n 3–4% naar ongeveer $133, nadat Citigroup het koersdoel verlaagde van $240 naar $190 met behoud van een koopadvies. Analist Atif Malik wees op zorgen over het bestuur rond het uitgestelde 10-Q-verslag en op waarschijnlijk strengere Amerikaanse controles op leveringen van AI-chips via Zuidoost-Azië; Citi verlaagde de omzetschatting voor 2028 met zo'n 6–7% en de winst per aandeel met zo'n 10%. De Nasdaq-100-futures stonden zo'n 0,5% lager. Volgende: Huang getuigt dinsdag voor de inlichtingencommissie van het Huis en de Fed beslist woensdag over de rente.
+
 **Update 7 december, 06:40 UTC:** Nvidia sloot vrijdag 4 december ongeveer 7,8% lager rond $138,8 en zakte in de eerste nacht van 23-uurshandel op zondag nog zo'n 1% naar ongeveer $137 ([zo werkt de nachtsessie]({lang}/news/23-hour-stock-trading-starts-december-2026/)). Vrijdag meldde het bedrijf dat het zijn kwartaalverslag (10-Q) uitstelt, nu uiterlijk 9 december, terwijl de raad van bestuur een onafhankelijk onderzoek afrondt; Nvidia erkende «materiële zwakheden» in de interne controle, verband houdend met persoonlijke relaties die topmanagers niet meldden, en zegt dat eerdere cijfers niet geraakt worden. Zondag zei de Amerikaanse minister van Justitie Todd Blanche bij ABC dat het ministerie geen bewijs heeft dat Nvidia of Jensen Huang een misdrijf pleegde; onderzoeken naar derde partijen zoals Megaspeed wegens naar China gesmokkelde chips lopen door, en Nvidia werkt mee. Hierna: Huang getuigt dinsdag voor de inlichtingencommissie van het Huis, de Fed beslist woensdag over de rente en minister van Handel Howard Lutnick verschijnt op 17 december voor de bankencommissie van de Senaat.
 
 Het aandeel Nvidia daalt vandaag door een bericht van The Wall Street Journal, laat op donderdag 3 december gepubliceerd, dat de omzet van OpenAI niet meer groeit. Daarmee kwam de twijfel terug of de grootste AI-investeerders de chips die ze hebben besteld wel kunnen betalen. NVDA zakte vrijdag voorbeurs zo'n 4%, naar ongeveer $144,6, van een slotkoers van $150,57 op donderdag.
@@ -34,6 +36,7 @@ Wie de afgelopen 5 jaar $10 per dag in Nvidia stopte, legde {{dcainv:5}} in en h
 
 ## Bronnen
 
+- [Yahoo Finance — Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs](https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html)
 - [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)

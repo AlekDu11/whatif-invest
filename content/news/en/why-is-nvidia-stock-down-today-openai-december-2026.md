@@ -4,8 +4,10 @@ description: Why is Nvidia stock down today? NVDA fell about 4% before the open 
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 06:40
+updated: 2026-12-07 12:30
 ---
+**Update December 7, 12:30 UTC:** Nvidia fell about 3–4% before Monday's US open, to roughly $133, after Citigroup cut its price target to $190 from $240 while keeping a Buy rating. Analyst Atif Malik pointed to governance worries around the delayed 10-Q and to likely tighter US controls on AI chip shipments through Southeast Asia; Citi trimmed its 2028 sales estimate by about 6–7% and its earnings-per-share forecast by about 10%. Nasdaq-100 futures were about 0.5% lower. Next: Huang testifies before the House Intelligence Committee on Tuesday and the Fed decides on rates on Wednesday.
+
 **Update December 7, 06:40 UTC:** Nvidia closed Friday, December 4, down about 7.8% at about $138.8 and slipped roughly another 1% to about $137 on the first night of 23-hour trading on Sunday ([how the night session works]({lang}/news/23-hour-stock-trading-starts-december-2026/)). On Friday the company said it would delay its quarterly report (10-Q), now due by December 9, while its board finishes an independent review; it disclosed «material weaknesses» in internal controls linked to personal relationships that senior managers did not disclose, and says past results are not affected. On Sunday Attorney General Todd Blanche told ABC the Justice Department has no evidence that Nvidia or Jensen Huang committed a crime; probes of third-party firms such as Megaspeed over chips smuggled into China continue, and Nvidia is cooperating. Next: Huang testifies before the House Intelligence Committee on Tuesday, the Fed decides on rates on Wednesday, and Commerce Secretary Howard Lutnick faces the Senate Banking Committee on December 17.
 
 Nvidia stock is down today because of a Wall Street Journal report, published late on Thursday, December 3, that OpenAI's revenue has stopped growing. That revived doubts that the biggest AI spenders can pay for the chips they have ordered. NVDA fell about 4% in premarket trading on Friday, to roughly $144.6 from Thursday's close of $150.57.
@@ -34,6 +36,7 @@ Someone who put $10 a day into Nvidia over the last 5 years has invested {{dcain
 
 ## Sources
 
+- [Yahoo Finance — Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs](https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html)
 - [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)

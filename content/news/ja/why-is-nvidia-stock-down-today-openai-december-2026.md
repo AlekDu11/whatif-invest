@@ -4,8 +4,10 @@ description: エヌビディア株はなぜ下落？12月4日、OpenAIの売上�
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 06:40
+updated: 2026-12-07 12:30
 ---
+**更新 12月7日 12:30 UTC：** シティグループが目標株価を240ドルから190ドルに引き下げた（「買い」は維持）ことを受け、エヌビディアは月曜の米市場開始前に約3〜4%安の約133ドルとなりました。アナリストのアティフ・マリク氏は、四半期報告書（10-Q）の提出遅れに伴うガバナンス上の懸念と、東南アジア経由のAIチップ出荷に対する米国の規制強化の可能性を挙げ、2028年の売上高予想を約6〜7%、1株利益予想を約10%引き下げました。ナスダック100先物は約0.5%安。今後の予定：火曜にフアン氏が下院情報委員会で証言、水曜にFRBが金利を決定します。
+
 **更新 12月7日 06:40 UTC：** エヌビディアは12月4日（金）に約7.8%下落して約138.8ドルで取引を終え、日曜夜に始まった23時間取引の初日にはさらに約1%下げて約137ドルとなりました（[夜間セッションの仕組み]({lang}/news/23-hour-stock-trading-starts-december-2026/)）。同社は金曜、取締役会による独立調査が続くため四半期報告書（10-Q）の提出を延期すると発表し、期限は12月9日となりました。幹部が開示していなかった個人的な関係に関連して内部統制に「重要な不備」があると認めましたが、過去の業績には影響しないとしています。日曜には米司法長官トッド・ブランシュ氏がABCで、司法省はエヌビディアやジェンスン・フアン氏の犯罪の証拠を持っていないと述べました。中国への半導体密輸をめぐるMegaspeedなど第三者企業への捜査は続いており、エヌビディアは協力しています。今後の予定：フアン氏は火曜に下院情報委員会で証言、水曜にFRBが金利を決定、12月17日にはラトニック商務長官が上院銀行委員会に出席します。
 
 エヌビディア（Nvidia）株が今日下落しているのは、12月3日（木）夜に公表されたウォール・ストリート・ジャーナル（WSJ）の「OpenAIの売上が伸びなくなった」という報道が原因です。AIに最も多く投資している企業が、発注した半導体の代金を本当に払えるのかという疑念が再燃しました。NVDAは金曜のプレマーケットで約4%下げ、木曜終値150.57ドルから約144.6ドルになりました。
@@ -34,6 +36,7 @@ updated: 2026-12-07 06:40
 
 ## 出典
 
+- [Yahoo Finance — Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs](https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html)
 - [Coinpedia — NVDA falls 4% premarket on OpenAI revenue stall report (citing the WSJ)](https://coinpedia.org/crypto-live-news/nvidia-stock-premarket-today-nvda-falls-4-on-openai-revenue-stall-report/)
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)
