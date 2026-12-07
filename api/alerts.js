@@ -63,10 +63,7 @@ async function brief() {
 }
 module.exports = async (req, res) => {
   const done = (c, o) => { res.statusCode = c; res.setHeader('Content-Type', 'application/json'); res.setHeader('Cache-Control', 'no-store'); res.end(JSON.stringify(o || {})) };
-  // 2026-12-08: GitHub fires the 10-minute cron only ~3×/day → Vercel Cron (vercel.json) also calls this; Vercel sends the CRON_SECRET env as a Bearer token.
-  const viaKey = (req.query || {}).key && (req.query || {}).key === process.env.ALERTS_KEY;
-  const viaCron = !!process.env.CRON_SECRET && (req.headers || {}).authorization === `Bearer ${process.env.CRON_SECRET}`;
-  if (!process.env.TG_BOT_TOKEN || !(viaKey || viaCron)) return done(403);
+  if (!process.env.TG_BOT_TOKEN || (req.query || {}).key !== process.env.ALERTS_KEY) return done(403);
   const all = (await kv([['HGETALL', 'al:items']]))[0] || [];
   const items = [];
   for (let i = 0; i < all.length; i += 2) { try { items.push(JSON.parse(all[i + 1])) } catch (e) {} }
