@@ -1,6 +1,6 @@
 ---
 title: "Coca-Cola (KO) Aktie: der Softdrink-Riese und sein Umsatz von 47,9 Mrd. $ im Jahr 2025"
-description: "Coca-Cola einfach: 47,9 Mrd. $ Umsatz 2025, über 200 Marken, 63 Jahre steigende Dividende, neuer CEO, die Risiken und was regelmäßige Käufer wissen sollten."
+description: "Coca-Cola einfach: 47,9 Mrd. $ Umsatz 2025, über 200 Marken, 64 Jahre steigende Dividende, neuer CEO, die Risiken und was regelmäßige Käufer wissen sollten."
 date: 2026-11-27
 kind: analysis
 ---
@@ -9,7 +9,7 @@ kind: analysis
 > **Das Wichtigste**
 > - Umsatz: 47,9 Mrd. $ im Jahr 2025, +2 %; organischer Umsatz (ohne Währungs- und Übernahmeeffekte) +5 %; Gewinn je Aktie 3,04 $.
 > - Im Quartal Juli bis September 2026 stieg der Umsatz um 7 % auf 13,4 Mrd. $, das Absatzvolumen in Unit Cases wuchs um 5 %, Coca-Cola Zero Sugar sogar um 16 %.
-> - Anfang 2026 hatte Coca-Cola die Dividende 63 Jahre in Folge erhöht; 2025 zahlte der Konzern 8,8 Mrd. $ Dividenden.
+> - Anfang 2026 hatte Coca-Cola die Dividende 64 Jahre in Folge erhöht; 2025 zahlte der Konzern 8,8 Mrd. $ Dividenden.
 > - Henrique Braun löste James Quincey am 31. März 2026 als CEO ab; Quincey wurde Executive Chairman.
 
 ## Womit das Unternehmen Geld verdient

@@ -1,6 +1,6 @@
 ---
 title: "Action Coca-Cola (KO) : le géant des boissons sans alcool et ses 47,9 milliards de dollars de chiffre d'affaires en 2025"
-description: "Coca-Cola simplement : 47,9 milliards $ de chiffre d'affaires en 2025, 200+ marques, 63 ans de dividende en hausse, un nouveau PDG et les risques."
+description: "Coca-Cola simplement : 47,9 milliards $ de chiffre d'affaires en 2025, 200+ marques, 64 ans de dividende en hausse, un nouveau PDG et les risques."
 date: 2026-11-27
 kind: analysis
 ---
@@ -9,7 +9,7 @@ kind: analysis
 > **À retenir**
 > - Chiffre d'affaires : 47,9 milliards de dollars en 2025, +2 % ; chiffre d'affaires organique (hors effets de change et opérations) +5 % ; bénéfice par action 3,04 $.
 > - Au trimestre juillet–septembre 2026, le chiffre d'affaires a progressé de 7 % à 13,4 milliards de dollars et les volumes (caisses unitaires) de 5 %, dont +16 % pour Coca-Cola Zero Sugar.
-> - Début 2026, Coca-Cola avait augmenté son dividende 63 années de suite et a versé 8,8 milliards de dollars de dividendes en 2025.
+> - Début 2026, Coca-Cola avait augmenté son dividende 64 années de suite et a versé 8,8 milliards de dollars de dividendes en 2025.
 > - Henrique Braun a remplacé James Quincey au poste de PDG le 31 mars 2026 ; Quincey est devenu président exécutif du conseil.
 
 ## Comment elle gagne de l'argent

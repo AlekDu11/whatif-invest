@@ -1,6 +1,6 @@
 ---
 title: "Coca-Cola (KO) hissesi: alkolsüz içecek devi ve 2025'teki 47,9 milyar dolarlık geliri"
-description: "Coca-Cola sade dille: 2025'te 47,9 milyar dolar gelir, 200'den fazla marka, 63 yıldır artan temettü, yeni CEO, riskler ve düzenli alım yapanlar için notlar."
+description: "Coca-Cola sade dille: 2025'te 47,9 milyar dolar gelir, 200'den fazla marka, 64 yıldır artan temettü, yeni CEO, riskler ve düzenli alım yapanlar için notlar."
 date: 2026-11-27
 kind: analysis
 ---
@@ -9,7 +9,7 @@ kind: analysis
 > **Öne çıkanlar**
 > - Gelir: 2025'te 47,9 milyar dolar, %2 artış; organik gelir (kur etkisi ve satın almalar hariç) %5 arttı; hisse başına kâr 3,04 dolar.
 > - Temmuz–Eylül 2026 çeyreğinde gelir %7 artışla 13,4 milyar dolara çıktı, birim kasa hacmi %5 büyüdü; Coca-Cola Zero Sugar %16 arttı.
-> - Coca-Cola 2026 başına kadar temettüsünü 63 yıl üst üste artırdı ve 2025'te 8,8 milyar dolar temettü ödedi.
+> - Coca-Cola 2026 başına kadar temettüsünü 64 yıl üst üste artırdı ve 2025'te 8,8 milyar dolar temettü ödedi.
 > - Henrique Braun, 31 Mart 2026'da CEO olarak James Quincey'nin yerini aldı; Quincey icra kurulu başkanı oldu.
 
 ## Nasıl para kazanıyor

@@ -1,6 +1,6 @@
 ---
 title: "Coca-Cola (KO) aandeel: de frisdrankgigant en zijn omzet van $47,9 miljard in 2025"
-description: "Coca-Cola eenvoudig: $47,9 miljard omzet in 2025, 200+ merken, 63 jaar stijgend dividend, een nieuwe CEO, de risico's en wat vaste kopers moeten weten."
+description: "Coca-Cola eenvoudig: $47,9 miljard omzet in 2025, 200+ merken, 64 jaar stijgend dividend, een nieuwe CEO, de risico's en wat vaste kopers moeten weten."
 date: 2026-11-27
 kind: analysis
 ---
@@ -9,7 +9,7 @@ kind: analysis
 > **Belangrijkste punten**
 > - Omzet: $47,9 miljard in 2025, +2%; organische omzet (zonder valuta-effecten en overnames) +5%; winst per aandeel $3,04.
 > - In het kwartaal juli–september 2026 steeg de omzet met 7% tot $13,4 miljard en groeide het volume (unit cases) met 5%, met Coca-Cola Zero Sugar 16% hoger.
-> - Begin 2026 had Coca-Cola zijn dividend 63 jaar op rij verhoogd, en in 2025 keerde het $8,8 miljard aan dividend uit.
+> - Begin 2026 had Coca-Cola zijn dividend 64 jaar op rij verhoogd, en in 2025 keerde het $8,8 miljard aan dividend uit.
 > - Henrique Braun volgde James Quincey op 31 maart 2026 op als CEO; Quincey werd uitvoerend voorzitter.
 
 ## Hoe het geld verdient

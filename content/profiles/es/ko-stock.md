@@ -1,6 +1,6 @@
 ---
 title: "Acciones de Coca-Cola (KO): el gigante de los refrescos y sus 47.900 millones de ingresos en 2025"
-description: "Coca-Cola fácil: 47.900 millones de dólares de ingresos en 2025, más de 200 marcas, 63 años subiendo el dividendo, nuevo CEO, riesgos y qué saber si compras."
+description: "Coca-Cola fácil: 47.900 millones de dólares de ingresos en 2025, más de 200 marcas, 64 años subiendo el dividendo, nuevo CEO, riesgos y qué saber si compras."
 date: 2026-11-27
 kind: analysis
 ---
@@ -9,7 +9,7 @@ kind: analysis
 > **Lo esencial**
 > - Ingresos: 47.900 millones de dólares en 2025, +2%; ingresos orgánicos (sin divisas ni operaciones corporativas) +5%; beneficio por acción de 3,04 $.
 > - En el trimestre de julio a septiembre de 2026 los ingresos subieron un 7%, hasta 13.400 millones, y el volumen en cajas unitarias creció un 5%, con Coca-Cola Zero Sugar un 16% arriba.
-> - A principios de 2026 Coca-Cola llevaba 63 años seguidos subiendo su dividendo, y en 2025 pagó 8.800 millones en dividendos.
+> - A principios de 2026 Coca-Cola llevaba 64 años seguidos subiendo su dividendo, y en 2025 pagó 8.800 millones en dividendos.
 > - Henrique Braun sustituyó a James Quincey como CEO el 31 de marzo de 2026; Quincey pasó a ser presidente ejecutivo.
 
 ## Cómo gana dinero

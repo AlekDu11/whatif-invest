@@ -1,6 +1,6 @@
 ---
 title: "Akcje Coca-Cola (KO): gigant napojów bezalkoholowych i jego 47,9 mld $ przychodu w 2025 roku"
-description: "Coca-Cola prostym językiem: 47,9 mld $ przychodu w 2025 roku, ponad 200 marek, 63 lata rosnącej dywidendy, nowy prezes, ryzyka i co wiedzieć przy zakupach."
+description: "Coca-Cola prostym językiem: 47,9 mld $ przychodu w 2025 roku, ponad 200 marek, 64 lata rosnącej dywidendy, nowy prezes, ryzyka i co wiedzieć przy zakupach."
 date: 2026-11-27
 kind: analysis
 ---
@@ -9,7 +9,7 @@ kind: analysis
 > **Najważniejsze**
 > - Przychody: 47,9 mld $ w 2025 roku, +2%; przychody organiczne (bez wpływu walut i transakcji) +5%; zysk na akcję 3,04 $.
 > - W kwartale lipiec–wrzesień 2026 roku przychody wzrosły o 7% do 13,4 mld $, wolumen sprzedaży w skrzynkach jednostkowych o 5%, a Coca-Cola Zero Sugar o 16%.
-> - Na początku 2026 roku Coca-Cola podnosiła dywidendę od 63 lat z rzędu, a w 2025 roku wypłaciła 8,8 mld $ dywidend.
+> - Na początku 2026 roku Coca-Cola podnosiła dywidendę od 64 lat z rzędu, a w 2025 roku wypłaciła 8,8 mld $ dywidend.
 > - 31 marca 2026 roku Henrique Braun zastąpił Jamesa Quinceya na stanowisku CEO; Quincey został prezesem wykonawczym rady dyrektorów.
 
 ## Jak zarabia

@@ -1,6 +1,6 @@
 ---
 title: Coca-Cola (KO) stock: the soft-drink giant and its $47.9 billion 2025
-description: Coca-Cola in plain language: $47.9 billion of revenue in 2025, 200+ brands, 63 years of dividend raises, a new CEO, the risks and what buyers should know.
+description: Coca-Cola in plain language: $47.9 billion of revenue in 2025, 200+ brands, 64 years of dividend raises, a new CEO, the risks and what buyers should know.
 date: 2026-11-27
 kind: analysis
 ---
@@ -9,7 +9,7 @@ kind: analysis
 > **Key takeaways**
 > - Revenue: $47.9 billion in 2025, +2%; organic revenue (without currency and deals) +5%; earnings per share $3.04.
 > - In the July–September 2026 quarter revenue rose 7% to $13.4 billion and unit case volume grew 5%, with Coca-Cola Zero Sugar up 16%.
-> - Coca-Cola had raised its dividend for 63 years in a row by early 2026 and paid $8.8 billion of dividends in 2025.
+> - Coca-Cola had raised its dividend for 64 years in a row by early 2026 and paid $8.8 billion of dividends in 2025.
 > - Henrique Braun replaced James Quincey as CEO on 31 March 2026; Quincey became executive chairman.
 
 ## How it makes money

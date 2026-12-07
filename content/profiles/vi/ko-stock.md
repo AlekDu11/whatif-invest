@@ -1,6 +1,6 @@
 ---
 title: "Cổ phiếu Coca-Cola (KO): gã khổng lồ nước giải khát và doanh thu 47,9 tỷ USD năm 2025"
-description: "Coca-Cola dễ hiểu: doanh thu 47,9 tỷ USD năm 2025, hơn 200 thương hiệu, 63 năm tăng cổ tức, CEO mới, các rủi ro và điều người mua định kỳ cần biết."
+description: "Coca-Cola dễ hiểu: doanh thu 47,9 tỷ USD năm 2025, hơn 200 thương hiệu, 64 năm tăng cổ tức, CEO mới, các rủi ro và điều người mua định kỳ cần biết."
 date: 2026-11-27
 kind: analysis
 ---
@@ -9,7 +9,7 @@ kind: analysis
 > **Điểm chính**
 > - Doanh thu: 47,9 tỷ USD năm 2025, +2%; doanh thu hữu cơ (không tính tỷ giá và thương vụ) +5%; lợi nhuận trên mỗi cổ phiếu 3,04 USD.
 > - Trong quý tháng 7–9/2026, doanh thu tăng 7% lên 13,4 tỷ USD và sản lượng (unit case) tăng 5%, trong đó Coca-Cola Zero Sugar tăng 16%.
-> - Tính đến đầu năm 2026, Coca-Cola đã tăng cổ tức 63 năm liên tiếp và chi trả 8,8 tỷ USD cổ tức trong năm 2025.
+> - Tính đến đầu năm 2026, Coca-Cola đã tăng cổ tức 64 năm liên tiếp và chi trả 8,8 tỷ USD cổ tức trong năm 2025.
 > - Henrique Braun thay James Quincey làm CEO từ ngày 31/3/2026; Quincey trở thành chủ tịch điều hành.
 
 ## Coca-Cola kiếm tiền thế nào

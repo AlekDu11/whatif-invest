@@ -1,6 +1,6 @@
 ---
 title: "Coca-Cola (KO) stock: ang higante ng softdrinks at ang $47.9 bilyong kita nito noong 2025"
-description: "Coca-Cola sa madaling salita: $47.9 bilyong kita noong 2025, 200+ brand, 63 taon ng tumataas na dibidendo, bagong CEO, mga panganib at ang dapat malaman."
+description: "Coca-Cola sa madaling salita: $47.9 bilyong kita noong 2025, 200+ brand, 64 taon ng tumataas na dibidendo, bagong CEO, mga panganib at ang dapat malaman."
 date: 2026-11-27
 kind: analysis
 ---
@@ -9,7 +9,7 @@ Mas marami pa sa Coke ang ibinebenta ng **Coca-Cola**: Sprite, Fanta, Coca-Cola 
 > **Mahahalagang punto**
 > - Kita: $47.9 bilyon noong 2025, +2%; organic na kita (walang epekto ng palitan ng pera at mga deal) +5%; kita kada share $3.04.
 > - Sa quarter ng Hulyo–Setyembre 2026, tumaas nang 7% ang kita sa $13.4 bilyon at lumago nang 5% ang unit case volume, at tumaas nang 16% ang Coca-Cola Zero Sugar.
-> - Pagsapit ng unang bahagi ng 2026, 63 taon nang sunod-sunod na itinaas ng Coca-Cola ang dibidendo nito, at nagbayad ito ng $8.8 bilyong dibidendo noong 2025.
+> - Pagsapit ng unang bahagi ng 2026, 64 taon nang sunod-sunod na itinaas ng Coca-Cola ang dibidendo nito, at nagbayad ito ng $8.8 bilyong dibidendo noong 2025.
 > - Pinalitan ni Henrique Braun si James Quincey bilang CEO noong 31 Marso 2026; naging executive chairman si Quincey.
 
 ## Paano ito kumikita

@@ -1,6 +1,6 @@
 ---
 title: "Azioni Coca-Cola (KO): il gigante delle bibite e i suoi 47,9 miliardi di ricavi nel 2025"
-description: "Coca-Cola semplice: 47,9 miliardi di $ di ricavi nel 2025, oltre 200 marchi, 63 anni di dividendo in crescita, un nuovo CEO, i rischi e cosa sapere."
+description: "Coca-Cola semplice: 47,9 miliardi di $ di ricavi nel 2025, oltre 200 marchi, 64 anni di dividendo in crescita, un nuovo CEO, i rischi e cosa sapere."
 date: 2026-11-27
 kind: analysis
 ---
@@ -9,7 +9,7 @@ kind: analysis
 > **In sintesi**
 > - Ricavi: 47,9 miliardi di dollari nel 2025, +2%; ricavi organici (senza effetto cambi e operazioni straordinarie) +5%; utile per azione 3,04 $.
 > - Nel trimestre luglio–settembre 2026 i ricavi sono saliti del 7% a 13,4 miliardi di dollari e i volumi (unit case) sono cresciuti del 5%, con Coca-Cola Zero Sugar a +16%.
-> - A inizio 2026 Coca-Cola aveva aumentato il dividendo per 63 anni di fila e nel 2025 ha pagato 8,8 miliardi di dollari di dividendi.
+> - A inizio 2026 Coca-Cola aveva aumentato il dividendo per 64 anni di fila e nel 2025 ha pagato 8,8 miliardi di dollari di dividendi.
 > - Il 31 marzo 2026 Henrique Braun ha sostituito James Quincey come CEO; Quincey è diventato presidente esecutivo.
 
 ## Come guadagna

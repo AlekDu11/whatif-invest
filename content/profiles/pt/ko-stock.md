@@ -1,6 +1,6 @@
 ---
 title: "Ações da Coca-Cola (KO): a gigante dos refrigerantes e sua receita de US$ 47,9 bilhões em 2025"
-description: "Coca-Cola simples: receita de US$ 47,9 bilhões em 2025, mais de 200 marcas, 63 anos de dividendo em alta, novo CEO, riscos e o que saber se você compra sempre."
+description: "Coca-Cola simples: receita de US$ 47,9 bilhões em 2025, mais de 200 marcas, 64 anos de dividendo em alta, novo CEO, riscos e o que saber se você compra sempre."
 date: 2026-11-27
 kind: analysis
 ---
@@ -9,7 +9,7 @@ A **Coca-Cola** vende muito mais do que Coca: Sprite, Fanta, Coca-Cola Zero Suga
 > **O essencial**
 > - Receita: US$ 47,9 bilhões em 2025, +2%; receita orgânica (sem câmbio e aquisições) +5%; lucro por ação de US$ 3,04.
 > - No trimestre de julho a setembro de 2026 a receita subiu 7%, para US$ 13,4 bilhões, e o volume em caixas unitárias cresceu 5%, com a Coca-Cola Zero Sugar em alta de 16%.
-> - No início de 2026 a Coca-Cola tinha aumentado o dividendo por 63 anos seguidos, e em 2025 pagou US$ 8,8 bilhões em dividendos.
+> - No início de 2026 a Coca-Cola tinha aumentado o dividendo por 64 anos seguidos, e em 2025 pagou US$ 8,8 bilhões em dividendos.
 > - Henrique Braun substituiu James Quincey como CEO em 31 de março de 2026; Quincey virou presidente executivo do conselho.
 
 ## Como ganha dinheiro

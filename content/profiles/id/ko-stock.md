@@ -1,6 +1,6 @@
 ---
 title: "Saham Coca-Cola (KO): raksasa minuman ringan dan pendapatannya $47,9 miliar pada 2025"
-description: "Coca-Cola sederhana: pendapatan $47,9 miliar pada 2025, 200+ merek, dividen naik 63 tahun berturut-turut, CEO baru, risiko dan hal penting bagi pembeli rutin."
+description: "Coca-Cola sederhana: pendapatan $47,9 miliar pada 2025, 200+ merek, dividen naik 64 tahun berturut-turut, CEO baru, risiko dan hal penting bagi pembeli rutin."
 date: 2026-11-27
 kind: analysis
 ---
@@ -9,7 +9,7 @@ kind: analysis
 > **Poin penting**
 > - Pendapatan: $47,9 miliar pada 2025, naik 2%; pendapatan organik (tanpa efek kurs dan akuisisi) naik 5%; laba per saham $3,04.
 > - Pada kuartal Juli–September 2026 pendapatan naik 7% menjadi $13,4 miliar dan volume unit case tumbuh 5%, dengan Coca-Cola Zero Sugar naik 16%.
-> - Hingga awal 2026 Coca-Cola telah menaikkan dividennya 63 tahun berturut-turut dan membayar dividen $8,8 miliar pada 2025.
+> - Hingga awal 2026 Coca-Cola telah menaikkan dividennya 64 tahun berturut-turut dan membayar dividen $8,8 miliar pada 2025.
 > - Henrique Braun menggantikan James Quincey sebagai CEO pada 31 Maret 2026; Quincey menjadi ketua eksekutif.
 
 ## Cara menghasilkan uang
