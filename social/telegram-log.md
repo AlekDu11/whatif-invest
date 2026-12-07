@@ -68,3 +68,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-05 20:37 | 📰 Best of the day | auto: article "Stop-loss and take-profit: how to set them, step by step" (backup bot) | whatifstack.com/en/blog/stop-loss-and-take-profit/ | |
 | 2026-12-06 14:29 | 💵 $10 a day | auto: 5 years of $10/day: AMD +247%, Broadcom +203%, TSMC +171% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-06 20:28 | 📰 Best of the day | auto: article "Futures and perpetual contracts explained simply" (backup bot) | whatifstack.com/en/blog/futures-and-perpetual-contracts/ | |
+| 2026-12-07 14:47 | 💵 $10 a day | auto: 5 years of $10/day: XRP +14.0%, BNB +10.2%, Cardano −64.7% (backup bot) | whatifstack.com/en/compare/ | |
