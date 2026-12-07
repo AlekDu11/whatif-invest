@@ -2,10 +2,12 @@
 title: Vì sao bitcoin giảm mạnh hôm nay? BTC về 40.800 USD vì lo ngại lượng tử và tin đồn OpenAI
 description: Vì sao bitcoin giảm mạnh hôm nay? Ngày 4–5/12 BTC rơi về khoảng 40.800 USD, thấp nhất từ tháng 1/2024, do lo ngại lượng tử và một tin đồn về OpenAI đã bị bác bỏ.
 date: 2026-12-03 12:20
-updated: 2026-12-06 18:30
+updated: 2026-12-07 06:40
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Cập nhật 7/12, 06:40 UTC:** đà hồi phục giữ được qua đêm. Bitcoin giao dịch quanh 46.400 USD lúc nửa đêm UTC và chạm khoảng 47.800–48.000 USD lúc 05:30 UTC thứ Hai, cao hơn khoảng 9% so với 24 giờ trước và khoảng 17% so với đáy thứ Bảy gần 40.800 USD. Ether quanh 1.470 USD và toàn bộ thị trường crypto tăng khoảng 5% lên khoảng 1.810 tỷ USD; memecoin dẫn đầu với mức tăng khoảng 7%. Nỗi sợ chưa qua: chỉ số Sợ hãi & Tham lam vẫn khoảng 8/100, và Starknet (STRK), đồng tăng mạnh nhờ cơn hoảng loạn lượng tử với khoảng 88% trong tuần, đã giảm khoảng 22% trong một ngày. Từ tối Chủ nhật, cổ phiếu Mỹ cũng giao dịch 23 giờ mỗi ngày, nên người chơi crypto có thể theo dõi Nvidia và Nasdaq ban đêm — đọc [khi nào giao dịch cổ phiếu 23 giờ bắt đầu]({lang}/news/23-hour-stock-trading-starts-december-2026/). Sắp tới: dòng tiền ETF giao ngay hôm thứ Hai, quyết định của Fed thứ Tư lúc 19:00 UTC ([Fed có tăng lãi suất không?]({lang}/news/will-the-fed-raise-rates-december-2026/)) và lạm phát tháng 11 vào thứ Năm.
+
 **Cập nhật 6/12, 18:30 UTC:** bitcoin bật tăng mạnh hôm Chủ nhật. Giá quay lại trên 47.000 USD vào khoảng 12:45 UTC — cao hơn khoảng 15% so với đáy thứ Bảy gần 40.800 USD — khi khoảng 115 triệu USD lệnh đặt cược giảm giá bị thanh lý trong 15 phút (Crypto Briefing) và khoảng 174 triệu USD trong bốn giờ. Ether tăng khoảng 10% lên khoảng 1.450 USD, Solana tăng khoảng 11%. Chỉ số Fear & Greed vẫn ở khoảng 8/100, «sợ hãi tột độ», nên đây giống một đợt short squeeze hơn là sự thay đổi tâm lý. Nỗi lo lượng tử và AI cũng lan tới các ứng dụng Ethereum: Ethereum Foundation cho biết mật mã BN254 không còn an toàn và kêu gọi người dùng Tornado Cash rút tiền, còn ETH trong ví thông thường không cần làm gì — đọc [Ethereum có an toàn không?]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/). Tiếp theo: dòng tiền ETF spot Mỹ vào thứ Hai và quyết định lãi suất của Fed ngày 9/12.
 
 **Cập nhật 6/12, 06:55 UTC:** cuối tuần không có cú sốc mới, nhưng cũng không có đợt hồi phục thực sự. Bitcoin lập đáy mới khoảng 40.830 USD trên Binance lúc 13:09 UTC thứ Bảy — thấp nhất từ tháng 1/2024 — và giao dịch quanh 44.000 USD sáng Chủ nhật, thấp hơn khoảng 27% so với một tuần trước. Thứ Sáu, bitcoin đóng cửa quanh 45.300 USD, lần đầu tiên kể từ tháng 1/2023 nằm dưới «giá thực hiện» (realised price — giá trung bình tại lần di chuyển cuối của mọi bitcoin, khoảng 52.000–53.000 USD). Người nắm giữ bán lỗ khoảng 5 tỷ USD hôm thứ Sáu và 4 tỷ USD hôm thứ Năm — hai ngày lớn nhất trong dữ liệu của Glassnode. Tác giả «Cha giàu, cha nghèo» Robert Kiyosaki nói đã bán toàn bộ crypto: [Kiyosaki có bán bitcoin không?]({lang}/news/kiyosaki-sells-all-crypto-december-2026/). Fidelity vẫn nộp hồ sơ quỹ crypto mới: [Fidelity nộp hồ sơ ETF NEAR và Hyperliquid]({lang}/news/fidelity-files-near-hyperliquid-etfs-december-2026/). Chỉ số Fear & Greed ở khoảng 8/100, «cực kỳ sợ hãi» — xem [trang Fear & Greed]({lang}/fear-and-greed/) của chúng tôi. Tiếp theo: dòng tiền ETF giao ngay Mỹ hôm thứ Hai và quyết định lãi suất của Fed ngày 9/12.
@@ -71,5 +73,7 @@ Ai bỏ 10 USD mỗi ngày vào bitcoin trong 5 năm đã đầu tư {{dcainv:5}
 - [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
 - [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 - [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
+- [KuCoin — Crypto daily market report, December 7, 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-7-2026)
+- [ChainCatcher — Bitcoin rebounds to 8,000](https://www.chaincatcher.com/en/article/2310888)
 
 *Không phải lời khuyên đầu tư.*

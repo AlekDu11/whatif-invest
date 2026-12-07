@@ -2,10 +2,12 @@
 title: 비트코인 폭락 이유는? BTC 4만800달러까지 급락…양자 공포와 OpenAI 루머
 description: 비트코인 폭락 이유는? 12월 4~5일 BTC가 양자 공포와 부인된 OpenAI 루머 속에 약 4만800달러까지 떨어져 2024년 1월 이후 최저를 기록했다.
 date: 2026-12-03 12:20
-updated: 2026-12-06 18:30
+updated: 2026-12-07 06:40
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**업데이트 12월 7일 06:40 UTC:** 반등은 밤사이에도 이어졌습니다. 비트코인은 UTC 자정 무렵 약 4만 6400달러에 거래됐고 월요일 05:30 UTC까지 약 4만 7800~4만 8000달러에 닿아, 24시간 전보다 약 9%, 토요일 저점(약 4만 800달러)보다 약 17% 높아졌습니다. 이더리움은 약 1470달러였고 전체 암호화폐 시장은 약 5% 커져 약 1조 8100억 달러가 됐으며, 밈코인이 약 7% 오르며 상승을 이끌었습니다. 공포는 여전합니다. 공포·탐욕 지수는 아직 100점 중 약 8이고, 양자 공포 속에 한 주 약 88% 올랐던 스타크넷(STRK)은 하루 만에 약 22% 떨어졌습니다. 일요일 밤부터 미국 주식도 하루 23시간 거래되므로 암호화폐 투자자도 밤에 엔비디아와 나스닥을 지켜볼 수 있습니다 — [미국 주식 23시간 거래 언제부터?]({lang}/news/23-hour-stock-trading-starts-december-2026/). 다음 일정: 월요일 미국 현물 ETF 자금 흐름, 수요일 19:00 UTC 연준 결정([연준은 금리를 올릴까?]({lang}/news/will-the-fed-raise-rates-december-2026/)), 목요일 11월 물가.
+
 **12월 6일 18:30 UTC 업데이트:** 비트코인이 일요일에 강하게 반등했다. 12:45 UTC 무렵 다시 47,000달러 위로 올라섰는데, 토요일 저점(약 40,800달러)보다 약 15% 높은 수준이다. 이 과정에서 하락에 건 베팅 약 1억 1,500만 달러가 15분 만에 청산됐고(Crypto Briefing), 4시간 동안으로 보면 약 1억 7,400만 달러에 달했다. 이더는 약 10% 올라 약 1,450달러, 솔라나는 약 11% 올랐다. 다만 공포·탐욕 지수는 여전히 100점 만점에 약 8, '극단적 공포'여서 분위기 전환이라기보다는 숏 스퀴즈로 보인다. 양자·AI 공포는 이더리움 앱에도 번졌다. Ethereum Foundation은 BN254 암호 기술이 안전하지 않다며 Tornado Cash 사용자에게 출금을 권고했고, 일반 지갑에 있는 ETH는 아무 조치가 필요 없다고 밝혔다: [이더리움 안전한가?]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/). 다음 관심사는 월요일 미국 현물 ETF 자금 흐름과 12월 9일 연준 금리 결정이다.
 
 **12월 6일 06:55 UTC 업데이트:** 주말 동안 새로운 충격은 없었지만 제대로 된 반등도 없었다. 비트코인은 토요일 13:09 UTC 바이낸스에서 약 40,830달러로 새 저점을 찍었고(2024년 1월 이후 최저), 일요일 새벽에는 44,000달러 부근에서 거래돼 일주일 전보다 약 27% 낮다. 금요일에는 약 45,300달러로 마감해 2023년 1월 이후 처음으로 '실현 가격'(모든 비트코인이 마지막으로 이동한 평균 가격, 약 52,000~53,000달러) 아래로 내려갔다. 보유자들은 금요일 약 50억 달러, 목요일 약 40억 달러의 손실을 보며 팔았는데, Glassnode 데이터상 가장 큰 이틀이다. 『부자 아빠 가난한 아빠』 저자 로버트 기요사키는 암호화폐를 모두 팔았다고 밝혔다: [기요사키는 비트코인을 팔았을까?]({lang}/news/kiyosaki-sells-all-crypto-december-2026/). 그래도 피델리티는 새 암호화폐 펀드를 신청했다: [피델리티, 니어·하이퍼리퀴드 ETF 신청]({lang}/news/fidelity-files-near-hyperliquid-etfs-december-2026/). 공포·탐욕 지수는 100점 만점에 약 8로 '극단적 공포' 상태다. [공포·탐욕 지수 페이지]({lang}/fear-and-greed/)를 참고하라. 다음 관심사는 월요일 미국 현물 ETF 자금 흐름과 12월 9일 연준 금리 결정이다.
@@ -71,5 +73,7 @@ assets: btc, eth
 - [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
 - [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 - [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
+- [KuCoin — Crypto daily market report, December 7, 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-7-2026)
+- [ChainCatcher — Bitcoin rebounds to 8,000](https://www.chaincatcher.com/en/article/2310888)
 
 *투자 조언이 아닙니다.*

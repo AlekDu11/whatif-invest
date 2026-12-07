@@ -2,10 +2,12 @@
 title: 比特币今天为什么暴跌？量子恐慌叠加OpenAI传闻，BTC跌至40800美元
 description: 比特币今天为什么暴跌？12月4日至5日，在量子恐慌和已被否认的OpenAI传闻冲击下，BTC跌至约40800美元，创2024年1月以来新低。
 date: 2026-12-03 12:20
-updated: 2026-12-06 18:30
+updated: 2026-12-07 06:40
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**更新 12月7日 06:40 UTC：** 反弹在夜间得以延续。比特币在UTC午夜约为46,400美元，周一05:30 UTC前后触及约47,800–48,000美元，较24小时前上涨约9%，较周六约40,800美元的低点高出约17%。以太坊约1,470美元，加密货币总市值上涨约5%，至约1.81万亿美元，其中Meme币领涨约7%。恐慌尚未散去：恐惧与贪婪指数仍在100分中的8分左右；在量子恐慌中一周上涨约88%的Starknet（STRK）一天内下跌约22%。自周日晚起美股也可每天交易23小时，加密交易者如今能在夜间关注英伟达和纳斯达克——阅读[美股23小时交易什么时候开始]({lang}/news/23-hour-stock-trading-starts-december-2026/)。接下来：周一美国现货ETF资金流向、周三19:00 UTC美联储利率决定（[美联储会加息吗？]({lang}/news/will-the-fed-raise-rates-december-2026/)）以及周四公布的11月通胀数据。
+
 **12月6日 18:30 UTC 更新：** 比特币周日强劲反弹。12:45 UTC左右重新站上47,000美元，比周六约40,800美元的低点高出约15%；期间约1.15亿美元的看跌押注在15分钟内被清算（Crypto Briefing），四小时内约1.74亿美元。以太币上涨约10%至约1,450美元，Solana上涨约11%。恐惧与贪婪指数仍约为8（满分100），处于“极度恐惧”，因此这更像是一次轧空，而不是情绪转向。量子与AI恐慌也波及以太坊应用：Ethereum Foundation表示BN254密码学已不安全，呼吁Tornado Cash用户取回资金，而普通钱包里的ETH无需任何操作——阅读[以太坊安全吗？]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/)。接下来关注周一的美国现货ETF资金流向，以及美联储12月9日的利率决议。
 
 **12月6日 06:55 UTC 更新：** 周末没有出现新的冲击，但也没有真正反弹。比特币周六13:09 UTC在币安创下约40,830美元的新低，为2024年1月以来最低；周日早盘在44,000美元附近交易，比一周前低约27%。周五收盘约45,300美元，自2023年1月以来首次跌破“实现价格”（所有比特币最后一次转移时的平均价格，约52,000–53,000美元）。持有者周五亏损卖出约50亿美元、周四约40亿美元，是Glassnode数据中最大的两天。《富爸爸穷爸爸》作者罗伯特·清崎称已卖出全部加密货币：[清崎卖出比特币了吗？]({lang}/news/kiyosaki-sells-all-crypto-december-2026/)。富达仍然申请了新的加密基金：[富达申请NEAR和Hyperliquid ETF]({lang}/news/fidelity-files-near-hyperliquid-etfs-december-2026/)。恐惧与贪婪指数约为8（满分100），处于“极度恐惧”——见我们的[恐惧与贪婪指数页面]({lang}/fear-and-greed/)。接下来关注周一的美国现货ETF资金流向，以及美联储12月9日的利率决议。
@@ -71,5 +73,7 @@ assets: btc, eth
 - [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
 - [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 - [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
+- [KuCoin — Crypto daily market report, December 7, 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-7-2026)
+- [ChainCatcher — Bitcoin rebounds to 8,000](https://www.chaincatcher.com/en/article/2310888)
 
 *不构成投资建议。*

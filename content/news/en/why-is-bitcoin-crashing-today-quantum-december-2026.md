@@ -2,10 +2,12 @@
 title: Why is bitcoin crashing today? BTC hits $40,800 on quantum fears and an OpenAI rumour
 description: Why is bitcoin crashing today? BTC fell to about $40,800 on December 4–5, its lowest since January 2024, on quantum fears and a denied OpenAI rumour.
 date: 2026-12-03 12:20
-updated: 2026-12-06 18:30
+updated: 2026-12-07 06:40
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update December 7, 06:40 UTC:** the rebound held overnight. Bitcoin traded near $46,400 at midnight UTC and touched about $47,800–48,000 by 05:30 UTC on Monday, about 9% higher than 24 hours earlier and roughly 17% above Saturday's low near $40,800. Ether was near $1,470 and the whole crypto market grew about 5% to roughly $1.81 trillion; meme coins led with a gain of about 7%. Fear has not gone away: the Fear & Greed index still reads about 8 out of 100, and Starknet (STRK), a winner of the quantum scare with a gain of about 88% over the week, fell about 22% in a day. From Sunday night US stocks also trade 23 hours a day, so crypto traders can now watch Nvidia and the Nasdaq at night — see [when 23-hour stock trading starts]({lang}/news/23-hour-stock-trading-starts-december-2026/). Next: US spot ETF flows on Monday, the Fed's decision on Wednesday at 19:00 UTC ([will the Fed raise rates?]({lang}/news/will-the-fed-raise-rates-december-2026/)) and November inflation on Thursday.
+
 **Update December 6, 18:30 UTC:** bitcoin bounced hard on Sunday. It climbed back above $47,000 around 12:45 UTC — about 15% above Saturday's low near $40,800 — as about $115 million of bets on a fall were wiped out in 15 minutes (Crypto Briefing) and about $174 million in four hours. Ether rose about 10% to roughly $1,450 and Solana about 11%. The Fear & Greed index still read about 8 out of 100, «extreme fear», so this looks like a short squeeze rather than a change of mood. The quantum and AI scare also reached Ethereum apps: the Ethereum Foundation said the BN254 cryptography is insecure and told Tornado Cash users to withdraw, while ETH in ordinary wallets needs no action — read [is Ethereum safe?]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/). Next: US spot ETF flows on Monday and the Fed's rate decision on December 9.
 
 **Update December 6, 06:55 UTC:** the weekend brought no new shock, but no real rebound either. Bitcoin set a fresh low of about $40,830 on Binance at 13:09 UTC on Saturday — its lowest since January 2024 — and traded near $44,000 early on Sunday, about 27% lower than a week ago. On Friday it closed at about $45,300, below its «realised price» (the average price at which all bitcoins last moved, about $52,000–53,000) for the first time since January 2023. Holders sold at a loss of about $5 billion on Friday and $4 billion on Thursday — the biggest two days in Glassnode's data. «Rich Dad Poor Dad» author Robert Kiyosaki said he had sold all his crypto: [did Kiyosaki sell his bitcoin?]({lang}/news/kiyosaki-sells-all-crypto-december-2026/). Fidelity still filed for new crypto funds: [Fidelity files for NEAR and Hyperliquid ETFs]({lang}/news/fidelity-files-near-hyperliquid-etfs-december-2026/). The Fear & Greed index sits at about 8 out of 100, «extreme fear» — see our [Fear & Greed page]({lang}/fear-and-greed/). Next: US spot ETF flows on Monday and the Fed's rate decision on December 9.
@@ -72,5 +74,7 @@ Someone who put $10 a day into bitcoin for 5 years has invested {{dcainv:5}} and
 - [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
 - [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 - [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
+- [KuCoin — Crypto daily market report, December 7, 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-7-2026)
+- [ChainCatcher — Bitcoin rebounds to 8,000](https://www.chaincatcher.com/en/article/2310888)
 
 *Not investment advice.*

@@ -2,10 +2,12 @@
 title: बिटकॉइन आज क्यों गिर रहा है? क्वांटम डर और OpenAI अफवाह से BTC $40,800 तक लुढ़का
 description: बिटकॉइन आज क्यों गिर रहा है? 4–5 दिसंबर को BTC करीब $40,800 तक गिरा, जनवरी 2024 के बाद सबसे नीचे — क्वांटम डर और OpenAI की खंडित अफवाह के बाद।
 date: 2026-12-03 12:20
-updated: 2026-12-06 18:30
+updated: 2026-12-07 06:40
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**अपडेट 7 दिसंबर, 06:40 UTC:** रात भर उछाल टिका रहा। बिटकॉइन आधी रात UTC पर करीब $46,400 पर था और सोमवार 05:30 UTC तक लगभग $47,800–48,000 तक पहुंचा — 24 घंटे पहले से करीब 9% ऊपर और शनिवार के करीब $40,800 के निचले स्तर से लगभग 17% ऊपर। ईथर करीब $1,470 पर था और पूरा क्रिप्टो बाजार लगभग 5% बढ़कर करीब $1.81 ट्रिलियन हो गया; मीम कॉइन करीब 7% की बढ़त के साथ आगे रहे। डर अभी गया नहीं: Fear & Greed इंडेक्स अब भी 100 में से करीब 8 पर है, और क्वांटम डर के दौरान हफ्ते में करीब 88% चढ़ा Starknet (STRK) एक दिन में करीब 22% गिर गया। रविवार रात से अमेरिकी शेयर भी दिन में 23 घंटे ट्रेड हो रहे हैं, इसलिए क्रिप्टो ट्रेडर अब रात में भी Nvidia और Nasdaq पर नजर रख सकते हैं — पढ़ें [23 घंटे शेयर ट्रेडिंग कब शुरू होगी]({lang}/news/23-hour-stock-trading-starts-december-2026/)। आगे: सोमवार को अमेरिकी स्पॉट ETF फ्लो, बुधवार 19:00 UTC पर Fed का फैसला ([क्या Fed ब्याज दर बढ़ाएगा?]({lang}/news/will-the-fed-raise-rates-december-2026/)) और गुरुवार को नवंबर की महंगाई।
+
 **अपडेट 6 दिसंबर, 18:30 UTC:** रविवार को बिटकॉइन में जोरदार उछाल आया। करीब 12:45 UTC पर यह फिर $47,000 के ऊपर पहुंच गया — शनिवार के करीब $40,800 के निचले स्तर से लगभग 15% ऊपर — क्योंकि गिरावट पर लगे करीब $115 मिलियन के दांव 15 मिनट में लिक्विडेट हो गए (Crypto Briefing) और चार घंटों में करीब $174 मिलियन। Ether करीब 10% बढ़कर लगभग $1,450 पर पहुंचा और Solana करीब 11%। Fear & Greed इंडेक्स अब भी 100 में से करीब 8 पर था, यानी «अत्यधिक डर», इसलिए यह मूड बदलने से ज्यादा short squeeze लगता है। क्वांटम और AI का डर Ethereum ऐप्स तक भी पहुंचा: Ethereum Foundation ने कहा कि BN254 क्रिप्टोग्राफी असुरक्षित है और Tornado Cash यूज़र्स से पैसा निकालने को कहा, जबकि आम वॉलेट में रखे ETH के लिए कुछ करने की जरूरत नहीं — पढ़ें [क्या Ethereum सुरक्षित है?]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/)। आगे: सोमवार को अमेरिकी स्पॉट ETF फ्लो और 9 दिसंबर को Fed का ब्याज दर फैसला।
 
 **अपडेट 6 दिसंबर, 06:55 UTC:** वीकेंड पर कोई नया झटका नहीं लगा, लेकिन असली रिकवरी भी नहीं आई। शनिवार को 13:09 UTC पर Binance पर बिटकॉइन ने करीब $40,830 का नया निचला स्तर बनाया — जनवरी 2024 के बाद सबसे नीचे — और रविवार सुबह यह करीब $44,000 पर था, एक हफ़्ते पहले से करीब 27% कम। शुक्रवार को यह करीब $45,300 पर बंद हुआ, जनवरी 2023 के बाद पहली बार अपने «रियलाइज़्ड प्राइस» (वह औसत कीमत जिस पर सभी बिटकॉइन आख़िरी बार मूव हुए, करीब $52,000–53,000) से नीचे। होल्डर्स ने शुक्रवार को करीब $5 बिलियन और गुरुवार को $4 बिलियन के घाटे पर बेचा — Glassnode के डेटा में सबसे बड़े दो दिन। «रिच डैड पुअर डैड» के लेखक रॉबर्ट कियोसाकी ने कहा कि उन्होंने अपनी सारी क्रिप्टो बेच दी: [क्या कियोसाकी ने बिटकॉइन बेचा?]({lang}/news/kiyosaki-sells-all-crypto-december-2026/)। Fidelity ने फिर भी नए क्रिप्टो फ़ंड के लिए आवेदन किया: [Fidelity ने NEAR और Hyperliquid ETF के लिए आवेदन किया]({lang}/news/fidelity-files-near-hyperliquid-etfs-december-2026/)। Fear & Greed इंडेक्स 100 में से करीब 8 पर है, «अत्यधिक डर» — हमारा [Fear & Greed पेज]({lang}/fear-and-greed/) देखें। आगे: सोमवार को अमेरिकी स्पॉट ETF फ़्लो और 9 दिसंबर को Fed का ब्याज दर फ़ैसला।
@@ -71,5 +73,7 @@ assets: btc, eth
 - [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
 - [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 - [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
+- [KuCoin — Crypto daily market report, December 7, 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-7-2026)
+- [ChainCatcher — Bitcoin rebounds to 8,000](https://www.chaincatcher.com/en/article/2310888)
 
 *यह निवेश सलाह नहीं है।*

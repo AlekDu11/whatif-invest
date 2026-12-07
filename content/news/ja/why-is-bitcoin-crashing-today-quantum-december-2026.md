@@ -2,10 +2,12 @@
 title: ビットコイン 暴落 理由：BTCが4万800ドルまで急落、量子リスクとOpenAIのうわさ
 description: ビットコイン暴落の理由：12月4〜5日、量子リスクへの不安と否定されたOpenAIのうわさでBTCは約4万800ドルと2024年1月以来の安値に。
 date: 2026-12-03 12:20
-updated: 2026-12-06 18:30
+updated: 2026-12-07 06:40
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**更新 12月7日 06:40 UTC：** 反発は夜間も続きました。ビットコインはUTC午前0時に約4万6400ドル、月曜05:30 UTCには約4万7800〜4万8000ドルに達し、24時間前より約9%高く、土曜の安値（約4万800ドル）からは約17%上昇しました。イーサは約1470ドル、暗号資産市場全体は約5%増えて約1.81兆ドル。ミームコインが約7%高と上昇を主導しました。ただ不安は消えておらず、恐怖・強欲指数は100中およそ8のまま。量子コンピューター騒動で週間約88%上昇したStarknet（STRK）は1日で約22%下落しました。日曜夜からは米国株も1日23時間取引になり、暗号資産のトレーダーも夜間にエヌビディアやナスダックを追えるようになりました — [米国株の23時間取引はいつから？]({lang}/news/23-hour-stock-trading-starts-december-2026/)。今後の予定：月曜の米国現物ETFの資金フロー、水曜19:00 UTCのFRB金利決定（[FRBは利上げするのか？]({lang}/news/will-the-fed-raise-rates-december-2026/)）、木曜の11月の物価統計。
+
 **12月6日 18:30 UTC 更新：** 日曜日、ビットコインは大きく反発しました。12:45 UTCごろに再び4万7000ドルを上回り、土曜日の安値（約4万800ドル）から約15%上昇。下落に賭けたポジション約1億1500万ドルが15分間で清算され（Crypto Briefing）、4時間では約1億7400万ドルに達しました。イーサは約10%上昇して約1450ドル、Solanaは約11%上昇。Fear & Greed指数はなお100のうち約8の「極度の恐怖」で、心理の変化というよりショートスクイーズとみられます。量子とAIへの不安はイーサリアムのアプリにも及びました。Ethereum FoundationはBN254の暗号は安全でないとしてTornado Cash利用者に引き出しを求めましたが、通常のウォレットにあるETHは対応不要です — [イーサリアムは安全？]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/)をご覧ください。次の注目点は月曜日の米国現物ETFの資金フローと、12月9日のFRBの金利決定です。
 
 **12月6日 06:55 UTC 更新：** 週末に新たなショックはありませんでしたが、本格的な反発もありません。ビットコインは土曜13:09 UTCにBinanceで約4万830ドルの新安値をつけ（2024年1月以来の安値）、日曜早朝は4万4000ドル近辺で取引され、1週間前より約27%安い水準です。金曜の終値は約4万5300ドルで、2023年1月以来初めて「実現価格」（すべてのビットコインが最後に動いたときの平均価格、約5万2000〜5万3000ドル）を下回りました。保有者は金曜に約50億ドル、木曜に約40億ドルの損失を出して売却しており、Glassnodeのデータで最大の2日間となりました。『金持ち父さん 貧乏父さん』の著者ロバート・キヨサキ氏は仮想通貨をすべて売ったと表明しました：[キヨサキはビットコインを売ったのか？]({lang}/news/kiyosaki-sells-all-crypto-december-2026/)。それでもフィデリティは新たな仮想通貨ファンドを申請しました：[フィデリティ、NEARとHyperliquidのETFを申請]({lang}/news/fidelity-files-near-hyperliquid-etfs-december-2026/)。恐怖・強欲指数は100点中約8と「極度の恐怖」です（[恐怖・強欲指数のページ]({lang}/fear-and-greed/)）。次の焦点は月曜の米国現物ETFの資金フローと、12月9日のFRBの金利決定です。
@@ -71,5 +73,7 @@ assets: btc, eth
 - [Cryptonews — Coinbase and Strategy shares slide as bitcoin crashes to $51,000](https://cryptonews.net/news/bitcoin/33845318/)
 - [Investing.com — Bitcoin selloff drives haven demand into gold, silver, bonds and yen](https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140)
 - [Coin Alert News — Musk and Saylor address bitcoin quantum fears](https://coinalertnews.com/news/2026/12/03/bitcoin-quantum-cryptography-fears)
+- [KuCoin — Crypto daily market report, December 7, 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-7-2026)
+- [ChainCatcher — Bitcoin rebounds to 8,000](https://www.chaincatcher.com/en/article/2310888)
 
 *投資助言ではありません。*
