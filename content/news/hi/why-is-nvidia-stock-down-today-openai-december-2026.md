@@ -4,8 +4,10 @@ description: Nvidia का शेयर आज क्यों गिरा? 4 �
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 12:30
+updated: 2026-12-07 18:45
 ---
+**अपडेट 7 दिसंबर, 18:45 UTC:** सोमवार को नियमित सत्र में Nvidia 7% तक गिरा और न्यूयॉर्क में दोपहर बाद करीब 6% नीचे, लगभग $130.6 पर था — यानी गुरुवार के बंद भाव ($150.57) से करीब 13% कम। कंपनी ने कहा कि वह ताइवान में निर्यात-नियंत्रित उत्पादों की कुछ खेपों की फिर से जाँच कर रही है और पूर्व अधिकारी अजय के. पुरी के Super Micro Computer की एक पूर्व सेल्स प्रमुख से रिश्ते की जाँच कर रही है। AMD करीब 6% और Nasdaq करीब 1.6% गिरा; SpaceX से बातचीत टूटने पर Tesla करीब 10% गिरा — पढ़ें [Tesla का शेयर क्यों गिरा]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/)। आगे: टली हुई 10-Q रिपोर्ट बुधवार, 9 दिसंबर तक जमा करनी है — उसी दिन फेड का ब्याज दर फैसला है — और हुआंग इस हफ्ते फिर हाउस इंटेलिजेंस कमेटी की बंद कमरे वाली सुनवाई में पेश होंगे।
+
 **अपडेट 7 दिसंबर, 12:30 UTC:** Citigroup ने Nvidia का प्राइस टारगेट $240 से घटाकर $190 किया (रेटिंग 'खरीदें' बरकरार), जिसके बाद सोमवार को बाजार खुलने से पहले शेयर करीब 3–4% गिरकर लगभग $133 पर आ गया। एनालिस्ट Atif Malik ने टले हुए 10-Q को लेकर गवर्नेंस की चिंता और दक्षिण-पूर्व एशिया के रास्ते AI चिप की खेप पर अमेरिका की संभावित सख्ती का हवाला दिया; Citi ने 2028 की बिक्री का अनुमान करीब 6–7% और प्रति शेयर कमाई का अनुमान करीब 10% घटाया। Nasdaq-100 फ्यूचर्स करीब 0.5% नीचे थे। आगे: मंगलवार को Huang हाउस इंटेलिजेंस कमेटी के सामने गवाही देंगे और बुधवार को Fed ब्याज दर पर फैसला करेगा।
 
 **अपडेट 7 दिसंबर, 06:40 UTC:** Nvidia शुक्रवार, 4 दिसंबर को लगभग 7.8% गिरकर करीब $138.8 पर बंद हुआ और रविवार को 23 घंटे की ट्रेडिंग की पहली रात में करीब 1% और फिसलकर लगभग $137 पर आ गया ([नाइट सेशन कैसे काम करता है]({lang}/news/23-hour-stock-trading-starts-december-2026/))। शुक्रवार को कंपनी ने कहा कि वह अपनी तिमाही रिपोर्ट (10-Q) टाल रही है, जो अब 9 दिसंबर तक आनी है, जबकि बोर्ड एक स्वतंत्र जांच पूरी कर रहा है; Nvidia ने आंतरिक नियंत्रण में «गंभीर कमियां» मानीं, जो वरिष्ठ अधिकारियों के न बताए गए निजी संबंधों से जुड़ी हैं, और कहा कि पिछले नतीजों पर असर नहीं है। रविवार को अमेरिकी अटॉर्नी जनरल टॉड ब्लांश ने ABC से कहा कि न्याय विभाग के पास Nvidia या जेन्सन हुआंग के किसी अपराध का सबूत नहीं है; चीन में चिप तस्करी को लेकर Megaspeed जैसी तीसरी कंपनियों की जांच जारी है और Nvidia सहयोग कर रहा है। आगे: मंगलवार को हुआंग हाउस इंटेलिजेंस कमेटी के सामने गवाही देंगे, बुधवार को Fed ब्याज दर पर फैसला करेगा, और 17 दिसंबर को वाणिज्य मंत्री हॉवर्ड लटनिक सीनेट बैंकिंग कमेटी के सामने पेश होंगे।
@@ -43,5 +45,7 @@ Nvidia {{price:nvda}} पर ट्रेड कर रहा है, 12 मह�
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
 - [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
+- [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
+- [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
 
 *यह निवेश सलाह नहीं है।*

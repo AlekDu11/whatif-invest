@@ -4,8 +4,10 @@ description: Waarom daalt het aandeel Nvidia vandaag? NVDA zakte op 4 december z
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 12:30
+updated: 2026-12-07 18:45
 ---
+**Update 7 december, 18:45 UTC:** Nvidia zakte maandag in de gewone handel tot 7% en stond in de middag in New York zo'n 6% lager, rond 130,6 dollar — ongeveer 13% onder het slot van donderdag (150,57 dollar). Het bedrijf zei bepaalde leveringen van exportgecontroleerde producten in Taiwan opnieuw te onderzoeken en een onderzoek te doen naar de relatie van oud-topman Ajay K. Puri met een voormalig verkoopleider van Super Micro Computer. AMD verloor zo'n 6% en de Nasdaq zo'n 1,6%; Tesla zakte zo'n 10% nadat de gesprekken met SpaceX stukliepen — lees [waarom het aandeel Tesla daalt]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Volgende stappen: het uitgestelde 10-Q moet uiterlijk woensdag 9 december binnen zijn, de dag van het rentebesluit van de Fed, en Huang verschijnt deze week opnieuw achter gesloten deuren voor de inlichtingencommissie van het Huis.
+
 **Update 7 december, 12:30 UTC:** Nvidia zakte voor de opening van maandag zo'n 3–4% naar ongeveer $133, nadat Citigroup het koersdoel verlaagde van $240 naar $190 met behoud van een koopadvies. Analist Atif Malik wees op zorgen over het bestuur rond het uitgestelde 10-Q-verslag en op waarschijnlijk strengere Amerikaanse controles op leveringen van AI-chips via Zuidoost-Azië; Citi verlaagde de omzetschatting voor 2028 met zo'n 6–7% en de winst per aandeel met zo'n 10%. De Nasdaq-100-futures stonden zo'n 0,5% lager. Volgende: Huang getuigt dinsdag voor de inlichtingencommissie van het Huis en de Fed beslist woensdag over de rente.
 
 **Update 7 december, 06:40 UTC:** Nvidia sloot vrijdag 4 december ongeveer 7,8% lager rond $138,8 en zakte in de eerste nacht van 23-uurshandel op zondag nog zo'n 1% naar ongeveer $137 ([zo werkt de nachtsessie]({lang}/news/23-hour-stock-trading-starts-december-2026/)). Vrijdag meldde het bedrijf dat het zijn kwartaalverslag (10-Q) uitstelt, nu uiterlijk 9 december, terwijl de raad van bestuur een onafhankelijk onderzoek afrondt; Nvidia erkende «materiële zwakheden» in de interne controle, verband houdend met persoonlijke relaties die topmanagers niet meldden, en zegt dat eerdere cijfers niet geraakt worden. Zondag zei de Amerikaanse minister van Justitie Todd Blanche bij ABC dat het ministerie geen bewijs heeft dat Nvidia of Jensen Huang een misdrijf pleegde; onderzoeken naar derde partijen zoals Megaspeed wegens naar China gesmokkelde chips lopen door, en Nvidia werkt mee. Hierna: Huang getuigt dinsdag voor de inlichtingencommissie van het Huis, de Fed beslist woensdag over de rente en minister van Handel Howard Lutnick verschijnt op 17 december voor de bankencommissie van de Senaat.
@@ -43,5 +45,7 @@ Wie de afgelopen 5 jaar $10 per dag in Nvidia stopte, legde {{dcainv:5}} in en h
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
 - [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
+- [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
+- [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
 
 *Geen beleggingsadvies.*

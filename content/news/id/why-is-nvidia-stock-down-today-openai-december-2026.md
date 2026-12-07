@@ -4,8 +4,10 @@ description: Kenapa saham Nvidia turun hari ini? NVDA turun sekitar 4% sebelum p
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 12:30
+updated: 2026-12-07 18:45
 ---
+**Pembaruan 7 Desember, 18:45 UTC:** Nvidia sempat turun hingga 7% di sesi reguler Senin dan pada sore hari di New York masih turun sekitar 6%, dekat $130,6 — sekitar 13% di bawah penutupan Kamis ($150,57). Perusahaan menyatakan sedang memeriksa ulang sejumlah pengiriman produk yang terkena kontrol ekspor di Taiwan dan menyelidiki mantan eksekutif Ajay K. Puri terkait hubungannya dengan mantan pemimpin penjualan Super Micro Computer. AMD turun sekitar 6% dan Nasdaq sekitar 1,6%; Tesla turun sekitar 10% setelah pembicaraan merger dengan SpaceX berakhir — baca [kenapa saham Tesla turun]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Selanjutnya: laporan 10-Q yang tertunda jatuh tempo Rabu, 9 Desember, bertepatan dengan keputusan suku bunga The Fed, dan Huang kembali ke Kongres minggu ini untuk sidang tertutup Komite Intelijen DPR.
+
 **Pembaruan 7 Desember, 12.30 UTC:** Nvidia turun sekitar 3–4% sebelum pembukaan Senin ke kisaran $133, setelah Citigroup memangkas target harga dari $240 menjadi $190 dengan tetap merekomendasikan beli. Analis Atif Malik menyoroti kekhawatiran tata kelola terkait laporan 10-Q yang tertunda dan kemungkinan kontrol AS yang lebih ketat atas pengiriman chip AI lewat Asia Tenggara; Citi memangkas estimasi penjualan 2028 sekitar 6–7% dan laba per saham sekitar 10%. Kontrak berjangka Nasdaq-100 turun sekitar 0,5%. Berikutnya: Huang bersaksi di Komite Intelijen DPR AS pada Selasa dan The Fed memutuskan suku bunga pada Rabu.
 
 **Pembaruan 7 Desember, 06.40 UTC:** Nvidia ditutup turun sekitar 7,8% di kisaran $138,8 pada Jumat, 4 Desember, lalu turun lagi sekitar 1% ke sekitar $137 pada malam pertama perdagangan 23 jam hari Minggu ([cara kerja sesi malam]({lang}/news/23-hour-stock-trading-starts-december-2026/)). Pada Jumat perusahaan menyatakan menunda laporan kuartalan (10-Q), kini paling lambat 9 Desember, sementara dewan menyelesaikan tinjauan independen; Nvidia mengakui «kelemahan material» dalam pengendalian internal terkait hubungan pribadi yang tidak diungkapkan para petinggi, dan menyebut hasil masa lalu tidak terpengaruh. Pada Minggu, Jaksa Agung AS Todd Blanche mengatakan kepada ABC bahwa Departemen Kehakiman tidak punya bukti kejahatan oleh Nvidia maupun Jensen Huang; penyelidikan terhadap pihak ketiga seperti Megaspeed terkait penyelundupan chip ke Tiongkok berlanjut, dan Nvidia bekerja sama. Berikutnya: Huang bersaksi di Komite Intelijen DPR AS pada Selasa, The Fed memutuskan suku bunga pada Rabu, dan Menteri Perdagangan Howard Lutnick hadir di Komite Perbankan Senat pada 17 Desember.
@@ -43,5 +45,7 @@ Orang yang menaruh $10 sehari di Nvidia selama 5 tahun terakhir sudah menyetor {
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
 - [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
+- [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
+- [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
 
 *Bukan saran investasi.*

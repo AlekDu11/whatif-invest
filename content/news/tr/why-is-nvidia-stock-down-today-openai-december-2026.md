@@ -4,8 +4,10 @@ description: Nvidia hissesi bugün neden düşüyor? NVDA, OpenAI gelirlerinin i
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 12:30
+updated: 2026-12-07 18:45
 ---
+**Güncelleme 7 Aralık, 18:45 UTC:** Nvidia pazartesi normal seansta %7'ye kadar düştü ve New York'ta öğleden sonra yaklaşık %6 ekside, 130,6 dolar civarındaydı; bu, perşembe kapanışının (150,57 dolar) yaklaşık %13 altı. Şirket, Tayvan'daki ihracat kontrolüne tabi bazı ürün sevkiyatlarını yeniden incelediğini ve eski yönetici Ajay K. Puri'nin Super Micro Computer'ın eski bir satış yöneticisiyle ilişkisini soruşturduğunu açıkladı. AMD yaklaşık %6, Nasdaq yaklaşık %1,6 geriledi; Tesla, SpaceX ile görüşmeler bitince yaklaşık %10 düştü — [Tesla hissesi neden düşüyor]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Sırada: ertelenen 10-Q raporunun son günü Fed'in faiz kararıyla aynı gün, 9 Aralık Çarşamba; Huang da bu hafta Temsilciler Meclisi İstihbarat Komitesi'nin kapalı oturumuna yeniden katılacak.
+
 **Güncelleme 7 Aralık, 12:30 UTC:** Citigroup hedef fiyatını 240 dolardan 190 dolara indirip «al» tavsiyesini korumasının ardından Nvidia pazartesi açılış öncesinde yaklaşık %3–4 düşerek 133 dolar civarına geriledi. Analist Atif Malik, ertelenen 10-Q raporu nedeniyle yönetişim kaygılarına ve Güneydoğu Asya üzerinden YZ çipi sevkiyatlarına yönelik olası daha sıkı ABD kontrollerine dikkat çekti; Citi 2028 satış tahminini yaklaşık %6–7, hisse başı kâr tahminini yaklaşık %10 düşürdü. Nasdaq-100 vadelileri yaklaşık %0,5 ekside. Sırada: Huang salı günü Temsilciler Meclisi İstihbarat Komitesi'nde ifade veriyor, Fed çarşamba faiz kararını açıklıyor.
 
 **Güncelleme 7 Aralık, 06:40 UTC:** Nvidia 4 Aralık Cuma gününü yaklaşık %7,8 düşüşle 138,8 dolar civarında kapattı ve Pazar akşamı 23 saatlik işlemin ilk gecesinde yaklaşık %1 daha gerileyerek 137 dolara indi ([gece seansı nasıl işliyor]({lang}/news/23-hour-stock-trading-starts-december-2026/)). Şirket Cuma günü, yönetim kurulunun bağımsız incelemesi sürerken çeyrek raporunu (10-Q) erteleyeceğini açıkladı; rapor artık 9 Aralık'a kadar bekleniyor. Nvidia, üst yöneticilerin bildirmediği kişisel ilişkilerle bağlantılı iç kontrol «önemli zayıflıkları» olduğunu kabul etti ve geçmiş sonuçların etkilenmediğini söyledi. Pazar günü ABD Başsavcısı Todd Blanche ABC'ye, Adalet Bakanlığı'nın Nvidia'nın ya da Jensen Huang'ın suç işlediğine dair kanıtı olmadığını söyledi; Çin'e çip kaçakçılığı nedeniyle Megaspeed gibi üçüncü şirketlere yönelik soruşturmalar sürüyor ve Nvidia iş birliği yapıyor. Sırada: Huang Salı günü Temsilciler Meclisi İstihbarat Komitesi'nde ifade veriyor, Fed Çarşamba faiz kararını açıklıyor, Ticaret Bakanı Howard Lutnick ise 17 Aralık'ta Senato Bankacılık Komitesi'ne çıkıyor.
@@ -43,5 +45,7 @@ Son 5 yılda Nvidia'ya günde 10 dolar yatıran biri toplam {{dcainv:5}} yatırd
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
 - [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
+- [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
+- [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
 
 *Yatırım tavsiyesi değildir.*

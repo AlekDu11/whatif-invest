@@ -4,8 +4,10 @@ description: 英伟达股价今天为什么下跌？12月4日，有报道称Open
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 12:30
+updated: 2026-12-07 18:45
 ---
+**更新 12月7日 18:45 UTC：** 英伟达周一常规交易时段一度下跌7%，纽约午后仍跌约6%，在130.6美元附近，较上周四收盘价（150.57美元）低约13%。公司表示正在重新审查在台湾的部分受出口管制产品的出货，并调查前高管Ajay K. Puri与超微电脑（Super Micro Computer）一名前销售负责人的关系。AMD下跌约6%，纳斯达克下跌约1.6%；特斯拉因与SpaceX的合并谈判破裂下跌约10%——请阅读[特斯拉股价为何下跌]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/)。接下来：推迟的10-Q季报须在12月9日（周三）前提交，与美联储利率决议同日；黄仁勋本周将再赴国会，出席众议院情报委员会的闭门听证。
+
 **更新 12月7日 12:30 UTC：** 花旗将英伟达目标价从240美元下调至190美元（维持「买入」评级）后，英伟达周一美股盘前下跌约3%–4%至约133美元。分析师Atif Malik指出，10-Q季报推迟引发公司治理担忧，且美国可能收紧经东南亚运送AI芯片的管制；花旗将2028年营收预期下调约6%–7%，每股收益预期下调约10%。纳斯达克100期货下跌约0.5%。接下来：黄仁勋周二在众议院情报委员会作证，美联储周三公布利率决议。
 
 **更新 12月7日 06:40 UTC：** 英伟达12月4日（周五）收跌约7.8%，报约138.8美元；周日晚23小时交易首夜再跌约1%，至约137美元（[夜盘如何运作]({lang}/news/23-hour-stock-trading-starts-december-2026/)）。公司周五表示，在董事会完成独立审查前将推迟提交季度报告（10-Q），截止日期为12月9日；英伟达承认内部控制存在“重大缺陷”，与高管未披露的私人关系有关，并称过往业绩不受影响。周日，美国司法部长托德·布兰奇在ABC节目中表示，司法部没有英伟达或黄仁勋犯罪的证据；针对Megaspeed等第三方公司向中国走私芯片的调查仍在继续，英伟达正在配合。接下来：黄仁勋周二在众议院情报委员会作证，美联储周三公布利率决定，商务部长卢特尼克12月17日出席参议院银行委员会听证。
@@ -43,5 +45,7 @@ updated: 2026-12-07 12:30
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
 - [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
+- [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
+- [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
 
 *不构成投资建议。*

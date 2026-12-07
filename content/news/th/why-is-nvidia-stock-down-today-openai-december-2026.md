@@ -4,8 +4,10 @@ description: ทำไมหุ้น Nvidia ร่วงวันนี้? ว
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 12:30
+updated: 2026-12-07 18:45
 ---
+**อัปเดต 7 ธันวาคม 18:45 UTC:** Nvidia ร่วงลงถึง 7% ในรอบซื้อขายปกติวันจันทร์ และช่วงบ่ายในนิวยอร์กยังลบราว 6% แถว 130.6 ดอลลาร์ ต่ำกว่าราคาปิดวันพฤหัสบดี (150.57 ดอลลาร์) ราว 13% บริษัทระบุว่ากำลังตรวจสอบการส่งสินค้าที่อยู่ภายใต้การควบคุมการส่งออกบางรายการในไต้หวันอีกครั้ง และสอบสวนอดีตผู้บริหาร Ajay K. Puri เรื่องความสัมพันธ์กับอดีตหัวหน้าฝ่ายขายของ Super Micro Computer หุ้น AMD ลดลงราว 6% และ Nasdaq ราว 1.6% ส่วน Tesla ร่วงราว 10% หลังการเจรจากับ SpaceX ล่ม อ่าน [ทำไมหุ้น Tesla ร่วง]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/) ถัดไป: กำหนดส่งรายงาน 10-Q ที่เลื่อนมาคือวันพุธที่ 9 ธันวาคม ตรงกับวันที่เฟดตัดสินดอกเบี้ย และ Huang จะกลับไปให้ปากคำแบบปิดต่อคณะกรรมาธิการข่าวกรองสภาผู้แทนราษฎรในสัปดาห์นี้
+
 **อัปเดต 7 ธ.ค. 12:30 UTC:** Nvidia ลดลงราว 3–4% ก่อนตลาดสหรัฐฯ เปิดวันจันทร์ ไปอยู่ราว $133 หลัง Citigroup หั่นราคาเป้าหมายจาก $240 เหลือ $190 แต่ยังคงคำแนะนำ «ซื้อ» นักวิเคราะห์ Atif Malik ชี้ถึงความกังวลด้านธรรมาภิบาลจากรายงาน 10-Q ที่ล่าช้า และการคุมเข้มของสหรัฐฯ ต่อการส่งชิป AI ผ่านเอเชียตะวันออกเฉียงใต้ที่น่าจะเกิดขึ้น Citi ลดประมาณการยอดขายปี 2028 ราว 6–7% และกำไรต่อหุ้นราว 10% สัญญาฟิวเจอร์ส Nasdaq-100 ลดลงราว 0.5% ถัดไป: Huang ให้การต่อคณะกรรมาธิการข่าวกรองสภาผู้แทนฯ วันอังคาร และเฟดตัดสินดอกเบี้ยวันพุธ
 
 **อัปเดต 7 ธ.ค. 06:40 UTC:** Nvidia ปิดวันศุกร์ที่ 4 ธ.ค. ลดลงราว 7.8% ที่ราว 138.8 ดอลลาร์ และลดลงอีกราว 1% สู่ราว 137 ดอลลาร์ในคืนแรกของการซื้อขาย 23 ชั่วโมงเมื่อวันอาทิตย์ ([รอบกลางคืนทำงานอย่างไร]({lang}/news/23-hour-stock-trading-starts-december-2026/)) เมื่อวันศุกร์บริษัทแจ้งเลื่อนส่งรายงานรายไตรมาส (10-Q) ซึ่งตอนนี้ครบกำหนด 9 ธ.ค. ระหว่างที่คณะกรรมการทำการตรวจสอบอิสระให้เสร็จ Nvidia ยอมรับว่ามี «จุดอ่อนที่มีนัยสำคัญ» ในระบบควบคุมภายใน เกี่ยวกับความสัมพันธ์ส่วนตัวที่ผู้บริหารไม่ได้เปิดเผย และระบุว่าผลประกอบการที่ผ่านมาไม่ได้รับผลกระทบ วันอาทิตย์ อัยการสูงสุดสหรัฐ Todd Blanche บอกกับ ABC ว่ากระทรวงยุติธรรมไม่มีหลักฐานว่า Nvidia หรือ Jensen Huang กระทำผิดทางอาญา ส่วนการสอบสวนบริษัทอื่นอย่าง Megaspeed เรื่องลักลอบนำชิปเข้าจีนยังดำเนินต่อ และ Nvidia ให้ความร่วมมือ ถัดไป: Huang ให้การต่อคณะกรรมาธิการข่าวกรองสภาผู้แทนฯ วันอังคาร เฟดตัดสินดอกเบี้ยวันพุธ และรัฐมนตรีพาณิชย์ Howard Lutnick จะชี้แจงต่อคณะกรรมาธิการการธนาคารวุฒิสภาวันที่ 17 ธ.ค.
@@ -43,5 +45,7 @@ Nvidia ซื้อขายที่ {{price:nvda}} เปลี่ยนแป
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
 - [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
+- [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
+- [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
 
 *ไม่ใช่คำแนะนำการลงทุน*

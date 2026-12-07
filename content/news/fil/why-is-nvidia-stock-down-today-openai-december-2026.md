@@ -4,8 +4,10 @@ description: Bakit bumababa ang Nvidia stock ngayon? Bumaba ang NVDA nang mga 4%
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 12:30
+updated: 2026-12-07 18:45
 ---
+**Update Disyembre 7, 18:45 UTC:** Bumaba ang Nvidia nang hanggang 7% sa regular trading noong Lunes at mga 6% ang ibinaba, malapit sa $130.6, pagsapit ng hapon sa New York — mga 13% na mas mababa sa pagsasara noong Huwebes na $150.57. Sinabi ng kompanya na muli nitong sinusuri ang ilang shipment ng mga produktong saklaw ng export control sa Taiwan at iniimbestigahan ang dating executive na si Ajay K. Puri dahil sa relasyon nito sa isang dating sales leader ng Super Micro Computer. Bumaba nang mga 6% ang AMD at mga 1.6% ang Nasdaq; bumagsak nang mga 10% ang Tesla matapos maputol ang usapan nito sa SpaceX — basahin [kung bakit bumabagsak ang Tesla stock]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Susunod: ang naantalang 10-Q ay dapat maisumite hanggang Miyerkoles, Disyembre 9, kasabay ng desisyon ng Fed sa interest rate, at babalik si Huang sa Kongreso ngayong linggo para sa closed-door hearing ng House Intelligence Committee.
+
 **Update Disyembre 7, 12:30 UTC:** bumaba ang Nvidia nang mga 3–4% bago magbukas noong Lunes, sa humigit-kumulang $133, matapos ibaba ng Citigroup ang price target nito mula $240 sa $190 habang nananatili ang Buy rating. Binanggit ng analyst na si Atif Malik ang pangamba sa governance dahil sa naantalang 10-Q at ang posibleng mas mahigpit na kontrol ng US sa pagpapadala ng AI chips sa Southeast Asia; ibinaba ng Citi ang 2028 sales estimate nito nang mga 6–7% at ang earnings-per-share forecast nang mga 10%. Bumaba nang mga 0.5% ang Nasdaq-100 futures. Susunod: magpapatotoo si Huang sa House Intelligence Committee sa Martes at magpapasya ang Fed sa rates sa Miyerkoles.
 
 **Update Disyembre 7, 06:40 UTC:** Nagsara ang Nvidia noong Biyernes, Disyembre 4, nang bagsak nang mga 7.8% sa mga $138.8, at bumaba pa nang mga 1% sa mga $137 sa unang gabi ng 23-hour trading noong Linggo ([paano gumagana ang night session]({lang}/news/23-hour-stock-trading-starts-december-2026/)). Noong Biyernes, sinabi ng kumpanya na ipagpapaliban nito ang quarterly report (10-Q), na ngayon ay hanggang Disyembre 9, habang tinatapos ng board ang isang independent review; inamin ng Nvidia ang «material weaknesses» sa internal controls na konektado sa mga personal na relasyon na hindi idineklara ng ilang mataas na opisyal, at sinabing hindi apektado ang mga nakaraang resulta. Noong Linggo, sinabi ni US Attorney General Todd Blanche sa ABC na walang ebidensya ang Justice Department na gumawa ng krimen ang Nvidia o si Jensen Huang; tuloy ang imbestigasyon sa ibang kumpanya gaya ng Megaspeed dahil sa chips na ipinuslit sa China, at nakikipagtulungan ang Nvidia. Susunod: magpapatotoo si Huang sa House Intelligence Committee sa Martes, magpapasya ang Fed sa interest rate sa Miyerkules, at haharap si Commerce Secretary Howard Lutnick sa Senate Banking Committee sa Disyembre 17.
@@ -43,5 +45,7 @@ Ang naglagay ng $10 kada araw sa Nvidia sa nakalipas na 5 taon ay nakapag-invest
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
 - [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
+- [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
+- [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
 
 *Hindi ito payo sa pamumuhunan.*

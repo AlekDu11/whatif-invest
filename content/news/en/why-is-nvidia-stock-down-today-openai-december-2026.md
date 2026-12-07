@@ -4,8 +4,10 @@ description: Why is Nvidia stock down today? NVDA fell about 4% before the open 
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 12:30
+updated: 2026-12-07 18:45
 ---
+**Update December 7, 18:45 UTC:** Nvidia fell as much as 7% in regular trading on Monday and was down about 6%, near $130.6, in the afternoon in New York — roughly 13% below Thursday's close of $150.57. The company said it is re-examining certain shipments of export-controlled products in Taiwan and is investigating former executive Ajay K. Puri over a relationship with a former sales leader at Super Micro Computer. AMD lost about 6% and the Nasdaq about 1.6%; Tesla fell about 10% after its merger talks with SpaceX ended — read [why Tesla stock is down]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Next: the delayed 10-Q is due by Wednesday, December 9, the day of the Fed's rate decision, and Huang returns to Capitol Hill this week for a closed-door House Intelligence Committee hearing.
+
 **Update December 7, 12:30 UTC:** Nvidia fell about 3–4% before Monday's US open, to roughly $133, after Citigroup cut its price target to $190 from $240 while keeping a Buy rating. Analyst Atif Malik pointed to governance worries around the delayed 10-Q and to likely tighter US controls on AI chip shipments through Southeast Asia; Citi trimmed its 2028 sales estimate by about 6–7% and its earnings-per-share forecast by about 10%. Nasdaq-100 futures were about 0.5% lower. Next: Huang testifies before the House Intelligence Committee on Tuesday and the Fed decides on rates on Wednesday.
 
 **Update December 7, 06:40 UTC:** Nvidia closed Friday, December 4, down about 7.8% at about $138.8 and slipped roughly another 1% to about $137 on the first night of 23-hour trading on Sunday ([how the night session works]({lang}/news/23-hour-stock-trading-starts-december-2026/)). On Friday the company said it would delay its quarterly report (10-Q), now due by December 9, while its board finishes an independent review; it disclosed «material weaknesses» in internal controls linked to personal relationships that senior managers did not disclose, and says past results are not affected. On Sunday Attorney General Todd Blanche told ABC the Justice Department has no evidence that Nvidia or Jensen Huang committed a crime; probes of third-party firms such as Megaspeed over chips smuggled into China continue, and Nvidia is cooperating. Next: Huang testifies before the House Intelligence Committee on Tuesday, the Fed decides on rates on Wednesday, and Commerce Secretary Howard Lutnick faces the Senate Banking Committee on December 17.
@@ -43,5 +45,7 @@ Someone who put $10 a day into Nvidia over the last 5 years has invested {{dcain
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
 - [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
+- [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
+- [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
 
 *Not investment advice.*

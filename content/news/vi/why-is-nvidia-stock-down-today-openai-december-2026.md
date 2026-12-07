@@ -4,8 +4,10 @@ description: Vì sao cổ phiếu Nvidia giảm hôm nay? Ngày 4/12, NVDA mất
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 12:30
+updated: 2026-12-07 18:45
 ---
+**Cập nhật 7/12, 18:45 UTC:** Nvidia có lúc giảm tới 7% trong phiên chính thứ Hai và đến chiều ở New York vẫn giảm khoảng 6%, quanh 130,6 USD — thấp hơn khoảng 13% so với giá đóng cửa thứ Năm (150,57 USD). Công ty cho biết đang rà soát lại một số lô hàng sản phẩm thuộc diện kiểm soát xuất khẩu tại Đài Loan và điều tra cựu lãnh đạo Ajay K. Puri về mối quan hệ với một cựu trưởng bộ phận bán hàng của Super Micro Computer. AMD giảm khoảng 6%, Nasdaq giảm khoảng 1,6%; Tesla giảm khoảng 10% sau khi đàm phán với SpaceX đổ vỡ — đọc [vì sao cổ phiếu Tesla giảm]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Tiếp theo: hạn nộp báo cáo 10-Q bị hoãn là thứ Tư, 9/12, cùng ngày Fed quyết định lãi suất, và trong tuần này ông Huang lại điều trần kín trước Ủy ban Tình báo Hạ viện.
+
 **Cập nhật 7/12, 12:30 UTC:** Nvidia giảm khoảng 3–4% trước giờ mở cửa thứ Hai, xuống quanh $133, sau khi Citigroup hạ giá mục tiêu từ $240 xuống $190 nhưng vẫn giữ khuyến nghị mua. Chuyên gia Atif Malik nêu lo ngại về quản trị quanh báo cáo 10-Q bị hoãn và khả năng Mỹ siết chặt hơn việc vận chuyển chip AI qua Đông Nam Á; Citi hạ dự báo doanh thu năm 2028 khoảng 6–7% và lợi nhuận trên mỗi cổ phiếu khoảng 10%. Hợp đồng tương lai Nasdaq-100 giảm khoảng 0,5%. Tiếp theo: Huang điều trần trước Ủy ban Tình báo Hạ viện hôm thứ Ba và Fed quyết định lãi suất hôm thứ Tư.
 
 **Cập nhật 7/12, 06:40 UTC:** Nvidia đóng cửa thứ Sáu 4/12 giảm khoảng 7,8%, quanh 138,8 USD, rồi giảm thêm khoảng 1% xuống quanh 137 USD trong đêm đầu tiên của giao dịch 23 giờ vào Chủ nhật ([phiên đêm hoạt động thế nào]({lang}/news/23-hour-stock-trading-starts-december-2026/)). Hôm thứ Sáu, công ty cho biết hoãn báo cáo quý (10-Q), hạn mới là 9/12, trong khi hội đồng quản trị hoàn tất cuộc rà soát độc lập; Nvidia thừa nhận có «yếu kém trọng yếu» trong kiểm soát nội bộ liên quan đến các mối quan hệ cá nhân mà lãnh đạo không khai báo, và nói kết quả trước đây không bị ảnh hưởng. Chủ nhật, Bộ trưởng Tư pháp Mỹ Todd Blanche nói với ABC rằng Bộ Tư pháp không có bằng chứng Nvidia hay Jensen Huang phạm tội; các cuộc điều tra với bên thứ ba như Megaspeed về chip buôn lậu sang Trung Quốc vẫn tiếp tục và Nvidia hợp tác. Sắp tới: thứ Ba Huang điều trần trước Ủy ban Tình báo Hạ viện, thứ Tư Fed quyết định lãi suất, và ngày 17/12 Bộ trưởng Thương mại Howard Lutnick ra trước Ủy ban Ngân hàng Thượng viện.
@@ -43,5 +45,7 @@ Ai bỏ 10 USD mỗi ngày vào Nvidia trong 5 năm qua đã đầu tư {{dcainv
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
 - [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
+- [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
+- [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
 
 *Không phải lời khuyên đầu tư.*

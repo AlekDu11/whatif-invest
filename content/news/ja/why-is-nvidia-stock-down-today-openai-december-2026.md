@@ -4,8 +4,10 @@ description: エヌビディア株はなぜ下落？12月4日、OpenAIの売上�
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 12:30
+updated: 2026-12-07 18:45
 ---
+**更新 12月7日 18:45 UTC：** エヌビディアは月曜の通常取引で一時7％下落し、ニューヨークの午後には約6％安の130.6ドル前後で推移。木曜終値（150.57ドル）から約13％下げた水準です。同社は台湾での輸出規制対象製品の一部出荷を改めて調べていること、元幹部アジャイ・K・プリ氏とスーパー・マイクロ・コンピューターの元営業責任者との関係を調査していることを明らかにしました。AMDは約6％安、ナスダックは約1.6％安。テスラはスペースXとの合併協議打ち切りで約10％下落しました（[テスラ株はなぜ下落？]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/)）。今後：延期された10-Qの提出期限は12月9日（水）でFRBの金利発表と同じ日。フアン氏は今週、下院情報委員会の非公開公聴会に再び出席します。
+
 **更新 12月7日 12:30 UTC：** シティグループが目標株価を240ドルから190ドルに引き下げた（「買い」は維持）ことを受け、エヌビディアは月曜の米市場開始前に約3〜4%安の約133ドルとなりました。アナリストのアティフ・マリク氏は、四半期報告書（10-Q）の提出遅れに伴うガバナンス上の懸念と、東南アジア経由のAIチップ出荷に対する米国の規制強化の可能性を挙げ、2028年の売上高予想を約6〜7%、1株利益予想を約10%引き下げました。ナスダック100先物は約0.5%安。今後の予定：火曜にフアン氏が下院情報委員会で証言、水曜にFRBが金利を決定します。
 
 **更新 12月7日 06:40 UTC：** エヌビディアは12月4日（金）に約7.8%下落して約138.8ドルで取引を終え、日曜夜に始まった23時間取引の初日にはさらに約1%下げて約137ドルとなりました（[夜間セッションの仕組み]({lang}/news/23-hour-stock-trading-starts-december-2026/)）。同社は金曜、取締役会による独立調査が続くため四半期報告書（10-Q）の提出を延期すると発表し、期限は12月9日となりました。幹部が開示していなかった個人的な関係に関連して内部統制に「重要な不備」があると認めましたが、過去の業績には影響しないとしています。日曜には米司法長官トッド・ブランシュ氏がABCで、司法省はエヌビディアやジェンスン・フアン氏の犯罪の証拠を持っていないと述べました。中国への半導体密輸をめぐるMegaspeedなど第三者企業への捜査は続いており、エヌビディアは協力しています。今後の予定：フアン氏は火曜に下院情報委員会で証言、水曜にFRBが金利を決定、12月17日にはラトニック商務長官が上院銀行委員会に出席します。
@@ -43,5 +45,7 @@ updated: 2026-12-07 12:30
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
 - [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
+- [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
+- [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
 
 *投資助言ではありません。*

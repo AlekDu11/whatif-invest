@@ -4,8 +4,10 @@ description: 엔비디아 주가 오늘 왜 하락했나? 12월 4일 OpenAI 매�
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 12:30
+updated: 2026-12-07 18:45
 ---
+**업데이트 12월 7일 18:45 UTC:** 엔비디아는 월요일 정규장에서 한때 7%까지 떨어졌고, 뉴욕 오후에는 약 6% 내린 130.6달러 안팎에서 거래됐습니다. 목요일 종가(150.57달러)보다 약 13% 낮은 수준입니다. 회사는 대만에서 수출 통제 대상 제품 일부 선적을 재점검하고 있으며, 전 임원 아제이 K. 푸리와 슈퍼마이크로컴퓨터 전 영업 책임자의 관계를 조사 중이라고 밝혔습니다. AMD는 약 6%, 나스닥은 약 1.6% 하락했고, 테슬라는 스페이스X와의 협상 결렬로 약 10% 급락했습니다. [테슬라 주가 왜 떨어지나]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/)를 읽어 보세요. 다음 일정: 지연된 10-Q 제출 기한은 연준 금리 결정일과 같은 12월 9일(수)이며, 젠슨 황은 이번 주 하원 정보위원회 비공개 청문회에 다시 출석합니다.
+
 **업데이트 12월 7일 12:30 UTC:** 씨티그룹이 엔비디아 목표주가를 240달러에서 190달러로 낮추면서(매수 의견 유지) 엔비디아는 월요일 미국 장 시작 전 약 3~4% 내린 약 133달러를 기록했습니다. 아티프 말리크 애널리스트는 분기보고서(10-Q) 제출 지연에 따른 지배구조 우려와 동남아를 거치는 AI 칩 출하에 대한 미국의 규제 강화 가능성을 들었고, 2028년 매출 전망을 약 6~7%, 주당순이익 전망을 약 10% 낮췄습니다. 나스닥100 선물은 약 0.5% 하락했습니다. 다음 일정: 화요일 황 CEO의 하원 정보위원회 증언, 수요일 연준의 금리 결정.
 
 **업데이트 12월 7일 06:40 UTC:** 엔비디아는 12월 4일(금) 약 7.8% 떨어진 약 138.8달러에 마감했고, 일요일 밤 시작된 23시간 거래 첫날 약 1% 더 내려 약 137달러를 기록했습니다([야간 세션 작동 방식]({lang}/news/23-hour-stock-trading-starts-december-2026/)). 회사는 금요일 이사회의 독립 조사가 끝날 때까지 분기 보고서(10-Q) 제출을 미룬다고 밝혔으며, 기한은 12월 9일입니다. 경영진이 신고하지 않은 개인적 관계와 관련해 내부 통제에 '중대한 취약점'이 있다고 인정했지만, 과거 실적에는 영향이 없다고 했습니다. 일요일 토드 블랑시 미국 법무장관은 ABC에서 법무부가 엔비디아나 젠슨 황의 범죄 증거를 갖고 있지 않다고 말했습니다. 중국으로 칩을 밀반출한 혐의와 관련한 Megaspeed 등 제3자 업체 수사는 계속되며 엔비디아는 협조하고 있습니다. 다음 일정: 화요일 황 CEO의 하원 정보위원회 증언, 수요일 연준 금리 결정, 12월 17일 하워드 러트닉 상무장관의 상원 은행위원회 출석.
@@ -43,5 +45,7 @@ updated: 2026-12-07 12:30
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
 - [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
+- [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
+- [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
 
 *투자 조언이 아닙니다.*

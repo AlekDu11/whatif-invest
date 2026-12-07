@@ -4,8 +4,10 @@ description: Pourquoi l'action Nvidia baisse aujourd'hui ? NVDA a perdu environ 
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 12:30
+updated: 2026-12-07 18:45
 ---
+**Mise à jour du 7 décembre, 18 h 45 UTC :** Nvidia a chuté jusqu'à 7 % en séance régulière lundi et reculait d'environ 6 %, vers 130,6 dollars, dans l'après-midi à New York — soit environ 13 % sous la clôture de jeudi (150,57 dollars). Le groupe dit réexaminer certaines expéditions de produits soumis au contrôle des exportations à Taïwan et enquêter sur la relation de l'ancien dirigeant Ajay K. Puri avec une ancienne responsable commerciale de Super Micro Computer. AMD perdait environ 6 % et le Nasdaq environ 1,6 % ; Tesla a chuté d'environ 10 % après l'échec de ses discussions avec SpaceX — lisez [pourquoi l'action Tesla chute]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). À suivre : le 10-Q retardé doit être déposé d'ici mercredi 9 décembre, jour de la décision de la Fed, et Huang retourne cette semaine au Capitole pour une audition à huis clos de la commission du renseignement de la Chambre.
+
 **Mise à jour 7 décembre, 12:30 UTC :** Nvidia a reculé d'environ 3–4 % avant l'ouverture de lundi, vers 133 $, après que Citigroup a abaissé son objectif de cours de 240 $ à 190 $ tout en restant à l'achat. L'analyste Atif Malik a évoqué des inquiétudes de gouvernance liées au 10-Q retardé et des contrôles américains probablement plus stricts sur les livraisons de puces d'IA via l'Asie du Sud-Est ; Citi a réduit sa prévision de ventes 2028 d'environ 6–7 % et celle du bénéfice par action d'environ 10 %. Les contrats à terme sur le Nasdaq-100 perdaient environ 0,5 %. À suivre : Huang témoigne mardi devant la commission du renseignement de la Chambre et la Fed décide de ses taux mercredi.
 
 **Mise à jour 7 décembre, 06:40 UTC :** Nvidia a clôturé le vendredi 4 décembre en baisse d'environ 7,8 %, vers 138,8 $, puis a cédé encore environ 1 %, vers 137 $, lors de la première nuit de bourse 23 h sur 24 dimanche ([comment fonctionne la séance de nuit]({lang}/news/23-hour-stock-trading-starts-december-2026/)). Vendredi, le groupe a annoncé reporter son rapport trimestriel (10-Q), désormais attendu d'ici le 9 décembre, le temps que son conseil termine un examen indépendant ; il a reconnu des « faiblesses significatives » du contrôle interne liées à des relations personnelles non déclarées de dirigeants, et assure que les résultats passés ne sont pas touchés. Dimanche, le ministre américain de la Justice Todd Blanche a déclaré sur ABC n'avoir aucune preuve d'un crime commis par Nvidia ou Jensen Huang ; les enquêtes sur des sociétés tierces comme Megaspeed, pour des puces passées en contrebande en Chine, continuent, et Nvidia coopère. Prochaines étapes : Huang témoigne mardi devant la commission du renseignement de la Chambre, la Fed tranche sur les taux mercredi, et le secrétaire au Commerce Howard Lutnick sera entendu par la commission bancaire du Sénat le 17 décembre.
@@ -43,5 +45,7 @@ Quelqu'un qui a placé 10 dollars par jour dans Nvidia ces 5 dernières années 
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
 - [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
+- [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
+- [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
 
 *Ceci n'est pas un conseil en investissement.*
