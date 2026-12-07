@@ -4,7 +4,10 @@ description: Why is Nvidia stock down today? NVDA fell about 4% before the open 
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
+updated: 2026-12-07 06:40
 ---
+**Update December 7, 06:40 UTC:** Nvidia closed Friday, December 4, down about 7.8% at about $138.8 and slipped roughly another 1% to about $137 on the first night of 23-hour trading on Sunday ([how the night session works]({lang}/news/23-hour-stock-trading-starts-december-2026/)). On Friday the company said it would delay its quarterly report (10-Q), now due by December 9, while its board finishes an independent review; it disclosed «material weaknesses» in internal controls linked to personal relationships that senior managers did not disclose, and says past results are not affected. On Sunday Attorney General Todd Blanche told ABC the Justice Department has no evidence that Nvidia or Jensen Huang committed a crime; probes of third-party firms such as Megaspeed over chips smuggled into China continue, and Nvidia is cooperating. Next: Huang testifies before the House Intelligence Committee on Tuesday, the Fed decides on rates on Wednesday, and Commerce Secretary Howard Lutnick faces the Senate Banking Committee on December 17.
+
 Nvidia stock is down today because of a Wall Street Journal report, published late on Thursday, December 3, that OpenAI's revenue has stopped growing. That revived doubts that the biggest AI spenders can pay for the chips they have ordered. NVDA fell about 4% in premarket trading on Friday, to roughly $144.6 from Thursday's close of $150.57.
 
 > **Key takeaways**
@@ -35,5 +38,7 @@ Someone who put $10 a day into Nvidia over the last 5 years has invested {{dcain
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
+- [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
+- [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 
 *Not investment advice.*

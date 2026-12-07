@@ -4,7 +4,10 @@ description: Nvidia hissesi bugün neden düşüyor? NVDA, OpenAI gelirlerinin i
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
+updated: 2026-12-07 06:40
 ---
+**Güncelleme 7 Aralık, 06:40 UTC:** Nvidia 4 Aralık Cuma gününü yaklaşık %7,8 düşüşle 138,8 dolar civarında kapattı ve Pazar akşamı 23 saatlik işlemin ilk gecesinde yaklaşık %1 daha gerileyerek 137 dolara indi ([gece seansı nasıl işliyor]({lang}/news/23-hour-stock-trading-starts-december-2026/)). Şirket Cuma günü, yönetim kurulunun bağımsız incelemesi sürerken çeyrek raporunu (10-Q) erteleyeceğini açıkladı; rapor artık 9 Aralık'a kadar bekleniyor. Nvidia, üst yöneticilerin bildirmediği kişisel ilişkilerle bağlantılı iç kontrol «önemli zayıflıkları» olduğunu kabul etti ve geçmiş sonuçların etkilenmediğini söyledi. Pazar günü ABD Başsavcısı Todd Blanche ABC'ye, Adalet Bakanlığı'nın Nvidia'nın ya da Jensen Huang'ın suç işlediğine dair kanıtı olmadığını söyledi; Çin'e çip kaçakçılığı nedeniyle Megaspeed gibi üçüncü şirketlere yönelik soruşturmalar sürüyor ve Nvidia iş birliği yapıyor. Sırada: Huang Salı günü Temsilciler Meclisi İstihbarat Komitesi'nde ifade veriyor, Fed Çarşamba faiz kararını açıklıyor, Ticaret Bakanı Howard Lutnick ise 17 Aralık'ta Senato Bankacılık Komitesi'ne çıkıyor.
+
 Nvidia hissesi bugün, Wall Street Journal'ın 3 Aralık Perşembe gecesi yayımladığı ve OpenAI'ın gelirlerinin büyümeyi bıraktığını yazan haberi nedeniyle düşüyor. Bu haber, en büyük yapay zekâ harcamacılarının sipariş ettikleri çiplerin parasını ödeyip ödeyemeyeceği konusundaki şüpheleri yeniden alevlendirdi. NVDA cuma günü açılış öncesi işlemlerde yaklaşık %4 düşerek perşembe kapanışı olan 150,57 dolardan 144,6 dolar civarına indi.
 
 > **Öne çıkanlar**
@@ -35,5 +38,7 @@ Son 5 yılda Nvidia'ya günde 10 dolar yatıran biri toplam {{dcainv:5}} yatırd
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
+- [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
+- [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 
 *Yatırım tavsiyesi değildir.*

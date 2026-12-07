@@ -4,7 +4,10 @@ description: Perché le azioni Nvidia scendono oggi? Il 4 dicembre NVDA perdeva 
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
+updated: 2026-12-07 06:40
 ---
+**Aggiornamento 7 dicembre, 06:40 UTC:** Nvidia ha chiuso venerdì 4 dicembre in calo di circa il 7,8%, intorno a 138,8 $, e ha perso un altro 1% circa, fino a circa 137 $, nella prima notte di trading 23 ore su 24 di domenica ([come funziona la sessione notturna]({lang}/news/23-hour-stock-trading-starts-december-2026/)). Venerdì la società ha annunciato il rinvio della relazione trimestrale (10-Q), ora attesa entro il 9 dicembre, mentre il consiglio conclude una revisione indipendente; ha ammesso «debolezze rilevanti» nei controlli interni legate a relazioni personali non dichiarate da alcuni dirigenti, e afferma che i risultati passati non ne sono toccati. Domenica il procuratore generale Todd Blanche ha detto ad ABC che il Dipartimento di Giustizia non ha prove di reati da parte di Nvidia o di Jensen Huang; proseguono le indagini su società terze come Megaspeed per chip contrabbandati in Cina, e Nvidia collabora. Prossime tappe: martedì Huang testimonia davanti alla Commissione intelligence della Camera, mercoledì la Fed decide sui tassi e il 17 dicembre il segretario al Commercio Howard Lutnick sarà sentito dalla Commissione bancaria del Senato.
+
 Le azioni Nvidia scendono oggi per un articolo del Wall Street Journal, uscito nella tarda serata di giovedì 3 dicembre, secondo cui i ricavi di OpenAI hanno smesso di crescere. Sono così tornati i dubbi sulla capacità dei maggiori investitori nell'IA di pagare i chip che hanno ordinato. Venerdì, nel pre-market, NVDA ha perso circa il 4%, scendendo a circa 144,6 dollari dai 150,57 della chiusura di giovedì.
 
 > **Punti chiave**
@@ -35,5 +38,7 @@ Chi ha messo 10 $ al giorno in Nvidia negli ultimi 5 anni ha investito {{dcainv:
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
+- [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
+- [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 
 *Non è un consiglio di investimento.*

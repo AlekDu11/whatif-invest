@@ -4,7 +4,10 @@ description: エヌビディア株はなぜ下落？12月4日、OpenAIの売上�
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
+updated: 2026-12-07 06:40
 ---
+**更新 12月7日 06:40 UTC：** エヌビディアは12月4日（金）に約7.8%下落して約138.8ドルで取引を終え、日曜夜に始まった23時間取引の初日にはさらに約1%下げて約137ドルとなりました（[夜間セッションの仕組み]({lang}/news/23-hour-stock-trading-starts-december-2026/)）。同社は金曜、取締役会による独立調査が続くため四半期報告書（10-Q）の提出を延期すると発表し、期限は12月9日となりました。幹部が開示していなかった個人的な関係に関連して内部統制に「重要な不備」があると認めましたが、過去の業績には影響しないとしています。日曜には米司法長官トッド・ブランシュ氏がABCで、司法省はエヌビディアやジェンスン・フアン氏の犯罪の証拠を持っていないと述べました。中国への半導体密輸をめぐるMegaspeedなど第三者企業への捜査は続いており、エヌビディアは協力しています。今後の予定：フアン氏は火曜に下院情報委員会で証言、水曜にFRBが金利を決定、12月17日にはラトニック商務長官が上院銀行委員会に出席します。
+
 エヌビディア（Nvidia）株が今日下落しているのは、12月3日（木）夜に公表されたウォール・ストリート・ジャーナル（WSJ）の「OpenAIの売上が伸びなくなった」という報道が原因です。AIに最も多く投資している企業が、発注した半導体の代金を本当に払えるのかという疑念が再燃しました。NVDAは金曜のプレマーケットで約4%下げ、木曜終値150.57ドルから約144.6ドルになりました。
 
 > **ポイント**
@@ -35,5 +38,7 @@ assets: nvda, orcl, amd, qqq
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
+- [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
+- [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 
 *投資助言ではありません。*

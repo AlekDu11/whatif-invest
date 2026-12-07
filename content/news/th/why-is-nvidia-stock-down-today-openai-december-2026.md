@@ -4,7 +4,10 @@ description: ทำไมหุ้น Nvidia ร่วงวันนี้? ว
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
+updated: 2026-12-07 06:40
 ---
+**อัปเดต 7 ธ.ค. 06:40 UTC:** Nvidia ปิดวันศุกร์ที่ 4 ธ.ค. ลดลงราว 7.8% ที่ราว 138.8 ดอลลาร์ และลดลงอีกราว 1% สู่ราว 137 ดอลลาร์ในคืนแรกของการซื้อขาย 23 ชั่วโมงเมื่อวันอาทิตย์ ([รอบกลางคืนทำงานอย่างไร]({lang}/news/23-hour-stock-trading-starts-december-2026/)) เมื่อวันศุกร์บริษัทแจ้งเลื่อนส่งรายงานรายไตรมาส (10-Q) ซึ่งตอนนี้ครบกำหนด 9 ธ.ค. ระหว่างที่คณะกรรมการทำการตรวจสอบอิสระให้เสร็จ Nvidia ยอมรับว่ามี «จุดอ่อนที่มีนัยสำคัญ» ในระบบควบคุมภายใน เกี่ยวกับความสัมพันธ์ส่วนตัวที่ผู้บริหารไม่ได้เปิดเผย และระบุว่าผลประกอบการที่ผ่านมาไม่ได้รับผลกระทบ วันอาทิตย์ อัยการสูงสุดสหรัฐ Todd Blanche บอกกับ ABC ว่ากระทรวงยุติธรรมไม่มีหลักฐานว่า Nvidia หรือ Jensen Huang กระทำผิดทางอาญา ส่วนการสอบสวนบริษัทอื่นอย่าง Megaspeed เรื่องลักลอบนำชิปเข้าจีนยังดำเนินต่อ และ Nvidia ให้ความร่วมมือ ถัดไป: Huang ให้การต่อคณะกรรมาธิการข่าวกรองสภาผู้แทนฯ วันอังคาร เฟดตัดสินดอกเบี้ยวันพุธ และรัฐมนตรีพาณิชย์ Howard Lutnick จะชี้แจงต่อคณะกรรมาธิการการธนาคารวุฒิสภาวันที่ 17 ธ.ค.
+
 หุ้น Nvidia ร่วงวันนี้เพราะรายงานของ Wall Street Journal ที่เผยแพร่ช่วงดึกวันพฤหัสบดีที่ 3 ธันวาคม ระบุว่ารายได้ของ OpenAI หยุดเติบโตแล้ว ข่าวนี้ปลุกความสงสัยอีกครั้งว่าผู้ใช้จ่ายด้าน AI รายใหญ่ที่สุดจะมีเงินจ่ายค่าชิปที่สั่งไว้ได้จริงหรือไม่ NVDA ร่วงราว 4% ในการซื้อขายก่อนตลาดเปิดวันศุกร์ ลงมาอยู่แถว 144.6 ดอลลาร์ จากราคาปิดวันพฤหัสบดีที่ 150.57 ดอลลาร์
 
 > **ประเด็นสำคัญ**
@@ -35,5 +38,7 @@ Nvidia ซื้อขายที่ {{price:nvda}} เปลี่ยนแป
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
+- [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
+- [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 
 *ไม่ใช่คำแนะนำการลงทุน*

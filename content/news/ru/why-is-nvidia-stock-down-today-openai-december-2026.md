@@ -4,7 +4,10 @@ description: Почему падают акции Nvidia сегодня? 4 де�
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
+updated: 2026-12-07 06:40
 ---
+**Обновление 7 декабря, 06:40 UTC:** в пятницу, 4 декабря, Nvidia закрылась падением примерно на 7,8% — около $138,8 — и в первую ночь торгов 23 часа в сутки в воскресенье подешевела ещё примерно на 1%, до около $137 ([как работает ночная сессия]({lang}/news/23-hour-stock-trading-starts-december-2026/)). В пятницу компания сообщила, что откладывает квартальный отчёт (10-Q), теперь его ждут до 9 декабря, пока совет директоров завершает независимую проверку; Nvidia признала «существенные недостатки» внутреннего контроля, связанные с личными отношениями руководителей, которые те не раскрыли, и говорит, что на прошлые результаты это не влияет. В воскресенье генпрокурор США Тодд Бланш сказал ABC, что у Минюста нет доказательств преступления ни Nvidia, ни Дженсена Хуанга; расследования в отношении сторонних фирм вроде Megaspeed из-за контрабанды чипов в Китай продолжаются, Nvidia сотрудничает. Дальше: во вторник Хуанг даёт показания комитету Палаты представников по разведке, в среду ФРС решает по ставке, а 17 декабря министр торговли Говард Лютник выступит в банковском комитете Сената.
+
 Акции Nvidia сегодня падают из-за статьи Wall Street Journal, опубликованной поздно вечером в четверг, 3 декабря: выручка OpenAI перестала расти. Это вернуло сомнения, смогут ли крупнейшие покупатели ИИ-вычислений заплатить за уже заказанные чипы. В пятницу на премаркете NVDA подешевела примерно на 4% — до около $144,6 против $150,57 на закрытии четверга.
 
 > **Главное**
@@ -35,5 +38,7 @@ Nvidia стоит {{price:nvda}}, {{chg1y:nvda}} за 12 месяцев. Её р
 - [Yahoo Finance — Stock futures slide as AI fears rattle tech](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
 - [Gate News — Nvidia down over 4%, storage stocks fall in pre-market trading](https://www.gate.com/news/detail/nvidia-down-over-4-storage-stocks-fall-in-us-pre-market-trading-on-december-26067630)
 - [Schwab — Market update, December 3](https://www.schwab.com/learn/story/stock-market-update-open)
+- [The Next Web — Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang](https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week)
+- [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 
 *Не является инвестиционной рекомендацией.*
