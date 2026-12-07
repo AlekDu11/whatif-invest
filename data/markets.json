@@ -12904,5 +12904,11 @@
 "yahoo": "LNG",
 "name": "Cheniere Energy",
 "cat": "stock"
+},
+{
+"tk": "JD",
+"yahoo": "JD",
+"name": "JD.com",
+"cat": "stock"
 }
 ]
