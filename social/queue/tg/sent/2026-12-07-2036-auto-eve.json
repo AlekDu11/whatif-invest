@@ -1,0 +1,15 @@
+{
+ "lines": [
+  [
+   "b",
+   "📰 Liquidation: how it happens and how to calculate your liquidation price"
+  ],
+  "",
+  "Liquidation is when the exchange closes your leveraged trade because your margin is almost gone. The formula, a worked example and the 3 costly mistakes.",
+  "",
+  "👉 Read it: whatifstack.com/en/blog/liquidation-explained/"
+ ],
+ "photo": "content/covers/blog/en/liquidation-explained.jpg",
+ "sent": "2026-12-07T18:36:57+00:00",
+ "message_id": 1541
+}
