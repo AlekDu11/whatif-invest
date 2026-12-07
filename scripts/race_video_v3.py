@@ -307,8 +307,13 @@ def main():
             for r, i in enumerate(rank):
                 v, pr = S[i][-1], S[i][-1] - inv[-1]
                 im.paste(lg_fin[i] if rowh > 160 else lg_head[i], (60, int(y)), lg_fin[i] if rowh > 160 else lg_head[i])
-                d.text((170 if rowh > 160 else 140, y + 18), full(i), font=fB, fill=col[i])
                 vn = f'Value now {money(v)}'
+                nx = 170 if rowh > 160 else 140
+                room = W - 60 - d.textlength(vn, font=fS) - 24 - nx
+                fn = full(i)
+                if d.textlength(fn, font=fB) > room:      # long fund names: use the ticker so it never runs into «Value now»
+                    fn = name(i)
+                d.text((nx, y + 18), fn, font=fB, fill=col[i])
                 d.text((W - 60 - d.textlength(vn, font=fS), y + 26), vn, font=fS, fill=MUTED)
                 big = f'{money(pr * k, sign=True)}'
                 fb = f_huge if len(ids) == 2 else fT
