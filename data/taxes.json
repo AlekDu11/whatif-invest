@@ -632,6 +632,95 @@
      "https://conteudos.xpi.com.br/aprenda-a-investir/relatorios/imposto-de-renda-aprenda-o-passo-a-passo-para-declarar-criptomoeda/"
     ]
    ]
+  },
+  "ng": {
+   "flag": "🇳🇬",
+   "cur": "₦",
+   "langs": [
+    "en",
+    "uk",
+    "ru"
+   ],
+   "checked": "2026-12-07",
+   "name": {
+    "en": "Nigeria",
+    "uk": "Нігерія",
+    "ru": "Нигерия"
+   },
+   "status": {
+    "en": "The Nigeria Tax Act 2025 applies from 1 January 2026: the old flat 10% capital gains tax is gone and gains are taxed at personal income tax rates.",
+    "uk": "Податковий закон Нігерії 2025 діє з 1 січня 2026 року: старого фіксованого податку 10% на приріст капіталу більше немає, прибуток оподатковується за ставками податку на доходи фізосіб.",
+    "ru": "Налоговый закон Нигерии 2025 действует с 1 января 2026 года: старого фиксированного налога 10% на прирост капитала больше нет, прибыль облагается по ставкам налога на доходы физлиц."
+   },
+   "crypto": {
+    "rate": 0.21,
+    "rate_user": true,
+    "hold_free_m": null,
+    "allow": 0,
+    "allow_kind": "deduct",
+    "points": {
+     "en": [
+      "Your gain is added to your other income and taxed at personal rates: 0% on the first ₦800,000, then 15%, 18%, 21%, 23% and 25% above ₦50 million (21% is only an example)",
+      "Digital assets are named as chargeable assets in the Nigeria Tax Act 2025",
+      "Losses on digital assets can only be set against digital asset gains",
+      "No holding-period exemption and no separate crypto allowance"
+     ],
+     "uk": [
+      "Прибуток додається до інших доходів і оподатковується за шкалою: 0% на перші ₦800 000, далі 15%, 18%, 21%, 23% і 25% понад ₦50 млн (21% — лише приклад)",
+      "Цифрові активи прямо названі оподатковуваними в законі 2025 року",
+      "Збитки на цифрових активах можна зараховувати лише проти прибутку від цифрових активів",
+      "Немає пільги за строком володіння й окремої неоподатковуваної суми для крипти"
+     ],
+     "ru": [
+      "Прибыль добавляется к другим доходам и облагается по шкале: 0% на первые ₦800 000, далее 15%, 18%, 21%, 23% и 25% свыше ₦50 млн (21% — лишь пример)",
+      "Цифровые активы прямо названы облагаемыми в законе 2025 года",
+      "Убытки по цифровым активам можно зачесть только против прибыли от цифровых активов",
+      "Нет льготы за срок владения и отдельной необлагаемой суммы для крипты"
+     ]
+    }
+   },
+   "stock": {
+    "rate": 0.21,
+    "rate_user": true,
+    "hold_free_m": null,
+    "allow": 10000000,
+    "allow_kind": "threshold",
+    "points": {
+     "en": [
+      "Gains on shares in Nigerian companies are exempt if, in any 12 months, total proceeds stay under ₦150 million AND gains don't exceed ₦10 million (the calculator checks only the gain)",
+      "Above that, the gain is taxed at the same personal rates of 0–25%",
+      "Proceeds reinvested in Nigerian company shares in the same year can be exempt",
+      "Report in the annual self-assessment return to your State Internal Revenue Service"
+     ],
+     "uk": [
+      "Прибуток від акцій нігерійських компаній звільнений, якщо за будь-які 12 місяців виручка менша за ₦150 млн І прибуток не перевищує ₦10 млн (калькулятор перевіряє лише прибуток)",
+      "Понад це прибуток оподатковується за тією ж шкалою 0–25%",
+      "Виручку, реінвестовану в акції нігерійських компаній того ж року, можна звільнити",
+      "Звітують у річній декларації до податкової служби свого штату"
+     ],
+     "ru": [
+      "Прибыль от акций нигерийских компаний освобождена, если за любые 12 месяцев выручка меньше ₦150 млн И прибыль не превышает ₦10 млн (калькулятор проверяет только прибыль)",
+      "Сверх этого прибыль облагается по той же шкале 0–25%",
+      "Выручку, реинвестированную в акции нигерийских компаний в том же году, можно освободить",
+      "Отчитываются в годовой декларации в налоговую службу своего штата"
+     ]
+    }
+   },
+   "deadline": {
+    "en": "Annual self-assessment return to your State Internal Revenue Service — check your state's due date. Offshore exchanges don't withhold Nigerian tax",
+    "uk": "Річна декларація до податкової служби вашого штату — перевірте термін у своєму штаті. Іноземні біржі податок не утримують",
+    "ru": "Годовая декларация в налоговую службу вашего штата — уточните срок в своём штате. Иностранные биржи налог не удерживают"
+   },
+   "src": [
+    [
+     "EY — Nigeria Tax Act, 2025 has been signed: highlights",
+     "https://www.ey.com/en_gl/technical/tax-alerts/nigeria-tax-act-2025-has-been-signed-highlights"
+    ],
+    [
+     "Pryme — Capital gains tax in Nigeria from 2026 (NTA 2025 s.28, s.34; 17.10.2026)",
+     "https://www.mypryme.com/blog/capital-gains-tax-nigeria-tax-act-2025"
+    ]
+   ]
   }
  }
 }

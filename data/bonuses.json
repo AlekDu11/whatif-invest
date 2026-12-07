@@ -1185,6 +1185,99 @@
      "a": "T"
     }
    ]
+  },
+  "ph": {
+   "flag": "🇵🇭",
+   "name": {
+    "en": "Philippines",
+    "fil": "Pilipinas",
+    "uk": "Філіппіни",
+    "ru": "Филиппины"
+   },
+   "tz": [
+    "Asia/Manila"
+   ],
+   "items": [
+    {
+     "id": "coinsph-ph",
+     "go": null,
+     "url": "https://support.coins.ph/hc/en-us/articles/27351503467801-Coins-ph-Referral-Program-Rewards",
+     "kind": "crypto",
+     "v": 0,
+     "cur": "₱",
+     "until": null,
+     "checked": "2026-12-07",
+     "name": "Coins.ph",
+     "you": {
+      "en": "A 20% rebate on your Spot trading fees, applied instantly, when you sign up with a friend's referral code or link",
+      "fil": "20% rebate sa Spot trading fees mo, agad na naa-apply, kapag nag-sign up ka gamit ang referral code o link ng kaibigan"
+     },
+     "friend": {
+      "en": "The friend who invited you gets 20% of your Spot trading fees and 0.1% of your Buy/Sell (Convert) amount, paid in crypto",
+      "fil": "Ang kaibigang nag-imbita ay makakakuha ng 20% ng Spot trading fees mo at 0.1% ng halaga ng Buy/Sell (Convert) mo, bayad sa crypto"
+     },
+     "need": {
+      "en": "New users only: register with the code, complete Level 2 verification (valid ID + selfie) and start trading. Coins.ph is a BSP-licensed VASP",
+      "fil": "Para lang sa bagong user: mag-register gamit ang code, tapusin ang Level 2 verification (valid ID + selfie) at magsimulang mag-trade. Lisensyadong VASP ng BSP ang Coins.ph"
+     },
+     "cash": {
+      "en": "No sign-up gift: it's a fee discount on your own trades. The inviter's crypto rewards are subject to 10% withholding tax, and Coins.ph can change the terms at any time",
+      "fil": "Walang regalo sa pag-sign up: diskwento ito sa fees ng sarili mong trades. May 10% withholding tax ang crypto reward ng nag-imbita, at puwedeng baguhin ng Coins.ph ang terms anumang oras"
+     },
+     "src": [
+      [
+       "Coins.ph — Referral Program Rewards (updated 16.08.2026)",
+       "https://support.coins.ph/hc/en-us/articles/27351503467801-Coins-ph-Referral-Program-Rewards"
+      ]
+     ],
+     "c": "#0b5cff",
+     "a": "C"
+    }
+   ]
+  },
+  "ng": {
+   "flag": "🇳🇬",
+   "name": {
+    "en": "Nigeria",
+    "uk": "Нігерія",
+    "ru": "Нигерия"
+   },
+   "tz": [
+    "Africa/Lagos"
+   ],
+   "items": [
+    {
+     "id": "misan-ng",
+     "go": null,
+     "url": "https://misan.investbamboo.com/legal/referral-tnc",
+     "kind": "bank",
+     "v": 0,
+     "cur": "₦",
+     "until": null,
+     "checked": "2026-12-07",
+     "name": "Misan by Bamboo",
+     "you": {
+      "en": "$10 when you sign up with a friend's referral code and, within 30 days, spend $300 in total on the virtual USD card or receive $300 (or the EUR/GBP equivalent) into your virtual account"
+     },
+     "friend": {
+      "en": "The friend who invited you also gets $10 once you qualify"
+     },
+     "need": {
+      "en": "New users only, one account per person; fund the account from an outside source; rewards are paid after verification and fraud checks and can be reversed if the transaction is refunded"
+     },
+     "cash": {
+      "en": "Yes, $10 to each side, but only after you move $300 through the account; there are no fixed end dates and Misan can end the promotion at any time"
+     },
+     "src": [
+      [
+       "Misan by Bamboo (Internode Pay Ltd) — Referral Program Terms",
+       "https://misan.investbamboo.com/legal/referral-tnc"
+      ]
+     ],
+     "c": "#1d4ed8",
+     "a": "M"
+    }
+   ]
   }
  },
  "exchanges": [
