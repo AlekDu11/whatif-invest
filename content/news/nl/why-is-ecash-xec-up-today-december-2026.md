@@ -17,7 +17,7 @@ eCash (XEC) stijgt vandaag met een scherp herstel: op zondag 6 december noteerde
 
 - **Geen duidelijke aanleiding.** De analyse van CoinMarketCap van 6 december vond geen bevestigde aanleiding bij eCash zelf. Het laatste projectnieuws was routine: een netwerkupgrade op 15 november met beveiligingsfixes en een terugblik op november op 1 december.
 - **Herstel vanaf de bodem.** Na een recorddieptepunt kunnen het sluiten van shortposities en koopjesjagers de koers snel optillen. Met een marktwaarde van maar zo'n $120 miljoen heeft XEC veel minder geld nodig om te bewegen dan de grote munten.
-- **Achtergrond.** De markt zit in «extreme angst» na een weekdaling van bitcoin van ongeveer een kwart: lees [waarom bitcoin crasht]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/). Scherpe opleving dooft in zo'n markt vaak uit, dus dit is een beweging om te volgen, nog geen trend.
+- **Achtergrond.** De markt zit in ‘extreme angst’ na een weekdaling van bitcoin van ongeveer een kwart: lees [waarom bitcoin crasht]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/). Zo'n scherpe opleving dooft in deze markt vaak weer uit, dus dit is een beweging om te volgen, nog geen trend.
 
 ## De cijfers nu
 

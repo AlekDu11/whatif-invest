@@ -1,6 +1,6 @@
 ---
 title: "Aandelensplitsing en inkoop van eigen aandelen: wat verandert er voor jou?"
-description: Een split deelt één aandeel op in goedkopere – je geld blijft gelijk. Een inkoop verkleint het aantal aandelen. Wat beide betekenen, met gedateerde voorbeelden.
+description: Een split deelt één aandeel op in goedkopere aandelen – je geld blijft gelijk. Een inkoop verkleint het aantal aandelen. Wat beide betekenen, met gedateerde voorbeelden.
 date: 2026-12-06T13:50:00Z
 category: learn
 track: stocks
