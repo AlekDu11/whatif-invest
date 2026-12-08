@@ -4,8 +4,10 @@ description: 연준이 12월에 금리를 인상할까? 선물시장은 12월 9�
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**업데이트 12월 8일 07:10 UTC:** 연준의 이틀간 회의가 오늘 시작됩니다. CME 페드워치는 기준금리를 0.25%포인트 올려 4.00~4.25%로 만들 확률을 여전히 약 95%로 반영하고 있으며, 결정은 수요일 19:00 UTC에 발표됩니다. 선물시장은 2027년에 두 차례 추가 인상을 예상하고, ING는 다음 인상이 이르면 1월이라고 봅니다. 따라서 진짜 시험대는 연준의 2027년 새 금리 전망(점도표)과 목요일 발표되는 11월 물가로, 전년 대비 3.7% 상승이 예상됩니다. 미국 10년물 국채 금리는 약 5.0%, 비트코인은 토요일 저점 약 40,800달러에서 반등해 47,000달러 안팎에서 거래되고 있습니다.
+
 **업데이트 12월 6일 13:00 UTC:** 고용 보고서는 판도를 바꾸지 못했습니다. 미국 고용주들은 11월에 일자리를 6,000개 줄였고(예상은 약 8만 6,000~9만 개 증가), 실업률이 4.0%로 내려간 것은 구직자가 줄었기 때문일 뿐입니다([관련 기사]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). 금요일 장중 CME FedWatch는 여전히 0.25%포인트 인상 확률을 92.6~94.6%로 봤고, 예측 시장 칼시(Kalshi)는 약 96~97%, 동결은 약 2%를 가리킵니다. 0.5%포인트 인상 베팅은 거의 사라졌고, 선물 시장은 이제 2027년 추가 인상을 세 번이 아닌 두 번으로 봅니다. 결정은 12월 9일(수) 19:00 UTC(한국 시간 10일 오전 4시)에 발표되고, 30분 뒤 케빈 워시 연준 의장의 기자회견이 열립니다. 11월 소비자물가지수(CPI)는 12월 10일 나옵니다. 한편 비트코인은 토요일 약 4만 800달러까지 떨어졌습니다. [비트코인 폭락 이유]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/)를 읽어 보세요.
 
 시장이 맞다면 거의 확실하다. CME 페드워치에 따르면 12월 8~9일 회의에서 연준이 기준금리를 0.25%p 인상할 확률은 11월 27일(금) 약 98%, 일요일에는 약 95%였다. 인상되면 목표 범위는 3.75~4.00%에서 4.00~4.25%로 올라가며, 9월 이후 두 번째 인상이 된다. 판단을 바꿀 수 있는 마지막 큰 지표는 12월 4일(금) 발표되는 미국 고용보고서다.
@@ -34,5 +36,7 @@ updated: 2026-12-06 13:00
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *투자 조언이 아닙니다.*

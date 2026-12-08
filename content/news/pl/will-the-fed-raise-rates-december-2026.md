@@ -4,8 +4,10 @@ description: Czy Fed podniesie stopy procentowe w grudniu? Kontrakty wyceniają 
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**Aktualizacja 8 grudnia, 07:10 UTC:** dwudniowe posiedzenie Fed zaczyna się dziś. CME FedWatch wciąż wycenia około 95% szans na podwyżkę o ćwierć punktu, do 4,00–4,25%, ogłoszoną w środę o 19:00 UTC. Kontrakty terminowe zakładają jeszcze dwie podwyżki w 2027 roku, a ING spodziewa się kolejnej już w styczniu, więc prawdziwym testem będą nowe projekcje stóp Fed (tzw. «dot plot») na 2027 rok i czwartkowe dane o inflacji za listopad — ekonomiści oczekują wzrostu cen o 3,7% rok do roku. Rentowność 10-letnich obligacji USA wynosi ok. 5,0%, a bitcoin kosztuje blisko 47 000 USD po odbiciu od sobotniego dołka w okolicy 40 800 USD.
+
 **Aktualizacja 6 grudnia, 13:00 UTC:** raport z rynku pracy nie zmienił obrazu. Amerykańscy pracodawcy zlikwidowali w listopadzie 6 tys. miejsc pracy wobec prognoz ok. +86–90 tys., a bezrobocie spadło do 4,0% tylko dlatego, że mniej osób szukało pracy ([nasz tekst]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). CME FedWatch podczas piątkowej sesji wciąż wyceniał szansę podwyżki o ćwierć punktu na 92,6–94,6%; rynek prognoz Kalshi pokazuje ok. 96–97%, a ok. 2% na brak zmiany. Zakłady na pół punktu niemal zniknęły, a kontrakty terminowe zakładają teraz dwie kolejne podwyżki w 2027 roku zamiast trzech. Decyzja zapadnie w środę, 9 grudnia, o 19:00 UTC (20:00 w Polsce), konferencja prezesa Fed Kevina Warsha pół godziny później; listopadowa inflacja (CPI) pojawi się 10 grudnia. Bitcoin w sobotę spadł tymczasem do ok. 40 800 USD — przeczytaj, [dlaczego bitcoin spada]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
 
 Niemal na pewno, jeśli rynki mają rację: według CME FedWatch w piątek 27 listopada prawdopodobieństwo podwyżki stóp Fed o ćwierć punktu na posiedzeniu 8–9 grudnia wynosiło ok. 98%, a w niedzielę ok. 95%. Podwyżka podniosłaby przedział docelowy z 3,75–4,00% do 4,00–4,25% – byłaby to druga podwyżka od września. Ostatnie duże dane, które mogą zmienić oczekiwania, to raport z amerykańskiego rynku pracy w piątek 4 grudnia.
@@ -34,5 +36,7 @@ Wyższe stopy sprawiają, że gotówka i obligacje dają więcej, i zwykle cią�
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *To nie jest porada inwestycyjna.*

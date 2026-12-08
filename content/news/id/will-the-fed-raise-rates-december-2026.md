@@ -4,8 +4,10 @@ description: Apakah The Fed akan menaikkan suku bunga Desember? Futures memperki
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**Pembaruan 8 Desember, 07:10 UTC:** rapat dua hari The Fed dimulai hari ini. CME FedWatch masih memperkirakan peluang sekitar 95% untuk kenaikan seperempat poin ke 4,00–4,25%, yang diumumkan Rabu pukul 19:00 UTC. Pasar berjangka memperkirakan dua kenaikan lagi pada 2027 dan ING memperkirakan kenaikan berikutnya paling cepat Januari, jadi ujian sebenarnya adalah proyeksi suku bunga baru The Fed («dot plot») untuk 2027 dan data inflasi November pada Kamis, yang diperkirakan naik 3,7% dari tahun lalu. Imbal hasil obligasi AS 10 tahun sekitar 5,0%, dan bitcoin diperdagangkan dekat $47.000 setelah memantul dari titik terendah Sabtu di sekitar $40.800.
+
 **Pembaruan 6 Desember, 13:00 UTC:** laporan ketenagakerjaan tidak mengubah gambaran. Pemberi kerja AS memangkas 6.000 pekerjaan pada November, padahal perkiraan sekitar +86.000–90.000, dan pengangguran turun ke 4,0% hanya karena lebih sedikit orang mencari kerja ([berita kami]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). CME FedWatch masih memperkirakan peluang kenaikan seperempat poin 92,6–94,6% selama sesi Jumat; pasar prediksi Kalshi menunjukkan sekitar 96–97%, dan sekitar 2% untuk suku bunga tetap. Taruhan kenaikan setengah poin hampir hilang, dan pasar berjangka kini melihat dua kenaikan lagi pada 2027, bukan tiga. Keputusan diumumkan Rabu, 9 Desember, pukul 19:00 UTC (Kamis 02:00 WIB), disusul konferensi pers Ketua The Fed Kevin Warsh setengah jam kemudian; inflasi November (CPI) rilis 10 Desember. Sementara itu bitcoin jatuh ke sekitar $40.800 pada Sabtu — baca [kenapa bitcoin anjlok]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
 
 Hampir pasti, jika pasar benar: CME FedWatch menunjukkan peluang kenaikan suku bunga The Fed sebesar seperempat poin pada rapat 8–9 Desember sekitar 98% pada Jumat, 27 November, dan sekitar 95% pada Minggu. Kenaikan ini akan mengangkat kisaran target dari 3,75–4,00% menjadi 4,00–4,25%, kenaikan kedua sejak September. Angka besar terakhir yang bisa mengubah pandangan adalah laporan ketenagakerjaan AS pada Jumat, 4 Desember.
@@ -34,5 +36,7 @@ $10 sehari selama 5 tahun berarti {{dcainv:5}} diinvestasikan: di S&P 500 kini m
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *Bukan saran investasi.*

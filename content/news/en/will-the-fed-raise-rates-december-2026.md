@@ -4,8 +4,10 @@ description: Will the Fed raise rates in December? Futures price a 95–98% chan
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**Update December 8, 07:10 UTC:** the Fed's two-day meeting starts today. CME FedWatch still prices about a 95% chance of a quarter-point hike to 4.00–4.25%, to be announced on Wednesday at 19:00 UTC. Futures see two more hikes in 2027, and ING expects the next one as early as January, so the real test is the Fed's new rate projections (the «dot plot») for 2027 and Thursday's November inflation report, where economists expect prices up 3.7% from a year earlier. The 10-year US Treasury yield is about 5.0%, and bitcoin trades near $47,000 after bouncing from Saturday's low near $40,800.
+
 **Update December 6, 13:00 UTC:** the jobs report did not change the picture. US employers cut 6,000 jobs in November against forecasts of about +86,000–90,000, and unemployment dipped to 4.0% only because fewer people were looking for work ([our brief]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). CME FedWatch still priced a 92.6–94.6% chance of a quarter-point hike during Friday's session; the prediction market Kalshi shows about 96–97%, with about 2% for no change. Bets on a half-point move have almost vanished, and futures now see two more hikes in 2027 instead of three. The decision comes on Wednesday, December 9, at 19:00 UTC (2 p.m. in New York), with Chair Kevin Warsh's press conference half an hour later; November inflation (CPI) follows on December 10. Bitcoin, meanwhile, fell to about $40,800 on Saturday — read [why bitcoin is crashing]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
 
 Almost certainly, if markets are right: CME FedWatch put the odds of a quarter-point Fed rate hike at the December 8–9 meeting at about 98% on Friday, November 27, and around 95% by Sunday. A hike would lift the target range from 3.75–4.00% to 4.00–4.25%, the second increase since September. The last big number that could change minds is the US jobs report on Friday, December 4.
@@ -34,5 +36,7 @@ $10 a day for 5 years means {{dcainv:5}} invested: in the S&P 500 that is now {{
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *Not investment advice.*

@@ -4,8 +4,10 @@ description: Magtataas ba ng interest rate ang Fed sa Disyembre? Futures: 95–9
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**Update Disyembre 8, 07:10 UTC:** nagsisimula ngayon ang dalawang-araw na pulong ng Fed. Nasa mga 95% pa rin ang tsansang itinataya ng CME FedWatch para sa quarter-point na pagtaas sa 4.00–4.25%, na iaanunsyo sa Miyerkoles nang 19:00 UTC. Dalawa pang pagtaas sa 2027 ang nakikita ng futures, at inaasahan ng ING ang susunod kasing-aga ng Enero, kaya ang tunay na pagsubok ay ang bagong projection ng Fed sa interest rate («dot plot») para sa 2027 at ang ulat sa inflation ng Nobyembre sa Huwebes, na inaasahang 3.7% taon-taon. Nasa mga 5.0% ang yield ng 10-year US Treasury, at nasa mga $47,000 ang bitcoin matapos bumawi mula sa low noong Sabado na mga $40,800.
+
 **Update Disyembre 6, 13:00 UTC:** hindi binago ng jobs report ang larawan. Nagbawas ang mga employer sa US ng 6,000 trabaho noong Nobyembre kontra sa tantiyang mga +86,000–90,000, at bumaba sa 4.0% ang unemployment dahil lang mas kaunti ang naghahanap ng trabaho ([aming balita]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). Sa trading noong Biyernes, nasa 92.6–94.6% pa rin ang tsansa ng quarter-point na pagtaas ayon sa CME FedWatch; sa prediction market na Kalshi, mga 96–97%, at mga 2% para sa walang pagbabago. Halos nawala na ang mga taya sa kalahating punto, at nakikita na ngayon ng futures ang dalawa pang pagtaas sa 2027 sa halip na tatlo. Ilalabas ang desisyon sa Miyerkoles, Disyembre 9, alas-19:00 UTC (alas-3 ng madaling-araw ng Huwebes sa Pilipinas), at kalahating oras pagkatapos ang press conference ni Fed Chair Kevin Warsh; lalabas ang inflation ng Nobyembre (CPI) sa Disyembre 10. Samantala, bumagsak ang bitcoin sa mga $40,800 noong Sabado — basahin [kung bakit bumabagsak ang bitcoin]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
 
 Halos tiyak na, kung tama ang merkado: ayon sa CME FedWatch, nasa 98% ang tsansa ng quarter-point na rate hike ng Fed sa pulong sa Disyembre 8–9 noong Biyernes, Nobyembre 27, at mga 95% pagdating ng Linggo. Itataas nito ang target range mula 3.75–4.00% tungo sa 4.00–4.25%, ang ikalawang pagtaas mula Setyembre. Ang huling malaking numero na maaaring magpabago ng isip ay ang US jobs report sa Biyernes, Disyembre 4.
@@ -34,5 +36,7 @@ Ang $10 kada araw sa loob ng 5 taon ay {{dcainv:5}} na naipuhunan: sa S&P 500, n
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *Hindi ito payo sa pamumuhunan.*

@@ -4,8 +4,10 @@ description: क्या Fed दिसंबर में ब्याज द�
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**अपडेट 8 दिसंबर, 07:10 UTC:** फेड की दो दिन की बैठक आज शुरू हो रही है। CME FedWatch अब भी ब्याज दर में चौथाई अंक की बढ़ोतरी, 4.00–4.25% तक, की करीब 95% संभावना दिखा रहा है; फैसला बुधवार को 19:00 UTC पर आएगा। फ्यूचर्स 2027 में दो और बढ़ोतरी मान रहे हैं और ING अगली बढ़ोतरी जनवरी में ही होने की उम्मीद करता है, इसलिए असली परीक्षा 2027 के लिए फेड के नए ब्याज दर अनुमान («डॉट प्लॉट») और गुरुवार को आने वाले नवंबर के महंगाई आंकड़े हैं, जिनमें सालाना 3.7% बढ़त की उम्मीद है। 10 साल के अमेरिकी बॉन्ड की यील्ड करीब 5.0% है, और बिटकॉइन शनिवार के करीब $40,800 के निचले स्तर से उछलकर लगभग $47,000 पर है।
+
 **अपडेट 6 दिसंबर, 13:00 UTC:** रोजगार रिपोर्ट से तस्वीर नहीं बदली। नवंबर में अमेरिकी नियोक्ताओं ने करीब +86,000–90,000 के अनुमान के मुकाबले 6,000 नौकरियां घटाईं, और बेरोजगारी दर 4.0% पर सिर्फ इसलिए आई क्योंकि कम लोग काम ढूंढ रहे थे ([हमारी खबर]({lang}/news/us-jobs-report-november-2026-payrolls-fall/))। शुक्रवार के सत्र में CME FedWatch अब भी चौथाई अंक की बढ़ोतरी की संभावना 92.6–94.6% आंक रहा था; प्रेडिक्शन मार्केट Kalshi करीब 96–97% दिखाता है, और दर न बदलने के लिए करीब 2%। आधे अंक की बढ़ोतरी के दांव लगभग खत्म हो गए हैं, और फ्यूचर्स अब 2027 में तीन की जगह दो और बढ़ोतरी देख रहे हैं। फैसला बुधवार, 9 दिसंबर को 19:00 UTC (गुरुवार 00:30 IST) पर आएगा, और फेड चेयर केविन वॉर्श की प्रेस कॉन्फ्रेंस आधे घंटे बाद; नवंबर की महंगाई (CPI) 10 दिसंबर को आएगी। इस बीच बिटकॉइन शनिवार को करीब $40,800 तक गिरा — पढ़ें [बिटकॉइन क्यों गिर रहा है]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/)।
 
 अगर बाज़ार सही है तो लगभग तय है: CME FedWatch के मुताबिक 8–9 दिसंबर की बैठक में Fed के चौथाई अंक (0.25%) ब्याज दर बढ़ाने की संभावना शुक्रवार, 27 नवंबर को करीब 98% और रविवार तक करीब 95% थी। बढ़ोतरी से टारगेट रेंज 3.75–4.00% से बढ़कर 4.00–4.25% हो जाएगी, जो सितंबर के बाद दूसरी बढ़ोतरी होगी। राय बदल सकने वाला आखिरी बड़ा आंकड़ा शुक्रवार, 4 दिसंबर को आने वाली अमेरिकी जॉब्स रिपोर्ट है।
@@ -34,5 +36,7 @@ updated: 2026-12-06 13:00
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *यह निवेश सलाह नहीं है।*

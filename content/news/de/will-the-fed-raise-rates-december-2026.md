@@ -4,8 +4,10 @@ description: Erhöht die Fed im Dezember die Zinsen? Futures preisen eine Zinser
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**Update 8. Dezember, 07:10 UTC:** Die zweitägige Fed-Sitzung beginnt heute. CME FedWatch preist weiter eine Wahrscheinlichkeit von rund 95 % für eine Erhöhung um einen Viertelpunkt auf 4,00–4,25 % ein, verkündet am Mittwoch um 19:00 UTC. Terminkontrakte sehen 2027 zwei weitere Erhöhungen, ING erwartet die nächste schon im Januar – der eigentliche Test sind daher die neuen Zinsprojektionen der Fed (der «Dot Plot») für 2027 und die November-Inflation am Donnerstag, für die Ökonomen ein Plus von 3,7 % zum Vorjahr erwarten. Die Rendite zehnjähriger US-Staatsanleihen liegt bei rund 5,0 %, Bitcoin notiert nach der Erholung vom Samstagstief bei etwa 40.800 $ nahe 47.000 $.
+
 **Update 6. Dezember, 13:00 UTC:** Der Arbeitsmarktbericht hat das Bild nicht verändert. US-Arbeitgeber strichen im November 6.000 Stellen, erwartet waren rund +86.000–90.000; die Arbeitslosenquote sank nur deshalb auf 4,0 %, weil weniger Menschen Arbeit suchten ([unser Bericht]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). CME FedWatch sah während des Handels am Freitag weiter eine Wahrscheinlichkeit von 92,6–94,6 % für eine Erhöhung um einen Viertelpunkt; der Prognosemarkt Kalshi zeigt rund 96–97 %, für unveränderte Zinsen etwa 2 %. Wetten auf einen halben Punkt sind fast verschwunden, und die Futures preisen für 2027 nun zwei weitere Erhöhungen statt drei ein. Die Entscheidung fällt am Mittwoch, 9. Dezember, um 19:00 UTC (20:00 MEZ), die Pressekonferenz von Fed-Chef Kevin Warsh folgt eine halbe Stunde später; die Inflationsdaten für November (CPI) kommen am 10. Dezember. Bitcoin fiel am Samstag derweil auf rund 40.800 $ – lesen Sie, [warum Bitcoin einbricht]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
 
 So gut wie sicher, wenn die Märkte recht behalten: Laut CME FedWatch lag die Wahrscheinlichkeit einer Zinserhöhung der Fed um einen Viertelpunkt auf der Sitzung am 8. und 9. Dezember am Freitag, dem 27. November, bei rund 98 % und am Sonntag bei etwa 95 %. Eine Erhöhung höbe das Zielband von 3,75–4,00 % auf 4,00–4,25 % – die zweite Anhebung seit September. Die letzte große Zahl, die die Erwartungen noch drehen könnte, ist der US-Arbeitsmarktbericht am Freitag, dem 4. Dezember.
@@ -34,5 +36,7 @@ Höhere Zinsen lassen Tagesgeld und Anleihen mehr abwerfen und belasten meist Ak
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *Keine Anlageberatung.*

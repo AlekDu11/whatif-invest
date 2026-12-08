@@ -4,8 +4,10 @@ description: ¿Subirá la Fed las tasas en diciembre? Los futuros dan un 95–98
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**Actualización 8 de diciembre, 07:10 UTC:** la reunión de dos días de la Fed empieza hoy. CME FedWatch sigue dando cerca de un 95% de probabilidad a una subida de un cuarto de punto, hasta 4,00–4,25%, que se anunciará el miércoles a las 19:00 UTC. Los futuros descuentan dos subidas más en 2027 e ING espera la siguiente ya en enero, así que la verdadera prueba son las nuevas proyecciones de tipos de la Fed (el «diagrama de puntos») para 2027 y el dato de inflación de noviembre del jueves, con una subida de precios esperada del 3,7% interanual. El bono a 10 años de EE. UU. rinde cerca del 5,0% y el bitcoin cotiza cerca de 47.000 $ tras rebotar desde el mínimo del sábado, unos 40.800 $.
+
 **Actualización 6 de diciembre, 13:00 UTC:** el informe de empleo no cambió el panorama. Las empresas de EE. UU. recortaron 6.000 empleos en noviembre frente a previsiones de unos +86.000–90.000, y el paro bajó al 4,0% solo porque menos gente buscaba trabajo ([nuestra nota]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). CME FedWatch seguía dando un 92,6–94,6% de probabilidad a una subida de un cuarto de punto durante la sesión del viernes; el mercado de predicciones Kalshi marca un 96–97% y cerca de un 2% para mantener los tipos. Las apuestas por medio punto casi han desaparecido y los futuros ya ven dos subidas más en 2027 en lugar de tres. La decisión llega el miércoles 9 de diciembre a las 19:00 UTC (14:00 en Nueva York), con la rueda de prensa del presidente Kevin Warsh media hora después; la inflación de noviembre (IPC) se publica el 10 de diciembre. Mientras tanto, bitcoin cayó a unos $40.800 el sábado: lee [por qué se desploma bitcoin]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
 
 Casi seguro, si el mercado acierta: CME FedWatch situaba el viernes 27 de noviembre en torno al 98% la probabilidad de que la Fed suba los tipos un cuarto de punto en la reunión del 8 y 9 de diciembre, y en torno al 95% el domingo. La subida llevaría el rango objetivo del 3,75–4,00% al 4,00–4,25%, la segunda desde septiembre. El último gran dato que podría hacer cambiar de opinión es el informe de empleo de EE. UU. del viernes 4 de diciembre.
@@ -34,5 +36,7 @@ Con tipos más altos, el efectivo y los bonos rinden más, y suelen pesar sobre 
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *No es asesoramiento de inversión.*

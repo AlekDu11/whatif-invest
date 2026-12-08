@@ -4,8 +4,10 @@ description: เฟดจะขึ้นดอกเบี้ยเดือน�
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**อัปเดต 8 ธันวาคม 07:10 UTC:** การประชุมสองวันของเฟดเริ่มวันนี้ CME FedWatch ยังให้โอกาสราว 95% ที่จะขึ้นดอกเบี้ย 0.25% สู่ 4.00–4.25% ซึ่งจะประกาศวันพุธเวลา 19:00 UTC ตลาดฟิวเจอร์สคาดว่าจะขึ้นอีกสองครั้งในปี 2027 และ ING คาดว่าครั้งต่อไปอาจเร็วถึงเดือนมกราคม บททดสอบจริงจึงอยู่ที่ประมาณการดอกเบี้ยใหม่ของเฟด (dot plot) สำหรับปี 2027 และตัวเลขเงินเฟ้อเดือนพฤศจิกายนวันพฤหัสบดี ซึ่งคาดว่าราคาจะสูงขึ้น 3.7% จากปีก่อน อัตราผลตอบแทนพันธบัตรสหรัฐฯ อายุ 10 ปีอยู่ราว 5.0% และบิตคอยน์ซื้อขายใกล้ 47,000 ดอลลาร์หลังเด้งจากจุดต่ำสุดวันเสาร์ราว 40,800 ดอลลาร์
+
 **อัปเดต 6 ธันวาคม 13:00 UTC:** รายงานการจ้างงานไม่ได้เปลี่ยนภาพรวม นายจ้างสหรัฐฯ ลดการจ้างงาน 6,000 ตำแหน่งในเดือนพฤศจิกายน เทียบกับคาดการณ์ราว +86,000–90,000 ตำแหน่ง และอัตราว่างงานลดลงเหลือ 4.0% เพียงเพราะคนหางานน้อยลง ([ข่าวของเรา]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)) ระหว่างการซื้อขายวันศุกร์ CME FedWatch ยังให้โอกาสขึ้นดอกเบี้ย 0.25% ที่ 92.6–94.6% ตลาดคาดการณ์ Kalshi แสดงราว 96–97% และราว 2% สำหรับการคงดอกเบี้ย การเดิมพันขึ้น 0.5% แทบหายไป และสัญญาฟิวเจอร์สตอนนี้มองว่าจะขึ้นอีกสองครั้งในปี 2027 แทนที่จะเป็นสามครั้ง การตัดสินใจจะประกาศวันพุธที่ 9 ธันวาคม เวลา 19:00 UTC (02:00 น. วันพฤหัสฯ เวลาไทย) และประธานเฟด Kevin Warsh จะแถลงข่าวครึ่งชั่วโมงต่อมา ส่วนเงินเฟ้อเดือนพฤศจิกายน (CPI) ออกวันที่ 10 ธันวาคม ขณะเดียวกันบิตคอยน์ร่วงไปราว 40,800 ดอลลาร์เมื่อวันเสาร์ — อ่าน[ทำไมบิตคอยน์ร่วง]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/)
 
 แทบจะแน่นอน หากตลาดคาดถูก: CME FedWatch ให้โอกาสที่เฟดจะขึ้นดอกเบี้ย 0.25 จุดในการประชุมวันที่ 8–9 ธันวาคมราว 98% เมื่อวันศุกร์ที่ 27 พฤศจิกายน และราว 95% ในวันอาทิตย์ การขึ้นครั้งนี้จะยกกรอบเป้าหมายจาก 3.75–4.00% เป็น 4.00–4.25% ซึ่งเป็นการขึ้นครั้งที่สองนับตั้งแต่เดือนกันยายน ตัวเลขสำคัญสุดท้ายที่อาจเปลี่ยนความคิดตลาดคือรายงานการจ้างงานสหรัฐฯ วันศุกร์ที่ 4 ธันวาคม
@@ -34,5 +36,7 @@ updated: 2026-12-06 13:00
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *ไม่ใช่คำแนะนำการลงทุน*

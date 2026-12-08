@@ -4,8 +4,10 @@ description: Fed aralıkta faiz artıracak mı? Vadeli işlemler 9 Aralık'ta 25
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**Güncelleme 8 Aralık, 07:10 UTC:** Fed'in iki günlük toplantısı bugün başlıyor. CME FedWatch, faizin çeyrek puan artışla %4,00–4,25'e çıkma olasılığını hâlâ yaklaşık %95 olarak fiyatlıyor; karar çarşamba 19:00 UTC'de açıklanacak. Vadeli işlemler 2027'de iki artış daha öngörüyor, ING ise bir sonrakini ocak ayında bekliyor; asıl sınav Fed'in 2027 için yeni faiz projeksiyonları («nokta grafiği») ve perşembe açıklanacak kasım enflasyonu: ekonomistler fiyatların yıllık %3,7 artmasını bekliyor. ABD 10 yıllık tahvil faizi yaklaşık %5,0; bitcoin cumartesi gördüğü yaklaşık 40.800 dolarlık dipten toparlanarak 47.000 dolar civarında işlem görüyor.
+
 **Güncelleme 6 Aralık, 13:00 UTC:** istihdam raporu tabloyu değiştirmedi. ABD'de işverenler kasımda yaklaşık +86–90 bin beklentisine karşı 6.000 kişilik istihdam kaybettirdi; işsizlik oranı ise yalnızca iş arayan sayısı azaldığı için %4,0'a indi ([haberimiz]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). CME FedWatch cuma seansında çeyrek puanlık artış olasılığını hâlâ %92,6–94,6 olarak fiyatlıyordu; tahmin piyasası Kalshi yaklaşık %96–97 gösteriyor, faizin sabit kalmasına ise yaklaşık %2. Yarım puanlık artış beklentisi neredeyse kayboldu; vadeli piyasalar artık 2027 için üç yerine iki artış daha görüyor. Karar 9 Aralık çarşamba günü 19:00 UTC'de (TSİ 22:00) açıklanacak, Fed Başkanı Kevin Warsh'ın basın toplantısı yarım saat sonra; kasım enflasyonu (TÜFE) 10 Aralık'ta geliyor. Bitcoin ise cumartesi yaklaşık 40.800 dolara düştü — [bitcoin neden düşüyor]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/) yazımızı okuyun.
 
 Piyasalar haklıysa neredeyse kesin: CME FedWatch, Fed'in 8–9 Aralık toplantısında faizi çeyrek puan artırma olasılığını 27 Kasım cuma günü yaklaşık %98, pazar günü ise yaklaşık %95 olarak gösterdi. Artış, hedef aralığı %3,75–4,00'ten %4,00–4,25'e çıkarır; bu, eylülden bu yana ikinci artış olur. Beklentileri değiştirebilecek son büyük veri, 4 Aralık cuma günü açıklanacak ABD istihdam raporu.
@@ -34,5 +36,7 @@ Yüksek faiz nakit ve tahvillerin getirisini artırır, fiyatı gelecekteki büy
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *Yatırım tavsiyesi değildir.*

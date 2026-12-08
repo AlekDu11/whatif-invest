@@ -4,8 +4,10 @@ description: Fed có tăng lãi suất tháng 12 không? Hợp đồng tương l
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**Cập nhật 8/12, 07:10 UTC:** cuộc họp hai ngày của Fed bắt đầu hôm nay. CME FedWatch vẫn định giá khoảng 95% khả năng tăng lãi suất một phần tư điểm lên 4,00–4,25%, công bố vào thứ Tư lúc 19:00 UTC. Thị trường kỳ hạn dự đoán thêm hai lần tăng trong năm 2027, còn ING cho rằng lần tiếp theo có thể ngay tháng 1, nên phép thử thực sự là dự báo lãi suất mới của Fed («biểu đồ chấm») cho năm 2027 và số liệu lạm phát tháng 11 vào thứ Năm, dự kiến tăng 3,7% so với cùng kỳ. Lợi suất trái phiếu Mỹ kỳ hạn 10 năm khoảng 5,0%, bitcoin giao dịch quanh 47.000 USD sau khi hồi từ đáy hôm thứ Bảy gần 40.800 USD.
+
 **Cập nhật 6/12, 13:00 UTC:** báo cáo việc làm không làm thay đổi bức tranh. Các nhà tuyển dụng Mỹ cắt 6.000 việc làm trong tháng 11 so với dự báo khoảng +86.000–90.000, còn tỷ lệ thất nghiệp giảm xuống 4,0% chỉ vì ít người tìm việc hơn ([bài của chúng tôi]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). Trong phiên thứ Sáu, CME FedWatch vẫn định giá khả năng tăng 0,25 điểm phần trăm ở mức 92,6–94,6%; thị trường dự đoán Kalshi cho thấy khoảng 96–97%, và khoảng 2% cho việc giữ nguyên. Các cược tăng 0,5 điểm gần như biến mất, và hợp đồng tương lai giờ dự kiến thêm hai lần tăng trong năm 2027 thay vì ba. Quyết định được công bố thứ Tư, 9/12, lúc 19:00 UTC (2:00 sáng thứ Năm giờ Việt Nam), họp báo của Chủ tịch Fed Kevin Warsh nửa giờ sau đó; lạm phát tháng 11 (CPI) công bố ngày 10/12. Trong khi đó, bitcoin rơi về khoảng 40.800 USD hôm thứ Bảy — đọc [vì sao bitcoin sập]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
 
 Gần như chắc chắn, nếu thị trường đúng: theo CME FedWatch, xác suất Fed tăng lãi suất 0,25 điểm phần trăm tại cuộc họp 8–9/12 là khoảng 98% vào thứ Sáu 27/11 và khoảng 95% vào Chủ nhật. Đợt tăng này sẽ nâng biên độ mục tiêu từ 3,75–4,00% lên 4,00–4,25%, lần tăng thứ hai kể từ tháng 9. Con số lớn cuối cùng có thể làm thay đổi quan điểm là báo cáo việc làm Mỹ vào thứ Sáu, 4/12.
@@ -34,5 +36,7 @@ $10 mỗi ngày trong 5 năm nghĩa là đã đầu tư {{dcainv:5}}: vào S&P 5
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *Không phải lời khuyên đầu tư.*

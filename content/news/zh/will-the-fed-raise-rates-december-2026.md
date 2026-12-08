@@ -4,8 +4,10 @@ description: 美联储12月会加息吗？期货市场预计12月9日加息25个
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**更新 12月8日 07:10 UTC：** 美联储为期两天的会议今天开始。CME FedWatch仍显示约95%的概率加息25个基点至4.00%–4.25%，决议将于周三19:00 UTC公布。期货市场预计2027年还会再加息两次，荷兰国际集团（ING）预计下一次最早在1月，因此真正的考验是美联储对2027年的新利率预测（点阵图）以及周四公布的11月通胀数据，预计同比上涨3.7%。美国10年期国债收益率约5.0%，比特币从周六约40,800美元的低点反弹后，在47,000美元附近交易。
+
 **更新（12月6日 13:00 UTC）：** 就业报告没有改变局面。美国雇主11月减少6,000个就业岗位，而预期为增加约8.6万至9万个；失业率降至4.0%只是因为找工作的人变少了（[我们的报道]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)）。周五交易时段，CME FedWatch仍显示加息25个基点的概率为92.6%至94.6%；预测市场Kalshi显示约96%至97%，维持不变约2%。押注加息50个基点的交易几乎消失，期货市场现在预计2027年再加息两次，而不是三次。决议将于12月9日（周三）19:00 UTC（北京时间10日凌晨3点）公布，美联储主席凯文·沃什半小时后召开新闻发布会；11月CPI通胀数据将于12月10日发布。与此同时，比特币周六跌至约40,800美元，详见[比特币为什么暴跌]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/)。
 
 如果市场判断正确，几乎板上钉钉：CME FedWatch显示，11月27日（周五）美联储在12月8–9日会议上加息25个基点的概率约为98%，到周日约为95%。若加息，目标区间将从3.75%–4.00%升至4.00%–4.25%，这是9月以来的第二次加息。最后一个可能改变预期的重要数据是12月4日（周五）公布的美国就业报告。
@@ -34,5 +36,7 @@ updated: 2026-12-06 13:00
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *不构成投资建议。*

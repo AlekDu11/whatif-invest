@@ -4,8 +4,10 @@ description: La Fed va-t-elle relever ses taux en décembre ? Les contrats à te
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**Mise à jour du 8 décembre, 07:10 UTC :** la réunion de deux jours de la Fed commence aujourd'hui. Le CME FedWatch donne toujours environ 95 % de chances à une hausse d'un quart de point, à 4,00–4,25 %, annoncée mercredi à 19:00 UTC. Les contrats à terme anticipent deux hausses de plus en 2027 et ING attend la suivante dès janvier : le vrai test, ce sont donc les nouvelles projections de taux de la Fed (le « dot plot ») pour 2027 et l'inflation de novembre jeudi, attendue à +3,7 % sur un an. Le rendement du Trésor américain à 10 ans est d'environ 5,0 % et le bitcoin s'échange près de 47 000 $ après avoir rebondi depuis son plus bas de samedi, vers 40 800 $.
+
 **Mise à jour du 6 décembre, 13:00 UTC :** le rapport sur l'emploi n'a pas changé la donne. Les employeurs américains ont supprimé 6 000 postes en novembre, contre des prévisions d'environ +86 000 à 90 000, et le chômage n'a reculé à 4,0 % que parce que moins de gens cherchaient un emploi ([notre brève]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). CME FedWatch donnait toujours 92,6 à 94,6 % de chances d'une hausse d'un quart de point pendant la séance de vendredi ; le marché de prédiction Kalshi affiche environ 96 à 97 %, et environ 2 % pour un statu quo. Les paris sur un demi-point ont presque disparu, et les contrats à terme ne voient plus que deux hausses en 2027 au lieu de trois. La décision tombe le mercredi 9 décembre à 19:00 UTC (20:00 à Paris), suivie une demi-heure plus tard de la conférence de presse du président Kevin Warsh ; l'inflation de novembre (CPI) sera publiée le 10 décembre. Le bitcoin, lui, est tombé vers 40 800 $ samedi : lisez [pourquoi le bitcoin s'effondre]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
 
 Presque certainement, si les marchés ont raison : selon CME FedWatch, la probabilité d'une hausse d'un quart de point des taux de la Fed lors de la réunion des 8 et 9 décembre était d'environ 98 % le vendredi 27 novembre, et d'environ 95 % dimanche. Une hausse porterait la fourchette cible de 3,75–4,00 % à 4,00–4,25 %, la deuxième depuis septembre. Le dernier grand chiffre susceptible de faire changer d'avis est le rapport sur l'emploi américain du vendredi 4 décembre.
@@ -34,5 +36,7 @@ Des taux plus élevés font mieux rémunérer l'épargne et les obligations, et 
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *Ceci n'est pas un conseil en investissement.*

@@ -4,8 +4,10 @@ description: La Fed alzerà i tassi a dicembre? I future prezzano al 95–98% un
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**Aggiornamento 8 dicembre, 07:10 UTC:** la riunione di due giorni della Fed inizia oggi. Il CME FedWatch prezza ancora circa il 95% di probabilità di un rialzo di un quarto di punto, al 4,00–4,25%, annunciato mercoledì alle 19:00 UTC. I future scontano altri due rialzi nel 2027 e ING si aspetta il prossimo già a gennaio: la vera prova sono quindi le nuove proiezioni sui tassi della Fed (il «dot plot») per il 2027 e l'inflazione di novembre di giovedì, attesa al 3,7% annuo. Il rendimento del Treasury decennale è intorno al 5,0% e il bitcoin scambia vicino a 47.000 $ dopo il rimbalzo dal minimo di sabato, circa 40.800 $.
+
 **Aggiornamento 6 dicembre, 13:00 UTC:** il rapporto sul lavoro non ha cambiato il quadro. A novembre i datori di lavoro USA hanno tagliato 6.000 posti contro previsioni di circa +86.000–90.000, e la disoccupazione è scesa al 4,0% solo perché meno persone cercavano lavoro ([la nostra notizia]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). Durante la seduta di venerdì CME FedWatch indicava ancora il 92,6–94,6% di probabilità di un rialzo di un quarto di punto; il mercato delle previsioni Kalshi segna circa il 96–97%, e circa il 2% per tassi invariati. Le scommesse su mezzo punto sono quasi sparite e i future ora vedono altri due rialzi nel 2027 invece di tre. La decisione arriva mercoledì 9 dicembre alle 19:00 UTC (20:00 in Italia), con la conferenza stampa del presidente Kevin Warsh mezz'ora dopo; l'inflazione di novembre (CPI) esce il 10 dicembre. Bitcoin intanto sabato è sceso a circa 40.800 $: leggi [perché bitcoin sta crollando]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
 
 Quasi certamente, se i mercati hanno ragione: secondo CME FedWatch, venerdì 27 novembre la probabilità di un rialzo dei tassi della Fed di un quarto di punto alla riunione dell'8–9 dicembre era di circa il 98%, e domenica di circa il 95%. Un rialzo porterebbe la forchetta obiettivo dal 3,75–4,00% al 4,00–4,25%, il secondo da settembre. L'ultimo grande dato che potrebbe far cambiare idea è il report sull'occupazione USA di venerdì 4 dicembre.
@@ -34,5 +36,7 @@ Con tassi più alti, liquidità e obbligazioni rendono di più, mentre azioni e 
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *Non è un consiglio di investimento.*

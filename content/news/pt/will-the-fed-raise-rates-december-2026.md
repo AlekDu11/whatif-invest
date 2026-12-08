@@ -4,8 +4,10 @@ description: O Fed vai subir os juros em dezembro? Os futuros apontam 95–98% d
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-06 13:00
+updated: 2026-12-08 07:10
 ---
+**Atualização 8 de dezembro, 07:10 UTC:** a reunião de dois dias do Fed começa hoje. O CME FedWatch ainda vê cerca de 95% de chance de alta de um quarto de ponto, para 4,00–4,25%, a ser anunciada na quarta às 19:00 UTC. Os futuros embutem mais duas altas em 2027, e o ING espera a próxima já em janeiro, então o teste real são as novas projeções de juros do Fed (o «gráfico de pontos») para 2027 e a inflação de novembro na quinta, com alta de preços esperada de 3,7% em 12 meses. O título de 10 anos dos EUA rende cerca de 5,0%, e o bitcoin está perto de US$ 47.000 após se recuperar da mínima de sábado, perto de US$ 40.800.
+
 **Atualização 6 de dezembro, 13:00 UTC:** o relatório de emprego não mudou o quadro. Os empregadores dos EUA cortaram 6.000 vagas em novembro, contra previsões de cerca de +86.000–90.000, e o desemprego caiu para 4,0% só porque menos pessoas procuravam trabalho ([nossa nota]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). O CME FedWatch ainda apontava 92,6–94,6% de chance de alta de um quarto de ponto no pregão de sexta; o mercado de previsões Kalshi mostra cerca de 96–97%, com uns 2% para manutenção. As apostas em meio ponto quase sumiram, e os futuros agora projetam mais duas altas em 2027, em vez de três. A decisão sai na quarta-feira, 9 de dezembro, às 19:00 UTC (16:00 em Brasília), com a entrevista do presidente Kevin Warsh meia hora depois; a inflação de novembro (CPI) sai em 10 de dezembro. O bitcoin, enquanto isso, caiu para cerca de US$ 40.800 no sábado — leia [por que o bitcoin está caindo]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
 
 Quase certamente, se o mercado estiver certo: o CME FedWatch apontava cerca de 98% de chance de o Fed subir os juros em um quarto de ponto na reunião de 8 e 9 de dezembro na sexta-feira, 27 de novembro, e cerca de 95% no domingo. A alta levaria a faixa-alvo de 3,75–4,00% para 4,00–4,25%, a segunda desde setembro. O último grande dado que pode mudar as apostas é o relatório de emprego dos EUA da sexta-feira, 4 de dezembro.
@@ -34,5 +36,7 @@ US$ 10 por dia durante 5 anos somam {{dcainv:5}} investidos: no S&P 500 isso val
 - [Regards of Wall Street — December 2026 Fed meeting: date, time and hike odds](https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds)
 - [Kalshi — Fed decision in December 2026](https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec)
 - [FinanceFeeds — Bitcoin down 26% in a week; FedWatch odds after payrolls](https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/)
+- [CoinDesk — Fed preview: December hike is priced in, 2027 projections are the real test](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)
+- [AP via WFTV — Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower](https://www.wftv.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/)
 
 *Não é recomendação de investimento.*
