@@ -126,3 +126,7 @@ Note (2026-12-06 run): video from GitHub raw by commit SHA (41a59f28) via the x-
 | 2026-12-07 11:5x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
 
 Note (2026-12-07 run): video from GitHub raw by commit SHA (a6ec7a66) via the x-relay hash hand-off; «Новий пост» generic ref did nothing → floating pencil (130,432) opened the composer; one synthetic paste attached the video once; language «англійська». Bluesky likes, posts of the last 7 days: 12-02 «$10 a day» 1 like, all others 0; reposts 0. (msft-googl-amzn race video of 12-06 17:30 / TG msg 1537 was not cross-posted.)
+| 2026-12-08 11:49 | Bluesky | Race video: $100/mo since Jan 2000 ConocoPhillips vs Chevron vs ExxonMobil (ConocoPhillips $177.5K +448%, Chevron $172.6K +433%, ExxonMobil $139.5K +331%, $32,400 in each; same as X 2026-12-08 11:31) + link /en/cop/ (langs en) | https://bsky.app/profile/whatifstack.bsky.social/post/3n45l2nxv3c2a | 0 likes (2026-12-08 11:5x) |
+| 2026-12-08 11:5x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
+
+Note (2026-12-08 run): video from GitHub raw by commit SHA (9e1232f5) via the x-relay hash hand-off; «Новий пост» generic ref did nothing → floating pencil (130,432) opened the composer; one synthetic paste attached the video once; language «англійська». Bluesky likes, posts of the last 7 days (12-02 … 12-07): all 0 likes, 0 reposts (API 2026-12-08).
