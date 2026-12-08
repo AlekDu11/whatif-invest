@@ -71,3 +71,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-07 14:47 | 💵 $10 a day | auto: 5 years of $10/day: XRP +14.0%, BNB +10.2%, Cardano −64.7% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-07 20:36 | 📰 Best of the day | auto: article "Liquidation: how it happens and how to calculate your liquidation price" (backup bot) | whatifstack.com/en/blog/liquidation-explained/ | |
 | 2026-12-08 14:26 | 💵 $10 a day | auto: 5 years of $10/day: Meta +104%, Alphabet Inc. (Class A) +84.9%, Amazon +57.7% (backup bot) | whatifstack.com/en/compare/ | |
+| 2026-12-08 21:30 | 📰 Best of the day | auto: article "Who are crypto whales, and how to watch them on Hyperliquid: step by step" (backup bot) | whatifstack.com/en/blog/crypto-whales-explained/ | |
