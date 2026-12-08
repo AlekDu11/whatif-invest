@@ -4,7 +4,10 @@ description: MSTR株価下落の理由：12月3日、ビットコインが5万20
 date: 2026-12-03 13:10
 tags: movers, bitcoin, markets
 assets: mstr, btc
+updated: 2026-12-08 07:00
 ---
+**更新 12月8日 07:00 UTC：** ストラテジーが先週（11月30日〜12月6日）に買い増したビットコインは500BTC、2,410万ドル（平均48,270ドル）にとどまり、11月に購入を再開して以来最小の週間購入となりました。MSTR株437万株を売って3億1,970万ドルを調達しましたが、その大半の2億9,270万ドルは自社の優先株STRCの買い戻しに充てました。保有は853,000BTC（取得総額643.2億ドル、平均75,409ドル）とドル建て資産45億ドル。ビットコイン約48,000ドルで換算すると保有コインの価値は約410億ドルで、取得額を約230億ドル下回ります。MSTRは金曜に9.2％安の64.40ドル（週間で約20％安）と2024年2月以来初めて70ドルを割って終え、月曜は約1％上昇しました。ビットコインを保有する他の企業も買いを鈍らせており、メタプラネットは10万BTCの目標を撤回しました（[関連記事]({lang}/news/metaplanet-may-sell-15-percent-bitcoin-december-2026/)）。
+
 ストラテジー（MSTR）の株価が今日下落しているのは、ビットコインが急落したためです。同社は85万2500BTCを保有しており、株価はビットコインと連動し、しかもより大きく動きます。12月3日（木）の米国プレマーケットでMSTRは最大約16%下落し、ビットコインは約11%安の5万2000ドル近辺と、2024年8月以来の安値をつけました。
 
 ## MSTR株はなぜ今日下がっているのか？
@@ -30,5 +33,7 @@ MSTRは{{price:mstr}}、12カ月で{{chg1y:mstr}}。上場来高値は{{ath:mstr
 - [Reuters via KFGO — Wall St futures fall as investors await Huang's Senate hearing](https://kfgo.com/2026/12/03/wall-st-futures-fall-as-investors-await-huangs-senate-hearing/)
 - [Stock Analysis — Bitcoin falls 10% and cybersecurity stocks jump](https://stockanalysis.com/news/bitcoin-sinks-cybersecurity-stocks-jump-big-tech-encryption/)
 - [Hugging News — Strategy drops 16% as quantum and cybersecurity stocks rally](https://huggingnews.com/crypto/strategy-drops-16percent-as-quantum-and-cybersecurity-stocks-rally-on-ai-705fb48a)
+- [Bitcoin Magazine — Strategy buys 500 bitcoin at $48,270, spends $293M on STRC](https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270)
+- [Strategy — Strategy acquires 500 BTC and repurchases $293 million of STRC](https://www.strategy.com/press/strategy-acquires-500-btc-and-repurchases-293-million-of-strc_12-07-2026)
 
 *投資助言ではありません。*

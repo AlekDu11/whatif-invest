@@ -4,7 +4,10 @@ description: MSTR hissesi bugün neden düşüyor? Strategy 3 Aralık'ta açıl�
 date: 2026-12-03 13:10
 tags: movers, bitcoin, markets
 assets: mstr, btc
+updated: 2026-12-08 07:00
 ---
+**Güncelleme 8 Aralık, 07:00 UTC:** Strategy geçen hafta (30 Kasım – 6 Aralık) yalnızca 500 BTC aldı; 24,1 milyon dolar ödedi, ortalama fiyat 48.270 dolar. Bu, kasımda alımlara yeniden başladığından beri en küçük haftalık alım. Şirket 4,37 milyon MSTR hissesi satarak 319,7 milyon dolar topladı ama bunun büyük kısmını, 292,7 milyon doları, STRC imtiyazlı hisselerini geri almaya harcadı. Artık 64,32 milyar dolara (ortalama 75.409 dolar) alınmış 853.000 BTC'si ve 4,5 milyar dolarlık dolar varlığı var; bitcoin 48.000 dolar civarındayken coin'ler yaklaşık 41 milyar dolar ediyor, maliyetin yaklaşık 23 milyar dolar altında. MSTR cuma günü 64,40 dolardan kapattı (−%9,2, haftalık yaklaşık −%20) — Şubat 2024'ten beri ilk kez 70 doların altında — ve pazartesi yaklaşık %1 yükseldi. Bitcoin tutan diğer şirketler de yavaşlıyor: Metaplanet 100.000 BTC hedefinden vazgeçti ([haberimiz]({lang}/news/metaplanet-may-sell-15-percent-bitcoin-december-2026/)).
+
 Strategy (MSTR) hissesi bugün düşüyor çünkü bitcoin çöktü: şirketin 852.500 BTC'si var, bu yüzden hisse bitcoinle birlikte — ama daha sert — hareket ediyor. 3 Aralık Perşembe günü ABD'de açılış öncesi işlemlerde MSTR yaklaşık %16'ya kadar düştü; bitcoin ise yaklaşık %11 düşerek 52.000 dolar civarına, Ağustos 2024'ten bu yana en düşük seviyesine indi.
 
 ## MSTR hissesi bugün neden düşüyor?
@@ -30,5 +33,7 @@ En büyük trader'lar ne yapıyor? Balinaların BTC'deki long ve short pozisyonl
 - [Reuters via KFGO — Wall St futures fall as investors await Huang's Senate hearing](https://kfgo.com/2026/12/03/wall-st-futures-fall-as-investors-await-huangs-senate-hearing/)
 - [Stock Analysis — Bitcoin falls 10% and cybersecurity stocks jump](https://stockanalysis.com/news/bitcoin-sinks-cybersecurity-stocks-jump-big-tech-encryption/)
 - [Hugging News — Strategy drops 16% as quantum and cybersecurity stocks rally](https://huggingnews.com/crypto/strategy-drops-16percent-as-quantum-and-cybersecurity-stocks-rally-on-ai-705fb48a)
+- [Bitcoin Magazine — Strategy buys 500 bitcoin at $48,270, spends $293M on STRC](https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270)
+- [Strategy — Strategy acquires 500 BTC and repurchases $293 million of STRC](https://www.strategy.com/press/strategy-acquires-500-btc-and-repurchases-293-million-of-strc_12-07-2026)
 
 *Yatırım tavsiyesi değildir.*

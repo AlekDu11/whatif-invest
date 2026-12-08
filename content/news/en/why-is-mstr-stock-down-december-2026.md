@@ -4,7 +4,10 @@ description: Why is MSTR stock down today? Strategy shares fell about 16% before
 date: 2026-12-03 13:10
 tags: movers, bitcoin, markets
 assets: mstr, btc
+updated: 2026-12-08 07:00
 ---
+**Update December 8, 07:00 UTC:** Strategy bought only 500 BTC last week (November 30 – December 6) for $24.1 million, at an average of $48,270 — its smallest weekly purchase since buying resumed in November. It raised $319.7 million by selling 4.37 million MSTR shares but spent most of it, $292.7 million, buying back its STRC preferred stock. The company now holds 853,000 BTC bought for $64.32 billion (average $75,409) plus $4.5 billion in dollar assets; at about $48,000 per bitcoin the coins are worth roughly $41 billion, about $23 billion below cost. MSTR closed Friday at $64.40 (−9.2%, about −20% for the week), its first close below $70 since February 2024, and gained about 1% on Monday. Other bitcoin-holding companies are slowing too: Metaplanet dropped its 100,000 BTC target ([our brief]({lang}/news/metaplanet-may-sell-15-percent-bitcoin-december-2026/)).
+
 Strategy (MSTR) stock is down today because bitcoin crashed: the company owns 852,500 BTC, so its shares move with bitcoin — only harder. MSTR fell as much as about 16% in US premarket trading on Thursday, December 3, as bitcoin slid about 11% to near $52,000, its lowest since August 2024.
 
 ## Why is MSTR stock down today?
@@ -30,5 +33,7 @@ $10 a day for 5 years is {{dcainv:5}} invested. In Strategy shares it is worth {
 - [Reuters via KFGO — Wall St futures fall as investors await Huang's Senate hearing](https://kfgo.com/2026/12/03/wall-st-futures-fall-as-investors-await-huangs-senate-hearing/)
 - [Stock Analysis — Bitcoin falls 10% and cybersecurity stocks jump](https://stockanalysis.com/news/bitcoin-sinks-cybersecurity-stocks-jump-big-tech-encryption/)
 - [Hugging News — Strategy drops 16% as quantum and cybersecurity stocks rally](https://huggingnews.com/crypto/strategy-drops-16percent-as-quantum-and-cybersecurity-stocks-rally-on-ai-705fb48a)
+- [Bitcoin Magazine — Strategy buys 500 bitcoin at $48,270, spends $293M on STRC](https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270)
+- [Strategy — Strategy acquires 500 BTC and repurchases $293 million of STRC](https://www.strategy.com/press/strategy-acquires-500-btc-and-repurchases-293-million-of-strc_12-07-2026)
 
 *Not investment advice.*

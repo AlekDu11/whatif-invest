@@ -4,7 +4,10 @@ description: MSTR 주가 오늘 왜 떨어졌나? 12월 3일 개장 전 스트�
 date: 2026-12-03 13:10
 tags: movers, bitcoin, markets
 assets: mstr, btc
+updated: 2026-12-08 07:00
 ---
+**업데이트 12월 8일 07:00 UTC:** 스트래티지는 지난주(11월 30일~12월 6일) 비트코인을 500 BTC, 2,410만 달러어치(평균 48,270달러)만 샀습니다. 11월 매수를 재개한 뒤 가장 작은 주간 매수입니다. MSTR 주식 437만 주를 팔아 3억 1,970만 달러를 조달했지만 대부분인 2억 9,270만 달러는 자사 우선주 STRC를 되사는 데 썼습니다. 현재 보유량은 643억 2,000만 달러(평균 75,409달러)에 산 853,000 BTC와 45억 달러의 달러 자산입니다. 비트코인이 약 48,000달러이면 코인 가치는 약 410억 달러로 매입 원가보다 약 230억 달러 적습니다. MSTR은 금요일 9.2% 내린 64.40달러(주간 약 −20%)로 2024년 2월 이후 처음 70달러 아래에서 마감했고, 월요일에는 약 1% 올랐습니다. 비트코인을 보유한 다른 기업들도 속도를 줄이고 있습니다. 메타플래닛은 10만 BTC 목표를 철회했습니다([관련 기사]({lang}/news/metaplanet-may-sell-15-percent-bitcoin-december-2026/)).
+
 스트래티지(MSTR) 주가가 오늘 떨어지는 것은 비트코인이 급락했기 때문입니다. 회사가 852,500 BTC를 보유하고 있어 주가는 비트코인을 따라, 더 크게 움직입니다. 12월 3일(목) 미국 개장 전 거래에서 MSTR은 최대 약 16% 떨어졌고, 비트코인은 약 11% 하락해 5만2000달러 부근으로 2024년 8월 이후 최저치를 기록했습니다.
 
 ## MSTR 주가 오늘 왜 떨어지나?
@@ -30,5 +33,7 @@ MSTR은 {{price:mstr}}, 12개월 기준 {{chg1y:mstr}}; 최고가는 {{ath:mstr}
 - [Reuters via KFGO — Wall St futures fall as investors await Huang's Senate hearing](https://kfgo.com/2026/12/03/wall-st-futures-fall-as-investors-await-huangs-senate-hearing/)
 - [Stock Analysis — Bitcoin falls 10% and cybersecurity stocks jump](https://stockanalysis.com/news/bitcoin-sinks-cybersecurity-stocks-jump-big-tech-encryption/)
 - [Hugging News — Strategy drops 16% as quantum and cybersecurity stocks rally](https://huggingnews.com/crypto/strategy-drops-16percent-as-quantum-and-cybersecurity-stocks-rally-on-ai-705fb48a)
+- [Bitcoin Magazine — Strategy buys 500 bitcoin at $48,270, spends $293M on STRC](https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270)
+- [Strategy — Strategy acquires 500 BTC and repurchases $293 million of STRC](https://www.strategy.com/press/strategy-acquires-500-btc-and-repurchases-293-million-of-strc_12-07-2026)
 
 *투자 조언이 아닙니다.*
