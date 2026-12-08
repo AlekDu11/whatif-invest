@@ -12910,5 +12910,11 @@
 "yahoo": "JD",
 "name": "JD.com",
 "cat": "stock"
+},
+{
+"tk": "BABA",
+"yahoo": "BABA",
+"name": "Alibaba Group Holding Limited",
+"cat": "stock"
 }
 ]
