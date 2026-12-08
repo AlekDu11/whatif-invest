@@ -54,7 +54,7 @@ The hub /learn/ lists them by track and step; each lesson links to the next one.
 12. ✅ 2026-12-06 (stock-splits-and-buybacks, all 20 languages) Stock splits and buybacks: what they change for you
 13. ✅ 2026-12-07 (fractional-shares-explained, all 20 languages) Fractional shares: owning a piece of an expensive stock with $10
 14. ✅ 2026-12-07 (accumulating-vs-distributing-etfs, all 20 languages) Accumulating vs distributing ETFs: which to choose and the tax side
-15. World ETF (VT/ACWI) or S&P 500: which is better for a beginner (dated historical comparison)
+15. ✅ 2026-12-08 (world-etf-vs-sp-500, all 20 languages) World ETF (VT/ACWI) or S&P 500: which is better for a beginner (dated historical comparison)
 16. How to choose an ETF: fee (TER), size, tracking difference, domicile
 17. Your country's stocks or US stocks? Home bias explained (link {lang}/stocks-<country>/)
 18. What to do when the market falls 20%: history of crashes and recoveries (dated)
@@ -75,7 +75,7 @@ The hub /learn/ lists them by track and step; each lesson links to the next one.
 11. ✅ 2026-12-06 (futures-and-perpetual-contracts, all 20 languages) Futures and perpetual contracts explained simply
 12. ✅ 2026-12-07 (funding-rate-explained, all 20 languages) Funding rate: why you pay or get paid for holding a perpetual
 13. ✅ 2026-12-07 (liquidation-explained, all 20 languages) Liquidation: how it happens and how to calculate your liquidation price (link {lang}/trading/hyperliquid/)
-14. Long and short: how betting on a fall works and its extra risks
+14. ✅ 2026-12-08 (long-and-short-explained, all 20 languages) Long and short: how betting on a fall works and its extra risks
 15. Who the whales are and how to watch them on Hyperliquid (link {lang}/trading/hyperliquid/, {{whales:BTC}})
 16. A trading journal: the habit that shows if you have an edge
 17. Trading psychology: FOMO, revenge trading, overtrading
