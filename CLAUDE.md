@@ -16,6 +16,7 @@ The state of 2026-12-02 is the base. Nobody (no session, no scheduled task) chan
 2. Indexing — no new noindex, robots.txt, sitemap, canonical or hreflang rules; no pruning of pages in either direction (page_ok quality gate stays exactly as it is; ranking pages 2+ stay indexable).
 3. Page templates — title / H1 / meta-description patterns of asset, ranking, converter, compare, category and news pages stay as they are; structured data (the existing FAQPage, Breadcrumb, Article, etc.) stays — no second FAQPage on a page.
 4. Navigation and internal links — menus, footer and link grids keep their links (adding is fine, removing is not).
+INDEX SLIM-DOWN (owner «так» 2026-12-08, after Google demoted the whole domain — even «whatifstack crypto» — once it saw 114k mostly templated URLs): index_ok() in build.py = page_ok AND (full analysis in that language, OR uk/en top-1000 asset); thin_page() = converters, X-vs-Y pairs, «market cap of» pairs, categories < 10 assets → noindex,follow + out of the sitemap/hreflang. Pages stay live, links/menus/URLs unchanged; an asset rejoins the index automatically when its analysis is written. Sitemap 114k → ~30k URLs.
 Allowed every day without asking: new articles/news/lessons/analyses, more text and data on existing pages, translations, live numbers, design that keeps the same text and links, speed fixes, bug fixes.
 Judge results only after 4–6 weeks; a Google update (e.g. November 2026 Core Update, 10–24.11) is not a reason to change the base.
 

@@ -840,8 +840,8 @@ def shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
     sec = cfg.pop('_sec', None) or p   # section to highlight in the nav
     S = TR[lang]
     canon = SITE + url(lang, p)
-    alts = ''.join(f'<link rel="alternate" hreflang="{TR[lg]["loc"]}" href="{SITE + url(lg, p)}">' for lg in ORDER if has_page(lg, p) and (p not in A or page_ok(p, lg)))
-    if p not in A or page_ok(p, 'en'):   # x-default only to an indexable English page
+    alts = ''.join(f'<link rel="alternate" hreflang="{TR[lg]["loc"]}" href="{SITE + url(lg, p)}">' for lg in ORDER if has_page(lg, p) and (p not in A or index_ok(p, lg)))
+    if p not in A or index_ok(p, 'en'):   # x-default only to an indexable English page
         alts += f'<link rel="alternate" hreflang="x-default" href="{SITE + url("en", p)}">'
     # SEO (2026-11-23): BreadcrumbList from the page's own visible crumbs (Google shows the path instead of the raw URL)
     _cm = _re.search(r'<nav class="crumbs">(.*?)</nav>', body, _re.S)
@@ -2468,7 +2468,8 @@ def category_page(lang, k, ver):
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / <a href="{url(lang, "categories")}">{esc(t["nav"])}</a> / {esc(name)}</nav>'
             f'<h1>{esc(h1)}</h1><p class="lead">{esc(d)}</p><div class="hl">{cards}</div><div class="tabs" id="tabs" hidden></div>{filt}{table_block(lang, ids[:200])}'
             f'<section class="section"><h2>{esc(t["more"])}</h2><div class="chips">{others}</div></section>')
-    return shell(lang, 'categories/' + k, f'{h1} | {BRAND}', d, body, dict(tab='all', only=ids), ver)
+    page = shell(lang, 'categories/' + k, f'{h1} | {BRAND}', d, body, dict(tab='all', only=ids), ver)
+    return noidx(page) if thin_page('categories/' + k) else page
 
 
 def _pchg(aid, months):
@@ -2511,7 +2512,7 @@ def vs_page(lang, a, b, ver):
             f'<section class="section"><h2>🧮 {esc(v["tool"])}</h2>{calc_block(lang)}</section>'
             f'<section class="section"><h2>{esc(v["more"])}</h2><div class="chips">{more}</div></section>')
     since = i2ym(max(ym2i(A[a]['start']), ym2i(A[b]['start']), END_I - 60))
-    return shell(lang, vs_slug(a, b), f'{h1} | {BRAND}', d, body, dict(sel=[a, b], since=since), ver)
+    return noidx(shell(lang, vs_slug(a, b), f'{h1} | {BRAND}', d, body, dict(sel=[a, b], since=since), ver))   # index slim-down 2026-12-08
 
 
 VS_OK = [(x, y) for x, y in VS_PAIRS if x in A and y in A]
@@ -2662,7 +2663,7 @@ def mco_pair_page(lang, a, b, ver):
             f'<div id="mcohub">{mco_box(lang, a, b)}</div>'
             f'<p><a class="btn" href="{aurl(lang, a)}">{icon(A[a])} {esc(na)} →</a></p>'
             f'<section class="section"><h2>{esc(M["more"])}</h2>{mco_cards(lang, near)}</section>')
-    return shell(lang, f'market-cap-of/{a}/{b}', M['title'].format(a=na, ta=ta, b=nb) + f' | {BRAND}', M['d'].format(a=na, ta=ta, b=nb), body, {}, ver)
+    return noidx(shell(lang, f'market-cap-of/{a}/{b}', M['title'].format(a=na, ta=ta, b=nb) + f' | {BRAND}', M['d'].format(a=na, ta=ta, b=nb), body, {}, ver))   # index slim-down 2026-12-08
 
 
 FNGD = _jload('fng.json')
@@ -4105,6 +4106,39 @@ def page_ok(aid, lang):
     return a['cat'] != 'stock' or bool(STOCKSTATS.get(a.get('yahoo') or ''))
 
 
+
+INDEX_TOP = None
+
+
+def index_ok(aid, lang):
+    """Index slim-down (owner «так» 2026-12-08: Google demoted the whole domain, even «whatifstack crypto», after we showed it 114k
+    mostly templated pages). Google sees an asset page only when it is complete (page_ok) AND it either has a full written analysis in
+    this language, or it is a top-1000 asset in uk/en. Every page stays open for people; links, menus and URLs are unchanged —
+    the rest is noindex,follow and out of the sitemap/hreflang, and joins automatically once an analysis is written."""
+    global INDEX_TOP
+    if not page_ok(aid, lang):
+        return False
+    if (PROFILES.get(lang, {}).get(aid) or {}).get('kind') == 'analysis':
+        return True
+    if lang not in ('uk', 'en'):
+        return False
+    if INDEX_TOP is None:
+        INDEX_TOP = set(ranked('crypto')[:500] + ranked('stock')[:500] + [i for i in A if A[i]['cat'] in ('etf', 'metal', 'cmd')])
+    return aid in INDEX_TOP
+
+
+def thin_page(p):
+    """Templated pair pages hidden from Google (same decision): converters, X-vs-Y, «market cap of» pairs, categories under 10 assets."""
+    if not isinstance(p, str):
+        return False
+    if p.startswith('converter/') or (p.startswith('compare/') and '-vs-' in p) or p.count('/') == 2 and p.startswith('market-cap-of/'):
+        return True
+    return p.startswith('categories/') and len(CAT_IDS.get(p.split('/', 1)[1], [])) < 10
+
+
+def noidx(html):
+    return html.replace('<link rel="canonical"', '<meta name="robots" content="noindex, follow"><link rel="canonical"', 1)
+
 def asset(aid, lang, ver):
     S, u = TR[lang], TR[lang]['ui']
     a, m = A[aid], METRICS[aid]
@@ -4246,7 +4280,7 @@ def asset(aid, lang, ver):
                   {"@type": "ListItem", "position": 2, "name": n, "item": SITE + url(lang, aid)}]}]
     sel = [aid] + list(bench(aid))[:2]
     page = shell(lang, aid, title, desc, body, dict(sel=sel, since=since, asset=aid), ver, jsonld)
-    return page if page_ok(aid, lang) else page.replace('<link rel="canonical"', '<meta name="robots" content="noindex, follow"><link rel="canonical"', 1)
+    return page if index_ok(aid, lang) else noidx(page)
 
 
 
@@ -5532,7 +5566,7 @@ def cv_page(lang, aid, c, ver):
             + (f'<section class="section"><h2>{esc(t["oth_c"].format(**f))}</h2><div class="chips">{oc}</div></section>' if oc else '')
             + f'<section class="section"><h2>{esc(t["oth_a"].format(**f))}</h2><div class="chips">{oa}</div></section>')
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": t['h1'].format(**f) + '?', "acceptedAnswer": {"@type": "Answer", "text": ans}}]}
-    return shell(lang, cv_slug(aid, c), t['title'].format(**f) + ' | ' + BRAND, t['desc'].format(**f), body, dict(tool='converter', _sec='converter'), ver, [ld])
+    return noidx(shell(lang, cv_slug(aid, c), t['title'].format(**f) + ' | ' + BRAND, t['desc'].format(**f), body, dict(tool='converter', _sec='converter'), ver, [ld]))   # index slim-down 2026-12-08
 
 
 def conv_box(lang, fid='btc', tid=None, light=False):
@@ -6571,18 +6605,18 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
     for lang, pages in per_lang.items():
         for p in pages:
             full = p in A and (PROFILES.get(lang, {}).get(p) or {}).get('kind') == 'analysis' and page_ok(p, lang)
-            big = p in A and p in TOPSET and page_ok(p, lang)
+            big = p in A and p in TOPSET and index_ok(p, lang)
             if full or big or (isinstance(p, str) and p.startswith(('blog/', 'news/'))) or p in (None, 'crypto', 'stocks', 'largest-companies', 'learn', 'guide', 'memes', 'bonuses', 'categories', 'investors', 'taxes', 'trading', 'trading/hyperliquid') or (isinstance(p, str) and p.startswith('taxes/')):
                 top.append(f'<url><loc>{SITE + url(lang, p)}</loc><lastmod>{lastmod(lang, p)}</lastmod></url>')
     write('sitemap-top.xml', '\n'.join(['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'] + top[:45000] + ['</urlset>']))
     for lang, pages in per_lang.items():
         sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
         for p in pages:
-            if p in A and not page_ok(p, lang):   # incomplete asset pages: not in the sitemap until filled
+            if (p in A and not index_ok(p, lang)) or thin_page(p):   # incomplete/templated pages: not in the sitemap (index slim-down 2026-12-08)
                 continue
             if noise(lang, p):
                 continue
-            alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{TR[lg]["loc"]}" href="{SITE + url(lg, p)}"/>' for lg in ORDER if has_page(lg, p) and (p not in A or page_ok(p, lg)))
+            alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{TR[lg]["loc"]}" href="{SITE + url(lg, p)}"/>' for lg in ORDER if has_page(lg, p) and (p not in A or index_ok(p, lg)))
             lm = lastmod(lang, p)
             sm_max[lang] = max(sm_max.get(lang, ''), lm)
             sm.append(f'<url><loc>{SITE + url(lang, p)}</loc><lastmod>{lm}</lastmod>{alts}</url>')
