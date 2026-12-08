@@ -20,6 +20,17 @@ INDEX SLIM-DOWN (owner «так» 2026-12-08, after Google demoted the whole dom
 Allowed every day without asking: new articles/news/lessons/analyses, more text and data on existing pages, translations, live numbers, design that keeps the same text and links, speed fixes, bug fixes.
 Judge results only after 4–6 weeks; a Google update (e.g. November 2026 Core Update, 10–24.11) is not a reason to change the base.
 
+## LESSONS LEARNED — never repeat (owner 2026-12-08: «запам'ятати, щоб пізніше знову не робити те саме»)
+What happened: 16–23.11.2026 Google tested the site (up to 4,187 impressions/day), then on 24.11 (last day of the November Core Update) demoted the whole domain — even «whatifstack crypto» showed nothing. No manual action, pages indexed, robots fine: a site-wide trust/quality demotion. Cause (most likely): a 1-month-old domain showed Google 114k mostly templated URLs (≈4,300 assets × 20 languages with a short description) and added ~370 new pages a day, mostly the same text in 20 languages.
+Rules from now on — every session and every scheduled task:
+1. GROW THE INDEX SLOWLY. Never add thousands of new indexable URLs at once. New page types start noindex (or in 1–2 languages) and open to Google only when each page has real, unique content. Before any change that adds > 500 indexable URLs, ask the owner and say this risk out loud.
+2. QUALITY OVER QUANTITY. An indexable page needs something a template cannot give: a written analysis, an article, real data a person can use. Short description + numbers = noindex (index_ok in build.py).
+3. LANGUAGES FOLLOW DEMAND. Write new content only in languages that show impressions (now en, uk, ru, es, ja, zh); add a language when Search Console shows it, never «all 20» by default. Analyses in 20 languages are the one exception (they are deep and unlock asset pages).
+4. NO MASS DAILY PUBLISHING. Keep new pages per day moderate (≈100); fewer, better briefs; update an existing article instead of writing a near-duplicate.
+5. DON'T SHAKE THE SITE. After a big SEO change, change nothing structural for 4–6 weeks and judge by data (indexed pages, impressions, brand query «whatifstack + topic»).
+6. CHECK BEFORE BLAMING. When traffic drops, first rule out technical causes (robots.txt, noindex, canonical, Manual actions, URL inspection), then look at scale/quality — and tell the owner honestly what was ours.
+7. AUTOMATION MUST RUN LIKE CLOCKWORK. GitHub cron fires rarely on this repo (10-min jobs ran ~3×/day); anything time-critical must not depend on it — or must be switched off (price alerts, meme lab, MOEX list were switched off 2026-12-08).
+
 ## Current focus (owner 2026-11-22, for ~1 month)
 QUALITY + OPTIMISATION of what exists, then SEO — no new features. Every asset page complete and correct in every language (right chart or none, description, key numbers, analysis for the top assets), all automation lean and verified (daily site check + boss), careful SEO (quality + SEO task). After a month of this, move on.
 
