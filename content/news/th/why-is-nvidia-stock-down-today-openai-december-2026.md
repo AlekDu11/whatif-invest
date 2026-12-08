@@ -4,8 +4,10 @@ description: ทำไมหุ้น Nvidia ร่วงวันนี้? ว
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**อัปเดต 8 ธันวาคม 12:30 UTC:** Nvidia เริ่มทรงตัวหลังร่วงติดกันสี่วัน หุ้นขึ้นราว 0.4% ในการซื้อขายช่วงกลางคืน และราว 1% ก่อนตลาดเปิดวันอังคาร หลังปิดวันจันทร์ที่ 130.82 ดอลลาร์ (−5.7%) ต่ำกว่าราคาปิดวันที่ 1 ธันวาคมราว 16.5% Semafor รายงานว่ากรรมการบางคนอยากขอเวลาเพิ่มมากกว่ารีบยื่นรายงาน 10-Q ที่ล่าช้าภายในวันพุธ ซึ่งเป็นวันที่ระยะผ่อนผัน 5 วันสิ้นสุด หากพลาดกำหนดอาจจำกัดการซื้อหุ้นคืนและการระดมทุน นอกจากนี้ นักลงทุน Rob Jennis ยื่นฟ้องคณะกรรมการต่อศาล Chancery ในเดลาแวร์ โดยระบุว่ากรรมการละเมิดหน้าที่เมื่อแต่งตั้ง Jensen Huang กลับเป็น CEO เมื่อ 23 พฤศจิกายนก่อนการสอบสวนภายนอกจะเสร็จ (Bloomberg) ส่วนการชี้แจงแบบปิดของ Huang ต่อคณะกรรมาธิการข่าวกรองของสภาผู้แทนฯ กำหนดเป็นวันพฤหัสบดีที่ 10 ธันวาคม ตาม Reuters หนึ่งวันหลังเฟดตัดสินดอกเบี้ย
+
 **อัปเดต 7 ธันวาคม 18:45 UTC:** Nvidia ร่วงลงถึง 7% ในรอบซื้อขายปกติวันจันทร์ และช่วงบ่ายในนิวยอร์กยังลบราว 6% แถว 130.6 ดอลลาร์ ต่ำกว่าราคาปิดวันพฤหัสบดี (150.57 ดอลลาร์) ราว 13% บริษัทระบุว่ากำลังตรวจสอบการส่งสินค้าที่อยู่ภายใต้การควบคุมการส่งออกบางรายการในไต้หวันอีกครั้ง และสอบสวนอดีตผู้บริหาร Ajay K. Puri เรื่องความสัมพันธ์กับอดีตหัวหน้าฝ่ายขายของ Super Micro Computer หุ้น AMD ลดลงราว 6% และ Nasdaq ราว 1.6% ส่วน Tesla ร่วงราว 10% หลังการเจรจากับ SpaceX ล่ม อ่าน [ทำไมหุ้น Tesla ร่วง]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/) ถัดไป: กำหนดส่งรายงาน 10-Q ที่เลื่อนมาคือวันพุธที่ 9 ธันวาคม ตรงกับวันที่เฟดตัดสินดอกเบี้ย และ Huang จะกลับไปให้ปากคำแบบปิดต่อคณะกรรมาธิการข่าวกรองสภาผู้แทนราษฎรในสัปดาห์นี้
 
 **อัปเดต 7 ธ.ค. 12:30 UTC:** Nvidia ลดลงราว 3–4% ก่อนตลาดสหรัฐฯ เปิดวันจันทร์ ไปอยู่ราว $133 หลัง Citigroup หั่นราคาเป้าหมายจาก $240 เหลือ $190 แต่ยังคงคำแนะนำ «ซื้อ» นักวิเคราะห์ Atif Malik ชี้ถึงความกังวลด้านธรรมาภิบาลจากรายงาน 10-Q ที่ล่าช้า และการคุมเข้มของสหรัฐฯ ต่อการส่งชิป AI ผ่านเอเชียตะวันออกเฉียงใต้ที่น่าจะเกิดขึ้น Citi ลดประมาณการยอดขายปี 2028 ราว 6–7% และกำไรต่อหุ้นราว 10% สัญญาฟิวเจอร์ส Nasdaq-100 ลดลงราว 0.5% ถัดไป: Huang ให้การต่อคณะกรรมาธิการข่าวกรองสภาผู้แทนฯ วันอังคาร และเฟดตัดสินดอกเบี้ยวันพุธ
@@ -47,5 +49,8 @@ Nvidia ซื้อขายที่ {{price:nvda}} เปลี่ยนแป
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *ไม่ใช่คำแนะนำการลงทุน*

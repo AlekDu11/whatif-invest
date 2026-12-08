@@ -4,8 +4,10 @@ description: ¿Por qué cae la acción de Nvidia hoy? NVDA bajó cerca de un 4 %
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**Actualización 8 de diciembre, 12:30 UTC:** Nvidia se estabilizó tras cuatro sesiones de caídas: la acción subió cerca de un 0,4 % en la sesión nocturna y alrededor de un 1 % antes de la apertura del martes, después de cerrar el lunes en 130,82 $ (−5,7 %), cerca de un 16,5 % por debajo del cierre del 1 de diciembre. Semafor informó de que algunos consejeros prefieren tomarse más tiempo antes que presentar con prisas el 10-Q retrasado antes del miércoles, cuando vence la prórroga de cinco días; no cumplir el plazo podría limitar recompras de acciones y ampliaciones de capital. Además, el inversor Rob Jennis demandó al consejo ante el Tribunal de Cancillería de Delaware por restituir a Jensen Huang como CEO el 23 de noviembre antes de que terminara la investigación externa (Bloomberg). La sesión a puerta cerrada de Huang ante el Comité de Inteligencia de la Cámara será el jueves 10 de diciembre, según Reuters, un día después de la decisión de tipos de la Fed.
+
 **Actualización 7 de diciembre, 18:45 UTC:** Nvidia llegó a caer un 7% en la sesión regular del lunes y por la tarde en Nueva York cedía cerca de un 6%, en torno a 130,6 dólares, un 13% por debajo del cierre del jueves (150,57 dólares). La empresa dijo que revisa ciertos envíos de productos sujetos a control de exportación en Taiwán e investiga al exdirectivo Ajay K. Puri por su relación con una exresponsable de ventas de Super Micro Computer. AMD perdía un 6% y el Nasdaq un 1,6%; Tesla cayó un 10% tras romperse sus negociaciones con SpaceX: lee [por qué caen las acciones de Tesla]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Próximos pasos: el 10-Q retrasado debe presentarse antes del miércoles 9 de diciembre, día de la decisión de la Fed, y Huang vuelve esta semana al Capitolio para una audiencia a puerta cerrada del Comité de Inteligencia de la Cámara.
 
 **Actualización 7 de diciembre, 12:30 UTC:** Nvidia cayó cerca de un 3–4% antes de la apertura del lunes, a unos $133, después de que Citigroup recortara su precio objetivo de $240 a $190, aunque mantiene la recomendación de compra. El analista Atif Malik citó dudas de gobierno corporativo por el retraso del 10-Q y probables controles más duros de EE. UU. a los envíos de chips de IA a través del sudeste asiático; Citi rebajó su previsión de ventas de 2028 en un 6–7% y la de beneficio por acción en cerca de un 10%. Los futuros del Nasdaq-100 cedían alrededor de un 0,5%. Próximos pasos: Huang declara ante el Comité de Inteligencia de la Cámara el martes y la Fed decide los tipos el miércoles.
@@ -47,5 +49,8 @@ Quien invirtió 10 dólares al día en Nvidia durante los últimos 5 años ha pu
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *No es asesoramiento de inversión.*

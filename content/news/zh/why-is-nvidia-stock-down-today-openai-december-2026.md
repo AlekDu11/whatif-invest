@@ -4,8 +4,10 @@ description: 英伟达股价今天为什么下跌？12月4日，有报道称Open
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**更新 12月8日 12:30 UTC：** 英伟达在连跌四个交易日后企稳：周一收于130.82美元（跌5.7%），较12月1日收盘价低约16.5%，夜盘上涨约0.4%，周二开盘前上涨约1%。据Semafor报道，部分董事宁愿多花些时间，也不想在五天宽限期于周三到期前仓促提交延迟的10-Q报告；若错过期限，股票回购和融资可能受限。此外，投资者Rob Jennis已在特拉华州衡平法院起诉董事会，称董事们在外部调查结束前于11月23日让黄仁勋复任CEO，违反了受托义务（彭博社）。据路透社，黄仁勋向众议院情报委员会作闭门简报的时间定在12月10日（周四），即美联储利率决议的次日。
+
 **更新 12月7日 18:45 UTC：** 英伟达周一常规交易时段一度下跌7%，纽约午后仍跌约6%，在130.6美元附近，较上周四收盘价（150.57美元）低约13%。公司表示正在重新审查在台湾的部分受出口管制产品的出货，并调查前高管Ajay K. Puri与超微电脑（Super Micro Computer）一名前销售负责人的关系。AMD下跌约6%，纳斯达克下跌约1.6%；特斯拉因与SpaceX的合并谈判破裂下跌约10%——请阅读[特斯拉股价为何下跌]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/)。接下来：推迟的10-Q季报须在12月9日（周三）前提交，与美联储利率决议同日；黄仁勋本周将再赴国会，出席众议院情报委员会的闭门听证。
 
 **更新 12月7日 12:30 UTC：** 花旗将英伟达目标价从240美元下调至190美元（维持「买入」评级）后，英伟达周一美股盘前下跌约3%–4%至约133美元。分析师Atif Malik指出，10-Q季报推迟引发公司治理担忧，且美国可能收紧经东南亚运送AI芯片的管制；花旗将2028年营收预期下调约6%–7%，每股收益预期下调约10%。纳斯达克100期货下跌约0.5%。接下来：黄仁勋周二在众议院情报委员会作证，美联储周三公布利率决议。
@@ -47,5 +49,8 @@ updated: 2026-12-07 18:45
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *不构成投资建议。*

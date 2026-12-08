@@ -4,8 +4,10 @@ description: Waarom daalt het aandeel Nvidia vandaag? NVDA zakte op 4 december z
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**Update 8 december, 12:30 UTC:** Nvidia stabiliseerde na vier verliesdagen: het aandeel won 's nachts zo'n 0,4% en ongeveer 1% vóór de opening op dinsdag, na een slot op maandag van $130,82 (−5,7%), zo'n 16,5% onder het slot van 1 december. Volgens Semafor nemen sommige bestuursleden liever meer tijd dan het uitgestelde 10-Q-verslag overhaast in te dienen vóór woensdag, wanneer de verlenging van vijf dagen afloopt; wordt die termijn gemist, dan kan dat aandeleninkoop en kapitaalophaling beperken. Daarnaast heeft belegger Rob Jennis het bestuur aangeklaagd bij de Court of Chancery in Delaware: de bestuurders zouden hun plichten hebben geschonden door Jensen Huang op 23 november als CEO terug te halen voordat het externe onderzoek klaar was (Bloomberg). Huangs besloten briefing voor de inlichtingencommissie van het Huis van Afgevaardigden staat volgens Reuters op donderdag 10 december — de dag na het rentebesluit van de Fed.
+
 **Update 7 december, 18:45 UTC:** Nvidia zakte maandag in de gewone handel tot 7% en stond in de middag in New York zo'n 6% lager, rond 130,6 dollar — ongeveer 13% onder het slot van donderdag (150,57 dollar). Het bedrijf zei bepaalde leveringen van exportgecontroleerde producten in Taiwan opnieuw te onderzoeken en een onderzoek te doen naar de relatie van oud-topman Ajay K. Puri met een voormalig verkoopleider van Super Micro Computer. AMD verloor zo'n 6% en de Nasdaq zo'n 1,6%; Tesla zakte zo'n 10% nadat de gesprekken met SpaceX stukliepen — lees [waarom het aandeel Tesla daalt]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Volgende stappen: het uitgestelde 10-Q moet uiterlijk woensdag 9 december binnen zijn, de dag van het rentebesluit van de Fed, en Huang verschijnt deze week opnieuw achter gesloten deuren voor de inlichtingencommissie van het Huis.
 
 **Update 7 december, 12:30 UTC:** Nvidia zakte voor de opening van maandag zo'n 3–4% naar ongeveer $133, nadat Citigroup het koersdoel verlaagde van $240 naar $190 met behoud van een koopadvies. Analist Atif Malik wees op zorgen over het bestuur rond het uitgestelde 10-Q-verslag en op waarschijnlijk strengere Amerikaanse controles op leveringen van AI-chips via Zuidoost-Azië; Citi verlaagde de omzetschatting voor 2028 met zo'n 6–7% en de winst per aandeel met zo'n 10%. De Nasdaq-100-futures stonden zo'n 0,5% lager. Volgende: Huang getuigt dinsdag voor de inlichtingencommissie van het Huis en de Fed beslist woensdag over de rente.
@@ -47,5 +49,8 @@ Wie de afgelopen 5 jaar $10 per dag in Nvidia stopte, legde {{dcainv:5}} in en h
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *Geen beleggingsadvies.*

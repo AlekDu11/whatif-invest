@@ -4,8 +4,10 @@ description: Perché le azioni Nvidia scendono oggi? Il 4 dicembre NVDA perdeva 
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**Aggiornamento 8 dicembre, 12:30 UTC:** Nvidia si è stabilizzata dopo quattro sedute in calo: il titolo è salito di circa lo 0,4% nella sessione notturna e di circa l'1% prima dell'apertura di martedì, dopo aver chiuso lunedì a 130,82 $ (−5,7%), circa il 16,5% sotto la chiusura del 1° dicembre. Secondo Semafor alcuni consiglieri preferirebbero prendersi più tempo invece di presentare in fretta il 10-Q in ritardo entro mercoledì, quando scade la proroga di cinque giorni; mancare la scadenza potrebbe limitare riacquisti di azioni e raccolte di capitale. Inoltre l'investitore Rob Jennis ha fatto causa al consiglio davanti alla Court of Chancery del Delaware, sostenendo che gli amministratori hanno violato i loro doveri reintegrando Jensen Huang come CEO il 23 novembre prima della fine dell'indagine esterna (Bloomberg). L'audizione a porte chiuse di Huang davanti alla commissione Intelligence della Camera è fissata per giovedì 10 dicembre, secondo Reuters — il giorno dopo la decisione della Fed sui tassi.
+
 **Aggiornamento 7 dicembre, 18:45 UTC:** lunedì Nvidia è arrivata a perdere il 7% nella seduta regolare e nel pomeriggio a New York cedeva circa il 6%, intorno a 130,6 dollari, circa il 13% sotto la chiusura di giovedì (150,57 dollari). La società ha detto di riesaminare alcune spedizioni di prodotti soggetti a controllo delle esportazioni a Taiwan e di indagare sull'ex dirigente Ajay K. Puri per una relazione con un'ex responsabile vendite di Super Micro Computer. AMD perdeva circa il 6% e il Nasdaq circa l'1,6%; Tesla è scesa di circa il 10% dopo lo stop alle trattative con SpaceX: leggi [perché le azioni Tesla scendono]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Prossime tappe: il 10-Q rinviato va depositato entro mercoledì 9 dicembre, giorno della decisione della Fed, e Huang torna questa settimana al Congresso per un'audizione a porte chiuse della commissione Intelligence della Camera.
 
 **Aggiornamento 7 dicembre, 12:30 UTC:** Nvidia è scesa di circa il 3–4% prima dell'apertura di lunedì, a circa 133 $, dopo che Citigroup ha tagliato il prezzo obiettivo da 240 $ a 190 $ mantenendo il giudizio Buy. L'analista Atif Malik ha citato i dubbi di governance legati al 10-Q in ritardo e probabili controlli USA più severi sulle spedizioni di chip IA attraverso il Sud-est asiatico; Citi ha ridotto la stima dei ricavi 2028 di circa il 6–7% e quella dell'utile per azione di circa il 10%. I future sul Nasdaq-100 cedevano circa lo 0,5%. Prossimi passi: martedì Huang testimonia davanti alla commissione Intelligence della Camera e mercoledì la Fed decide sui tassi.
@@ -47,5 +49,8 @@ Chi ha messo 10 $ al giorno in Nvidia negli ultimi 5 anni ha investito {{dcainv:
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *Non è un consiglio di investimento.*

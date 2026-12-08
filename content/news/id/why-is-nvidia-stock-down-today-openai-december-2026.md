@@ -4,8 +4,10 @@ description: Kenapa saham Nvidia turun hari ini? NVDA turun sekitar 4% sebelum p
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**Pembaruan 8 Desember, 12.30 UTC:** Nvidia mulai stabil setelah empat hari turun: sahamnya naik sekitar 0,4% di sesi malam dan sekitar 1% sebelum pembukaan Selasa, setelah ditutup Senin di $130,82 (−5,7%), sekitar 16,5% di bawah penutupan 1 Desember. Semafor melaporkan sebagian anggota dewan lebih memilih waktu tambahan daripada terburu-buru menyerahkan laporan 10-Q yang tertunda sebelum Rabu, saat perpanjangan lima hari berakhir; jika terlewat, pembelian kembali saham dan penghimpunan modal bisa terbatas. Selain itu, investor Rob Jennis menggugat dewan di Court of Chancery Delaware, menilai para direktur melanggar kewajiban karena mengangkat kembali Jensen Huang sebagai CEO pada 23 November sebelum investigasi eksternal selesai (Bloomberg). Pengarahan tertutup Huang untuk Komite Intelijen DPR AS dijadwalkan Kamis, 10 Desember, menurut Reuters — sehari setelah keputusan suku bunga The Fed.
+
 **Pembaruan 7 Desember, 18:45 UTC:** Nvidia sempat turun hingga 7% di sesi reguler Senin dan pada sore hari di New York masih turun sekitar 6%, dekat $130,6 — sekitar 13% di bawah penutupan Kamis ($150,57). Perusahaan menyatakan sedang memeriksa ulang sejumlah pengiriman produk yang terkena kontrol ekspor di Taiwan dan menyelidiki mantan eksekutif Ajay K. Puri terkait hubungannya dengan mantan pemimpin penjualan Super Micro Computer. AMD turun sekitar 6% dan Nasdaq sekitar 1,6%; Tesla turun sekitar 10% setelah pembicaraan merger dengan SpaceX berakhir — baca [kenapa saham Tesla turun]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Selanjutnya: laporan 10-Q yang tertunda jatuh tempo Rabu, 9 Desember, bertepatan dengan keputusan suku bunga The Fed, dan Huang kembali ke Kongres minggu ini untuk sidang tertutup Komite Intelijen DPR.
 
 **Pembaruan 7 Desember, 12.30 UTC:** Nvidia turun sekitar 3–4% sebelum pembukaan Senin ke kisaran $133, setelah Citigroup memangkas target harga dari $240 menjadi $190 dengan tetap merekomendasikan beli. Analis Atif Malik menyoroti kekhawatiran tata kelola terkait laporan 10-Q yang tertunda dan kemungkinan kontrol AS yang lebih ketat atas pengiriman chip AI lewat Asia Tenggara; Citi memangkas estimasi penjualan 2028 sekitar 6–7% dan laba per saham sekitar 10%. Kontrak berjangka Nasdaq-100 turun sekitar 0,5%. Berikutnya: Huang bersaksi di Komite Intelijen DPR AS pada Selasa dan The Fed memutuskan suku bunga pada Rabu.
@@ -47,5 +49,8 @@ Orang yang menaruh $10 sehari di Nvidia selama 5 tahun terakhir sudah menyetor {
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *Bukan saran investasi.*

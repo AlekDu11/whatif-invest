@@ -4,8 +4,10 @@ description: Why is Nvidia stock down today? NVDA fell about 4% before the open 
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**Update December 8, 12:30 UTC:** Nvidia steadied after four losing days: the shares rose about 0.4% overnight and roughly 1% before Tuesday's open, after closing Monday at $130.82 (−5.7%), about 16.5% below the December 1 close. Semafor reported that some board members would rather take more time than rush out the delayed 10-Q by Wednesday, when the five-day extension ends; missing it could limit share buybacks and capital raising. An investor, Rob Jennis, has also sued the board in Delaware's Court of Chancery, saying directors breached their duties by reinstating Jensen Huang as CEO on November 23 before the outside investigation was finished (Bloomberg). Huang's closed-door briefing for the House Intelligence Committee is set for Thursday, December 10, per Reuters — the day after the Fed's rate decision.
+
 **Update December 7, 18:45 UTC:** Nvidia fell as much as 7% in regular trading on Monday and was down about 6%, near $130.6, in the afternoon in New York — roughly 13% below Thursday's close of $150.57. The company said it is re-examining certain shipments of export-controlled products in Taiwan and is investigating former executive Ajay K. Puri over a relationship with a former sales leader at Super Micro Computer. AMD lost about 6% and the Nasdaq about 1.6%; Tesla fell about 10% after its merger talks with SpaceX ended — read [why Tesla stock is down]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Next: the delayed 10-Q is due by Wednesday, December 9, the day of the Fed's rate decision, and Huang returns to Capitol Hill this week for a closed-door House Intelligence Committee hearing.
 
 **Update December 7, 12:30 UTC:** Nvidia fell about 3–4% before Monday's US open, to roughly $133, after Citigroup cut its price target to $190 from $240 while keeping a Buy rating. Analyst Atif Malik pointed to governance worries around the delayed 10-Q and to likely tighter US controls on AI chip shipments through Southeast Asia; Citi trimmed its 2028 sales estimate by about 6–7% and its earnings-per-share forecast by about 10%. Nasdaq-100 futures were about 0.5% lower. Next: Huang testifies before the House Intelligence Committee on Tuesday and the Fed decides on rates on Wednesday.
@@ -47,5 +49,8 @@ Someone who put $10 a day into Nvidia over the last 5 years has invested {{dcain
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *Not investment advice.*

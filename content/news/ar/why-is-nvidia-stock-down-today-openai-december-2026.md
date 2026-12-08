@@ -4,8 +4,10 @@ description: لماذا ينخفض سهم Nvidia اليوم؟ هبط NVDA نحو
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**تحديث 8 ديسمبر، 12:30 بتوقيت UTC:** استقر سهم إنفيديا بعد أربعة أيام من الخسائر: ارتفع نحو 0.4% في التداول الليلي ونحو 1% قبل افتتاح يوم الثلاثاء، بعد أن أغلق يوم الاثنين عند 130.82 دولار (−5.7%)، أي أقل بنحو 16.5% من إغلاق 1 ديسمبر. وذكرت Semafor أن بعض أعضاء مجلس الإدارة يفضّلون أخذ وقت أطول بدل التسرع في تقديم تقرير 10-Q المتأخر قبل الأربعاء، موعد انتهاء المهلة الإضافية البالغة خمسة أيام؛ وتفويت الموعد قد يقيّد إعادة شراء الأسهم وجمع رأس المال. كما رفع المستثمر روب جينيس دعوى ضد المجلس أمام محكمة Chancery في ديلاوير، قائلًا إن المديرين أخلّوا بواجباتهم بإعادة جنسن هوانغ رئيسًا تنفيذيًا في 23 نوفمبر قبل انتهاء التحقيق الخارجي (بلومبرغ). ووفق رويترز، تُعقد إحاطة هوانغ المغلقة أمام لجنة الاستخبارات في مجلس النواب يوم الخميس 10 ديسمبر، أي بعد يوم من قرار الفيدرالي بشأن الفائدة.
+
 **تحديث 7 ديسمبر، 18:45 بتوقيت UTC:** هبط سهم إنفيديا حتى 7% في الجلسة العادية يوم الاثنين، وكان منخفضًا بنحو 6% قرب 130.6 دولار بعد الظهر في نيويورك، أي أقل بنحو 13% من إغلاق الخميس (150.57 دولار). وقالت الشركة إنها تعيد فحص شحنات معينة من منتجات خاضعة لضوابط التصدير في تايوان، وتحقق في علاقة المسؤول التنفيذي السابق أجاي ك. بوري بمسؤولة مبيعات سابقة في Super Micro Computer. وتراجع سهم AMD نحو 6% وناسداك نحو 1.6%، وهبطت تسلا نحو 10% بعد انهيار محادثاتها مع سبيس إكس — اقرأ [لماذا تهبط أسهم تسلا]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). التالي: موعد تقديم تقرير 10-Q المؤجل هو الأربعاء 9 ديسمبر، يوم قرار الفيدرالي بشأن الفائدة، ويعود هوانغ إلى الكونغرس هذا الأسبوع لجلسة مغلقة أمام لجنة الاستخبارات في مجلس النواب.
 
 **تحديث 7 ديسمبر، 12:30 UTC:** تراجع سهم Nvidia بنحو 3–4% قبل افتتاح يوم الاثنين إلى قرابة 133 دولاراً، بعدما خفّض سيتي غروب السعر المستهدف من 240 إلى 190 دولاراً مع الإبقاء على توصية الشراء. وأشار المحلل عاطف مالك إلى مخاوف تتعلق بالحوكمة بسبب تأخر تقرير 10-Q، وإلى احتمال تشديد القيود الأمريكية على شحنات رقائق الذكاء الاصطناعي عبر جنوب شرق آسيا؛ وخفّض سيتي تقديراته لمبيعات 2028 بنحو 6–7% ولربحية السهم بنحو 10%. وتراجعت العقود الآجلة لمؤشر ناسداك 100 بنحو 0.5%. التالي: يدلي هوانغ بشهادته أمام لجنة الاستخبارات في مجلس النواب يوم الثلاثاء، ويقرر الاحتياطي الفيدرالي الفائدة يوم الأربعاء.
@@ -47,5 +49,8 @@ updated: 2026-12-07 18:45
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *ليست نصيحة استثمارية.*

@@ -4,8 +4,10 @@ description: Warum fällt die Nvidia-Aktie heute? NVDA gab am 4. Dezember vorbö
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**Update 8. Dezember, 12:30 UTC:** Nvidia hat sich nach vier Verlusttagen gefangen: Die Aktie stieg über Nacht um etwa 0,4 % und vor dem Handelsstart am Dienstag um rund 1 %, nachdem sie am Montag bei 130,82 $ (−5,7 %) geschlossen hatte, etwa 16,5 % unter dem Schlusskurs vom 1. Dezember. Laut Semafor wollen sich einige Board-Mitglieder lieber mehr Zeit nehmen, als den verspäteten 10-Q-Bericht bis Mittwoch, dem Ende der fünftägigen Fristverlängerung, durchzupeitschen; wird die Frist verpasst, könnten Aktienrückkäufe und Kapitalaufnahmen eingeschränkt werden. Zudem hat Anleger Rob Jennis das Board vor dem Court of Chancery in Delaware verklagt: Die Direktoren hätten ihre Pflichten verletzt, als sie Jensen Huang am 23. November als CEO zurückholten, bevor die externe Untersuchung abgeschlossen war (Bloomberg). Huangs vertrauliches Briefing vor dem Geheimdienstausschuss des Repräsentantenhauses ist laut Reuters für Donnerstag, 10. Dezember, angesetzt – einen Tag nach dem Zinsentscheid der Fed.
+
 **Update 7. Dezember, 18:45 UTC:** Nvidia fiel im regulären Handel am Montag um bis zu 7 % und lag am Nachmittag in New York rund 6 % im Minus bei etwa 130,6 Dollar – rund 13 % unter dem Donnerstagsschluss von 150,57 Dollar. Das Unternehmen erklärte, es prüfe bestimmte Lieferungen exportkontrollierter Produkte in Taiwan erneut und untersuche die Beziehung des früheren Managers Ajay K. Puri zu einer früheren Vertriebschefin von Super Micro Computer. AMD verlor rund 6 %, der Nasdaq rund 1,6 %; Tesla fiel um rund 10 %, nachdem die Gespräche mit SpaceX geplatzt sind – lesen Sie, [warum die Tesla-Aktie fällt]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Als Nächstes: Der verschobene 10-Q ist bis Mittwoch, 9. Dezember, fällig – am Tag des Fed-Zinsentscheids –, und Huang muss diese Woche erneut zu einer nichtöffentlichen Anhörung des Geheimdienstausschusses im Repräsentantenhaus.
 
 **Update 7. Dezember, 12:30 UTC:** Nvidia fiel vor dem US-Handelsstart am Montag um rund 3–4 % auf etwa 133 $, nachdem Citigroup das Kursziel von 240 $ auf 190 $ senkte und die Kaufempfehlung beibehielt. Analyst Atif Malik verwies auf Governance-Sorgen rund um den verspäteten 10-Q-Bericht und auf wahrscheinlich strengere US-Kontrollen für KI-Chip-Lieferungen über Südostasien; Citi kappte die Umsatzschätzung für 2028 um rund 6–7 % und die Gewinnprognose je Aktie um rund 10 %. Die Nasdaq-100-Futures lagen rund 0,5 % im Minus. Als Nächstes: Huang sagt am Dienstag vor dem Geheimdienstausschuss des Repräsentantenhauses aus, die Fed entscheidet am Mittwoch über die Zinsen.
@@ -47,5 +49,8 @@ Wer in den letzten 5 Jahren täglich 10 Dollar in Nvidia gesteckt hat, hat {{dca
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *Keine Anlageberatung.*

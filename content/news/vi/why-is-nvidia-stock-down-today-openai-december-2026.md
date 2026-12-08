@@ -4,8 +4,10 @@ description: Vì sao cổ phiếu Nvidia giảm hôm nay? Ngày 4/12, NVDA mất
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**Cập nhật 8/12, 12:30 UTC:** Nvidia đã ổn định sau bốn phiên giảm: cổ phiếu tăng khoảng 0,4% trong phiên đêm và khoảng 1% trước giờ mở cửa thứ Ba, sau khi đóng cửa thứ Hai ở 130,82 USD (−5,7%), thấp hơn khoảng 16,5% so với giá đóng cửa ngày 1/12. Theo Semafor, một số thành viên hội đồng quản trị muốn có thêm thời gian thay vì vội nộp báo cáo 10-Q bị chậm trước thứ Tư, khi hạn gia hạn năm ngày kết thúc; nếu lỡ hạn, việc mua lại cổ phiếu và huy động vốn có thể bị hạn chế. Ngoài ra, nhà đầu tư Rob Jennis đã kiện hội đồng quản trị tại Tòa Chancery bang Delaware, cho rằng các giám đốc vi phạm nghĩa vụ khi đưa Jensen Huang trở lại ghế CEO ngày 23/11 trước khi cuộc điều tra độc lập kết thúc (Bloomberg). Theo Reuters, buổi điều trần kín của Huang trước Ủy ban Tình báo Hạ viện diễn ra vào thứ Năm, 10/12 — một ngày sau quyết định lãi suất của Fed.
+
 **Cập nhật 7/12, 18:45 UTC:** Nvidia có lúc giảm tới 7% trong phiên chính thứ Hai và đến chiều ở New York vẫn giảm khoảng 6%, quanh 130,6 USD — thấp hơn khoảng 13% so với giá đóng cửa thứ Năm (150,57 USD). Công ty cho biết đang rà soát lại một số lô hàng sản phẩm thuộc diện kiểm soát xuất khẩu tại Đài Loan và điều tra cựu lãnh đạo Ajay K. Puri về mối quan hệ với một cựu trưởng bộ phận bán hàng của Super Micro Computer. AMD giảm khoảng 6%, Nasdaq giảm khoảng 1,6%; Tesla giảm khoảng 10% sau khi đàm phán với SpaceX đổ vỡ — đọc [vì sao cổ phiếu Tesla giảm]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Tiếp theo: hạn nộp báo cáo 10-Q bị hoãn là thứ Tư, 9/12, cùng ngày Fed quyết định lãi suất, và trong tuần này ông Huang lại điều trần kín trước Ủy ban Tình báo Hạ viện.
 
 **Cập nhật 7/12, 12:30 UTC:** Nvidia giảm khoảng 3–4% trước giờ mở cửa thứ Hai, xuống quanh $133, sau khi Citigroup hạ giá mục tiêu từ $240 xuống $190 nhưng vẫn giữ khuyến nghị mua. Chuyên gia Atif Malik nêu lo ngại về quản trị quanh báo cáo 10-Q bị hoãn và khả năng Mỹ siết chặt hơn việc vận chuyển chip AI qua Đông Nam Á; Citi hạ dự báo doanh thu năm 2028 khoảng 6–7% và lợi nhuận trên mỗi cổ phiếu khoảng 10%. Hợp đồng tương lai Nasdaq-100 giảm khoảng 0,5%. Tiếp theo: Huang điều trần trước Ủy ban Tình báo Hạ viện hôm thứ Ba và Fed quyết định lãi suất hôm thứ Tư.
@@ -47,5 +49,8 @@ Ai bỏ 10 USD mỗi ngày vào Nvidia trong 5 năm qua đã đầu tư {{dcainv
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *Không phải lời khuyên đầu tư.*

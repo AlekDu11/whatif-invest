@@ -4,8 +4,10 @@ description: Dlaczego akcje Nvidii spadają dziś? 4 grudnia NVDA traciły ok. 4
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**Aktualizacja 8 grudnia, 12:30 UTC:** Nvidia ustabilizowała się po czterech spadkowych sesjach: akcje zyskały ok. 0,4% w handlu nocnym i ok. 1% przed wtorkowym otwarciem, po poniedziałkowym zamknięciu na 130,82 USD (−5,7%), ok. 16,5% poniżej zamknięcia z 1 grudnia. Według Semafora część rady dyrektorów wolałaby wziąć więcej czasu, niż w pośpiechu składać opóźniony raport 10-Q do środy, gdy kończy się pięciodniowe przedłużenie; niedotrzymanie terminu może ograniczyć skup akcji i pozyskiwanie kapitału. Ponadto inwestor Rob Jennis pozwał radę przed Sądem Kanclerskim w Delaware, twierdząc, że dyrektorzy naruszyli obowiązki, przywracając Jensena Huanga na stanowisko CEO 23 listopada przed końcem zewnętrznego dochodzenia (Bloomberg). Niejawne przesłuchanie Huanga przed komisją ds. wywiadu Izby Reprezentantów zaplanowano na czwartek 10 grudnia, podaje Reuters — dzień po decyzji Fed w sprawie stóp.
+
 **Aktualizacja 7 grudnia, 18:45 UTC:** na zwykłej sesji w poniedziałek Nvidia traciła nawet 7%, a po południu w Nowym Jorku była około 6% niżej, w okolicach 130,6 dolara — to już około 13% poniżej czwartkowego zamknięcia (150,57 dolara). Spółka podała, że ponownie sprawdza niektóre dostawy produktów objętych kontrolą eksportu na Tajwanie i bada relację byłego menedżera Ajaya K. Puriego z byłą szefową sprzedaży Super Micro Computer. AMD traciło około 6%, Nasdaq około 1,6%; Tesla spadła o około 10% po zerwaniu rozmów ze SpaceX — przeczytaj, [dlaczego akcje Tesli spadają]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Dalej: opóźniony raport 10-Q trzeba złożyć do środy 9 grudnia, w dniu decyzji Fed, a Huang w tym tygodniu ponownie stanie przed komisją wywiadu Izby Reprezentantów na zamkniętym posiedzeniu.
 
 **Aktualizacja 7 grudnia, 12:30 UTC:** przed poniedziałkowym otwarciem Nvidia potaniała o ok. 3–4%, do ok. 133 USD, po tym jak Citigroup obniżył cenę docelową z 240 do 190 USD, utrzymując rekomendację «kupuj». Analityk Atif Malik wskazał na obawy o ład korporacyjny w związku z opóźnionym raportem 10-Q i na prawdopodobnie ostrzejsze kontrole USA dostaw chipów AI przez Azję Południowo-Wschodnią; Citi obniżył prognozę sprzedaży na 2028 r. o ok. 6–7%, a zysku na akcję o ok. 10%. Kontrakty na Nasdaq-100 traciły ok. 0,5%. Dalej: we wtorek Huang zeznaje przed komisją wywiadu Izby Reprezentantów, w środę Fed decyduje o stopach.
@@ -47,5 +49,8 @@ Kto przez ostatnie 5 lat wkładał 10 $ dziennie w Nvidię, zainwestował {{dcai
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *To nie jest porada inwestycyjna.*

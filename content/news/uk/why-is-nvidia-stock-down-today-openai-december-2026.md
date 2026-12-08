@@ -4,8 +4,10 @@ description: Чому падають акції Nvidia сьогодні? 4 гр�
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**Оновлення 8 грудня, 12:30 UTC:** Nvidia стабілізувалася після чотирьох днів падіння: акції додали близько 0,4% у нічних торгах і приблизно 1% перед відкриттям у вівторок, після того як у понеділок закрилися на $130,82 (−5,7%), майже на 16,5% нижче закриття 1 грудня. Semafor повідомив, що частина ради директорів воліла б узяти більше часу, ніж поспіхом подавати відкладений звіт 10-Q до середи, коли спливає п'ятиденна відстрочка; якщо не встигнути, це може обмежити викуп акцій і залучення капіталу. Крім того, інвестор Роб Дженніс подав позов проти ради в Канцлерський суд Делаверу: на його думку, директори порушили обов'язки, повернувши Дженсена Хуанга на посаду CEO 23 листопада ще до завершення зовнішнього розслідування (Bloomberg). Закритий брифінг Хуанга для розвідувального комітету Палати представників призначено на четвер, 10 грудня, за даними Reuters, — наступного дня після рішення ФРС щодо ставки.
+
 **Оновлення 7 грудня, 18:45 UTC:** на основній сесії в понеділок Nvidia падала до 7% і після обіду в Нью-Йорку трималася приблизно на 6% нижче, біля $130,6 — це вже близько 13% нижче за закриття четверга ($150,57). Компанія повідомила, що перевіряє окремі поставки продукції під експортним контролем на Тайвані та розслідує стосунки колишнього топменеджера Аджая К. Пурі з колишньою керівницею продажів Super Micro Computer. AMD втрачала близько 6%, Nasdaq — близько 1,6%; Tesla подешевшала приблизно на 10% після зриву переговорів зі SpaceX — читайте, [чому падають акції Tesla]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/). Далі: відкладений звіт 10-Q треба подати до середи, 9 грудня, — у день рішення ФРС, а Хуанг цього тижня знову виступить на закритих слуханнях розвідувального комітету Палати представників.
 
 **Оновлення 7 грудня, 12:30 UTC:** до відкриття торгів у понеділок Nvidia подешевшала приблизно на 3–4%, до близько $133, після того як Citigroup знизив цільову ціну з $240 до $190, зберігши рекомендацію «купувати». Аналітик Atif Malik вказав на питання до корпоративного управління через відкладений звіт 10-Q і на ймовірні жорсткіші обмеження США на постачання ШІ-чипів через Південно-Східну Азію; Citi знизив прогноз виручки на 2028 рік приблизно на 6–7%, а прибутку на акцію — приблизно на 10%. Ф'ючерси на Nasdaq-100 були нижче приблизно на 0,5%. Далі: у вівторок Хуанг свідчить перед розвідувальним комітетом Палати представників, у середу ФРС ухвалює рішення щодо ставки.
@@ -47,5 +49,8 @@ Nvidia коштує {{price:nvda}}, {{chg1y:nvda}} за 12 місяців. Її 
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *Не є інвестиційною порадою.*

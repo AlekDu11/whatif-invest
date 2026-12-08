@@ -4,8 +4,10 @@ description: Nvidia का शेयर आज क्यों गिरा? 4 �
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**अपडेट 8 दिसंबर, 12:30 UTC:** लगातार चार दिन गिरने के बाद Nvidia संभला: सोमवार को $130.82 (−5.7%) पर बंद होने के बाद — जो 1 दिसंबर के बंद भाव से करीब 16.5% नीचे है — शेयर रात के कारोबार में करीब 0.4% और मंगलवार को बाज़ार खुलने से पहले लगभग 1% चढ़ा। Semafor के मुताबिक बोर्ड के कुछ सदस्य टाली गई 10-Q रिपोर्ट को बुधवार तक जल्दबाज़ी में जमा करने के बजाय और समय लेना चाहते हैं, जब पांच दिन की मोहलत खत्म हो रही है; समय सीमा चूकने पर शेयर बायबैक और पूंजी जुटाने पर रोक लग सकती है। इसके अलावा निवेशक Rob Jennis ने डेलावेयर की कोर्ट ऑफ चांसरी में बोर्ड पर मुकदमा किया है, जिसमें कहा गया है कि बाहरी जांच पूरी होने से पहले 23 नवंबर को Jensen Huang को फिर CEO बनाकर निदेशकों ने अपने कर्तव्य तोड़े (Bloomberg)। Reuters के अनुसार अमेरिकी संसद की खुफिया समिति के सामने Huang की बंद कमरे वाली ब्रीफिंग गुरुवार, 10 दिसंबर को होगी — Fed के ब्याज दर फैसले के अगले दिन।
+
 **अपडेट 7 दिसंबर, 18:45 UTC:** सोमवार को नियमित सत्र में Nvidia 7% तक गिरा और न्यूयॉर्क में दोपहर बाद करीब 6% नीचे, लगभग $130.6 पर था — यानी गुरुवार के बंद भाव ($150.57) से करीब 13% कम। कंपनी ने कहा कि वह ताइवान में निर्यात-नियंत्रित उत्पादों की कुछ खेपों की फिर से जाँच कर रही है और पूर्व अधिकारी अजय के. पुरी के Super Micro Computer की एक पूर्व सेल्स प्रमुख से रिश्ते की जाँच कर रही है। AMD करीब 6% और Nasdaq करीब 1.6% गिरा; SpaceX से बातचीत टूटने पर Tesla करीब 10% गिरा — पढ़ें [Tesla का शेयर क्यों गिरा]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/)। आगे: टली हुई 10-Q रिपोर्ट बुधवार, 9 दिसंबर तक जमा करनी है — उसी दिन फेड का ब्याज दर फैसला है — और हुआंग इस हफ्ते फिर हाउस इंटेलिजेंस कमेटी की बंद कमरे वाली सुनवाई में पेश होंगे।
 
 **अपडेट 7 दिसंबर, 12:30 UTC:** Citigroup ने Nvidia का प्राइस टारगेट $240 से घटाकर $190 किया (रेटिंग 'खरीदें' बरकरार), जिसके बाद सोमवार को बाजार खुलने से पहले शेयर करीब 3–4% गिरकर लगभग $133 पर आ गया। एनालिस्ट Atif Malik ने टले हुए 10-Q को लेकर गवर्नेंस की चिंता और दक्षिण-पूर्व एशिया के रास्ते AI चिप की खेप पर अमेरिका की संभावित सख्ती का हवाला दिया; Citi ने 2028 की बिक्री का अनुमान करीब 6–7% और प्रति शेयर कमाई का अनुमान करीब 10% घटाया। Nasdaq-100 फ्यूचर्स करीब 0.5% नीचे थे। आगे: मंगलवार को Huang हाउस इंटेलिजेंस कमेटी के सामने गवाही देंगे और बुधवार को Fed ब्याज दर पर फैसला करेगा।
@@ -47,5 +49,8 @@ Nvidia {{price:nvda}} पर ट्रेड कर रहा है, 12 मह�
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *यह निवेश सलाह नहीं है।*

@@ -4,8 +4,10 @@ description: 엔비디아 주가 오늘 왜 하락했나? 12월 4일 OpenAI 매�
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**업데이트 12월 8일 12:30 UTC:** 엔비디아는 나흘 연속 하락 뒤 안정을 찾았습니다. 월요일 130.82달러(−5.7%)로 마감해 12월 1일 종가보다 약 16.5% 낮아졌지만, 야간 거래에서 약 0.4%, 화요일 개장 전에는 약 1% 올랐습니다. 세마포에 따르면 일부 이사들은 5일간의 유예가 끝나는 수요일까지 지연된 10-Q를 서둘러 내기보다 시간을 더 갖기를 원합니다. 기한을 놓치면 자사주 매입과 자금 조달이 제한될 수 있습니다. 또한 투자자 롭 제니스는 외부 조사가 끝나기 전인 11월 23일 젠슨 황을 CEO로 복귀시킨 것은 이사들의 의무 위반이라며 델라웨어 형평법원에 이사회를 상대로 소송을 냈습니다(블룸버그). 로이터에 따르면 황 CEO의 하원 정보위원회 비공개 브리핑은 연준 금리 결정 다음 날인 12월 10일(목)로 잡혀 있습니다.
+
 **업데이트 12월 7일 18:45 UTC:** 엔비디아는 월요일 정규장에서 한때 7%까지 떨어졌고, 뉴욕 오후에는 약 6% 내린 130.6달러 안팎에서 거래됐습니다. 목요일 종가(150.57달러)보다 약 13% 낮은 수준입니다. 회사는 대만에서 수출 통제 대상 제품 일부 선적을 재점검하고 있으며, 전 임원 아제이 K. 푸리와 슈퍼마이크로컴퓨터 전 영업 책임자의 관계를 조사 중이라고 밝혔습니다. AMD는 약 6%, 나스닥은 약 1.6% 하락했고, 테슬라는 스페이스X와의 협상 결렬로 약 10% 급락했습니다. [테슬라 주가 왜 떨어지나]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/)를 읽어 보세요. 다음 일정: 지연된 10-Q 제출 기한은 연준 금리 결정일과 같은 12월 9일(수)이며, 젠슨 황은 이번 주 하원 정보위원회 비공개 청문회에 다시 출석합니다.
 
 **업데이트 12월 7일 12:30 UTC:** 씨티그룹이 엔비디아 목표주가를 240달러에서 190달러로 낮추면서(매수 의견 유지) 엔비디아는 월요일 미국 장 시작 전 약 3~4% 내린 약 133달러를 기록했습니다. 아티프 말리크 애널리스트는 분기보고서(10-Q) 제출 지연에 따른 지배구조 우려와 동남아를 거치는 AI 칩 출하에 대한 미국의 규제 강화 가능성을 들었고, 2028년 매출 전망을 약 6~7%, 주당순이익 전망을 약 10% 낮췄습니다. 나스닥100 선물은 약 0.5% 하락했습니다. 다음 일정: 화요일 황 CEO의 하원 정보위원회 증언, 수요일 연준의 금리 결정.
@@ -47,5 +49,8 @@ updated: 2026-12-07 18:45
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *투자 조언이 아닙니다.*

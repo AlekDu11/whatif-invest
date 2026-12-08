@@ -4,8 +4,10 @@ description: エヌビディア株はなぜ下落？12月4日、OpenAIの売上�
 date: 2026-12-04 12:40
 tags: movers, ai, markets
 assets: nvda, orcl, amd, qqq
-updated: 2026-12-07 18:45
+updated: 2026-12-08 12:30
 ---
+**更新 12月8日 12:30 UTC：** エヌビディアは4日続落の後、下げ止まりました。月曜は130.82ドル(−5.7％)で引け、12月1日の終値を約16.5％下回りましたが、夜間取引で約0.4％、火曜の取引開始前には約1％上昇しました。Semaforによると、一部の取締役は5日間の猶予が切れる水曜までに遅れている10-Qを急いで出すより、時間をかけたい考えです。期限を守れなければ自社株買いや資金調達が制限される可能性があります。さらに投資家のロブ・ジェニス氏が、外部調査の終了前の11月23日にジェンスン・フアン氏をCEOに復帰させたのは取締役の義務違反だとして、デラウェア州衡平法裁判所に取締役会を提訴しました(ブルームバーグ)。ロイターによると、フアン氏の下院情報特別委員会での非公開説明は12月10日(木)、FRBの金利決定の翌日に予定されています。
+
 **更新 12月7日 18:45 UTC：** エヌビディアは月曜の通常取引で一時7％下落し、ニューヨークの午後には約6％安の130.6ドル前後で推移。木曜終値（150.57ドル）から約13％下げた水準です。同社は台湾での輸出規制対象製品の一部出荷を改めて調べていること、元幹部アジャイ・K・プリ氏とスーパー・マイクロ・コンピューターの元営業責任者との関係を調査していることを明らかにしました。AMDは約6％安、ナスダックは約1.6％安。テスラはスペースXとの合併協議打ち切りで約10％下落しました（[テスラ株はなぜ下落？]({lang}/news/why-is-tesla-stock-down-today-spacex-december-2026/)）。今後：延期された10-Qの提出期限は12月9日（水）でFRBの金利発表と同じ日。フアン氏は今週、下院情報委員会の非公開公聴会に再び出席します。
 
 **更新 12月7日 12:30 UTC：** シティグループが目標株価を240ドルから190ドルに引き下げた（「買い」は維持）ことを受け、エヌビディアは月曜の米市場開始前に約3〜4%安の約133ドルとなりました。アナリストのアティフ・マリク氏は、四半期報告書（10-Q）の提出遅れに伴うガバナンス上の懸念と、東南アジア経由のAIチップ出荷に対する米国の規制強化の可能性を挙げ、2028年の売上高予想を約6〜7%、1株利益予想を約10%引き下げました。ナスダック100先物は約0.5%安。今後の予定：火曜にフアン氏が下院情報委員会で証言、水曜にFRBが金利を決定します。
@@ -47,5 +49,8 @@ updated: 2026-12-07 18:45
 - [TipRanks — Nvidia after the DOJ remarks and the delayed 10-Q deadline](https://www.tipranks.com/news/what-to-watch-for-nvidia-stock-after-doj-remarks-and-delayed-10-q-deadline)
 - [Yahoo Finance — Nvidia shares fall further as the filing delay drags on](https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html)
 - [Yahoo Finance — Nvidia sinks 7% on delayed 10-Q](https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html)
+- [Bloomberg via Yahoo Finance — Nvidia board sued by investor for rehiring Huang](https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html)
+- [Stocktwits via TradingView — some Nvidia board members reportedly seek more time for the 10-Q](https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/)
+- [Reuters via Investing.com — Nvidia's Huang to appear before House intelligence panel on December 10](https://www.investing.com/news/stock-market-news/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10-5068259)
 
 *投資助言ではありません。*
