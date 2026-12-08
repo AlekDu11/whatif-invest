@@ -2,10 +2,12 @@
 title: 比特币今天为什么暴跌？量子恐慌叠加OpenAI传闻，BTC跌至40800美元
 description: 比特币今天为什么暴跌？12月4日至5日，在量子恐慌和已被否认的OpenAI传闻冲击下，BTC跌至约40800美元，创2024年1月以来新低。
 date: 2026-12-03 12:20
-updated: 2026-12-07 06:40
+updated: 2026-12-08 15:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**更新 12月8日 15:30 UTC：** 在美联储决议前，比特币困在狭窄区间内。周一和周二，它在约46,000至48,500美元之间波动，周二下午（UTC）约为47,500美元。美国现货比特币ETF周一净流入2.14亿美元，是连续三天流出后的首次流入，但几乎全部流向富达的FBTC（约+3.4亿美元），贝莱德的IBIT仍流出约1.2亿美元（Farside Investors）。截至周五的一周，这些基金流出约18亿美元，为有记录以来第二大单周流出；总资产缩水约21%，至约560亿美元，为2024年10月以来最低（SoSoValue，据Cointelegraph）。恐惧与贪婪指数约为7（满分100），仍处于「极度恐惧」。最大的企业持有者Strategy目前账面亏损已超过200亿美元——阅读[MSTR股票为何下跌]({lang}/news/why-is-mstr-stock-down-december-2026/)。接下来：美联储将于12月9日（周三）19:00 UTC公布利率决议，市场普遍预计加息0.25个百分点（[美联储会加息吗？]({lang}/news/will-the-fed-raise-rates-december-2026/)），周四公布美国11月通胀数据。
+
 **更新 12月7日 06:40 UTC：** 反弹在夜间得以延续。比特币在UTC午夜约为46,400美元，周一05:30 UTC前后触及约47,800–48,000美元，较24小时前上涨约9%，较周六约40,800美元的低点高出约17%。以太坊约1,470美元，加密货币总市值上涨约5%，至约1.81万亿美元，其中Meme币领涨约7%。恐慌尚未散去：恐惧与贪婪指数仍在100分中的8分左右；在量子恐慌中一周上涨约88%的Starknet（STRK）一天内下跌约22%。自周日晚起美股也可每天交易23小时，加密交易者如今能在夜间关注英伟达和纳斯达克——阅读[美股23小时交易什么时候开始]({lang}/news/23-hour-stock-trading-starts-december-2026/)。接下来：周一美国现货ETF资金流向、周三19:00 UTC美联储利率决定（[美联储会加息吗？]({lang}/news/will-the-fed-raise-rates-december-2026/)）以及周四公布的11月通胀数据。
 
 **12月6日 18:30 UTC 更新：** 比特币周日强劲反弹。12:45 UTC左右重新站上47,000美元，比周六约40,800美元的低点高出约15%；期间约1.15亿美元的看跌押注在15分钟内被清算（Crypto Briefing），四小时内约1.74亿美元。以太币上涨约10%至约1,450美元，Solana上涨约11%。恐惧与贪婪指数仍约为8（满分100），处于“极度恐惧”，因此这更像是一次轧空，而不是情绪转向。量子与AI恐慌也波及以太坊应用：Ethereum Foundation表示BN254密码学已不安全，呼吁Tornado Cash用户取回资金，而普通钱包里的ETH无需任何操作——阅读[以太坊安全吗？]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/)。接下来关注周一的美国现货ETF资金流向，以及美联储12月9日的利率决议。
@@ -49,6 +51,10 @@ assets: btc, eth
 5年来每天定投10美元比特币的人，共投入{{dcainv:5}}，现在持有{{dca:btc:5}}（{{dcaroi:btc:5}}）。这样的日子会拉低定投者的平均成本，但也显示了比特币的跌幅可以有多深，而量子问题没有快速的答案。这是历史，不是预测——在[定投计算器]({lang}/compare/)中把比特币与股票和黄金对比。
 
 ## 来源
+- [Cointelegraph — Bitcoin ETF assets hit a two-year low amid quantum fears](https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears)
+- [Live Bitcoin News — US spot bitcoin ETFs take in $214M as FBTC covers IBIT exits (Farside data)](https://www.livebitcoinnews.com/us-spot-bitcoin-etfs-214m-inflows-fbtc/)
+- [KuCoin — Crypto daily market report, December 8](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026?lang=en_US)
+- [Saxo — Market Quick Take, 8 December 2026](https://www.home.saxo/content/articles/macro/market-quick-take--risk-sentiment-trying-to-recover-from-tuesday-dip--8-december-2026-08122026)
 - [Crypto Briefing — Bitcoin climbs to $47,000 as $115 million in shorts get wiped out](https://cryptobriefing.com/bitcoin-47000-115-million-shorts-liquidated/)
 - [NewsBTC via TradingView — Bitcoin realized losses hit $5 billion in a single day](https://www.tradingview.com/news/newsbtc:2db66167c094b:0-bitcoin-realized-losses-hit-5-billion-in-a-single-day-can-btc-recover/)
 - [Bitcoin World — Bitcoin closes at $45,316, first breach of realized price since 2023](https://bitcoinworld.co.in/bitcoin-realized-price-breach-2026/)

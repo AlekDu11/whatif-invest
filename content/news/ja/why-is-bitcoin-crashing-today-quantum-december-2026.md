@@ -2,10 +2,12 @@
 title: ビットコイン 暴落 理由：BTCが4万800ドルまで急落、量子リスクとOpenAIのうわさ
 description: ビットコイン暴落の理由：12月4〜5日、量子リスクへの不安と否定されたOpenAIのうわさでBTCは約4万800ドルと2024年1月以来の安値に。
 date: 2026-12-03 12:20
-updated: 2026-12-07 06:40
+updated: 2026-12-08 15:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**更新 12月8日 15:30 UTC：** FRBの決定を前に、ビットコインは狭いレンジにとどまっています。月曜と火曜は約4万6000〜4万8500ドルの間で動き、火曜午後（UTC）は約4万7500ドルでした。米国の現物ビットコインETFには月曜に差し引き2億1400万ドルが流入し、3日続いた流出後で初めてのプラスになりました。ただしほぼ全額がFidelityのFBTC（約3億4000万ドルの流入）で、BlackRockのIBITからは引き続き約1億2000万ドルが流出しました（Farside Investors）。金曜までの1週間の流出は約18億ドルで過去2番目の大きさ、ETFの純資産は約21%減って約560億ドルと、2024年10月以来の低水準です（SoSoValue、Cointelegraph経由）。恐怖・強欲指数は100中約7で、依然「極度の恐怖」。最大の企業保有者Strategyは、保有ビットコインの取得額を200億ドル超下回っています。詳しくは[MSTR株はなぜ下がっている？]({lang}/news/why-is-mstr-stock-down-december-2026/)。次の注目は12月9日（水）19:00 UTCのFRBの金利決定（0.25%の利上げがほぼ織り込み済み、[FRBは利上げする？]({lang}/news/will-the-fed-raise-rates-december-2026/)）と、木曜の米11月消費者物価指数です。
+
 **更新 12月7日 06:40 UTC：** 反発は夜間も続きました。ビットコインはUTC午前0時に約4万6400ドル、月曜05:30 UTCには約4万7800〜4万8000ドルに達し、24時間前より約9%高く、土曜の安値（約4万800ドル）からは約17%上昇しました。イーサは約1470ドル、暗号資産市場全体は約5%増えて約1.81兆ドル。ミームコインが約7%高と上昇を主導しました。ただ不安は消えておらず、恐怖・強欲指数は100中およそ8のまま。量子コンピューター騒動で週間約88%上昇したStarknet（STRK）は1日で約22%下落しました。日曜夜からは米国株も1日23時間取引になり、暗号資産のトレーダーも夜間にエヌビディアやナスダックを追えるようになりました — [米国株の23時間取引はいつから？]({lang}/news/23-hour-stock-trading-starts-december-2026/)。今後の予定：月曜の米国現物ETFの資金フロー、水曜19:00 UTCのFRB金利決定（[FRBは利上げするのか？]({lang}/news/will-the-fed-raise-rates-december-2026/)）、木曜の11月の物価統計。
 
 **12月6日 18:30 UTC 更新：** 日曜日、ビットコインは大きく反発しました。12:45 UTCごろに再び4万7000ドルを上回り、土曜日の安値（約4万800ドル）から約15%上昇。下落に賭けたポジション約1億1500万ドルが15分間で清算され（Crypto Briefing）、4時間では約1億7400万ドルに達しました。イーサは約10%上昇して約1450ドル、Solanaは約11%上昇。Fear & Greed指数はなお100のうち約8の「極度の恐怖」で、心理の変化というよりショートスクイーズとみられます。量子とAIへの不安はイーサリアムのアプリにも及びました。Ethereum FoundationはBN254の暗号は安全でないとしてTornado Cash利用者に引き出しを求めましたが、通常のウォレットにあるETHは対応不要です — [イーサリアムは安全？]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/)をご覧ください。次の注目点は月曜日の米国現物ETFの資金フローと、12月9日のFRBの金利決定です。
@@ -49,6 +51,10 @@ assets: btc, eth
 5年間毎日10ドルずつビットコインを買った人は{{dcainv:5}}を投じ、現在{{dca:btc:5}}（{{dcaroi:btc:5}}）を保有しています。こうした日は積立の平均取得価格を下げますが、ビットコインの下落がどれほど深くなり得るかも示しており、量子の問題にすぐ答えは出ません。これは過去の実績であり予測ではありません。ビットコインを株や金と[積立計算ツール]({lang}/compare/)で比べてみてください。
 
 ## 出典
+- [Cointelegraph — Bitcoin ETF assets hit a two-year low amid quantum fears](https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears)
+- [Live Bitcoin News — US spot bitcoin ETFs take in $214M as FBTC covers IBIT exits (Farside data)](https://www.livebitcoinnews.com/us-spot-bitcoin-etfs-214m-inflows-fbtc/)
+- [KuCoin — Crypto daily market report, December 8](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026?lang=en_US)
+- [Saxo — Market Quick Take, 8 December 2026](https://www.home.saxo/content/articles/macro/market-quick-take--risk-sentiment-trying-to-recover-from-tuesday-dip--8-december-2026-08122026)
 - [Crypto Briefing — Bitcoin climbs to $47,000 as $115 million in shorts get wiped out](https://cryptobriefing.com/bitcoin-47000-115-million-shorts-liquidated/)
 - [NewsBTC via TradingView — Bitcoin realized losses hit $5 billion in a single day](https://www.tradingview.com/news/newsbtc:2db66167c094b:0-bitcoin-realized-losses-hit-5-billion-in-a-single-day-can-btc-recover/)
 - [Bitcoin World — Bitcoin closes at $45,316, first breach of realized price since 2023](https://bitcoinworld.co.in/bitcoin-realized-price-breach-2026/)

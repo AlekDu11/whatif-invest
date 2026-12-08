@@ -2,10 +2,12 @@
 title: Why is bitcoin crashing today? BTC hits $40,800 on quantum fears and an OpenAI rumour
 description: Why is bitcoin crashing today? BTC fell to about $40,800 on December 4–5, its lowest since January 2024, on quantum fears and a denied OpenAI rumour.
 date: 2026-12-03 12:20
-updated: 2026-12-07 06:40
+updated: 2026-12-08 15:30
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update December 8, 15:30 UTC:** bitcoin has been stuck in a narrow range before the Fed. It moved between about $46,000 and $48,500 on Monday and Tuesday and traded near $47,500 on Tuesday afternoon UTC. US spot bitcoin ETFs took in a net $214 million on Monday, their first inflow after three days of outflows — but almost all of it went into Fidelity's FBTC (about +$340 million), while BlackRock's IBIT still lost about $120 million (Farside Investors). In the week to Friday the funds lost about $1.8 billion, the second-largest weekly outflow on record, and their total assets shrank by about 21% to roughly $56 billion, the lowest since October 2024 (SoSoValue, via Cointelegraph). The Fear & Greed index reads about 7 out of 100, still «extreme fear». Strategy, the biggest corporate holder, is now more than $20 billion below what it paid for its coins — read [why MSTR stock is down]({lang}/news/why-is-mstr-stock-down-december-2026/). Next: the Fed's rate decision on Wednesday, December 9, at 19:00 UTC, where a hike of 0.25 percentage points is largely expected ([will the Fed raise rates?]({lang}/news/will-the-fed-raise-rates-december-2026/)), and US November inflation on Thursday.
+
 **Update December 7, 06:40 UTC:** the rebound held overnight. Bitcoin traded near $46,400 at midnight UTC and touched about $47,800–48,000 by 05:30 UTC on Monday, about 9% higher than 24 hours earlier and roughly 17% above Saturday's low near $40,800. Ether was near $1,470 and the whole crypto market grew about 5% to roughly $1.81 trillion; meme coins led with a gain of about 7%. Fear has not gone away: the Fear & Greed index still reads about 8 out of 100, and Starknet (STRK), a winner of the quantum scare with a gain of about 88% over the week, fell about 22% in a day. From Sunday night US stocks also trade 23 hours a day, so crypto traders can now watch Nvidia and the Nasdaq at night — see [when 23-hour stock trading starts]({lang}/news/23-hour-stock-trading-starts-december-2026/). Next: US spot ETF flows on Monday, the Fed's decision on Wednesday at 19:00 UTC ([will the Fed raise rates?]({lang}/news/will-the-fed-raise-rates-december-2026/)) and November inflation on Thursday.
 
 **Update December 6, 18:30 UTC:** bitcoin bounced hard on Sunday. It climbed back above $47,000 around 12:45 UTC — about 15% above Saturday's low near $40,800 — as about $115 million of bets on a fall were wiped out in 15 minutes (Crypto Briefing) and about $174 million in four hours. Ether rose about 10% to roughly $1,450 and Solana about 11%. The Fear & Greed index still read about 8 out of 100, «extreme fear», so this looks like a short squeeze rather than a change of mood. The quantum and AI scare also reached Ethereum apps: the Ethereum Foundation said the BN254 cryptography is insecure and told Tornado Cash users to withdraw, while ETH in ordinary wallets needs no action — read [is Ethereum safe?]({lang}/news/ethereum-foundation-bn254-insecure-tornado-cash-december-2026/). Next: US spot ETF flows on Monday and the Fed's rate decision on December 9.
@@ -50,6 +52,10 @@ Someone who put $10 a day into bitcoin for 5 years has invested {{dcainv:5}} and
 
 ## Sources
 
+- [Cointelegraph — Bitcoin ETF assets hit a two-year low amid quantum fears](https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears)
+- [Live Bitcoin News — US spot bitcoin ETFs take in $214M as FBTC covers IBIT exits (Farside data)](https://www.livebitcoinnews.com/us-spot-bitcoin-etfs-214m-inflows-fbtc/)
+- [KuCoin — Crypto daily market report, December 8](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026?lang=en_US)
+- [Saxo — Market Quick Take, 8 December 2026](https://www.home.saxo/content/articles/macro/market-quick-take--risk-sentiment-trying-to-recover-from-tuesday-dip--8-december-2026-08122026)
 - [Crypto Briefing — Bitcoin climbs to $47,000 as $115 million in shorts get wiped out](https://cryptobriefing.com/bitcoin-47000-115-million-shorts-liquidated/)
 - [NewsBTC via TradingView — Bitcoin realized losses hit $5 billion in a single day](https://www.tradingview.com/news/newsbtc:2db66167c094b:0-bitcoin-realized-losses-hit-5-billion-in-a-single-day-can-btc-recover/)
 - [Bitcoin World — Bitcoin closes at $45,316, first breach of realized price since 2023](https://bitcoinworld.co.in/bitcoin-realized-price-breach-2026/)
