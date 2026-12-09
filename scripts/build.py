@@ -547,6 +547,22 @@ def h8(s):
     return hashlib.md5(s.encode()).hexdigest()[:8]
 
 
+# Crisp line icons for header + phone tab bar (owner 2026-12-10: emoji icons looked blurry/uneven). Lucide shapes (ISC licence).
+_IC = {
+ 'star': '<path d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/>',
+ 'case': '<rect x="2.5" y="7" width="19" height="13.5" rx="2.5"/><path d="M8 7V5.5A2.5 2.5 0 0 1 10.5 3h3A2.5 2.5 0 0 1 16 5.5V7M2.5 12.5h19"/>',
+ 'user': '<circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/>',
+ 'sun': '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>',
+ 'moon': '<path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.6 6.6 0 0 0 10.7 10.7z"/>',
+ 'gift': '<rect x="3" y="8" width="18" height="4.5" rx="1"/><path d="M12 8v13M19.5 12.5V19a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2v-6.5M12 8H8a2.5 2.5 0 0 1 0-5c2.5 0 4 3 4 5zm0 0h4a2.5 2.5 0 0 0 0-5c-2.5 0-4 3-4 5z"/>',
+ 'mkt': '<path d="M3 3v18h18"/><path d="M8 7v2M8 15v2M16 4v2M16 13v3"/><rect x="6.5" y="9" width="3" height="6" rx=".8"/><rect x="14.5" y="6" width="3" height="7" rx=".8"/>',
+ 'news': '<path d="M4 21h15a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v14a2 2 0 0 1-4 0v-8a2 2 0 0 1 2-2h2"/><path d="M10 7h7M10 11h7M10 15h4"/>',
+ 'up': '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+ 'idea': '<path d="M9 18h6M10 21.5h4M8.5 14.5C7 13.3 6 11.5 6 9.5a6 6 0 0 1 12 0c0 2-1 3.8-2.5 5-.6.5-1 1.2-1 2v.5h-5V16.5c0-.8-.4-1.5-1-2z"/>',
+ 'grid': '<rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/>',
+}
+def ic(name, size=18):
+    return f'<svg class="uic" width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{_IC[name]}</svg>'
 SEARCH_ICON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
 
 
@@ -879,9 +895,9 @@ def shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
            + ''.join(f'<a href="{url(lang, k)}">{v}</a>' for k, v in [('portfolios', BP[lang]['nav']), ('compound-interest', IC[lang]['nav'])] + [x for x in tools_menu(lang) if x]) + '</div></details>')
     i18n = dict(S['ui'], months=S['months'], intl=S['intl'], torec=ATHC[lang][0], torect=ATHC[lang][1], **{'mk_' + k: v for k, v in MKT[lang].items() if k in ('d7', 'mcap', 'vol', 'k7', 'stable')})
     mnav = ''.join(f'<a href="{h}" class="{"on" if on else ""}"><span>{ic}</span>{esc(lb)}</a>' for h, ic, lb, on in (
-        (url(lang), '◎', HM[lang]['nav'], p is None), (url(lang, 'news'), '▤', NW[lang]['n_nav'], p == 'news'),
-        (url(lang, 'stocks'), '📈', S['ui']['stock'], (p or '').startswith('stocks')), (url(blog_l, 'blog'), '✎', NW[lang]['i_nav'], (p or '').startswith('blog'))))
-    mnav += f'<button type="button" id="mmore"><span>☰</span>{esc(X["nav_tools"])}</button>'
+        (url(lang), ic('mkt', 20), HM[lang]['nav'], p is None), (url(lang, 'news'), ic('news', 20), NW[lang]['n_nav'], p == 'news'),
+        (url(lang, 'stocks'), ic('up', 20), S['ui']['stock'], (p or '').startswith('stocks')), (url(blog_l, 'blog'), ic('idea', 20), NW[lang]['i_nav'], (p or '').startswith('blog'))))
+    mnav += f'<button type="button" id="mmore"><span>{ic('grid', 20)}</span>{esc(X["nav_tools"])}</button>'
     msheet = ('<div class="msheet" id="msheet" hidden>' + f'<a href="#tour" data-tour>{esc(TOUR[lang]["nav"])}</a>' + ''.join(f'<a href="{url(lang, k)}">{esc(v)}</a>' for k, v in
               [('me', PF[lang]['h1']), ('portfolios', BP[lang]['nav']), ('compound-interest', IC[lang]['nav']), ('activities', ACT[lang]['nav']), ('ai', AIS[lang]['h1'].split(':')[0])] + xc_menu(lang)[1:2] + [x for x in tools_menu(lang) if x]) + '</div>')
     cfg = dict(cfg, lang=lang, base=BASE, prefix=url(lang).rstrip('/'), full=lang in FULL, topn=10**6, nudge=acct_nudge_cfg(lang),
@@ -910,9 +926,9 @@ def shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
   <a class="logo" href="{url(lang)}" aria-label="WhatIfStack"><svg class="mk" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="15" width="18" height="5" rx="2.5" fill="var(--gold)"/><rect x="5" y="9.5" width="14" height="4.5" rx="2.25" fill="var(--accent)"/><rect x="7.5" y="4" width="9" height="4.5" rx="2.25" fill="var(--text)"/></svg><span>whatif<b>stack</b></span></a>
   <div class="gsearch">{SEARCH_ICON}<input id="gs" type="search" autocomplete="off" aria-label="search"><div class="gres" id="gres"></div></div>
   <nav class="nav">{nav}</nav>
-  {bon_btn(lang)}<a class="thm me" href="{url(lang, 'watchlist')}" title="{esc(PF2[lang]['wl'])}" aria-label="{esc(PF2[lang]['wl'])}">★</a>
-  <a class="thm me" href="{url(lang, 'me')}" title="{esc(PF[lang]['h1'])}" aria-label="{esc(PF[lang]['h1'])}">💼</a>
-  {acct_btn(lang)}<button class="thm" id="thm" type="button" aria-label="theme"><span class="m">☾</span><span class="s">☀</span></button>
+  {bon_btn(lang)}<a class="thm me" href="{url(lang, 'watchlist')}" title="{esc(PF2[lang]['wl'])}" aria-label="{esc(PF2[lang]['wl'])}">{ic('star')}</a>
+  <a class="thm me" href="{url(lang, 'me')}" title="{esc(PF[lang]['h1'])}" aria-label="{esc(PF[lang]['h1'])}">{ic('case')}</a>
+  {acct_btn(lang)}<button class="thm" id="thm" type="button" aria-label="theme"><span class="m">{ic('moon')}</span><span class="s">{ic('sun')}</span></button>
   {lang_menu(lang, p)}
 </div></div>{bon_strip(lang)}
 <nav class="mnav">{mnav}</nav>{msheet}
@@ -4963,7 +4979,7 @@ def bon_btn(lang):
     if lang not in BONX or not BONUS.get('exchanges'):
         return ''
     t = BONX[lang]
-    return f'<button class="bonbtn" id="bonbtn" type="button" data-l="{lang}" aria-label="{esc(t["title"])}"><span aria-hidden="true">🎁</span><b>{esc(t["title"])}</b></button>'
+    return f'<button class="bonbtn" id="bonbtn" type="button" data-l="{lang}" aria-label="{esc(t["title"])}"><span aria-hidden="true">{ic('gift')}</span><b>{esc(t["title"])}</b></button>'
 
 
 def bon_strip(lang):
@@ -4995,7 +5011,7 @@ def acct_btn(lang):
         return ''
     a = ACC2[lang]
     return (f'<a class="thm acctb" id="acctb" href="{url(lang, "me")}#acct" title="{esc(a["login"])}" aria-label="{esc(a["login"])}" '
-            f'data-in="{esc(a["cab"])}"><span>👤</span><span class="acl">{esc(a["login"])}</span></a>')
+            f'data-in="{esc(a["cab"])}"><span>{ic('user')}</span><span class="acl">{esc(a["login"])}</span></a>')
 
 
 def acct_nudge_cfg(lang):

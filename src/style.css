@@ -1407,3 +1407,19 @@ a.storec .frn{color:var(--muted,#9aa)}a.storec .frn small{font-weight:500;font-s
 .suf input{width:100%;box-sizing:border-box;margin-bottom:8px}
 .aichips .supgo{background:var(--accent);color:#fff;border-color:transparent}
 @media (max-width:640px){.supbtn span{display:none}.supbtn{padding:11px}}
+
+/* crisp SVG icons (2026-12-10) */
+.uic{display:block;flex:none;background:none;border-radius:0;overflow:visible}
+.thm .uic{width:18px;height:18px}.thm.me[href$="/watchlist/"] .uic{fill:currentColor;fill-opacity:.18}
+.thm.me[href$="/me/"]{color:var(--text)}
+.thm{transition:border-color .15s,background .15s,color .15s}.thm:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--line));color:var(--accent)}
+.thm.me[href$="/watchlist/"]:hover{color:var(--gold)}
+.thm:focus-visible,.bonbtn:focus-visible,.mnav a:focus-visible,.mnav button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.thm .m,.thm .s{display:grid;place-items:center}html[data-theme=dark] .thm .s{display:grid}
+.thm.acctb>span:first-child{display:grid;place-items:center}
+.bonbtn span{display:grid;place-items:center}.bonbtn .uic{width:17px;height:17px}
+.mnav a span,.mnav button span{display:grid;place-items:center;height:22px}
+.mnav a.on span{color:var(--accent)}
+@media(max-width:1280px){.pstrip .pl{display:none}}
+@media(max-width:480px){.langsel{max-width:92px}.ccysel{width:58px}.top .in{gap:6px;padding:10px 14px}.thm{width:32px;height:32px}}
+.pstrip .pg{color:var(--accent);display:grid;place-items:center}
