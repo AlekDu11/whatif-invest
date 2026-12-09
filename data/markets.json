@@ -12916,5 +12916,17 @@
 "yahoo": "BABA",
 "name": "Alibaba Group Holding Limited",
 "cat": "stock"
+},
+{
+"tk": "BB",
+"yahoo": "BB",
+"name": "BlackBerry Limited",
+"cat": "stock"
+},
+{
+"tk": "MPLX",
+"yahoo": "MPLX",
+"name": "MPLX LP",
+"cat": "stock"
 }
 ]
