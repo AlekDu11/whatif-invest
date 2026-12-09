@@ -88,7 +88,7 @@ Owner 2026-12-04: one folder for TikTok / Instagram / YouTube — `C:\Users\Vali
 - ✅ 2026-12-07 (v3) spy efa eem (EEM starts Apr 2003, so since Apr 2003; finale shows long fund names as tickers now) | US vs developed vs emerging ETFs
 - ✅ 2026-12-08 (v3) xom cvx cop (BP in market.json is only London BP.L in pence — no FX in the race script — so ConocoPhillips instead; since Jan 2000) | oil majors (no Shell)
 - ✅ 2026-12-08 (v3) jnj pfe mrk (since Jan 2000) | pharma trio
-- bnb sol eth --since 2020-04 | smart-contract chains
+- ✅ 2026-12-09 (v3) bnb sol eth --since 2020-04 | smart-contract chains
 - ko pep mnst | drinks
 - uber lyft | ride-hailing duel
 - avax dot atom | multichain L1s
@@ -137,14 +137,15 @@ Owner 2026-12-04: one folder for TikTok / Instagram / YouTube — `C:\Users\Vali
 | 2026-12-02 17:30 | sui apt sei (since 2023-08) | https://x.com/WhatIfStack/status/2128149728965632374 | msg 1524 | X 13 (2026-12-06 17:35) · TG 24 (2026-12-04 15:35) |
 | 2026-12-03 16:23 | op pol mnt (since 2024-09) | https://x.com/WhatIfStack/status/2128495430527037784 | — | X 7 (2026-12-06 17:35) |
 | 2026-12-03 17:31 | mcd sbux cmg (since 2006-01) | https://x.com/WhatIfStack/status/2128512382251241794 | msg 1528 | X 12 (2026-12-06 17:35) · TG 26 (2026-12-05 17:35) |
-| 2026-12-04 11:32 | voo gld (since 2010-09) | https://x.com/WhatIfStack/status/2128784410870964730 | — | X 11 (2026-12-06 17:35) |
-| 2026-12-04 15:29 | dot atom kas (since 2023-03) | https://x.com/WhatIfStack/status/2128874350073798889 | msg 1531 | X 30 · TG 25 (2026-12-07 17:40) |
-| 2026-12-05 11:30 | lly pfe (since 2000-01) v3 | https://x.com/WhatIfStack/status/2129146287564148818 | — | X 35 (2026-12-07 17:40) |
-| 2026-12-05 17:29 | brk-b spy (since 2000-01) v3 | https://x.com/WhatIfStack/status/2129236757887815700 | msg 1534 | X 23 (2026-12-07 17:40) · TG 25 (2026-12-07 17:40) |
-| 2026-12-06 11:30 | amd intc arm (since 2023-09) v3 | https://x.com/WhatIfStack/status/2129508748343627954 | — | X 52 (2026-12-08 17:40) |
-| 2026-12-06 17:30 | msft googl amzn (since 2004-08) v3 | https://x.com/WhatIfStack/status/2129599215106220444 | msg 1537 | X 29 · TG 25 (2026-12-08 17:40) |
-| 2026-12-06 18:55 | msft googl amzn — TikTok + Facebook test | https://www.tiktok.com/@whatifstack/video/7716220336404286740 | FB reel (Arti Trader) | TikTok 110 (2026-12-08 11:40) |
-| 2026-12-07 11:30 | doge shib bonk (since 2023-12) v3 | https://x.com/WhatIfStack/status/2129871187614605659 | — | TikTok https://www.tiktok.com/@whatifstack/video/7716492783204240661 · FB https://www.facebook.com/reel/1443466691203597 · YT https://youtube.com/shorts/VMcjNS-MyNw (IG signed out) | X 47 · TikTok 112 (2026-12-08 17:40) |
-| 2026-12-07 17:29 | spy efa eem (since 2003-04) v3 | https://x.com/WhatIfStack/status/2129961564937884062 | msg 1540 | TikTok https://www.tiktok.com/@whatifstack/video/7716585153832783124 · FB https://www.facebook.com/reel/1258756339996295 · YT https://youtube.com/shorts/gKTkr6wvItc (IG signed out) | X 30 · TG 23 · TikTok 120 (2026-12-08 17:40) |
-| 2026-12-08 11:31 | xom cvx cop (since 2000-01) v3 | https://x.com/WhatIfStack/status/2130233741406802361 | — | TikTok https://www.tiktok.com/@whatifstack/video/7716863760790605077 · FB https://www.facebook.com/reel/1487054793377916 · YT https://youtube.com/shorts/KSSrByYySM0 (IG signed out) | X 9 · TikTok 59 (2026-12-08 17:40) |
-| 2026-12-08 17:31 | jnj pfe mrk (since 2000-01) v3 | https://x.com/WhatIfStack/status/2130324223549919380 | msg 1544 | TikTok https://www.tiktok.com/@whatifstack/video/7716956404602670357 · FB https://www.facebook.com/reel/1492201432867044 · YT https://youtube.com/shorts/B8Z0Bjl5P3I (IG signed out) | |
+| 2026-12-04 11:32 | voo gld (since 2010-09) | https://x.com/WhatIfStack/status/2128784410870964730 | — | X 20 (2026-12-09 11:40) |
+| 2026-12-04 15:29 | dot atom kas (since 2023-03) | https://x.com/WhatIfStack/status/2128874350073798889 | msg 1531 | X 32 · TG 25 (2026-12-09 11:40) |
+| 2026-12-05 11:30 | lly pfe (since 2000-01) v3 | https://x.com/WhatIfStack/status/2129146287564148818 | — | X 38 (2026-12-09 11:40) |
+| 2026-12-05 17:29 | brk-b spy (since 2000-01) v3 | https://x.com/WhatIfStack/status/2129236757887815700 | msg 1534 | X 25 · TG 25 (2026-12-09 11:40) |
+| 2026-12-06 11:30 | amd intc arm (since 2023-09) v3 | https://x.com/WhatIfStack/status/2129508748343627954 | — | X 53 (2026-12-09 11:40) |
+| 2026-12-06 17:30 | msft googl amzn (since 2004-08) v3 | https://x.com/WhatIfStack/status/2129599215106220444 | msg 1537 | X 31 · TG 25 (2026-12-09 11:40) |
+| 2026-12-06 18:55 | msft googl amzn — TikTok + Facebook test | https://www.tiktok.com/@whatifstack/video/7716220336404286740 | FB reel (Arti Trader) | TikTok 111 (2026-12-09 11:40) |
+| 2026-12-07 11:30 | doge shib bonk (since 2023-12) v3 | https://x.com/WhatIfStack/status/2129871187614605659 | — | TikTok https://www.tiktok.com/@whatifstack/video/7716492783204240661 · FB https://www.facebook.com/reel/1443466691203597 · YT https://youtube.com/shorts/VMcjNS-MyNw (IG signed out) | X 53 · TikTok 112 (2026-12-09 11:40) |
+| 2026-12-07 17:29 | spy efa eem (since 2003-04) v3 | https://x.com/WhatIfStack/status/2129961564937884062 | msg 1540 | TikTok https://www.tiktok.com/@whatifstack/video/7716585153832783124 · FB https://www.facebook.com/reel/1258756339996295 · YT https://youtube.com/shorts/gKTkr6wvItc (IG signed out) | X 35 · TG 23 · TikTok 120 (2026-12-09 11:40) |
+| 2026-12-08 11:31 | xom cvx cop (since 2000-01) v3 | https://x.com/WhatIfStack/status/2130233741406802361 | — | TikTok https://www.tiktok.com/@whatifstack/video/7716863760790605077 · FB https://www.facebook.com/reel/1487054793377916 · YT https://youtube.com/shorts/KSSrByYySM0 (IG signed out) | X 14 · TikTok 96 (2026-12-09 11:40) |
+| 2026-12-08 17:31 | jnj pfe mrk (since 2000-01) v3 | https://x.com/WhatIfStack/status/2130324223549919380 | msg 1544 | TikTok https://www.tiktok.com/@whatifstack/video/7716956404602670357 · FB https://www.facebook.com/reel/1492201432867044 · YT https://youtube.com/shorts/B8Z0Bjl5P3I (IG signed out) | X 21 · TikTok 0 (2026-12-09 11:40) |
+| 2026-12-09 11:29 | bnb sol eth (since 2020-04) v3 | https://x.com/WhatIfStack/status/2130595652098986252 | — | TikTok https://www.tiktok.com/@whatifstack/video/7717234329822285062 · FB https://www.facebook.com/reel/1560883689213120 · YT https://youtube.com/shorts/znOf-OdPYxg (IG signed out) | |
