@@ -12928,5 +12928,11 @@
 "yahoo": "MPLX",
 "name": "MPLX LP",
 "cat": "stock"
+},
+{
+"tk": "NAVN",
+"yahoo": "NAVN",
+"name": "Navan",
+"cat": "stock"
 }
 ]
