@@ -521,7 +521,6 @@
     "Europe/Amsterdam",
     "Europe/Luxembourg",
     "Europe/Dublin",
-    "Europe/London",
     "Europe/Copenhagen",
     "Europe/Stockholm",
     "Europe/Oslo",
@@ -1276,6 +1275,210 @@
      ],
      "c": "#1d4ed8",
      "a": "M"
+    }
+   ]
+  },
+  "gb": {
+   "flag": "🇬🇧",
+   "name": {
+    "en": "United Kingdom",
+    "uk": "Велика Британія",
+    "ru": "Великобритания"
+   },
+   "tz": [
+    "Europe/London"
+   ],
+   "feat": "transfergo",
+   "items": [
+    {
+     "id": "transfergo",
+     "go": "transfergo",
+     "kind": "bank",
+     "v": 10,
+     "cur": "€",
+     "until": null,
+     "checked": "2026-12-09",
+     "name": "TransferGo",
+     "you": {
+      "uk": "€10 (застосунок покаже суму у вашій валюті) на перший переказ за кордон за промокодом WhatIfStack1",
+      "ru": "€10 (приложение покажет сумму в вашей валюте) на первый перевод за границу по промокоду WhatIfStack1",
+      "en": "€10 (the app shows the amount in your currency) on your first transfer abroad with promo code WhatIfStack1"
+     },
+     "friend": {
+      "uk": "Той, хто запросив, отримує бонус, коли друг протягом 6 місяців надішле за кордон еквівалент £100",
+      "ru": "Пригласивший получает бонус, когда друг в течение 6 месяцев отправит за границу эквивалент £100",
+      "en": "The inviter gets a bonus once the friend sends the equivalent of £100 abroad within 6 months"
+     },
+     "need": {
+      "uk": "Зареєструватися за посиланням, ввести промокод WhatIfStack1 і зробити міжнародний переказ. Мінімальну суму показує застосунок",
+      "ru": "Зарегистрироваться по ссылке, ввести промокод WhatIfStack1 и сделать международный перевод. Минимальную сумму показывает приложение",
+      "en": "Sign up through the link, enter promo code WhatIfStack1 and make an international transfer. The app shows the minimum amount"
+     },
+     "cash": {
+      "uk": "Потрібні власні гроші на переказ. Перекази в тій самій валюті чи всередині країни не зараховуються, оплата з Revolut чи Apple Pay може не зарахуватись",
+      "ru": "Нужны свои деньги на перевод. Переводы в той же валюте или внутри страны не засчитываются, оплата с Revolut или Apple Pay может не засчитаться",
+      "en": "Needs your own money to send. Same-currency or domestic transfers don't count, and paying from Revolut or Apple Pay may not qualify"
+     },
+     "src": [
+      [
+       "TransferGo — Refer a Friend terms",
+       "https://www.transfergo.com/en/referral-terms-and-conditions"
+      ],
+      [
+       "TransferGo — запрошення",
+       "https://trgo.co/uk/r/WhatIfStack1"
+      ]
+     ],
+     "c": "#0d1f3c",
+     "a": "T",
+     "banner": {
+      "en": {
+       "t": "€10 on your first TransferGo transfer",
+       "d": "Send money from the UK to Ukraine and 160+ countries. Promo code WhatIfStack1.",
+       "cta": "Get the bonus",
+       "note": "Partner link. Terms and the minimum amount are in the TransferGo app; same-currency transfers don't count."
+      },
+      "uk": {
+       "t": "€10 на перший переказ з TransferGo",
+       "d": "Перекази з Британії в Україну та ще 160+ країн. Промокод WhatIfStack1.",
+       "cta": "Отримати бонус",
+       "note": "Партнерське посилання. Умови й мінімальна сума — у застосунку TransferGo."
+      },
+      "ru": {
+       "t": "€10 на первый перевод с TransferGo",
+       "d": "Переводы из Британии в Украину и ещё 160+ стран. Промокод WhatIfStack1.",
+       "cta": "Получить бонус",
+       "note": "Партнёрская ссылка. Условия и минимальная сумма — в приложении TransferGo."
+      }
+     }
+    },
+    {
+     "id": "freetrade-gb",
+     "go": null,
+     "url": "https://freetrade.io/freeshare/",
+     "kind": "invest",
+     "v": 10,
+     "cur": "£",
+     "until": null,
+     "checked": "2026-12-09",
+     "name": "Freetrade",
+     "you": {
+      "en": "A free share worth £10–100, picked at random from US and UK stocks and ETFs (cheaper shares are far more likely), when you join through a friend's invite",
+      "uk": "Безкоштовна акція вартістю £10–100, випадково обрана з акцій і ETF США та Британії (дешевші випадають набагато частіше), якщо ви приєдналися за запрошенням друга",
+      "ru": "Бесплатная акция стоимостью £10–100, случайно выбранная из акций и ETF США и Британии (дешёвые выпадают гораздо чаще), если вы присоединились по приглашению друга"
+     },
+     "friend": {
+      "en": "The friend who invited you gets a £10–100 free share too (up to 10 a month)",
+      "uk": "Друг, який запросив, теж отримує акцію на £10–100 (до 10 на місяць)",
+      "ru": "Пригласивший друг тоже получает акцию на £10–100 (до 10 в месяц)"
+     },
+     "need": {
+      "en": "UK tax residents only, invited personally by family or a friend (links may not be posted publicly). Open an account and fund it with at least £50 net within 30 days",
+      "uk": "Лише для податкових резидентів Британії за особистим запрошенням рідних чи друзів (публікувати посилання не можна). Відкрити рахунок і поповнити щонайменше на £50 нетто протягом 30 днів",
+      "ru": "Только для налоговых резидентов Британии по личному приглашению родных или друзей (публиковать ссылки нельзя). Открыть счёт и пополнить минимум на £50 нетто в течение 30 дней"
+     },
+     "cash": {
+      "en": "Needs £50 of your own money. The share lands in a general account (not an ISA) and neither it nor the cash from selling it can be withdrawn for 180 days; its value can fall",
+      "uk": "Потрібні £50 власних грошей. Акція потрапляє на звичайний рахунок (не ISA), і ні її, ні гроші від продажу не можна вивести 180 днів; її вартість може впасти",
+      "ru": "Нужны £50 своих денег. Акция попадает на обычный счёт (не ISA), и ни её, ни деньги от продажи нельзя вывести 180 дней; её стоимость может упасть"
+     },
+     "src": [
+      [
+       "Freetrade — Free share offer (refer a friend)",
+       "https://freetrade.io/freeshare/"
+      ],
+      [
+       "Freetrade — Free share terms & conditions",
+       "https://freetrade.io/legal/free-share-terms-conditions"
+      ]
+     ],
+     "c": "#1a1a2e",
+     "a": "F"
+    }
+   ]
+  },
+  "us": {
+   "flag": "🇺🇸",
+   "name": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "uk": "США",
+    "ru": "США"
+   },
+   "tz": [
+    "America/New_York",
+    "America/Detroit",
+    "America/Kentucky/Louisville",
+    "America/Kentucky/Monticello",
+    "America/Indiana/Indianapolis",
+    "America/Indiana/Vincennes",
+    "America/Indiana/Winamac",
+    "America/Indiana/Marengo",
+    "America/Indiana/Petersburg",
+    "America/Indiana/Vevay",
+    "America/Chicago",
+    "America/Indiana/Tell_City",
+    "America/Indiana/Knox",
+    "America/Menominee",
+    "America/North_Dakota/Center",
+    "America/North_Dakota/New_Salem",
+    "America/North_Dakota/Beulah",
+    "America/Denver",
+    "America/Boise",
+    "America/Phoenix",
+    "America/Los_Angeles",
+    "America/Anchorage",
+    "America/Juneau",
+    "America/Sitka",
+    "America/Metlakatla",
+    "America/Yakutat",
+    "America/Nome",
+    "America/Adak",
+    "Pacific/Honolulu"
+   ],
+   "items": [
+    {
+     "id": "robinhood-us",
+     "go": null,
+     "url": "https://robinhood.com/us/en/support/articles/robinhood-referral-program/",
+     "kind": "invest",
+     "v": 0,
+     "cur": "$",
+     "until": null,
+     "checked": "2026-12-09",
+     "name": "Robinhood",
+     "you": {
+      "en": "A sign-up stock reward may be offered when you open an account through a friend's invite and make a deposit — Robinhood doesn't state a fixed amount",
+      "es": "Puede haber una acción de regalo al abrir una cuenta con la invitación de un amigo y hacer un depósito; Robinhood no indica un monto fijo",
+      "uk": "Може бути акція в подарунок, якщо відкрити рахунок за запрошенням друга й поповнити його — фіксованої суми Robinhood не вказує",
+      "ru": "Может быть акция в подарок, если открыть счёт по приглашению друга и пополнить его — фиксированную сумму Robinhood не указывает"
+     },
+     "friend": {
+      "en": "The friend who invited you earns stock rewards at milestones: $50 for the 1st referral, $150 for 3, $800 for 10 (up to $15,000 a year)",
+      "es": "Quien te invitó gana acciones por metas: $50 por el primer referido, $150 por 3, $800 por 10 (hasta $15,000 al año)",
+      "uk": "Друг, який запросив, отримує акції за етапи: $50 за першого, $150 за 3, $800 за 10 запрошених (до $15 000 на рік)",
+      "ru": "Пригласивший друг получает акции за этапы: $50 за первого, $150 за 3, $800 за 10 приглашённых (до $15 000 в год)"
+     },
+     "need": {
+      "en": "US residents only. Open an individual investing account through the invite and make a deposit that settles (linking a bank alone doesn't count)",
+      "es": "Solo residentes de EE. UU. Abrir una cuenta individual de inversión con la invitación y hacer un depósito que se liquide (solo vincular el banco no cuenta)",
+      "uk": "Лише для резидентів США. Відкрити індивідуальний інвестиційний рахунок за запрошенням і зробити депозит, що зарахувався (просто прив'язати банк замало)",
+      "ru": "Только для резидентов США. Открыть индивидуальный инвестиционный счёт по приглашению и сделать депозит, который зачислился (просто привязать банк мало)"
+     },
+     "cash": {
+      "en": "Needs a deposit of your own money. Rewards must be claimed within 60 days; cash from selling them must stay in the account for 60 days before you can withdraw it",
+      "es": "Requiere un depósito con tu dinero. Las recompensas se reclaman en 60 días; el efectivo de venderlas debe quedarse 60 días en la cuenta antes de retirarlo",
+      "uk": "Потрібен депозит власних грошей. Винагороду треба забрати за 60 днів; гроші від продажу мають пролежати на рахунку 60 днів, перш ніж їх можна вивести",
+      "ru": "Нужен депозит своих денег. Награду надо забрать за 60 дней; деньги от продажи должны пролежать на счёте 60 дней, прежде чем их можно вывести"
+     },
+     "src": [
+      [
+       "Robinhood — Tiered Referrals Program (from 1.09.2026)",
+       "https://robinhood.com/us/en/support/articles/robinhood-referral-program/"
+      ]
+     ],
+     "c": "#00c805",
+     "a": "R"
     }
    ]
   }

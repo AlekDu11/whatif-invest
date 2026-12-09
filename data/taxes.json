@@ -721,6 +721,208 @@
      "https://www.mypryme.com/blog/capital-gains-tax-nigeria-tax-act-2025"
     ]
    ]
+  },
+  "us": {
+   "flag": "🇺🇸",
+   "cur": "$",
+   "langs": [
+    "en",
+    "es",
+    "uk",
+    "ru"
+   ],
+   "checked": "2026-12-09",
+   "name": {
+    "en": "the United States",
+    "es": "Estados Unidos",
+    "uk": "США",
+    "ru": "США"
+   },
+   "status": {
+    "en": "Federal tax only. Gains on assets held more than 12 months are taxed at 0%, 15% or 20%; within 12 months at your ordinary rate (10–37%). Set your own rate in the calculator. Most states add their own income tax.",
+    "es": "Solo impuesto federal. Las ganancias de activos guardados más de 12 meses pagan 0%, 15% o 20%; si son de 12 meses o menos, tu tasa ordinaria (10–37%). Pon tu propia tasa en la calculadora. La mayoría de los estados suma su propio impuesto.",
+    "uk": "Лише федеральний податок. Прибуток з активів, якими володіли понад 12 місяців, оподатковується за ставкою 0%, 15% або 20%; до 12 місяців — за вашою звичайною ставкою (10–37%). Вкажіть свою ставку в калькуляторі. Більшість штатів додає власний податок.",
+    "ru": "Только федеральный налог. Прибыль с активов, которыми владели больше 12 месяцев, облагается по ставке 0%, 15% или 20%; до 12 месяцев — по вашей обычной ставке (10–37%). Укажите свою ставку в калькуляторе. Большинство штатов добавляет свой налог."
+   },
+   "crypto": {
+    "rate": 0.15,
+    "rate_user": true,
+    "hold_free_m": null,
+    "allow": 0,
+    "allow_kind": "deduct",
+    "points": {
+     "en": [
+      "Held more than 12 months: 0%, 15% or 20% — in 2026 a single filer pays 0% up to $49,450 of taxable income and 20% above $545,500 (15% is only an example)",
+      "Held 12 months or less: taxed as ordinary income at 10–37%, plus state tax in most states",
+      "Selling, swapping crypto for crypto or paying with Bitcoin is a taxable sale; buying and holding is not",
+      "Losses offset gains, and up to $3,000 a year can offset other income; brokers report sales on Form 1099-DA"
+     ],
+     "es": [
+      "Más de 12 meses: 0%, 15% o 20%; en 2026 un soltero paga 0% hasta $49,450 de ingreso gravable y 20% por encima de $545,500 (15% es solo un ejemplo)",
+      "12 meses o menos: se grava como ingreso ordinario al 10–37%, más el impuesto estatal en la mayoría de los estados",
+      "Vender, cambiar una cripto por otra o pagar con Bitcoin es una venta gravable; comprar y guardar no",
+      "Las pérdidas compensan ganancias y hasta $3,000 al año se restan de otros ingresos; los brokers reportan las ventas en el formulario 1099-DA"
+     ],
+     "uk": [
+      "Понад 12 місяців: 0%, 15% або 20% — у 2026 році неодружений платник сплачує 0% до $49 450 оподатковуваного доходу і 20% понад $545 500 (15% — лише приклад)",
+      "До 12 місяців: як звичайний дохід за ставкою 10–37%, плюс податок штату в більшості штатів",
+      "Продаж, обмін крипти на крипту чи оплата біткоїном — оподатковуваний продаж; купівля й зберігання — ні",
+      "Збитки зменшують прибуток, до $3 000 на рік — інші доходи; брокери повідомляють про продажі у формі 1099-DA"
+     ],
+     "ru": [
+      "Больше 12 месяцев: 0%, 15% или 20% — в 2026 году одинокий плательщик платит 0% до $49 450 облагаемого дохода и 20% свыше $545 500 (15% — лишь пример)",
+      "До 12 месяцев: как обычный доход по ставке 10–37%, плюс налог штата в большинстве штатов",
+      "Продажа, обмен крипты на крипту или оплата биткоином — облагаемая продажа; покупка и хранение — нет",
+      "Убытки уменьшают прибыль, до $3 000 в год — другие доходы; брокеры сообщают о продажах в форме 1099-DA"
+     ]
+    }
+   },
+   "stock": {
+    "rate": 0.15,
+    "rate_user": true,
+    "hold_free_m": null,
+    "allow": 0,
+    "allow_kind": "deduct",
+    "points": {
+     "en": [
+      "Same rules as crypto: 0%, 15% or 20% after more than 12 months, ordinary rates of 10–37% within 12 months",
+      "A 3.8% net investment income tax can apply on top for higher incomes",
+      "Qualified dividends get the same 0/15/20% rates",
+      "Gains inside an IRA or 401(k) are not taxed until withdrawal (Roth: tax-free if the rules are met)"
+     ],
+     "es": [
+      "Las mismas reglas que para cripto: 0%, 15% o 20% tras más de 12 meses, tasas ordinarias del 10–37% antes",
+      "Para ingresos altos puede sumarse un 3.8% de impuesto sobre ingresos netos de inversión",
+      "Los dividendos calificados pagan las mismas tasas de 0/15/20%",
+      "Las ganancias dentro de una IRA o un 401(k) no pagan impuesto hasta el retiro (Roth: libres de impuesto si se cumplen las reglas)"
+     ],
+     "uk": [
+      "Ті самі правила, що й для крипти: 0%, 15% або 20% після понад 12 місяців, звичайні ставки 10–37% раніше",
+      "Для високих доходів може додаватися 3,8% податку на чистий інвестиційний дохід",
+      "Кваліфіковані дивіденди — за тими ж ставками 0/15/20%",
+      "Прибуток у межах IRA чи 401(k) не оподатковується до зняття (Roth — без податку, якщо виконано правила)"
+     ],
+     "ru": [
+      "Те же правила, что и для крипты: 0%, 15% или 20% после более чем 12 месяцев, обычные ставки 10–37% раньше",
+      "Для высоких доходов может добавляться 3,8% налога на чистый инвестиционный доход",
+      "Квалифицированные дивиденды — по тем же ставкам 0/15/20%",
+      "Прибыль внутри IRA или 401(k) не облагается до снятия (Roth — без налога, если соблюдены правила)"
+     ]
+    }
+   },
+   "deadline": {
+    "en": "Federal return (Form 1040 with Form 8949 and Schedule D) by April 15 of the following year",
+    "es": "Declaración federal (formulario 1040 con el 8949 y el Anexo D) hasta el 15 de abril del año siguiente",
+    "uk": "Федеральна декларація (форма 1040 з формою 8949 і Schedule D) — до 15 квітня наступного року",
+    "ru": "Федеральная декларация (форма 1040 с формой 8949 и Schedule D) — до 15 апреля следующего года"
+   },
+   "src": [
+    [
+     "IRS — Reminders for taxpayers about digital assets (Tax Tip 2026-07)",
+     "https://www.irs.gov/newsroom/reminders-for-taxpayers-about-digital-assets"
+    ],
+    [
+     "IRS — Instructions for Form 1099-DA (2026)",
+     "https://www.irs.gov/instructions/i1099da"
+    ],
+    [
+     "Kiplinger — 2026 capital gains tax thresholds (9.03.2026)",
+     "https://www.kiplinger.com/taxes/irs-updates-capital-gains-tax-thresholds"
+    ]
+   ]
+  },
+  "gb": {
+   "flag": "🇬🇧",
+   "cur": "£",
+   "langs": [
+    "en",
+    "uk",
+    "ru"
+   ],
+   "checked": "2026-12-09",
+   "name": {
+    "en": "the United Kingdom",
+    "uk": "Велика Британія",
+    "ru": "Великобритания"
+   },
+   "status": {
+    "en": "Rates for 2026/27 (6 April 2026 – 5 April 2027). 18% applies to the part of gains within your basic-rate band, 24% to the rest — set your own rate in the calculator. The £3,000 allowance is shared by all your gains (crypto, shares and other assets).",
+    "uk": "Ставки на 2026/27 податковий рік (6 квітня 2026 – 5 квітня 2027). 18% — на частину прибутку в межах базової ставки, 24% — на решту; вкажіть свою ставку в калькуляторі. Неоподатковувані £3 000 — спільні для всього прибутку (крипта, акції та інше майно).",
+    "ru": "Ставки на 2026/27 налоговый год (6 апреля 2026 – 5 апреля 2027). 18% — на часть прибыли в пределах базовой ставки, 24% — на остальное; укажите свою ставку в калькуляторе. Необлагаемые £3 000 — общие для всей прибыли (крипта, акции и другое имущество)."
+   },
+   "crypto": {
+    "rate": 0.24,
+    "rate_user": true,
+    "hold_free_m": null,
+    "allow": 3000,
+    "allow_kind": "deduct",
+    "points": {
+     "en": [
+      "Capital Gains Tax: 18% within the basic-rate band, 24% above it (24% is the default here)",
+      "The first £3,000 of gains a year is tax-free — only the gain above it is taxed",
+      "Selling, swapping crypto for crypto, spending it or gifting it (except to a spouse) is a disposal; cost comes from an average pool, with same-day and 30-day rules",
+      "Since 2026 exchanges collect your NI number or UTR and report your transactions to HMRC"
+     ],
+     "uk": [
+      "Податок на приріст капіталу: 18% у межах базової ставки, 24% понад неї (тут за замовчуванням 24%)",
+      "Перші £3 000 прибутку на рік не оподатковуються — податок лише з суми понад них",
+      "Продаж, обмін крипти на крипту, оплата нею чи подарунок (крім подружжя) — це відчуження; вартість рахують за середнім «пулом» з правилами того ж дня і 30 днів",
+      "З 2026 року біржі збирають ваш номер NI або UTR і передають операції до HMRC"
+     ],
+     "ru": [
+      "Налог на прирост капитала: 18% в пределах базовой ставки, 24% сверх неё (здесь по умолчанию 24%)",
+      "Первые £3 000 прибыли в год не облагаются — налог только с суммы сверх них",
+      "Продажа, обмен крипты на крипту, оплата ею или подарок (кроме супруга) — это отчуждение; стоимость считают по среднему «пулу» с правилами того же дня и 30 дней",
+      "С 2026 года биржи собирают ваш номер NI или UTR и передают операции в HMRC"
+     ]
+    }
+   },
+   "stock": {
+    "rate": 0.24,
+    "rate_user": true,
+    "hold_free_m": null,
+    "allow": 3000,
+    "allow_kind": "deduct",
+    "points": {
+     "en": [
+      "Same Capital Gains Tax rates: 18% or 24%, after the same £3,000 yearly allowance",
+      "Shares and funds held in a stocks and shares ISA (up to £20,000 paid in a year) or a pension are free of CGT",
+      "Dividends are taxed separately as income, with their own £500 allowance",
+      "Report gains via Self Assessment; you must also report if you sold more than £50,000 of assets in a year"
+     ],
+     "uk": [
+      "Ті самі ставки податку на приріст капіталу: 18% або 24% після тих самих £3 000 на рік",
+      "Акції й фонди в Stocks and Shares ISA (до £20 000 внесків на рік) чи пенсійному рахунку — без податку",
+      "Дивіденди оподатковуються окремо як дохід, з власною пільгою £500",
+      "Прибуток декларують через Self Assessment; звітувати треба й тоді, коли продали активів більш ніж на £50 000 за рік"
+     ],
+     "ru": [
+      "Те же ставки налога на прирост капитала: 18% или 24% после тех же £3 000 в год",
+      "Акции и фонды в Stocks and Shares ISA (до £20 000 взносов в год) или пенсионном счёте — без налога",
+      "Дивиденды облагаются отдельно как доход, со своей льготой £500",
+      "Прибыль декларируют через Self Assessment; отчитываться нужно и тогда, когда продали активов больше чем на £50 000 за год"
+     ]
+    }
+   },
+   "deadline": {
+    "en": "Self Assessment online by 31 January after the tax year ends (or the real-time Capital Gains Tax service)",
+    "uk": "Self Assessment онлайн до 31 січня після закінчення податкового року (або сервіс Capital Gains Tax у реальному часі)",
+    "ru": "Self Assessment онлайн до 31 января после окончания налогового года (или сервис Capital Gains Tax в реальном времени)"
+   },
+   "src": [
+    [
+     "GOV.UK — Capital Gains Tax rates (2026/27)",
+     "https://www.gov.uk/capital-gains-tax/rates"
+    ],
+    [
+     "HMRC — Check if you need to pay tax when you sell cryptoassets (5.10.2026)",
+     "https://www.gov.uk/guidance/check-if-you-need-to-pay-tax-when-you-sell-cryptoassets"
+    ],
+    [
+     "HMRC — Information you need to give to UK cryptoasset service providers",
+     "https://www.gov.uk/guidance/information-youll-need-to-give-to-uk-cryptoasset-service-providers"
+    ]
+   ]
   }
  }
 }
