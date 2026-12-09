@@ -56,7 +56,7 @@ The hub /learn/ lists them by track and step; each lesson links to the next one.
 14. ✅ 2026-12-07 (accumulating-vs-distributing-etfs, all 20 languages) Accumulating vs distributing ETFs: which to choose and the tax side
 15. ✅ 2026-12-08 (world-etf-vs-sp-500, all 20 languages) World ETF (VT/ACWI) or S&P 500: which is better for a beginner (dated historical comparison)
 16. ✅ 2026-12-08 (how-to-choose-an-etf, all 20 languages) How to choose an ETF: fee (TER), size, tracking difference, domicile
-17. Your country's stocks or US stocks? Home bias explained (link {lang}/stocks-<country>/)
+17. ✅ 2026-12-09 (home-bias-local-vs-us-stocks, 6 languages) Your country's stocks or US stocks? Home bias explained (link {lang}/stocks-<country>/)
 18. What to do when the market falls 20%: history of crashes and recoveries (dated)
 19. Following famous investors: what 13F filings show and their limits (link {lang}/investors/)
 20. A simple 2–3 ETF portfolio for beginners, step by step (examples, not advice)
@@ -77,7 +77,7 @@ The hub /learn/ lists them by track and step; each lesson links to the next one.
 13. ✅ 2026-12-07 (liquidation-explained, all 20 languages) Liquidation: how it happens and how to calculate your liquidation price (link {lang}/trading/hyperliquid/)
 14. ✅ 2026-12-08 (long-and-short-explained, all 20 languages) Long and short: how betting on a fall works and its extra risks
 15. ✅ 2026-12-08 (crypto-whales-explained, all 20 languages) Who the whales are and how to watch them on Hyperliquid (link {lang}/trading/hyperliquid/, {{whales:BTC}})
-16. A trading journal: the habit that shows if you have an edge
+16. ✅ 2026-12-09 (trading-journal, 6 languages) A trading journal: the habit that shows if you have an edge
 17. Trading psychology: FOMO, revenge trading, overtrading
 18. Backtesting in plain words: test an idea on history before using money
 19. Trading fees and slippage: how small costs eat a trading account
