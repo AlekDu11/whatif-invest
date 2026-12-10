@@ -154,7 +154,9 @@ class handler(BaseHTTPRequestHandler):
             except Exception as e:
                 print('post render failed', lang, aid, sub, repr(e))
         loc = None   # old URLs Google still crawls (Search Console 404 report, 2026-11-26) → closest live page, never a 404
-        if lang in LANGS and sub:
+        if lang in LANGS and sub in ('null', 'undefined', 'nan'):   # broken links «/<lang>/<page>/null/» seen in logs (2026-12-10) → the page itself
+            loc = (f'/{lang}' if lang != 'uk' else '') + f'/{aid}/'
+        elif lang in LANGS and sub:
             if aid in build.A and sub in build.SM_KINDS:      # stock metric page that left the top list → the stock page
                 loc = build.url(lang, aid)
             elif aid in SECTIONS:                             # article / converter / compare… not in this language → the section
