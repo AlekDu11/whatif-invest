@@ -1,6 +1,6 @@
 ---
 title: Bank Mandiri (BMRI): de grootste bank van Indonesië en zijn winst van 56.300 miljard roepia in 2025
-description: Bank Mandiri in gewone taal: 56.300 miljard roepia winst in 2025, 79% uitgekeerd als dividend, de staat als eigenaar, de risico's en wat regelmatige kopers moeten weten.
+description: Bank Mandiri in gewone taal: 56.300 miljard roepia winst in 2025, 79% als dividend, de staat als eigenaar, de risico's en tips voor regelmatige kopers.
 date: 2026-12-10
 kind: analysis
 ---

@@ -1,6 +1,6 @@
 ---
 title: Bank Mandiri (BMRI): el mayor banco de Indonesia y sus 56,3 billones de rupias de beneficio en 2025
-description: Bank Mandiri en palabras sencillas: beneficio de 56,3 billones de rupias en 2025, 79% repartido en dividendos, el Estado como dueño, riesgos y qué saber si compras con regularidad.
+description: Bank Mandiri, fácil: beneficio de 56,3 billones de rupias en 2025, 79% en dividendos, el Estado como dueño, riesgos y qué saber si compras con regularidad.
 date: 2026-12-10
 kind: analysis
 ---

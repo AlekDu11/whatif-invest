@@ -1,6 +1,6 @@
 ---
 title: Bank Mandiri (BMRI) hissesi: Endonezya'nın en büyük bankası ve 2025'teki 56,3 trilyon rupilik kârı
-description: Bank Mandiri sade bir dille: 2025'te 56,3 trilyon rupi kâr, %79'u temettü olarak dağıtıldı, devlet sahipliği, riskler ve düzenli alım yapanların bilmesi gerekenler.
+description: Bank Mandiri sade dille: 2025'te 56,3 trilyon rupi kâr, %79'u temettü, devlet sahipliği, riskler ve düzenli alım yapanların bilmesi gerekenler.
 date: 2026-12-10
 kind: analysis
 ---

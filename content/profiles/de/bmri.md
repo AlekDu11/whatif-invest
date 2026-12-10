@@ -1,6 +1,6 @@
 ---
 title: Bank Mandiri (BMRI) Aktie: Indonesiens größte Bank und ihr Gewinn von 56,3 Billionen Rupiah 2025
-description: Bank Mandiri einfach erklärt: 56,3 Billionen Rupiah Gewinn 2025, 79 % als Dividende ausgeschüttet, der Staat als Eigentümer, Risiken und was regelmäßige Käufer wissen sollten.
+description: Bank Mandiri einfach erklärt: 56,3 Billionen Rupiah Gewinn 2025, 79 % als Dividende, der Staat als Eigentümer, Risiken und Tipps für regelmäßige Käufer.
 date: 2026-12-10
 kind: analysis
 ---

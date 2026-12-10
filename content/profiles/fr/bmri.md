@@ -1,6 +1,6 @@
 ---
 title: Bank Mandiri (BMRI) : la plus grande banque d'Indonésie et ses 56 300 Md de roupies de bénéfice en 2025
-description: Bank Mandiri expliquée simplement : 56 300 Md de roupies de bénéfice en 2025, 79 % versés en dividendes, l'État actionnaire, les risques et ce qu'il faut savoir en achetant régulièrement.
+description: Bank Mandiri simplement : 56 300 Md de roupies de bénéfice en 2025, 79 % en dividendes, l'État actionnaire, les risques et conseils pour achats réguliers.
 date: 2026-12-10
 kind: analysis
 ---

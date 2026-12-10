@@ -1,6 +1,6 @@
 ---
 title: Saham Bank Mandiri (BMRI): bank terbesar Indonesia dan laba Rp56,3 triliun pada 2025
-description: Bank Mandiri dengan bahasa sederhana: laba Rp56,3 triliun pada 2025, 79% dibagikan sebagai dividen, negara sebagai pemilik, risiko dan hal penting bagi pembeli rutin.
+description: Bank Mandiri dengan bahasa sederhana: laba Rp56,3 triliun pada 2025, 79% jadi dividen, negara sebagai pemilik, risiko dan hal penting bagi pembeli rutin.
 date: 2026-12-10
 kind: analysis
 ---

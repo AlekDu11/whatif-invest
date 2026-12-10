@@ -1,6 +1,6 @@
 ---
 title: Bank Mandiri (BMRI): la più grande banca dell'Indonesia e i suoi 56.300 miliardi di rupie di utile nel 2025
-description: Bank Mandiri in parole semplici: utile di 56.300 miliardi di rupie nel 2025, il 79% distribuito in dividendi, lo Stato azionista, i rischi e cosa sapere se compri con regolarità.
+description: Bank Mandiri in breve: utile di 56.300 miliardi di rupie nel 2025, 79% in dividendi, lo Stato azionista, i rischi e cosa sapere se compri con regolarità.
 date: 2026-12-10
 kind: analysis
 ---

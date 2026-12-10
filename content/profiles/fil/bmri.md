@@ -1,6 +1,6 @@
 ---
 title: Bank Mandiri (BMRI) stock: ang pinakamalaking bangko sa Indonesia at ang Rp56.3 trilyong kita nito noong 2025
-description: Bank Mandiri sa simpleng salita: Rp56.3 trilyong kita noong 2025, 79% ibinigay bilang dibidendo, ang estado bilang may-ari, mga panganib at dapat malaman ng regular na bumibili.
+description: Bank Mandiri sa simpleng salita: Rp56.3 trilyong kita noong 2025, 79% bilang dibidendo, estado ang may-ari, mga panganib at payo sa regular na bumibili.
 date: 2026-12-10
 kind: analysis
 ---

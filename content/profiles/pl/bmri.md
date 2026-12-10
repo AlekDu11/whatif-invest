@@ -1,6 +1,6 @@
 ---
 title: Bank Mandiri (BMRI): największy bank Indonezji i jego 56,3 bln rupii zysku w 2025 roku
-description: Bank Mandiri prostym językiem: 56,3 bln rupii zysku w 2025 roku, 79% wypłacone w dywidendzie, państwo jako właściciel, ryzyka i co powinni wiedzieć regularnie kupujący.
+description: Bank Mandiri prostym językiem: 56,3 bln rupii zysku w 2025, 79% w dywidendzie, państwo jako właściciel, ryzyka i co wiedzieć, kupując regularnie.
 date: 2026-12-10
 kind: analysis
 ---

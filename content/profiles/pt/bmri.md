@@ -1,6 +1,6 @@
 ---
 title: Bank Mandiri (BMRI): o maior banco da Indonésia e seu lucro de Rp 56,3 trilhões em 2025
-description: Bank Mandiri em linguagem simples: lucro de Rp 56,3 trilhões em 2025, 79% pagos em dividendos, o Estado como dono, os riscos e o que saber se você compra regularmente.
+description: Bank Mandiri em linguagem simples: lucro de Rp 56,3 trilhões em 2025, 79% em dividendos, o Estado como dono, riscos e o que saber ao comprar sempre.
 date: 2026-12-10
 kind: analysis
 ---
