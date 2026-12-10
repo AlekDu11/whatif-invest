@@ -518,7 +518,7 @@ def icon(a, big=False):
     return f'<span class="ic{c}" style="background:hsl({hue(a["tk"])} 55% 52%)">{esc(a["tk"][:2])}</span>'
 
 
-def spark(arr, w=110, h=34, band=0):
+def spark(arr, w=110, h=34, band=0, smooth=False):
     if not arr or len(arr) < 2:
         return ''
     mn, mx = min(arr), max(arr)
@@ -531,8 +531,44 @@ def spark(arr, w=110, h=34, band=0):
         arr = [arr[round(k * st)] for k in range(13)]
     pts = ' '.join(f"{round(i / (len(arr) - 1) * w)},{round(h - 2 - (v - mn) / r * (h - 4))}" for i, v in enumerate(arr))
     up = arr[-1] >= arr[0]
+    if smooth:   # owner 2026-12-10: crisp, smooth mini-charts (monotone curve, no overshoot) + soft gradient fill
+        P = [(i / (len(arr) - 1) * w, h - 3 - (v - mn) / r * (h - 6)) for i, v in enumerate(arr)]
+        d = smooth_path(P)
+        global _SPK_N
+        _SPK_N += 1
+        gid = f'sg{_SPK_N}'
+        return (f'<svg class="spk sm {"up" if up else "dn"}" width="{w}" height="{h}" viewBox="0 0 {w} {h}" preserveAspectRatio="none" aria-hidden="true">'
+                f'<defs><linearGradient id="{gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="currentColor" stop-opacity=".22"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>'
+                f'<path class="a" d="{d} L{w},{h} L0,{h}Z" fill="url(#{gid})"/><path class="l" d="{d}" vector-effect="non-scaling-stroke"/></svg>')
     return (f'<svg class="spk {"up" if up else "dn"}" width="{w}" height="{h}" viewBox="0 0 {w} {h}">'
             f'<polygon points="0,{h} {pts} {w},{h}"/><polyline points="{pts}"/></svg>')
+
+
+_SPK_N = 0
+
+
+def smooth_path(P):
+    """Monotone cubic (Fritsch–Carlson) SVG path through points P — smooth, never overshoots the data."""
+    n = len(P)
+    if n < 3:
+        return 'M' + ' L'.join(f'{x:.1f},{y:.1f}' for x, y in P)
+    dx = [P[i + 1][0] - P[i][0] for i in range(n - 1)]
+    sl = [(P[i + 1][1] - P[i][1]) / dx[i] if dx[i] else 0 for i in range(n - 1)]
+    m = [sl[0]] + [0 if sl[i - 1] * sl[i] <= 0 else (sl[i - 1] + sl[i]) / 2 for i in range(1, n - 1)] + [sl[-1]]
+    for i in range(n - 1):
+        if sl[i] == 0:
+            m[i] = m[i + 1] = 0
+        else:
+            a, b = m[i] / sl[i], m[i + 1] / sl[i]
+            t = a * a + b * b
+            if t > 9:
+                t = 3 / t ** .5
+                m[i], m[i + 1] = t * a * sl[i], t * b * sl[i]
+    d = f'M{P[0][0]:.1f},{P[0][1]:.1f}'
+    for i in range(n - 1):
+        (x0, y0), (x1, y1), h3 = P[i], P[i + 1], dx[i] / 3
+        d += f'C{x0 + h3:.1f},{y0 + m[i] * h3:.1f} {x1 - h3:.1f},{y1 - m[i + 1] * h3:.1f} {x1:.1f},{y1:.1f}'
+    return d
 
 
 # ---------------- page shell ----------------
@@ -1695,7 +1731,7 @@ def home(lang, ver):
         tk = f'<small class="pttk">{esc(A[i]["tk"])}</small>' if A[i]['cat'] in ('etf', 'stock') else ''
         return (f'<a class="pt" href="{aurl(lang, i)}"><span class="ptn">{icon(A[i])}<b>{esc(nm(A[i], lang).replace(" ETF", ""))}</b>{tk}</span>'
                 f'<span class="ptp" data-p="{i}">{price(mm["price"])}</span><span class="ptc {cls(mm["chg"])}" data-c="{i}">{pct(mm["chg"])}</span>'
-                f'{spark(mm["spark"], 120, 30)}</a>')
+                f'{spark(mm["spark"], 120, 30, smooth=True)}</a>')
     pulse = ''.join(ptile(i) for i in ('btc', 'eth', 'spy', 'gold') if i in A)
     if fv0 is not None:
         pulse += (f'<a class="pt ptf" href="{url(lang, "fear-and-greed")}"><span class="ptn"><b>{w["fng"]}</b></span><span class="ptp">{fv0}<small>/100</small></span>'
@@ -3955,7 +3991,7 @@ def st_page(lang, sid, ver):
              + (f'<div class="ks"><span>{esc(K["mcap"])}</span><b>{fbig(mc)}</b><small>#{v["rank"]}</small></div>' if mc else '')
              + (f'<div class="ks"><span>{esc(K["vol"])}</span><b>{fbig(vol)}</b></div>' if vol else '')
              + (f'<div class="ks"><span>{esc(T["circ"])}</span><b>{_num(v["circ"], 0)} {esc(tk)}</b></div>' if v.get('circ') else ''))
-    chart = (f'<section class="section card"><h2>{esc(K["k7"])}</h2><div class="stspark">{spark(v["s7"], 640, 120, 0 if gold else 0.005)}</div></section>' if v.get('s7') else '')
+    chart = (f'<section class="section card"><h2>{esc(K["k7"])}</h2><div class="stspark">{spark(v["s7"], 640, 120, 0 if gold else 0.005, smooth=True)}</div></section>' if v.get('s7') else '')
     rows = st_pairs(tk)
     mk = ''.join(f'<tr><td class="l"><a href="{url(lang, "crypto-exchanges/" + x)}">{esc(n)}</a></td><td class="l">{esc(tk)}/{esc(q)}</td>'
                  f'<td class="num">{_num(l, 4) if l else "—"}</td><td class="num"><b>{usd_h(u)}</b></td><td class="num hide-sm">{pctu((sp or 0) / 100) if sp is not None else "—"}</td></tr>'

@@ -1423,3 +1423,9 @@ a.storec .frn{color:var(--muted,#9aa)}a.storec .frn small{font-weight:500;font-s
 @media(max-width:1280px){.pstrip .pl{display:none}}
 @media(max-width:480px){.langsel{max-width:92px}.ccysel{width:58px}.top .in{gap:6px;padding:10px 14px}.thm{width:32px;height:32px}}
 .pstrip .pg{color:var(--accent);display:grid;place-items:center}
+
+/* smooth mini-charts (2026-12-10) */
+.spk.sm{overflow:visible}.spk.sm .l{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.spk.sm.up{color:var(--up)}.spk.sm.dn{color:var(--dn)}
+.spk.sm .a{stroke:none}.spk.sm:not(:has(defs)) .a{fill:currentColor;opacity:.08}
+.pt .spk.sm{height:32px;margin-top:4px}

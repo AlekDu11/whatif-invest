@@ -39,10 +39,16 @@ function icon(a,big){ const c=big?' lg':''; if(a.mi) return `<span class="ic${c}
   if(k!=null){ const [C,R]=WI.spc; return `<span class="ic sp${c}" style="background-position:${(k%C*100/(C-1)).toFixed(3)}% ${(Math.floor(k/C)*100/Math.max(1,R-1)).toFixed(3)}%"></span>` }
   if(a.l) return `<span class="ic${c}"><img src="${esc(a.l)}" alt="" loading="lazy" width="26" height="26"></span>`;
   return `<span class="ic${c}" style="background:hsl(${hue(a.t)} 55% 52%)">${esc(a.t.slice(0,2))}</span>` }
+function smoothPath(P){ const n=P.length; if(n<3) return 'M'+P.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' L');
+  const dx=[],sl=[]; for(let i=0;i<n-1;i++){ dx.push(P[i+1][0]-P[i][0]); sl.push(dx[i]?(P[i+1][1]-P[i][1])/dx[i]:0) }
+  const m=[sl[0]]; for(let i=1;i<n-1;i++) m.push(sl[i-1]*sl[i]<=0?0:(sl[i-1]+sl[i])/2); m.push(sl[n-2]);
+  for(let i=0;i<n-1;i++){ if(!sl[i]){ m[i]=m[i+1]=0; continue } const a=m[i]/sl[i], b=m[i+1]/sl[i], t=a*a+b*b; if(t>9){ const k=3/Math.sqrt(t); m[i]=k*a*sl[i]; m[i+1]=k*b*sl[i] } }
+  let d=`M${P[0][0].toFixed(1)},${P[0][1].toFixed(1)}`; for(let i=0;i<n-1;i++){ const h3=dx[i]/3, [x0,y0]=P[i], [x1,y1]=P[i+1];
+    d+=`C${(x0+h3).toFixed(1)},${(y0+m[i]*h3).toFixed(1)} ${(x1-h3).toFixed(1)},${(y1-m[i+1]*h3).toFixed(1)} ${x1.toFixed(1)},${y1.toFixed(1)}` } return d }
 function spark(arr,w=110,h=34){ if(!arr||arr.length<2) return '';
   const mn=Math.min(...arr),mx=Math.max(...arr),r=mx-mn||1, up=arr[arr.length-1]>=arr[0];
-  const pts=arr.map((v,i)=>`${(i/(arr.length-1)*w).toFixed(1)},${(h-2-(v-mn)/r*(h-4)).toFixed(1)}`).join(' ');
-  return `<svg class="spk ${up?'up':'dn'}" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true"><polygon points="0,${h} ${pts} ${w},${h}"/><polyline points="${pts}"/></svg>` }
+  const d=smoothPath(arr.map((v,i)=>[i/(arr.length-1)*w, h-3-(v-mn)/r*(h-6)]));
+  return `<svg class="spk sm ${up?'up':'dn'}" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path class="a" d="${d} L${w},${h} L0,${h}Z"/><path class="l" d="${d}"/></svg>` }
 const goUrl=(u,extra)=>u&&u.startsWith('/go/')?`${u}?from=${encodeURIComponent(location.pathname)}&l=${lang}${extra||''}`:u;
 // crypto: send buyers only to an exchange that really lists the coin (index: bn = Binance, x = g Gate / m MEXC / y Bybit / o OKX); none → no button
 const XREF={o:{url:'/go/okx',where:'OKX'},g:{url:'/go/gate',where:'Gate'},m:{url:'/go/mexc',where:'MEXC'},y:{url:'/go/bybit',where:'Bybit'},n:{url:'/go/bingx',where:'BingX'}};
