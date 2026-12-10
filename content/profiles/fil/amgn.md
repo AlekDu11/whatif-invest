@@ -1,7 +1,7 @@
 ---
 title: Amgen (AMGN) stock: ang higanteng biotech sa likod ng Repatha at Prolia
 description: Amgen sa simpleng salita: $10.4 bilyong kita sa Q3 2026, Repatha +37%, Prolia tinamaan ng mga kopya, ang taya sa obesity na MariTide at ang mga panganib.
-date: 2026-11-20
+date: 2026-12-11
 kind: analysis
 ---
 Ang **Amgen** ay isa sa pinakamalalaking biotech na kumpanya sa mundo: gumagawa ito ng mga gamot mula sa buhay na selula para sa sakit sa puso, osteoporosis, kanser, hika at mga bihirang sakit. Kabilang sa mga gamot nito ang Repatha (nagpapababa ng "masamang" kolesterol), Prolia at Evenity (pagkawala ng buto), Enbrel (arthritis) at Tezspire (malubhang hika). Nakabase ito sa Thousand Oaks, California, may mga 31,500 empleyado at nakalista sa Nasdaq.

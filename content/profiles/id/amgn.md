@@ -1,7 +1,7 @@
 ---
 title: Saham Amgen (AMGN): raksasa bioteknologi di balik Repatha dan Prolia
 description: Amgen dengan bahasa sederhana: pendapatan $10,4 miliar di Q3 2026, Repatha naik 37%, Prolia terpukul obat tiruan, taruhan obesitas MariTide, dan risikonya.
-date: 2026-11-20
+date: 2026-12-11
 kind: analysis
 ---
 **Amgen** adalah salah satu perusahaan bioteknologi terbesar di dunia: perusahaan ini membuat obat dari sel hidup untuk penyakit jantung, osteoporosis, kanker, asma, dan penyakit langka. Obat-obatnya antara lain Repatha (menurunkan kolesterol "jahat"), Prolia dan Evenity (pengeroposan tulang), Enbrel (radang sendi), dan Tezspire (asma berat). Berkantor pusat di Thousand Oaks, California, Amgen mempekerjakan sekitar 31.500 orang dan sahamnya diperdagangkan di Nasdaq.

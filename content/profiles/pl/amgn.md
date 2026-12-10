@@ -1,7 +1,7 @@
 ---
 title: Akcje Amgen (AMGN): biotechnologiczny gigant, który stoi za Repathą i Prolią
 description: Amgen w prostych słowach: 10,4 mld $ przychodu w III kw. 2026, Repatha +37%, Prolia traci przez tańsze kopie, zakład na leki na otyłość i główne ryzyka.
-date: 2026-11-20
+date: 2026-12-11
 kind: analysis
 ---
 **Amgen** to jedna z największych firm biotechnologicznych na świecie: produkuje leki z żywych komórek na choroby serca, osteoporozę, nowotwory, astmę i choroby rzadkie. Wśród jej leków są Repatha (obniża „zły” cholesterol), Prolia i Evenity (utrata masy kostnej), Enbrel (zapalenie stawów) i Tezspire (ciężka astma). Ma siedzibę w Thousand Oaks w Kalifornii, zatrudnia około 31 500 osób, a jej akcje są notowane na Nasdaq.

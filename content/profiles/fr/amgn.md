@@ -1,7 +1,7 @@
 ---
 title: Action Amgen (AMGN) : le géant des biotechs derrière Repatha et Prolia
 description: Amgen en clair : 10,4 Md$ de chiffre d'affaires au T3 2026, Repatha +37 %, Prolia freiné par les copies, le pari MariTide sur l'obésité et les risques.
-date: 2026-11-20
+date: 2026-12-11
 kind: analysis
 ---
 **Amgen** est l'une des plus grandes entreprises de biotechnologie au monde : elle fabrique, à partir de cellules vivantes, des médicaments contre les maladies cardiaques, l'ostéoporose, le cancer, l'asthme et les maladies rares. Parmi ses produits figurent Repatha (qui fait baisser le « mauvais » cholestérol), Prolia et Evenity (perte osseuse), Enbrel (arthrite) et Tezspire (asthme sévère). Basé à Thousand Oaks, en Californie, le groupe emploie environ 31 500 personnes et est coté au Nasdaq.

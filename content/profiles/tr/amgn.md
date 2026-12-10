@@ -1,7 +1,7 @@
 ---
 title: Amgen (AMGN) hissesi: Repatha ve Prolia'nın arkasındaki biyoteknoloji devi
 description: Amgen sade dille: 2026 3. çeyrekte 10,4 milyar $ gelir, Repatha %37 arttı, Prolia kopyalar yüzünden geriledi, obezite iddiası ve başlıca riskler.
-date: 2026-11-20
+date: 2026-12-11
 kind: analysis
 ---
 **Amgen**, dünyanın en büyük biyoteknoloji şirketlerinden biridir: kalp hastalıkları, osteoporoz, kanser, astım ve nadir hastalıklar için canlı hücrelerden ilaç üretir. İlaçları arasında Repatha ("kötü" kolesterolü düşürür), Prolia ve Evenity (kemik kaybı), Enbrel (artrit) ve Tezspire (ağır astım) bulunur. Merkezi Kaliforniya'daki Thousand Oaks'tadır, yaklaşık 31.500 kişi çalıştırır ve hisseleri Nasdaq'ta işlem görür.

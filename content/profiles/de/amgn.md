@@ -1,7 +1,7 @@
 ---
 title: Amgen (AMGN) Aktie: der Biotech-Riese hinter Repatha und Prolia
 description: Amgen einfach erklärt: 10,4 Mrd. $ Umsatz im 3. Quartal 2026, Repatha +37 %, Prolia leidet unter Nachahmern, die Wette auf Abnehmmittel und die Risiken.
-date: 2026-11-20
+date: 2026-12-11
 kind: analysis
 ---
 **Amgen** ist eines der größten Biotech-Unternehmen der Welt: Es stellt Medikamente aus lebenden Zellen gegen Herzkrankheiten, Osteoporose, Krebs, Asthma und seltene Krankheiten her. Zu seinen Mitteln gehören Repatha (senkt das „schlechte“ Cholesterin), Prolia und Evenity (Knochenschwund), Enbrel (Arthritis) und Tezspire (schweres Asthma). Der Sitz ist Thousand Oaks in Kalifornien, Amgen beschäftigt rund 31.500 Menschen und ist an der Nasdaq notiert.

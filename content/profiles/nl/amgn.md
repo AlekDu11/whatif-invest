@@ -1,7 +1,7 @@
 ---
 title: Aandeel Amgen (AMGN): de biotechreus achter Repatha en Prolia
 description: Amgen in gewone taal: $10,4 miljard omzet in Q3 2026, Repatha +37%, Prolia geraakt door kopieën, de MariTide-gok op obesitas en de grootste risico's.
-date: 2026-11-20
+date: 2026-12-11
 kind: analysis
 ---
 **Amgen** is een van de grootste biotechbedrijven ter wereld: het maakt geneesmiddelen uit levende cellen tegen hartziekten, botontkalking, kanker, astma en zeldzame ziekten. Tot de middelen horen Repatha (verlaagt het "slechte" cholesterol), Prolia en Evenity (botverlies), Enbrel (artritis) en Tezspire (ernstige astma). Het bedrijf zit in Thousand Oaks, Californië, heeft zo'n 31.500 medewerkers en staat genoteerd aan de Nasdaq.

@@ -1,7 +1,7 @@
 ---
 title: Amgen (AMGN)股票：Repatha和Prolia背后的生物科技巨头
 description: 用大白话看Amgen：2026年第三季度营收104亿美元，Repatha增长37%，Prolia受仿制药冲击，押注减肥药MariTide，以及主要风险。
-date: 2026-11-20
+date: 2026-12-11
 kind: analysis
 ---
 **Amgen**是全球最大的生物科技公司之一，用活细胞制造药物，治疗心脏病、骨质疏松、癌症、哮喘和罕见病。旗下药物包括降低"坏"胆固醇的Repatha、治疗骨量流失的Prolia和Evenity、治疗关节炎的Enbrel，以及治疗重度哮喘的Tezspire。公司总部位于加州千橡市，员工约3.15万人，在纳斯达克上市。

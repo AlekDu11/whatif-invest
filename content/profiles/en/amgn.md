@@ -1,7 +1,7 @@
 ---
 title: Amgen (AMGN) explained: the biotech giant behind Repatha and Prolia
 description: Amgen in plain language: $10.4 billion of revenue in Q3 2026, Repatha up 37%, Prolia hit by copies, the MariTide obesity bet and the main risks.
-date: 2026-11-20
+date: 2026-12-11
 kind: analysis
 ---
 **Amgen** is one of the world's largest biotech companies: it makes medicines from living cells for heart disease, osteoporosis, cancer, asthma and rare diseases. Its drugs include Repatha (lowers "bad" cholesterol), Prolia and Evenity (bone loss), Enbrel (arthritis) and Tezspire (severe asthma). Based in Thousand Oaks, California, it employs about 31,500 people and trades on Nasdaq.

@@ -1,7 +1,7 @@
 ---
 title: Cổ phiếu Amgen (AMGN): gã khổng lồ công nghệ sinh học đứng sau Repatha và Prolia
 description: Amgen dễ hiểu: doanh thu 10,4 tỷ USD quý 3/2026, Repatha tăng 37%, Prolia bị thuốc sao chép kéo lùi, canh bạc béo phì MariTide và các rủi ro chính.
-date: 2026-11-20
+date: 2026-12-11
 kind: analysis
 ---
 **Amgen** là một trong những công ty công nghệ sinh học lớn nhất thế giới: hãng sản xuất thuốc từ tế bào sống để điều trị bệnh tim, loãng xương, ung thư, hen suyễn và các bệnh hiếm. Các thuốc của hãng gồm Repatha (giảm cholesterol "xấu"), Prolia và Evenity (mất xương), Enbrel (viêm khớp) và Tezspire (hen suyễn nặng). Có trụ sở tại Thousand Oaks, California, Amgen có khoảng 31.500 nhân viên và niêm yết trên Nasdaq.

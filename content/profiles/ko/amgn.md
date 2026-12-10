@@ -1,7 +1,7 @@
 ---
 title: Amgen (AMGN) 주식: Repatha와 Prolia를 만든 바이오 거인
 description: Amgen을 쉽게 설명합니다: 2026년 3분기 매출 104억 달러, Repatha 37% 증가, 복제약에 밀린 Prolia, 비만 치료제 MariTide에 건 승부와 주요 위험.
-date: 2026-11-20
+date: 2026-12-11
 kind: analysis
 ---
 **Amgen**은 세계 최대 바이오 기업 중 하나로, 살아 있는 세포로 만든 약으로 심장병, 골다공증, 암, 천식, 희귀 질환을 치료합니다. 대표 약으로는 '나쁜' 콜레스테롤을 낮추는 Repatha, 뼈 손실을 막는 Prolia와 Evenity, 관절염 치료제 Enbrel, 중증 천식 치료제 Tezspire가 있습니다. 본사는 캘리포니아주 사우전드오크스에 있고, 직원은 약 31,500명이며 나스닥에 상장돼 있습니다.

@@ -1,7 +1,7 @@
 ---
 title: Amgen (AMGN)株：RepathaとProliaを生んだバイオ医薬品の巨人
 description: Amgenをやさしく解説：2026年第3四半期の売上高104億ドル、Repathaは37%増、後発品に押されるProlia、肥満症薬MariTideへの賭けと主なリスク。
-date: 2026-11-20
+date: 2026-12-11
 kind: analysis
 ---
 **Amgen**は世界最大級のバイオ医薬品企業です。生きた細胞からつくる薬で、心臓病、骨粗しょう症、がん、ぜんそく、希少疾患を治療します。主な薬は、「悪玉」コレステロールを下げるRepatha、骨量の減少を抑えるProliaとEvenity、関節炎のEnbrel、重いぜんそくのTezspireなど。本社はカリフォルニア州サウザンドオークスにあり、従業員は約3万1,500人、Nasdaqに上場しています。
