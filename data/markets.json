@@ -12934,5 +12934,11 @@
 "yahoo": "NAVN",
 "name": "Navan",
 "cat": "stock"
+},
+{
+"tk": "SYM",
+"yahoo": "SYM",
+"name": "Symbotic",
+"cat": "stock"
 }
 ]
