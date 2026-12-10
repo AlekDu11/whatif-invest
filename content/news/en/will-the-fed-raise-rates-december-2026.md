@@ -4,8 +4,10 @@ description: Will the Fed raise rates in December? Futures price a 95–98% chan
 date: 2026-11-29 12:40
 tags: markets, bitcoin
 assets: spy, btc
-updated: 2026-12-08 07:10
+updated: 2026-12-10 06:50
 ---
+**Update December 10, 06:50 UTC:** the Fed did raise rates on December 9 — by a quarter point to 4.00–4.25%, in a 12–0 vote — and signaled about two more hikes in 2027. Read [what happened and how markets reacted]({lang}/news/fed-raises-rates-december-2026-more-hikes-2027/).
+
 **Update December 8, 07:10 UTC:** the Fed's two-day meeting starts today. CME FedWatch still prices about a 95% chance of a quarter-point hike to 4.00–4.25%, to be announced on Wednesday at 19:00 UTC. Futures see two more hikes in 2027, and ING expects the next one as early as January, so the real test is the Fed's new rate projections (the «dot plot») for 2027 and Thursday's November inflation report, where economists expect prices up 3.7% from a year earlier. The 10-year US Treasury yield is about 5.0%, and bitcoin trades near $47,000 after bouncing from Saturday's low near $40,800.
 
 **Update December 6, 13:00 UTC:** the jobs report did not change the picture. US employers cut 6,000 jobs in November against forecasts of about +86,000–90,000, and unemployment dipped to 4.0% only because fewer people were looking for work ([our brief]({lang}/news/us-jobs-report-november-2026-payrolls-fall/)). CME FedWatch still priced a 92.6–94.6% chance of a quarter-point hike during Friday's session; the prediction market Kalshi shows about 96–97%, with about 2% for no change. Bets on a half-point move have almost vanished, and futures now see two more hikes in 2027 instead of three. The decision comes on Wednesday, December 9, at 19:00 UTC (2 p.m. in New York), with Chair Kevin Warsh's press conference half an hour later; November inflation (CPI) follows on December 10. Bitcoin, meanwhile, fell to about $40,800 on Saturday — read [why bitcoin is crashing]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
