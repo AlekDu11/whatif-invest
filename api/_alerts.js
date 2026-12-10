@@ -21,8 +21,8 @@ async function prices(items) {   // items: [{s:'c'|'y'|'x', k: cgid|yahoo|'<net>
   const cg = [...new Set(items.filter(i => i.s === 'c').map(i => i.k))];
   for (let i = 0; i < cg.length; i += 200) {
     try {
-      const j = await (await fetch('https://api.coingecko.com/api/v3/simple/price?vs_currencies=usd&ids=' + cg.slice(i, i + 200).join(','), { headers: { Accept: 'application/json' } })).json();
-      for (const [k, v] of Object.entries(j || {})) if (v && v.usd) out[k] = v.usd;
+      const j = await (await fetch('https://api.coingecko.com/api/v3/simple/price?vs_currencies=usd&include_24hr_change=true&ids=' + cg.slice(i, i + 200).join(','), { headers: { Accept: 'application/json' } })).json();
+      for (const [k, v] of Object.entries(j || {})) if (v && v.usd) { out[k] = v.usd; if (v.usd_24h_change != null) out['~' + k] = v.usd_24h_change; }
     } catch (e) {}
   }
   const xs = {};   // DEX memecoins (owner 2026-11-23): k = '<network>:<address>' -> GeckoTerminal multi-token price, 30 per call

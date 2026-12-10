@@ -58,6 +58,40 @@ async function invite(tag) {
 }
 const LANGS = [['uk', '🇺🇦 Українська'], ['en', '🇬🇧 English'], ['ru', 'Русский'], ['es', '🇪🇸 Español'], ['de', '🇩🇪 Deutsch'], ['pl', '🇵🇱 Polski'], ['tr', '🇹🇷 Türkçe'], ['pt', '🇧🇷 Português']];
 
+// Guest mode (Bot API 10.0, owner 2026-12-10): anyone types «@WhatIfStack_Bot btc» (or just the mention) in ANY chat — the bot is not a member —
+// and it posts one price card there: price, 24h change, Fear & Greed, links. Needs «Guest Mode» ON in @BotFather's Mini App
+// and 'guest_message' in allowed_updates (re-open /api/tg?setup=<ALERTS_KEY> once). Answer = answerGuestQuery(guest_query_id, InlineQueryResult).
+const GW = {
+  en: { fng: 'Fear & Greed', z: ['extreme fear', 'fear', 'neutral', 'greed', 'extreme greed'], d: '24h', open: 'Open the chart', bot: '🤖 Prices in Telegram', more: 'More: @WhatIfStack_bot btc eth gold' },
+  uk: { fng: 'Індекс страху', z: ['екстремальний страх', 'страх', 'нейтрально', 'жадібність', 'екстремальна жадібність'], d: '24 год', open: 'Відкрити графік', bot: '🤖 Ціни в Telegram', more: 'Ще: @WhatIfStack_bot btc eth gold' },
+  ru: { fng: 'Индекс страха', z: ['экстремальный страх', 'страх', 'нейтрально', 'жадность', 'экстремальная жадность'], d: '24 ч', open: 'Открыть график', bot: '🤖 Цены в Telegram', more: 'Ещё: @WhatIfStack_bot btc eth gold' },
+  es: { fng: 'Miedo y codicia', z: ['miedo extremo', 'miedo', 'neutral', 'codicia', 'codicia extrema'], d: '24 h', open: 'Ver el gráfico', bot: '🤖 Precios en Telegram', more: 'Más: @WhatIfStack_bot btc eth gold' },
+};
+const gw = l => GW[l] || GW[(l || '').slice(0, 2)] || GW.en;
+async function fearGreed() {
+  try { const j = await (await fetch('https://api.alternative.me/fng/?limit=1')).json(); const v = +j.data[0].value; return isFinite(v) ? v : null } catch (e) { return null }
+}
+async function guestCard(gm) {
+  const from = gm.guest_bot_caller_user || gm.from || {}, lang = (from.language_code || 'en').slice(0, 2), w = gw(lang), map = await amap();
+  const text = String(gm.text || gm.caption || '').replace(/@\w+/g, ' ');
+  const reply = gm.reply_to_message ? String(gm.reply_to_message.text || '') : '';
+  let ids = [...new Set((text + ' ' + reply).split(/[\s,.!?;:()]+/).map(x => find(map, x)).filter(Boolean))].slice(0, 5);
+  if (!ids.length) ids = ['btc', 'eth', 'gold'].filter(i => map[i]);
+  const items = ids.map(i => ({ s: map[i][0], k: map[i][1] }));
+  const [px, fg] = await Promise.all([prices(items), fearGreed()]);
+  const LPx = LP(lang), lines = [];
+  for (const i of ids) {
+    const s = map[i], p = px[s[1]]; if (!p) continue;
+    const c = px['~' + s[1]];
+    lines.push(`${s[2] || i.toUpperCase()}: $${fmt(p)}` + (c != null ? `  ${c >= 0 ? '▲ +' : '▼ '}${c.toFixed(1)}% ${w.d}` : ''));
+  }
+  if (fg != null) lines.push('', `${w.fng}: ${fg}/100 — ${w.z[fg < 25 ? 0 : fg < 45 ? 1 : fg < 56 ? 2 : fg < 76 ? 3 : 4]}`);
+  const first = ids[0], url = `${SITE}${LPx}/${first}/?utm_source=tg_guest`;
+  lines.push('', w.more);
+  return { type: 'article', id: 'g' + Date.now().toString(36), title: 'WhatIfStack', input_message_content: { message_text: lines.join('\n'), link_preview_options: { is_disabled: true } },
+    reply_markup: { inline_keyboard: [[{ text: '📈 ' + w.open, url }], [{ text: w.bot, url: refUrl(from.id) }]] } };
+}
+
 module.exports = async (req, res) => {
   const q = req.query || {};
   const done = (c, o) => { res.statusCode = c; res.setHeader('Content-Type', 'application/json'); res.end(JSON.stringify(o || {})) };
@@ -66,7 +100,7 @@ module.exports = async (req, res) => {
     if (q.setup !== process.env.ALERTS_KEY) return done(403, { e: 'key' });
     const host = 'https://' + (req.headers['x-forwarded-host'] || req.headers.host);
     const out = {};
-    out.webhook = await tg('setWebhook', { url: host + '/api/tg/', secret_token: process.env.ALERTS_KEY, allowed_updates: ['message', 'callback_query', 'inline_query'] });
+    out.webhook = await tg('setWebhook', { url: host + '/api/tg/', secret_token: process.env.ALERTS_KEY, allowed_updates: ['message', 'callback_query', 'inline_query', 'guest_message'] });
     for (const l of ['en', 'uk', 'ru']) {
       const m = M(l), lc = l === 'en' ? {} : { language_code: l };
       await tg('setMyCommands', { commands: Object.entries(m.cmd).map(([command, description]) => ({ command, description })), ...lc });
@@ -86,6 +120,12 @@ module.exports = async (req, res) => {
   let u = req.body || {};
   if (typeof u === 'string') { try { u = JSON.parse(u) } catch (e) { u = {} } }
   try {
+    if (u.guest_message) {                                    // @WhatIfStack_Bot mentioned in a chat the bot is not in → one price card there
+      const gm = u.guest_message;
+      if (gm.guest_query_id) { const r = await guestCard(gm); await tg('answerGuestQuery', { guest_query_id: gm.guest_query_id, result: r });
+        await kv([['HINCRBY', 'tg:ads', 'guest:answer', 1]]); }
+      return done(200);
+    }
     if (u.inline_query) {                                     // @WhatIfStack_Bot btc → a price card you can send to any chat
       const iq = u.inline_query, lang = (iq.from && iq.from.language_code) || 'en', m = M(lang), map = await amap();
       const words = String(iq.query || '').split(/[\s,]+/).filter(Boolean).slice(0, 5);
@@ -258,7 +298,7 @@ module.exports = async (req, res) => {
       return say(m.supok, { reply_markup: menu(lang, chat) }).then(() => done(200));
     }
     if (!text) return done(200);
-    if (/^\/support/.test(text) || text === '/start support') { await kv([['SET', `tg:sup:${chat}`, '1', 'EX', 3600], ['SADD', 'tg:users', String(chat)]]);   // + deep link from the site's support chat return say(m.supask, { reply_markup: { force_reply: true } }).then(() => done(200)); }
+    if (/^\/support/.test(text) || text === '/start support') { await kv([['SET', `tg:sup:${chat}`, '1', 'EX', 3600], ['SADD', 'tg:users', String(chat)]]);   /* + deep link from the site's support chat */ return say(m.supask, { reply_markup: { force_reply: true } }).then(() => done(200)); }
     if (/^\/lang/.test(text)) return say(m.lng, { reply_markup: { inline_keyboard: [LANGS.slice(0, 4), LANGS.slice(4)].map(r => r.map(([c, n]) => ({ text: n, callback_data: 'l:' + c }))) } }).then(() => done(200));
     if (/^\/myid/.test(text)) return say(String(chat)).then(() => done(200));
     if (/^\/start x_/.test(text)) {                           // DEX memecoin alert from /memes/token/: x_<net code><address>_<u|d>_<price e.g. 937e-8>_<lang>
