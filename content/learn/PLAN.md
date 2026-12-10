@@ -58,7 +58,7 @@ The hub /learn/ lists them by track and step; each lesson links to the next one.
 16. ✅ 2026-12-08 (how-to-choose-an-etf, all 20 languages) How to choose an ETF: fee (TER), size, tracking difference, domicile
 17. ✅ 2026-12-09 (home-bias-local-vs-us-stocks, 6 languages) Your country's stocks or US stocks? Home bias explained (link {lang}/stocks-<country>/)
 18. ✅ 2026-12-09 (what-to-do-when-the-market-falls, 6 languages) What to do when the market falls 20%: history of crashes and recoveries (dated)
-19. Following famous investors: what 13F filings show and their limits (link {lang}/investors/)
+19. ✅ 2026-12-10 (famous-investors-13f-filings, 6 languages) Following famous investors: what 13F filings show and their limits (link {lang}/investors/)
 20. A simple 2–3 ETF portfolio for beginners, step by step (examples, not advice)
 
 ## trading — Trading (owner 2026-11-28: honest, plain, most retail traders lose; link {lang}/trading/ and {lang}/trading/hyperliquid/)
@@ -79,7 +79,7 @@ The hub /learn/ lists them by track and step; each lesson links to the next one.
 15. ✅ 2026-12-08 (crypto-whales-explained, all 20 languages) Who the whales are and how to watch them on Hyperliquid (link {lang}/trading/hyperliquid/, {{whales:BTC}})
 16. ✅ 2026-12-09 (trading-journal, 6 languages) A trading journal: the habit that shows if you have an edge
 17. ✅ 2026-12-09 (trading-psychology-fomo-revenge-trading, 6 languages) Trading psychology: FOMO, revenge trading, overtrading
-18. Backtesting in plain words: test an idea on history before using money
+18. ✅ 2026-12-10 (backtesting-explained, 6 languages) Backtesting in plain words: test an idea on history before using money
 19. Trading fees and slippage: how small costs eat a trading account
 20. Why most retail traders lose money: the numbers (regulator data) and what that means for you
 
