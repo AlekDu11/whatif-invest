@@ -1,7 +1,7 @@
 ---
 title: Cổ phiếu LPP (LPP): công ty Ba Lan sở hữu Sinsay và Reserved
 description: LPP dễ hiểu: chủ sở hữu Sinsay và Reserved lãi 2,4 tỷ zł năm 2025 nhờ thời trang giá rẻ ở 47 thị trường, rủi ro và điều người mua định kỳ cần biết.
-date: 2026-11-24
+date: 2026-12-11
 kind: analysis
 ---
 **LPP** là công ty may mặc Ba Lan có trụ sở tại Gdańsk, sở hữu năm thương hiệu bình dân: Sinsay, Reserved, Cropp, House và Mohito. Công ty tự thiết kế quần áo, đặt các nhà máy chủ yếu ở châu Á sản xuất rồi bán tại cửa hàng riêng và trên mạng. Thành lập năm 1989, đến năm 2026 LPP vận hành hơn 4.000 cửa hàng tại 47 thị trường — một trong những nhà bán lẻ thời trang lớn nhất Trung và Đông Âu.

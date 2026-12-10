@@ -1,7 +1,7 @@
 ---
 title: Aandeel LPP (LPP): de Poolse eigenaar van Sinsay en Reserved
 description: LPP in gewone taal: hoe de eigenaar van Sinsay en Reserved in 2025 2,4 miljard zloty verdiende met goedkope mode in 47 markten, en de risico's.
-date: 2026-11-24
+date: 2026-12-11
 kind: analysis
 ---
 **LPP** is een Pools kledingbedrijf uit Gdańsk met vijf merken: Sinsay, Reserved, Cropp, House en Mohito. Het ontwerpt de kleding zelf, laat die maken in fabrieken, vooral in Azië, en verkoopt in eigen winkels en online. Opgericht in 1989 had het in 2026 meer dan 4.000 winkels in 47 markten, waarmee het een van de grootste modeketens van Centraal- en Oost-Europa is.

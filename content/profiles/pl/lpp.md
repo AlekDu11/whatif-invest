@@ -1,7 +1,7 @@
 ---
 title: Akcje LPP (LPP): polski właściciel Sinsay i Reserved
 description: LPP w prostych słowach: jak właściciel Sinsay i Reserved zarobił 2,4 mld zł w 2025 roku na taniej modzie w 47 krajach i jakie są ryzyka.
-date: 2026-11-24
+date: 2026-12-11
 kind: analysis
 ---
 **LPP** to polska firma odzieżowa z Gdańska, do której należy pięć marek: Sinsay, Reserved, Cropp, House i Mohito. Sama projektuje ubrania, zleca ich szycie fabrykom, głównie w Azji, i sprzedaje je we własnych sklepach oraz w internecie. Założona w 1989 roku, w 2026 roku miała ponad 4000 sklepów na 47 rynkach, co czyni ją jedną z największych sieci modowych w Europie Środkowo-Wschodniej.

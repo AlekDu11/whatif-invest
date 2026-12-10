@@ -1,7 +1,7 @@
 ---
 title: LPP (LPP) stock: ang Polish na may-ari ng Sinsay at Reserved
 description: LPP sa simpleng salita: paano kumita ng 2.4 bilyong zł noong 2025 ang may-ari ng Sinsay at Reserved mula sa murang fashion sa 47 merkado, at ang mga panganib.
-date: 2026-11-24
+date: 2026-12-11
 kind: analysis
 ---
 Ang **LPP** ay isang Polish na kumpanya ng damit mula sa Gdańsk na may limang brand: Sinsay, Reserved, Cropp, House at Mohito. Ito mismo ang nagdidisenyo ng damit, ipinagagawa ito sa mga pabrika na karamihan ay nasa Asya, at ibinebenta sa sarili nitong mga tindahan at online. Itinatag noong 1989, noong 2026 ay may higit 4,000 tindahan ito sa 47 merkado — isa sa pinakamalalaking fashion retailer sa Gitna at Silangang Europa.

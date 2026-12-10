@@ -1,7 +1,7 @@
 ---
 title: LPP (LPP) hissesi: Sinsay ve Reserved'ün Polonyalı sahibi
 description: LPP sade dille: Sinsay ve Reserved'ün sahibi 2025'te 47 pazarda ucuz modayla nasıl 2,4 milyar zloti kâr etti, riskler ve bilinmesi gerekenler.
-date: 2026-11-24
+date: 2026-12-11
 kind: analysis
 ---
 **LPP**, Gdańsk merkezli bir Polonya giyim şirketidir ve beş markanın sahibidir: Sinsay, Reserved, Cropp, House ve Mohito. Kıyafetleri kendisi tasarlar, çoğunlukla Asya'daki fabrikalara ürettirir ve kendi mağazalarında ve internette satar. 1989'da kurulan şirketin 2026'da 47 pazarda 4.000'den fazla mağazası vardı; bu da onu Orta ve Doğu Avrupa'nın en büyük moda perakendecilerinden biri yapıyor.

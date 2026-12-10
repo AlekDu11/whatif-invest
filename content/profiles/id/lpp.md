@@ -1,7 +1,7 @@
 ---
 title: Saham LPP (LPP): pemilik Sinsay dan Reserved dari Polandia
 description: LPP dengan bahasa sederhana: bagaimana pemilik Sinsay dan Reserved meraih laba 2,4 miliar zł pada 2025 dari fesyen murah di 47 pasar, dan risikonya.
-date: 2026-11-24
+date: 2026-12-11
 kind: analysis
 ---
 **LPP** adalah perusahaan pakaian Polandia dari Gdańsk yang memiliki lima merek ritel: Sinsay, Reserved, Cropp, House, dan Mohito. LPP merancang pakaian, memesannya dari pabrik yang sebagian besar ada di Asia, lalu menjualnya di toko sendiri dan secara online. Didirikan pada 1989, pada 2026 LPP mengoperasikan lebih dari 4.000 toko di 47 pasar — salah satu peritel fesyen terbesar di Eropa Tengah dan Timur.

@@ -1,7 +1,7 @@
 ---
 title: LPP (LPP) stock: the Polish owner of Sinsay and Reserved
 description: LPP in plain language: how the owner of Sinsay and Reserved made 2.4 billion zł in 2025 from cheap fashion in 47 markets, and what regular buyers should know.
-date: 2026-11-19
+date: 2026-12-11
 kind: analysis
 ---
 **LPP** is a Polish clothing company from Gdańsk that owns five high-street brands: Sinsay, Reserved, Cropp, House and Mohito. It designs the clothes, has them made by factories mostly in Asia and sells them in its own shops and online. Founded in 1989, in 2026 it ran more than 4,000 stores in 47 markets, which makes it one of the largest fashion retailers in Central and Eastern Europe.

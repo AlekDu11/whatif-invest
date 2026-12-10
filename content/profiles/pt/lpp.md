@@ -1,7 +1,7 @@
 ---
 title: Ações da LPP (LPP): a dona polonesa da Sinsay e da Reserved
 description: LPP sem complicação: como a dona da Sinsay e da Reserved lucrou 2,4 bilhões de zlotys em 2025 com moda barata em 47 mercados e os riscos.
-date: 2026-11-24
+date: 2026-12-11
 kind: analysis
 ---
 A **LPP** é uma empresa polonesa de roupas, com sede em Gdańsk, dona de cinco marcas: Sinsay, Reserved, Cropp, House e Mohito. Ela desenha as roupas, encomenda a produção a fábricas, principalmente na Ásia, e vende em lojas próprias e pela internet. Fundada em 1989, em 2026 tinha mais de 4.000 lojas em 47 mercados, o que a torna uma das maiores redes de moda da Europa Central e Oriental.

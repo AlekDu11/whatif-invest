@@ -1,7 +1,7 @@
 ---
 title: LPP (LPP)股票：旗下拥有Sinsay和Reserved的波兰服装企业
 description: 用大白话看LPP：Sinsay和Reserved的母公司靠47个市场的平价时尚在2025财年赚了24亿兹罗提，主要风险，以及定投者需要了解的事。
-date: 2026-11-24
+date: 2026-12-11
 kind: analysis
 ---
 **LPP**是一家总部位于波兰格但斯克的服装公司，旗下有五个大众品牌：Sinsay、Reserved、Cropp、House和Mohito。公司自己设计服装，主要交给亚洲工厂生产，再通过自有门店和网上销售。LPP成立于1989年，2026年在47个市场经营4000多家门店，是中东欧最大的时尚零售商之一。
