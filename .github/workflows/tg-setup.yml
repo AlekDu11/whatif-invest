@@ -18,7 +18,7 @@ jobs:
           TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           KEY: ${{ secrets.ALERTS_KEY }}
         run: |
-          curl -sS --max-time 30 "https://api.telegram.org/bot$TOKEN/setWebhook" --data-urlencode "url=https://whatifstack.com/api/tg/" --data-urlencode "secret_token=$KEY" --data-urlencode 'allowed_updates=["message","callback_query","inline_query"]'; echo
+          curl -sS --max-time 30 "https://api.telegram.org/bot$TOKEN/setWebhook" --data-urlencode "url=https://whatifstack.com/api/tg/" --data-urlencode "secret_token=$KEY" --data-urlencode 'allowed_updates=["message","callback_query","inline_query","guest_message"]'; echo
           sleep 8
       - name: Webhook status (no secrets printed)
         env:
