@@ -180,5 +180,16 @@ Rule (owner 2026-11-25): each URL is requested ONCE — never request a URL that
 | 2026-12-09 | https://whatifstack.com/en/news/why-is-bitcoin-crashing-today-quantum-december-2026/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
 | 2026-12-09 | https://whatifstack.com/en/news/why-is-nvidia-stock-down-today-openai-december-2026/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
 | 2026-12-09 | https://whatifstack.com/en/blog/broadcom-earnings-custom-ai-chips/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-11 | https://whatifstack.com/en/blog/crypto-exchange-sign-up-bonuses/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-11 | https://whatifstack.com/blog/crypto-exchange-sign-up-bonuses/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-11 | https://whatifstack.com/en/blog/how-to-buy-bitcoin-in-the-united-states/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-11 | https://whatifstack.com/en/blog/how-to-buy-bitcoin-in-the-uk/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-11 | https://whatifstack.com/es/blog/how-to-buy-bitcoin-in-the-united-states/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-11 | https://whatifstack.com/en/blog/largest-indonesian-companies/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-11 | https://whatifstack.com/en/blog/rea-group-qbe-asx-shares/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-11 | https://whatifstack.com/en/blog/xiaomi-stock-why-falling/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-11 | https://whatifstack.com/zh/blog/xiaomi-stock-why-falling/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
+| 2026-12-11 | https://whatifstack.com/en/news/fed-raises-rates-december-2026-more-hikes-2027/ | not indexed (URL unknown to Google) | requested («Отправлен запрос на индексирование») |
 
 Note 2026-12-10 (indexing task): «Квота превышена» on the first request (https://whatifstack.com/en/blog/how-to-buy-bitcoin-in-the-united-states/ — inspected: not indexed, URL unknown to Google). NOT requested, so not added to the table — retry it next run, then: /en/blog/how-to-buy-bitcoin-in-the-uk/, /es/blog/how-to-buy-bitcoin-in-the-united-states/, /en|id|ja/blog/largest-indonesian-companies/, /en/blog/rea-group-qbe-asx-shares/, /en|zh/blog/xiaomi-stock-why-falling/, /ja/blog/megabank-kabu-10-doru-5-nen/, /en/news/fed-raises-rates-december-2026-more-hikes-2027/ (all 200, indexable on 2026-12-10).
+Note 2026-12-11 (indexing task): 10 requests, no quota error (all 10 checked live 200 + indexable first). Still to request next run: /id/blog/largest-indonesian-companies/, /ja/blog/largest-indonesian-companies/, /ja/blog/megabank-kabu-10-doru-5-nen/, /ru/blog/crypto-exchange-sign-up-bonuses/.
