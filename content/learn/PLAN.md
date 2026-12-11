@@ -81,10 +81,10 @@ The hub /learn/ lists them by track and step; each lesson links to the next one.
 17. ✅ 2026-12-09 (trading-psychology-fomo-revenge-trading, 6 languages) Trading psychology: FOMO, revenge trading, overtrading
 18. ✅ 2026-12-10 (backtesting-explained, 6 languages) Backtesting in plain words: test an idea on history before using money
 19. ✅ 2026-12-10 (trading-fees-and-slippage, 6 languages) Trading fees and slippage: how small costs eat a trading account
-20. Why most retail traders lose money: the numbers (regulator data) and what that means for you
+20. ✅ 2026-12-11 (why-most-retail-traders-lose-money, 6 languages) Why most retail traders lose money: the numbers (regulator data) and what that means for you
 
 ## start — more (to 20)
-6. Compound interest: how money grows over years (link {lang}/compound-interest/)
+6. ✅ 2026-12-11 (compound-interest-explained, 6 languages; existing guide turned into the lesson: key takeaways + steps + watch out) Compound interest: how money grows over years (link {lang}/compound-interest/)
 7. An emergency fund first: why and how much
 8. How much of your salary to invest: simple rules of thumb (no promises)
 9. Inflation and real returns: why 10% is not always 10% (link {lang}/inflation/)
