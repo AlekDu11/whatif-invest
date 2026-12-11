@@ -2,10 +2,19 @@
 title: ¿Cuánto invertir al mes? Reglas sencillas y números reales
 description: Cuánto dinero invertir al mes: primero un fondo de emergencia, luego reglas como la 50/30/20, y en qué se convirtieron 10 $ al día en acciones, oro y BTC.
 date: 2026-11-15
-category: guides
+category: learn
+track: start
+step: 8
+stat: 20%
+stat_label: del sueldo neto va al ahorro y la inversión según la popular regla 50/30/20
 assets: spy, qqq, gold, btc
 ---
 No existe una única cifra "correcta" de **cuánto invertir al mes**. Pero sí hay reglas sencillas que funcionan para la mayoría, y números históricos reales que muestran por qué incluso cantidades pequeñas y periódicas acaban sumando.
+
+> **Claves**
+> - El orden importa: primero el fondo de emergencia, luego pagar las deudas caras y después invertir una parte fija del sueldo.
+> - Una referencia habitual es el 10–20% del sueldo neto; si es demasiado, empieza con un 1–5% y súbelo con cada aumento de sueldo.
+> - Una cantidad que mantengas 10 años vale más que una grande que abandones a los 3 meses: automatízala el día de cobro.
 
 En esta guía verás el orden de los pasos, algunas reglas prácticas y cómo poner a prueba tu propia cifra con nuestras calculadoras.
 
@@ -19,6 +28,8 @@ Antes de invertir, la mayoría de educadores financieros recomiendan un **fondo 
 ¿Por qué primero? Porque los mercados caen. Si se te estropea el coche o pierdes el trabajo en plena caída, no querrás verte obligado a vender tus inversiones con pérdidas. El fondo de emergencia permite que tus inversiones sigan invertidas.
 
 No hace falta tener el fondo completo para empezar. Mucha gente reparte: por ejemplo, el 70% del dinero sobrante al fondo y el 30% a invertir hasta completarlo.
+
+Lección completa: [Primero el fondo de emergencia: para qué sirve y cuánto ahorrar]({lang}/blog/emergency-fund/).
 
 ## Paso 2. Paga las deudas caras
 
@@ -93,12 +104,17 @@ Cuanto más volátil es un activo, menor suele ser su peso. Lee [Bitcoin vs oro 
 3. Revisa una o dos veces al año, no cada día.
 4. Sube la cantidad cuando suban tus ingresos.
 
-## Errores frecuentes
+> **⚠️ Cuidado**
+> - **Invertir dinero que necesitarás en 1–3 años.** Si los precios caen un 30% justo entonces, venderás con pérdidas. Ese dinero va al fondo de emergencia.
+> - **Esperar el «momento perfecto» o parar durante una caída.** Históricamente, las compras periódicas en las caídas fueron las más baratas.
+> - **Ignorar comisiones y ofertas «garantizadas».** Una comisión del 2% anual se come buena parte del crecimiento a largo plazo, y un 2–3% mensual fijo prometido es señal de estafa.
 
-- Esperar "el momento perfecto" y no empezar nunca.
-- Invertir dinero que vas a necesitar en los próximos 1–3 años.
-- Dejar de comprar en plena caída: históricamente, era justo cuando el DCA compraba más barato.
-- Ignorar las comisiones: un 2% anual puede comerse buena parte del crecimiento a largo plazo.
+## Qué hacer ahora en WhatIfStack
+
+- **Paso 1 —** Apunta tu sueldo neto y tus gastos imprescindibles, y comprueba que tienes tu [fondo de emergencia]({lang}/blog/emergency-fund/).
+- **Paso 2 —** Elige un porcentaje (empieza con 5%, 10% o 20%) y pruébalo en la [calculadora DCA]({lang}/compare/) y la [calculadora de interés compuesto]({lang}/compound-interest/).
+- **Paso 3 —** Programa la transferencia el día de cobro y anota lo que compras en [tu cartera]({lang}/me/).
+- Todas las lecciones para principiantes: [Aprende]({lang}/learn/).
 
 ## Preguntas frecuentes
 

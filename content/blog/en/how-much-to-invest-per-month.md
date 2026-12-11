@@ -2,10 +2,19 @@
 title: How much should you invest each month? Simple rules and real numbers
 description: How much to invest per month: build an emergency fund first, use simple income rules like 50/30/20, and see what $10 a day became in stocks, gold and Bitcoin.
 date: 2026-11-15
-category: guides
+category: learn
+track: start
+step: 8
+stat: 20%
+stat_label: share of take-home pay for savings and investing under the popular 50/30/20 rule
 assets: spy, qqq, gold, btc
 ---
 There is no single "right" amount to invest each month. But there are simple rules that work for most people — and real historical numbers that show why even small, regular amounts add up.
+
+> **Key takeaways**
+> - Order matters: emergency fund first, then pay off expensive debt, then invest a steady share of your pay.
+> - A common guideline is 10–20% of take-home pay; if that is too much, start with 1–5% and raise it with every pay rise.
+> - An amount you can keep up for 10 years beats a big amount you stop after 3 months — automate it on payday.
 
 This guide covers the order of steps, a few rules of thumb, and how to test your own amount with our calculators.
 
@@ -19,6 +28,8 @@ Before investing, most financial educators suggest an **emergency fund**: cash y
 Why first? Markets fall. If your car breaks or you lose your job during a crash, you do not want to be forced to sell investments at a loss. The emergency fund lets your investments stay invested.
 
 You do not need the full fund before starting. Many people split: for example, 70% of spare money to the fund and 30% to investing until the fund is complete.
+
+Full lesson: [Emergency fund first: why you need one and how much to save]({lang}/blog/emergency-fund/).
 
 ## Step 2. Pay off expensive debt
 
@@ -93,12 +104,17 @@ The more volatile the asset, the smaller its share should usually be. Read [Bitc
 3. Review once or twice a year, not every day.
 4. Raise the amount when your income grows.
 
-## Common mistakes
+> **⚠️ Watch out**
+> - **Investing money you will need in 1–3 years.** If prices fall 30% just when you need it, you sell at a loss. That money belongs in the emergency fund.
+> - **Waiting for the «perfect moment» — or stopping during a crash.** Historically, regular buys during falls bought the cheapest units.
+> - **Ignoring fees and «guaranteed» offers.** A 2% yearly fee eats a big part of long-term growth, and a promised fixed 2–3% a month is a scam sign.
 
-- Waiting for "the perfect moment" and never starting.
-- Investing money you will need in the next 1–3 years.
-- Stopping regular buys during a crash — historically, that was when DCA bought the cheapest.
-- Ignoring fees: a 2% yearly fee can eat a large part of long-term growth.
+## What to do next on WhatIfStack
+
+- **Step 1 —** Write down your take-home pay and essential costs, and check your [emergency fund]({lang}/blog/emergency-fund/) is in place.
+- **Step 2 —** Pick a share (start with 5%, 10% or 20%) and test it in the [DCA calculator]({lang}/compare/) and the [compound interest calculator]({lang}/compound-interest/).
+- **Step 3 —** Set the recurring transfer on payday and record what you buy in [your portfolio]({lang}/me/).
+- All beginner lessons: [Learn]({lang}/learn/).
 
 ## FAQ
 
