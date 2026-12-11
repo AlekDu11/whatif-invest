@@ -1,7 +1,7 @@
 ---
 title: Procter & Gamble (PG) stock: ang gumagawa ng Tide, Pampers at Gillette at ang $87.0 bilyong benta nito sa fiscal 2026
 description: Procter & Gamble sa simpleng salita: $87.0 bilyong benta sa fiscal 2026, 70 taon ng tumataas na dibidendo, bagong CEO, mga panganib at regular na pagbili.
-date: 2026-11-27
+date: 2026-12-11
 kind: analysis
 ---
 Gumagawa ang **Procter & Gamble** ng mga gamit na binibili ulit ng tao kada ilang linggo: Ariel at Tide na sabong panlaba, Pampers na diaper, Gillette na pang-ahit, Oral-B at Crest na toothpaste at sipilyo, Head & Shoulders, Pantene at Safeguard, Charmin na tissue, Whisper/Always na napkin at Vicks para sa sipon. Dahil binibili ang sabon at diaper sa maganda man o masamang taon, isa ang P&G sa pinakamatatag na malalaking kumpanya sa US — at 70 taon na itong sunod-sunod na nagtataas ng dibidendo bawat taon.

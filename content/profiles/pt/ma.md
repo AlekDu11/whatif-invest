@@ -1,7 +1,7 @@
 ---
 title: "Ações da Mastercard (MA): a rede de cartões nº 2 e sua receita de US$ 32,8 bilhões em 2025"
 description: "Mastercard explicada de forma simples: US$ 32,8 bi de receita em 2025, US$ 9,8 bi no 3º tri de 2026, como a rede e os serviços ganham, rivais, riscos e dicas."
-date: 2026-11-26
+date: 2026-12-11
 kind: analysis
 ---
 A **Mastercard** é a segunda maior rede de pagamentos com cartão do mundo, atrás da Visa. Como a Visa, não emite cartões nem empresta dinheiro: os bancos fazem isso, e a Mastercard opera a rede que liga o seu banco ao banco da loja, ganhando uma pequena tarifa por pagamento — além de um negócio em rápido crescimento que vende proteção contra fraudes, dados e cibersegurança. Com sede em Purchase (Nova York), teve receita de US$ 32,8 bilhões e lucro de US$ 15,0 bilhões em 2025.

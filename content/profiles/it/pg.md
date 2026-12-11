@@ -1,7 +1,7 @@
 ---
 title: Azioni Procter & Gamble (PG): il produttore di Tide, Pampers e Gillette e i suoi 87,0 miliardi di dollari dell'esercizio 2026
 description: Procter & Gamble in parole semplici: 87,0 mld $ di vendite nell'esercizio 2026, 70 anni di dividendo in crescita, nuovo CEO, rischi e acquisti regolari.
-date: 2026-11-27
+date: 2026-12-11
 kind: analysis
 ---
 **Procter & Gamble** produce le cose che si ricomprano ogni poche settimane: i detersivi Dash/Ariel e Tide, i pannolini Pampers, i rasoi Gillette, dentifrici e spazzolini Oral-B e AZ/Crest, gli shampoo Head & Shoulders e Pantene, la carta igienica Charmin, gli assorbenti Always e i rimedi per il raffreddore Vicks. Poiché sapone e pannolini si comprano negli anni buoni e in quelli cattivi, P&G è una delle grandi aziende più stabili degli Stati Uniti e alza il dividendo ogni anno da 70 anni.

@@ -1,7 +1,7 @@
 ---
 title: "Acciones de Mastercard (MA): la red de tarjetas n.º 2 y sus 32.800 millones de ingresos en 2025"
 description: "Mastercard explicada fácil: 32.800 M$ de ingresos en 2025, 9.800 M$ en el 3T de 2026, cómo ganan su red y sus servicios, rivales, riesgos y consejos."
-date: 2026-11-26
+date: 2026-12-11
 kind: analysis
 ---
 **Mastercard** es la segunda red de pagos con tarjeta del mundo, después de Visa. Como Visa, no emite tarjetas ni presta dinero: eso lo hacen los bancos, y Mastercard gestiona la red que conecta tu banco con el de la tienda, cobrando una pequeña comisión por cada pago, además de un negocio en rápido crecimiento que vende protección contra el fraude, datos y ciberseguridad. Con sede en Purchase (Nueva York), ingresó 32.800 millones de dólares y ganó 15.000 millones en 2025.

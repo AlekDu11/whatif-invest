@@ -1,7 +1,7 @@
 ---
 title: "Azioni Mastercard (MA): la rete di carte n. 2 e i suoi 32,8 miliardi di ricavi nel 2025"
 description: "Mastercard spiegata semplice: 32,8 mld $ di ricavi nel 2025, 9,8 mld $ nel 3° trimestre 2026, come guadagnano rete e servizi, rivali, rischi e consigli."
-date: 2026-11-26
+date: 2026-12-11
 kind: analysis
 ---
 **Mastercard** è la seconda rete di pagamenti con carta al mondo dopo Visa. Come Visa, non emette carte e non presta denaro: lo fanno le banche, mentre Mastercard gestisce la rete che collega la tua banca a quella del negozio, incassando una piccola commissione su ogni pagamento — più un'attività in rapida crescita che vende protezione antifrode, dati e cybersicurezza. Con sede a Purchase (New York), ha registrato 32,8 miliardi di dollari di ricavi e 15,0 miliardi di utile nel 2025.

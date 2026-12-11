@@ -1,7 +1,7 @@
 ---
 title: Procter-&-Gamble-Aktie (PG): der Hersteller von Tide, Pampers und Gillette und seine 87,0 Mrd. $ im Geschäftsjahr 2026
 description: Procter & Gamble einfach erklärt: 87,0 Mrd. $ Umsatz im Geschäftsjahr 2026, 70 Jahre steigende Dividende, neuer CEO, Risiken und Tipps für regelmäßige Käufer.
-date: 2026-11-27
+date: 2026-12-11
 kind: analysis
 ---
 **Procter & Gamble** stellt Dinge her, die Menschen alle paar Wochen neu kaufen: Waschmittel wie Ariel und Tide, Pampers-Windeln, Gillette-Rasierer, Zahnpasta und Zahnbürsten von Oral-B und Crest, Shampoos von Head & Shoulders und Pantene, Charmin-Toilettenpapier, Always-Binden und Wick-Erkältungsmittel (in den USA Vicks). Weil Seife und Windeln in guten wie in schlechten Jahren gekauft werden, gehört P&G zu den stabilsten großen US-Unternehmen – und hat seine Dividende 70 Jahre in Folge erhöht.

@@ -1,7 +1,7 @@
 ---
 title: "Akcje Mastercard (MA): sieć kart nr 2 i jej 32,8 mld $ przychodów w 2025 roku"
 description: "Mastercard prostym językiem: 32,8 mld $ przychodów w 2025 roku, 9,8 mld $ w III kwartale 2026, jak zarabiają sieć i usługi, rywale, ryzyka i wskazówki."
-date: 2026-11-26
+date: 2026-12-11
 kind: analysis
 ---
 **Mastercard** to druga po Visie największa sieć płatności kartami na świecie. Podobnie jak Visa nie wydaje kart ani nie udziela kredytów: robią to banki, a Mastercard prowadzi sieć łączącą twój bank z bankiem sklepu i pobiera niewielką opłatę od każdej płatności — do tego dochodzi szybko rosnący biznes sprzedaży ochrony przed oszustwami, danych i cyberbezpieczeństwa. Firma z siedzibą w Purchase (stan Nowy Jork) miała w 2025 roku 32,8 mld $ przychodów i 15,0 mld $ zysku.

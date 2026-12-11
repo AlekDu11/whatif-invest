@@ -1,7 +1,7 @@
 ---
 title: "Mastercard (MA) aandeel: het nummer 2 kaartnetwerk en zijn omzet van $32,8 miljard in 2025"
 description: "Mastercard eenvoudig uitgelegd: $32,8 miljard omzet in 2025, $9,8 miljard in Q3 2026, hoe netwerk en diensten verdienen, concurrenten, risico's en tips."
-date: 2026-11-26
+date: 2026-12-11
 kind: analysis
 ---
 **Mastercard** is na Visa het op één na grootste netwerk voor kaartbetalingen ter wereld. Net als Visa geeft het geen kaarten uit en leent het geen geld: dat doen banken, en Mastercard runt het netwerk dat jouw bank met de bank van de winkel verbindt, met een kleine vergoeding per betaling — plus een snelgroeiende tak die fraudebescherming, data en cyberbeveiliging verkoopt. Het bedrijf uit Purchase (New York) boekte in 2025 $32,8 miljard omzet en $15,0 miljard winst.

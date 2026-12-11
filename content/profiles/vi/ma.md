@@ -1,7 +1,7 @@
 ---
 title: "Cổ phiếu Mastercard (MA): mạng lưới thẻ số 2 và doanh thu 32,8 tỷ USD năm 2025"
 description: "Mastercard giải thích dễ hiểu: doanh thu 32,8 tỷ USD năm 2025, 9,8 tỷ USD quý 3/2026, mạng lưới và dịch vụ kiếm tiền ra sao, đối thủ, rủi ro và lời khuyên."
-date: 2026-11-26
+date: 2026-12-11
 kind: analysis
 ---
 **Mastercard** là mạng lưới thanh toán thẻ lớn thứ hai thế giới sau Visa. Giống Visa, công ty không phát hành thẻ và không cho vay: việc đó do ngân hàng làm, còn Mastercard vận hành mạng lưới kết nối ngân hàng của bạn với ngân hàng của cửa hàng và thu phí nhỏ trên mỗi giao dịch — cộng thêm mảng kinh doanh tăng nhanh là bán dịch vụ chống gian lận, dữ liệu và an ninh mạng. Có trụ sở tại Purchase (New York), Mastercard đạt doanh thu 32,8 tỷ USD và lợi nhuận 15,0 tỷ USD năm 2025.

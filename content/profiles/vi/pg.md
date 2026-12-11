@@ -1,7 +1,7 @@
 ---
 title: Cổ phiếu Procter & Gamble (PG): nhà sản xuất Tide, Pampers, Gillette và 87,0 tỷ USD doanh số năm tài chính 2026
 description: Procter & Gamble dễ hiểu: 87,0 tỷ USD doanh số năm tài chính 2026, 70 năm tăng cổ tức, CEO mới, rủi ro và điều người mua định kỳ cần biết.
-date: 2026-11-27
+date: 2026-12-11
 kind: analysis
 ---
 **Procter & Gamble** làm ra những thứ mà người ta mua lại sau vài tuần: bột giặt Ariel và Tide, tã Pampers, dao cạo Gillette, kem và bàn chải đánh răng Oral-B, Crest, dầu gội Head & Shoulders và Pantene, giấy vệ sinh Charmin, băng vệ sinh Whisper/Always và thuốc cảm Vicks. Vì xà phòng và tã được mua cả năm tốt lẫn năm xấu, P&G là một trong những công ty lớn ổn định nhất nước Mỹ — và đã tăng cổ tức mỗi năm suốt 70 năm liên tiếp.

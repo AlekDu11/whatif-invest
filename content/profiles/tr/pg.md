@@ -1,7 +1,7 @@
 ---
 title: Procter & Gamble (PG) hissesi: Tide, Pampers ve Gillette'in üreticisi ve 2026 mali yılındaki 87,0 milyar doları
 description: Procter & Gamble sade dille: 2026 mali yılında 87,0 milyar $ satış, 70 yıldır artan temettü, yeni CEO, riskler ve düzenli alıcılar için bilgiler.
-date: 2026-11-27
+date: 2026-12-11
 kind: analysis
 ---
 **Procter & Gamble**, insanların birkaç haftada bir yeniden aldığı ürünleri yapar: Ariel ve Tide deterjanları, Prima/Pampers bezleri, Gillette tıraş bıçakları, Oral-B ve Crest diş macunları, Head & Shoulders ve Pantene şampuanları, Charmin tuvalet kâğıdı, Orkid/Always pedleri ve Vicks soğuk algınlığı ürünleri. Sabun ve bebek bezi iyi yılda da kötü yılda da alındığı için P&G, ABD'nin en istikrarlı büyük şirketlerinden biridir ve temettüsünü 70 yıldır her yıl artırıyor.

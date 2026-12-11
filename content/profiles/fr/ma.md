@@ -1,7 +1,7 @@
 ---
 title: "Action Mastercard (MA) : le réseau de cartes n° 2 et ses 32,8 milliards de dollars de revenus en 2025"
 description: "Mastercard expliqué simplement : 32,8 Md$ de revenus en 2025, 9,8 Md$ au 3e trimestre 2026, comment gagnent son réseau et ses services, rivaux et risques."
-date: 2026-11-26
+date: 2026-12-11
 kind: analysis
 ---
 **Mastercard** est le deuxième réseau de paiement par carte au monde, derrière Visa. Comme Visa, il n'émet pas de cartes et ne prête pas d'argent : les banques s'en chargent, et Mastercard exploite le réseau qui relie votre banque à celle du commerçant, en touchant une petite commission sur chaque paiement — plus une activité en forte croissance qui vend protection contre la fraude, données et cybersécurité. Basé à Purchase (État de New York), il a réalisé 32,8 milliards de dollars de revenus et 15,0 milliards de bénéfice en 2025.

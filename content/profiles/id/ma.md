@@ -1,7 +1,7 @@
 ---
 title: "Saham Mastercard (MA): jaringan kartu nomor 2 dan pendapatannya $32,8 miliar pada 2025"
 description: "Mastercard dijelaskan sederhana: pendapatan $32,8 miliar pada 2025, $9,8 miliar pada kuartal III 2026, cara jaringan dan layanannya untung, dan risikonya."
-date: 2026-11-26
+date: 2026-12-11
 kind: analysis
 ---
 **Mastercard** adalah jaringan pembayaran kartu terbesar kedua di dunia setelah Visa. Seperti Visa, ia tidak menerbitkan kartu dan tidak meminjamkan uang: itu tugas bank, sedangkan Mastercard menjalankan jaringan yang menghubungkan bank Anda dengan bank toko dan memperoleh biaya kecil dari setiap pembayaran — ditambah bisnis yang tumbuh cepat dalam menjual perlindungan penipuan, data, dan keamanan siber. Berkantor pusat di Purchase (New York), Mastercard membukukan pendapatan $32,8 miliar dan laba $15,0 miliar pada 2025.

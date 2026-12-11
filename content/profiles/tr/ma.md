@@ -1,7 +1,7 @@
 ---
 title: "Mastercard (MA) hissesi: 2 numaralı kart ağı ve 2025'teki 32,8 milyar dolarlık geliri"
 description: "Mastercard sade dille: 2025'te 32,8 milyar dolar gelir, 2026'nın 3. çeyreğinde 9,8 milyar dolar, ağ ve hizmetler nasıl kazanır, rakipler, riskler ve ipuçları."
-date: 2026-11-26
+date: 2026-12-11
 kind: analysis
 ---
 **Mastercard**, Visa'dan sonra dünyanın en büyük ikinci kartlı ödeme ağıdır. Visa gibi kart çıkarmaz ve kredi vermez: bunu bankalar yapar; Mastercard sizin bankanızı mağazanın bankasına bağlayan ağı işletir ve her ödemeden küçük bir ücret alır — buna dolandırıcılık koruması, veri ve siber güvenlik hizmetleri satan hızla büyüyen bir iş eklenir. Merkezi Purchase'ta (New York) olan şirket, 2025'te 32,8 milyar dolar gelir ve 15,0 milyar dolar kâr elde etti.

@@ -1,7 +1,7 @@
 ---
 title: Saham Procter & Gamble (PG): pembuat Tide, Pampers dan Gillette serta penjualan $87,0 miliar di tahun fiskal 2026
 description: Procter & Gamble dengan bahasa sederhana: penjualan $87,0 miliar di tahun fiskal 2026, dividen naik 70 tahun, CEO baru, risiko dan hal bagi pembeli rutin.
-date: 2026-11-27
+date: 2026-12-11
 kind: analysis
 ---
 **Procter & Gamble** membuat barang yang dibeli orang lagi setiap beberapa minggu: deterjen Ariel dan Tide, popok Pampers, pisau cukur Gillette, pasta dan sikat gigi Oral-B dan Crest, sampo Head & Shoulders dan Pantene, tisu toilet Charmin, pembalut Always, dan obat flu Vicks. Karena sabun dan popok tetap dibeli di tahun baik maupun buruk, P&G termasuk perusahaan besar paling stabil di AS — dan sudah menaikkan dividennya setiap tahun selama 70 tahun berturut-turut.

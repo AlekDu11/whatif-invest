@@ -1,7 +1,7 @@
 ---
 title: "Mastercard (MA) stock: ang No. 2 na card network at ang $32.8 bilyong kita nito noong 2025"
 description: "Mastercard sa simpleng salita: $32.8 bilyong kita noong 2025, $9.8 bilyon sa Q3 2026, paano kumikita ang network at serbisyo, karibal at panganib."
-date: 2026-11-26
+date: 2026-12-11
 kind: analysis
 ---
 Ang **Mastercard** ang ikalawang pinakamalaking card payment network sa mundo kasunod ng Visa. Gaya ng Visa, hindi ito naglalabas ng card o nagpapautang: ginagawa iyon ng mga bangko, habang pinapatakbo ng Mastercard ang network na nagdurugtong sa iyong bangko at sa bangko ng tindahan, at kumikita ng maliit na bayad sa bawat transaksyon — dagdag pa ang mabilis lumagong negosyo sa pagbebenta ng proteksyon laban sa fraud, data at cybersecurity. Nakabase sa Purchase, New York, kumita ito ng $32.8 bilyon at tumubo ng $15.0 bilyon noong 2025.

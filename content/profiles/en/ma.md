@@ -1,7 +1,7 @@
 ---
 title: "Mastercard (MA) stock: the No. 2 card network and its $32.8 billion revenue in 2025"
 description: "Mastercard in plain language: $32.8 billion revenue in 2025, $9.8 billion in Q3 2026, how its network and services earn, rivals and risks."
-date: 2026-11-26
+date: 2026-12-11
 kind: analysis
 ---
 **Mastercard** is the world's second-largest card payment network after Visa. Like Visa, it does not issue cards or lend money: banks do that, and Mastercard runs the network that connects your bank with the shop's bank, earning a small fee on each payment — plus a fast-growing business selling fraud protection, data and cybersecurity services. Based in Purchase, New York, it had $32.8 billion of revenue and $15.0 billion of profit in 2025.

@@ -1,7 +1,7 @@
 ---
 title: Procter & Gamble (PG) stock: the maker of Tide, Pampers and Gillette and its $87.0 billion fiscal 2026
 description: Procter & Gamble in plain language: $87.0 billion of sales in fiscal 2026, 70 years of dividend raises, a new CEO, the risks and what regular buyers face.
-date: 2026-11-27
+date: 2026-12-11
 kind: analysis
 ---
 **Procter & Gamble** makes the everyday things people buy again every few weeks: Tide and Ariel detergent, Pampers nappies, Gillette razors, Oral-B and Crest toothpaste, Head & Shoulders and Pantene shampoo, Charmin toilet paper, Always pads and Vicks cold remedies. Because people keep buying soap and nappies in good years and bad, P&G is one of the steadiest big companies in the US — and it has raised its dividend every year for 70 years.

@@ -1,7 +1,7 @@
 ---
 title: Acciones de Procter & Gamble (PG): el fabricante de Tide, Pampers y Gillette y sus 87.000 millones de dólares del año fiscal 2026
 description: Procter & Gamble explicada fácil: 87.000 M$ de ventas en el año fiscal 2026, 70 años subiendo el dividendo, nuevo CEO, riesgos y qué saber al comprar.
-date: 2026-11-27
+date: 2026-12-11
 kind: analysis
 ---
 **Procter & Gamble** fabrica lo que la gente vuelve a comprar cada pocas semanas: detergentes Tide y Ariel, pañales Dodot/Pampers, maquinillas Gillette, pasta de dientes Oral-B y Crest, champús Head & Shoulders y Pantene, papel higiénico Charmin, compresas Always y remedios Vicks para el resfriado. Como el jabón y los pañales se compran en años buenos y malos, P&G es una de las grandes empresas más estables de EE. UU. y lleva 70 años seguidos subiendo su dividendo.

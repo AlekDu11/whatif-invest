@@ -1,7 +1,7 @@
 ---
 title: Aandeel Procter & Gamble (PG): de maker van Tide, Pampers en Gillette en zijn $87,0 miljard in boekjaar 2026
 description: Procter & Gamble in gewone taal: $87,0 miljard omzet in boekjaar 2026, 70 jaar stijgend dividend, een nieuwe CEO, de risico's en regelmatig kopen.
-date: 2026-11-27
+date: 2026-12-11
 kind: analysis
 ---
 **Procter & Gamble** maakt de spullen die mensen om de paar weken opnieuw kopen: wasmiddel van Ariel en Tide, Pampers-luiers, Gillette-scheermesjes, tandpasta en tandenborstels van Oral-B en Crest, shampoo van Head & Shoulders en Pantene, Charmin-wc-papier, Always-maandverband en Vicks tegen verkoudheid. Omdat zeep en luiers in goede én slechte jaren worden gekocht, is P&G een van de stabielste grote bedrijven van de VS — en het verhoogt zijn dividend al 70 jaar op rij elk jaar.

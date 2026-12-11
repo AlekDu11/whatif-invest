@@ -1,7 +1,7 @@
 ---
 title: Ações da Procter & Gamble (PG): a dona de Tide, Pampers e Gillette e seus US$ 87,0 bilhões no ano fiscal 2026
 description: Procter & Gamble sem complicação: US$ 87,0 bi em vendas no ano fiscal 2026, 70 anos de dividendo crescente, novo CEO, riscos e o que saber ao comprar sempre.
-date: 2026-11-27
+date: 2026-12-11
 kind: analysis
 ---
 A **Procter & Gamble** fabrica aquilo que as pessoas voltam a comprar a cada poucas semanas: sabão Ariel e Tide, fraldas Pampers, aparelhos Gillette, pastas e escovas Oral-B e Crest, xampus Head & Shoulders e Pantene, papel higiênico Charmin, absorventes Always e remédios Vicks para resfriado. Como sabão e fralda são comprados em anos bons e ruins, a P&G é uma das grandes empresas mais estáveis dos EUA — e aumenta o dividendo todo ano há 70 anos seguidos.

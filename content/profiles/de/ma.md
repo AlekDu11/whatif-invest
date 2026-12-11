@@ -1,7 +1,7 @@
 ---
 title: "Mastercard (MA) Aktie: das Kartennetz Nr. 2 und sein Umsatz von 32,8 Mrd. $ im Jahr 2025"
 description: "Mastercard einfach erklärt: 32,8 Mrd. $ Umsatz 2025, 9,8 Mrd. $ im 3. Quartal 2026, wie Netz und Services verdienen, Konkurrenz, Risiken und Tipps."
-date: 2026-11-26
+date: 2026-12-11
 kind: analysis
 ---
 **Mastercard** ist nach Visa das zweitgrößte Kartenzahlungsnetz der Welt. Wie Visa gibt es keine Karten aus und vergibt keine Kredite: Das machen Banken, Mastercard betreibt das Netz zwischen deiner Bank und der Bank des Händlers und verdient an jeder Zahlung eine kleine Gebühr – dazu kommt ein schnell wachsendes Geschäft mit Betrugsschutz, Daten und Cybersicherheit. Der Konzern mit Sitz in Purchase (New York) erzielte 2025 32,8 Mrd. $ Umsatz und 15,0 Mrd. $ Gewinn.

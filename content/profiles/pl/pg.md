@@ -1,7 +1,7 @@
 ---
 title: Akcje Procter & Gamble (PG): producent Tide, Pampers i Gillette i jego 87,0 mld USD w roku obrotowym 2026
 description: Procter & Gamble w prostych słowach: 87,0 mld USD sprzedaży w roku obrotowym 2026, 70 lat rosnącej dywidendy, nowy CEO, ryzyka i rady dla regularnie kupujących.
-date: 2026-11-27
+date: 2026-12-11
 kind: analysis
 ---
 **Procter & Gamble** produkuje rzeczy, które ludzie kupują ponownie co kilka tygodni: proszki Ariel i Tide, pieluchy Pampers, maszynki Gillette, pasty i szczoteczki Oral-B i Blend-a-med/Crest, szampony Head & Shoulders i Pantene, papier toaletowy Charmin, podpaski Always i środki na przeziębienie Vicks. Mydło i pieluchy kupuje się w dobrych i złych latach, dlatego P&G to jedna z najstabilniejszych dużych firm w USA — i od 70 lat z rzędu co roku podnosi dywidendę.
