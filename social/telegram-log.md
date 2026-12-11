@@ -76,3 +76,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-09 21:08 | 📰 Best of the day | auto: article "Trading psychology: FOMO, revenge trading and overtrading, step by step" (backup bot) | whatifstack.com/en/blog/trading-psychology-fomo-revenge-trading/ | |
 | 2026-12-10 15:50 | 💵 $10 a day | auto: 5 years of $10/day: Pepe +20.5%, Dogecoin −55.4%, Shiba Inu −62.2% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-10 21:30 | 📰 Best of the day | auto: article "Trading fees and slippage: how small costs eat a trading account" (backup bot) | whatifstack.com/en/blog/trading-fees-and-slippage/ | |
+| 2026-12-11 15:49 | 💵 $10 a day | auto: 5 years of $10/day: Pepe +20.1%, Dogecoin −56.0%, Shiba Inu −62.8% (backup bot) | whatifstack.com/en/compare/ | |
