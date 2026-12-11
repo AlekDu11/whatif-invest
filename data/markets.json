@@ -12940,5 +12940,11 @@
 "yahoo": "SYM",
 "name": "Symbotic",
 "cat": "stock"
+},
+{
+"tk": "AS",
+"yahoo": "AS",
+"name": "Amer Sports",
+"cat": "stock"
 }
 ]
