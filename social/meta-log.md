@@ -138,3 +138,7 @@ Note (2026-12-09 run): video from GitHub raw by commit SHA (fa3f854a) via the x-
 | 2026-12-10 11:5x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
 
 Note (2026-12-10 run): video from GitHub raw by commit SHA (5e0db3a8) via the x-relay hash hand-off; «Новий пост» generic ref opened the composer; one synthetic paste attached the video once; language «англійська». Bluesky likes, posts of the last 7 days (12-03 … 12-09): all 0 likes, 0 reposts (API 2026-12-10).
+| 2026-12-11 11:48 | Bluesky | Race video: $100/mo since Aug 2020 Avalanche vs Cosmos vs Polkadot (Avalanche $3,171 −59%, Cosmos $1,695 −78%, Polkadot $1,257 −84%, $7,700 in each; same as X 2026-12-11 11:29) + link /en/avax/ (langs en) | https://bsky.app/profile/whatifstack.bsky.social/post/3n4f4glzsy22f | 0 likes (2026-12-11 11:5x) |
+| 2026-12-11 11:4x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
+
+Note (2026-12-11 run): video from GitHub raw by commit SHA (50fb132c) via the x-relay hash hand-off; «Новий пост» generic ref did nothing → floating pencil (128,426) opened the composer; one synthetic paste attached the video once; composer defaulted to «українська» → switched to «англійська» in the language menu before posting. Bluesky likes, posts of the last 7 days (12-04 … 12-10): all 0 likes, 0 reposts (API 2026-12-11). (uber-lyft race video of 12-10 17:29 / TG msg 1549 was not cross-posted.)
