@@ -2,10 +2,19 @@
 title: Interés compuesto explicado con ejemplos reales
 description: El interés compuesto explicado fácil: la fórmula, por qué el tiempo pesa más que la cantidad y depósitos bancarios vs fondos indexados con datos reales.
 date: 2026-11-16
-category: guides
+category: learn
+track: start
+step: 6
+stat: $76,123
+stat_label: en lo que se convierten 10.000 $ en 30 años a un 7% anual ilustrativo, sin aportar nada más (cálculo de WhatIfStack)
 assets: spy, qqq, gold
 ---
 El **interés compuesto** ocurre cuando tu dinero genera una rentabilidad y luego esa rentabilidad también empieza a generar rentabilidad. Es "interés sobre interés" y, a largo plazo, hace la mayor parte del trabajo al invertir.
+
+> **Lo esencial**
+> - Con el interés compuesto, las ganancias generan ganancias: 10.000 $ a un 7% anual ilustrativo llegan a unos 19.700 $ en 10 años, pero a unos 76.100 $ en 30. La mayor parte del crecimiento llega al final.
+> - Regla del 72: divide 72 entre la tasa anual y sabrás en cuántos años se duplica tu dinero (7% → unos 10 años).
+> - Las comisiones también se componen: un 1% anual dejaría esos 76.100 $ en unos 57.400 $, casi una cuarta parte menos.
 
 Esta guía explica la idea sin matemáticas complicadas, muestra ejemplos reales y explica por qué empezar pronto suele importar más que empezar con mucho.
 
@@ -91,12 +100,24 @@ La inflación también se compone, pero en tu contra. Si los precios suben un 3%
 
 Por eso, al comparar opciones, fíjate en la rentabilidad **real**: el crecimiento después de la inflación.
 
-## Lo que frena el interés compuesto sin que te des cuenta
+> **⚠️ Cuidado**
+> - **Comisiones que parecen pequeñas.** 10.000 $ durante 30 años al 7% → unos 76.100 $; lo mismo al 6% (comisión del 1% anual) → unos 57.400 $. Revisa la comisión antes de comprar (mira [cómo elegir un ETF]({lang}/blog/how-to-choose-an-etf/)).
+> - **Parar la bola de nieve.** Retirar antes de tiempo o vender por pánico tras un desplome reinicia el interés compuesto desde una cantidad menor.
+> - **Rentabilidades altas «garantizadas».** Un 2–3% fijo al mes suena a magia del interés compuesto: es una señal clásica de estafa.
 
-- **Comisiones altas.** Una comisión anual del 1–2% también se compone y puede comerse gran parte del crecimiento a largo plazo.
-- **Retirar antes de tiempo.** Sacar las ganancias reinicia la bola de nieve.
-- **Vender por pánico.** Vender tras un desplome consolida las pérdidas y te hace perder la recuperación, si llega.
-- **Perseguir rentabilidades altas "garantizadas".** Las rentabilidades fijas muy altas son una señal típica de estafa.
+## Paso a paso: mira tu propia bola de nieve en 2 minutos
+
+**Paso 1 — Abre nuestra [calculadora de interés compuesto]({lang}/compound-interest/).** No hace falta registrarse.
+
+**Paso 2 — Pon tus cifras reales.** La cantidad inicial (puede ser 0) y lo que puedes aportar cada mes sin agobios.
+
+**Paso 3 — Elige una tasa anual modesta.** Prueba una prudente y otra optimista, por ejemplo 4% y 7%. Nadie conoce la rentabilidad futura real; un rango es más honesto que un solo número.
+
+**Paso 4 — Fija los años.** Prueba con 10, 20 y 30. Fíjate cómo la línea se curva hacia arriba en los últimos años: esa curva es el interés compuesto.
+
+**Paso 5 — Compara con la realidad.** La calculadora supone una tasa constante, pero los mercados suben y bajan. Mira qué dieron las compras mensuales reales en la lección sobre [DCA]({lang}/blog/dca-buying-a-little-every-month/) y en páginas de activos como el [fondo del S&P 500]({lang}/spy/).
+
+**Ejemplo con números.** 100 $ al mes durante 30 años a un 7% anual ilustrativo: aportas 36.000 $ y el total sería de unos **122.700 $**. Casi 87.000 $ son crecimiento, no tus aportaciones. (Cálculo de WhatIfStack con capitalización mensual; la rentabilidad real varía y puede ser negativa.)
 
 ## Cómo aprovechar el interés compuesto en la práctica
 
@@ -107,6 +128,8 @@ Por eso, al comparar opciones, fíjate en la rentabilidad **real**: el crecimien
 5. Dale tiempo: piensa en décadas, no en meses.
 
 {{card:spy}}
+
+Sigue en WhatIfStack: calcula tus cifras en la [calculadora de interés compuesto]({lang}/compound-interest/), mira cómo la inflación se comió el dinero en tu país con la [calculadora de inflación]({lang}/inflation/), sigue tus compras en [tu cartera]({lang}/me/) y encuentra todas las lecciones en la [página Aprender]({lang}/learn/).
 
 ## Preguntas frecuentes
 
@@ -129,6 +152,8 @@ No necesariamente. Tienes menos años para que el dinero crezca, así que las ap
 ## Fuentes
 
 - [Investor.gov (SEC de EE. UU.) — Calculadora y explicación del interés compuesto](https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator)
+- [Investor.gov (SEC de EE. UU.) — Regla del 72](https://www.investor.gov/introduction-investing/investing-basics/glossary/rule-72)
+- Cálculo de WhatIfStack: 10.000 $ × 1,07^30 ≈ 76.123 $; × 1,06^30 ≈ 57.435 $; 100 $/mes al 7%/12 durante 360 meses ≈ 122.709 $.
 - Precios del S&P 500 (SPY): datos de mercado de WhatIfStack, cierres mensuales
 
 *No es asesoramiento de inversión. Los ejemplos con tasas fijas son ilustraciones; las inversiones reales pueden perder valor.*

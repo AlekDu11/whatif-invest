@@ -2,10 +2,19 @@
 title: Compound interest explained with real examples
 description: Compound interest in plain words: the simple formula, why time matters more than amount, and bank deposits vs index funds with real historical numbers.
 date: 2026-11-16
-category: guides
+category: learn
+track: start
+step: 6
+stat: $76,123
+stat_label: what $10,000 grows to in 30 years at an illustrative 7% a year, with nothing added (WhatIfStack calculation)
 assets: spy, qqq, gold
 ---
 **Compound interest** is when your money earns a return, and then that return starts earning a return too. It is "interest on interest" — and over long periods it does most of the heavy lifting in investing.
+
+> **Key takeaways**
+> - Compounding means your returns earn returns: $10,000 at an illustrative 7% a year becomes about $19,700 in 10 years but about $76,100 in 30 — most of the growth comes at the end.
+> - Rule of 72: divide 72 by the yearly rate to estimate the years to double (7% → about 10 years).
+> - Fees compound too: a 1% yearly fee would turn that $76,100 into about $57,400 — roughly a quarter less.
 
 This guide explains the idea without heavy maths, shows real examples, and explains why starting early usually matters more than starting big.
 
@@ -91,12 +100,24 @@ Inflation compounds too — against you. If prices rise 3% a year, money kept in
 
 So when comparing options, look at the **real** return: growth after inflation.
 
-## Things that quietly break compounding
+> **⚠️ Watch out**
+> - **Fees that look small.** $10,000 for 30 years at 7% → about $76,100; the same at 6% (a 1% yearly fee) → about $57,400. Check the fee before you buy (see [how to choose an ETF]({lang}/blog/how-to-choose-an-etf/)).
+> - **Stopping the snowball.** Withdrawing early or panic selling after a crash restarts compounding from a smaller amount.
+> - **«Guaranteed» high returns.** A fixed 2–3% a month sounds like compounding magic — it is a classic sign of a scam.
 
-- **High fees.** A 1–2% yearly fee also compounds and can take a large share of long-term growth.
-- **Withdrawing early.** Taking profits out resets the snowball.
-- **Panic selling.** Selling after a crash locks in losses and misses the recovery, if one comes.
-- **Chasing "guaranteed" high returns.** Very high fixed returns are a common sign of scams.
+## Step by step: see your own snowball in 2 minutes
+
+**Step 1 — Open our [compound interest calculator]({lang}/compound-interest/).** No sign-up needed.
+
+**Step 2 — Enter what you really have.** The starting amount (can be 0) and how much you can add every month without stress.
+
+**Step 3 — Choose a modest yearly rate.** Try a cautious number and a hopeful one, for example 4% and 7%. Nobody knows the real future rate; a range is more honest than one number.
+
+**Step 4 — Set the years.** Try 10, 20 and 30. Watch how the line bends upward in the later years — that bend is compounding.
+
+**Step 5 — Compare with reality.** The calculator assumes a smooth rate. Real markets jump around, so look at what real monthly buys did in the past on our [DCA lesson]({lang}/blog/dca-buying-a-little-every-month/) and asset pages such as the [S&P 500 fund]({lang}/spy/).
+
+**A worked example.** $100 a month for 30 years at an illustrative 7% a year: you put in $36,000, and the total would be about **$122,700**. Almost $87,000 of it is growth, not your deposits. (WhatIfStack calculation, monthly compounding; real returns vary and can be negative.)
 
 ## How to use compounding in practice
 
@@ -107,6 +128,8 @@ So when comparing options, look at the **real** return: growth after inflation.
 5. Give it time — think in decades, not months.
 
 {{card:spy}}
+
+Next on WhatIfStack: run your numbers in the [compound interest calculator]({lang}/compound-interest/), see how prices ate cash in your country with the [inflation calculator]({lang}/inflation/), track what you buy in [your portfolio]({lang}/me/) and find every lesson on the [Learn page]({lang}/learn/).
 
 ## FAQ
 
@@ -129,6 +152,8 @@ Not necessarily. You have fewer years to compound, so regular deposits and low c
 ## Sources
 
 - [Investor.gov (US SEC) — Compound interest calculator and explanation](https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator)
+- [Investor.gov (US SEC) — Rule of 72](https://www.investor.gov/introduction-investing/investing-basics/glossary/rule-72)
+- WhatIfStack calculation: $10,000 × 1.07^30 ≈ $76,123; × 1.06^30 ≈ $57,435; $100/month at 7%/12 for 360 months ≈ $122,709.
 - S&P 500 (SPY) prices: WhatIfStack market data, monthly closes
 
 *Not investment advice. Examples with fixed rates are illustrations; real investments can lose value.*
