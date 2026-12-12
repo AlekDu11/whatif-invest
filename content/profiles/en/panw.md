@@ -1,6 +1,6 @@
 ---
 title: "Palo Alto Networks (PANW) stock: the cybersecurity platform and its $11.48 billion fiscal 2026"
-description: "Palo Alto Networks in plain language: $11.48 billion of revenue in fiscal 2026, firewalls, cloud and AI security, the CyberArk deal, risks and what regular buyers should know."
+description: "Palo Alto Networks in plain language: $11.48 billion of revenue in fiscal 2026, firewalls, cloud and AI security, the CyberArk deal and the risks."
 date: 2026-12-13
 kind: analysis
 ---

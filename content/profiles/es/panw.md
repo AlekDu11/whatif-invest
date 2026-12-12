@@ -1,6 +1,6 @@
 ---
 title: "Palo Alto Networks (PANW): la plataforma de ciberseguridad y sus 11.480 millones de dólares de ingresos en el año fiscal 2026"
-description: "Palo Alto Networks explicada fácil: 11.480 millones de ingresos en el año fiscal 2026, cortafuegos, seguridad en la nube e IA, la compra de CyberArk, riesgos y qué saber."
+description: "Palo Alto Networks explicada fácil: 11.480 millones de ingresos en el año fiscal 2026, cortafuegos, nube e IA, la compra de CyberArk y riesgos."
 date: 2026-12-13
 kind: analysis
 ---
