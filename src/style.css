@@ -1447,3 +1447,14 @@ a.storec .frn{color:var(--muted,#9aa)}a.storec .frn small{font-weight:500;font-s
 .ailg{display:flex;flex-wrap:wrap;gap:14px;margin:8px 0 4px;font-size:13px;color:var(--muted)}.ailg i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
 .aibt{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 @media(max-width:560px){.aif{flex-direction:column}.aif .btn{width:100%}}
+.aihero{max-width:860px;margin:0 auto 8px}.aihero h1{display:flex;align-items:center;gap:10px}.aihero h1 .uic{width:30px;height:30px;color:var(--accent)}
+.aisc.aipage{margin-top:6px;padding:18px}.aisc.aipage .inp{height:50px}.aisc.aipage .inp input{font-size:16px}.aisc.aipage .btn{padding:0 22px;font-size:15px;min-height:50px}
+#aires{max-width:1000px;margin-left:auto;margin-right:auto}
+.ailibh{margin-top:28px}.ailibc h2{font-size:17px;color:var(--muted);margin:16px 0 10px}
+.ailib{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.aiitem{display:flex;flex-direction:column;gap:8px;text-align:left;font:inherit;color:inherit;cursor:pointer;padding:14px 16px;border:1px solid var(--line);transition:border-color .15s,transform .15s}
+.aiitem:hover{border-color:var(--accent);transform:translateY(-2px)}.aiitem:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.aiitem b{font-size:14.5px;line-height:1.35}.aiir{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13.5px;font-weight:600}
+.aiir i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}.aiir em{font-style:normal}.aiitem .spk{width:100%;height:46px}
+.aiitem .aiim{font-size:12.5px;color:var(--muted);line-height:1.4}.aiitem>.muted.small{font-size:12.5px}
+.aif .inp{min-height:48px}
