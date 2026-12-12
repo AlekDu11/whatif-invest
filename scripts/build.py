@@ -63,6 +63,7 @@ from i18n_xc import XC  # noqa: E402
 from i18n_cv import CV, CV_CCY  # noqa: E402
 from i18n_fb import FB  # noqa: E402
 from i18n_sup import SUP  # noqa: E402
+from i18n_scn import SCN  # noqa: E402
 from i18n_sm import SM, SM_LANGS, SM_KINDS  # noqa: E402
 from i18n_al import AL  # noqa: E402
 from i18n_nl import NL  # noqa: E402
@@ -1714,6 +1715,20 @@ def my_block(lang):
     return f'<section class="section myh" id="myh" hidden data-cfg="{esc(json.dumps(cfg, ensure_ascii=False))}"></section>'
 
 
+SPARK_SVG = ('<svg class="uic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" '
+             'stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>')
+
+
+def scn_block(lang):
+    """AI «what if» scenario box (owner 2026-12-12): question → AI turns it into parameters → app.js computes on real monthly closes → AI explains."""
+    t = SCN.get(lang) or SCN['en']
+    cfg = json.dumps(t, ensure_ascii=False).replace("'", '&#39;')
+    chips = ''.join(f'<button type="button" class="aich">{esc(x)}</button>' for x in t['ex'])
+    return (f'<div class="aisc" id="aisc" data-s=\'{cfg}\'><div class="aih">{SPARK_SVG}<b>{esc(t["h"])}</b></div><p class="aisub">{esc(t["sub"])}</p>'
+            f'<form class="aif" id="aif"><div class="inp"><input id="aiq" type="text" maxlength="300" autocomplete="off" placeholder="{esc(t["ph"])}" aria-label="{esc(t["h"])}"></div>'
+            f'<button class="btn" type="submit">{esc(t["go"])}</button></form><div class="aiex">{chips}</div></div>')
+
+
 def home(lang, ver):
     S, w = TR[lang], TR[lang]['w']
     ids = ORDERED
@@ -1740,7 +1755,7 @@ def home(lang, ver):
              ('portfolios', '🧺', BP[lang]['nav']), ('exchanges', '🏦', EX[lang]['nav'])]
     tchips = ''.join(f'<a class="tch" href="{url(lang, k)}"><span>{ic}</span>{esc(lb)}</a>' for k, ic, lb in tools)
     hero = (f'<section class="herox hx2"><div class="hx"><h1>{esc(hm["h1"])}</h1><p class="lead">{esc(hm["lead"])}</p>'
-            f'<div class="pulse">{pulse}</div>{country_chips(lang, limit=8)}</div>'
+            f'<div class="pulse">{pulse}</div>{country_chips(lang, limit=8)}{scn_block(lang)}</div>'
             f'<div class="card qcalc" id="qcalc"><div class="qt qth">{S["home_h1"].format(ten=TEN)}</div>'
             f'<div class="qrow"><label class="f">{w["q_asset"]}<div class="inp"><select id="qa">{qopts}</select></div></label>'
             f'<label class="f">{S["ui"]["amount"]}<div class="inp"><span>$</span><input id="qm" type="number" min="1" value="{AMOUNT}"></div></label></div>'
@@ -1815,7 +1830,7 @@ def home(lang, ver):
              f'{mv("crypto", 1)}{mv("crypto", -1)}{mv("stock", 1)}{mv("stock", -1)}{w_news}</div></section>')
     # owner 2026-11-19: right after the hero comes the main ranking with charts; then today's movers and news; DCA extras (battle, habits,
     # top-DCA cards, poll, «start DCA» banner) left the home page — they live on their own pages
-    body = (hero + my_block(lang) + tg_card(lang, 'home') + f'<section class="section toprank"><div class="tabs" id="tabs"></div>{filt}{top10}</section>'
+    body = (hero + '<section class="section aires" id="aires" hidden></section>' + my_block(lang) + tg_card(lang, 'home') + f'<section class="section toprank"><div class="tabs" id="tabs"></div>{filt}{top10}</section>'
             + today + f'<div class="wgrid3">{w_tr if nws else w_fng}<div class="wstack">{w_mcap}{w_dom}</div>{w_fng if nws else ""}</div>'
             + offer_card(lang, 'home') + poly_block(lang) + nl_block(lang, 'home') + f'{rest}'
             f'<section class="card section faq"><h2>{S["faq"]}</h2><details open><summary>{esc(S["q3"])}</summary><p>{esc(S["a3"])}</p></details></section>')

@@ -1429,3 +1429,21 @@ a.storec .frn{color:var(--muted,#9aa)}a.storec .frn small{font-weight:500;font-s
 .spk.sm.up{color:var(--up)}.spk.sm.dn{color:var(--dn)}
 .spk.sm .a{stroke:none}.spk.sm:not(:has(defs)) .a{fill:currentColor;opacity:.08}
 .pt .spk.sm{height:32px;margin-top:4px}
+/* AI «what if» scenarios (2026-12-12) */
+.aisc{margin-top:16px;padding:16px;border:1px solid var(--line);border-radius:var(--radius,16px);background:var(--card)}
+.aih{display:flex;align-items:center;gap:8px;color:var(--accent)}.aih b{color:var(--text);font:700 16px var(--fh,inherit)}
+.aisub{margin:6px 0 12px;color:var(--muted);font-size:14px}
+.aif{display:flex;gap:8px}.aif .inp{flex:1}.aif .btn{white-space:nowrap}
+.aiex{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.aich{border:1px solid var(--line);background:none;color:var(--text);font:600 12.5px var(--fb);padding:6px 10px;border-radius:999px;cursor:pointer;text-align:left}
+.aich:hover{border-color:var(--accent);color:var(--accent)}.aich:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.aires{margin-top:0}.aicard{padding:18px}
+.aiq2{font:700 18px var(--fh,inherit);margin-bottom:4px}.ait{font-size:13.5px;margin-bottom:12px}
+.aiexp{background:var(--accent-soft);border-radius:12px;padding:12px 14px;margin-bottom:14px;line-height:1.5}.aiexp b{color:var(--accent)}
+.aikp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.aikp>div{border:1px solid var(--line);border-radius:12px;padding:10px 12px}.aikp small{display:block;color:var(--muted);font-size:12.5px;margin-bottom:2px}
+.aikp b{font-size:18px}.aikp em{font-style:normal;font-size:13px;margin-left:4px}
+.aich2{width:100%;height:auto;display:block}.aigl{stroke:var(--line);stroke-width:1}.aigt{fill:var(--muted);font:11px var(--fb)}
+.ailg{display:flex;flex-wrap:wrap;gap:14px;margin:8px 0 4px;font-size:13px;color:var(--muted)}.ailg i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.aibt{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+@media(max-width:560px){.aif{flex-direction:column}.aif .btn{width:100%}}

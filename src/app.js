@@ -2345,3 +2345,77 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const nd=document.getElementById('fngnd'); if(nd){ const to=nd.style.transform; nd.style.transition='none'; nd.style.transform='rotate(-90deg)'; requestAnimationFrame(()=>requestAnimationFrame(()=>{ nd.style.transition='transform 1.2s cubic-bezier(.2,.9,.2,1)'; nd.style.transform=to })) }
 })();
 
+
+/* ---------- AI «what if» scenarios (owner 2026-12-12): question → AI → parameters → computed here on real monthly closes → AI explains.
+   Anonymous: nothing is stored or published. The AI never makes up numbers. ---------- */
+(function(){
+  const box=document.getElementById('aisc'), out=document.getElementById('aires'); if(!box||!out||!window.WIX) return;
+  const X=window.WIX, S=JSON.parse(box.dataset.s||'{}'), q=document.getElementById('aiq'), form=document.getElementById('aif');
+  const WI=window.WI, PAGE=window.PAGE||{}, BASE=PAGE.base||'', E=X.esc;
+  const ym2i=s=>{const [y,m]=s.split('-').map(Number);return y*12+m-1}, i2d=i=>new Date(Math.floor(i/12),i%12,15);
+  const daysIn=i=>new Date(Math.floor(i/12),i%12+1,0).getDate();
+  let DTF; try{ DTF=new Intl.DateTimeFormat((X.T&&X.T.intl)||'en',{month:'short',year:'numeric'}) }catch(e){ DTF=new Intl.DateTimeFormat('en',{month:'short',year:'numeric'}) }
+  const cache={}; const load=id=>cache[id]||(cache[id]=fetch(`${BASE}/assets/p/${id}.json?v=${WI.v}`).then(r=>{ if(!r.ok) throw 0; return r.json() }));
+  const COL=['#3fd19b','#1d7ff2','#f0b53a'];
+  function find(x){ x=String(x||'').toLowerCase().trim(); if(!x) return null; if(X.BYID[x]) return x;
+    const t=X.IDX.filter(a=>a.t&&a.t.toLowerCase()===x).sort((a,b)=>a.o-b.o)[0]; if(t) return t.i;
+    const n=X.IDX.filter(a=>(a.n||'').toLowerCase()===x||(a.ne||'').toLowerCase()===x).sort((a,b)=>a.o-b.o)[0]; return n?n.i:null }
+  const api=body=>fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...body,lang:X.lang})}).then(r=>r.json().then(j=>({s:r.status,j})));
+  function sim(P,pr,from,to,p){ const s0=ym2i(P.start), cl=i=>{ const v=P.p[i-s0]; return i===ym2i(P.end)&&pr?pr:v };
+    let u=0,inv=0,peak=0; const V=[],I=[];
+    for(let i=from;i<=to;i++){ const c=cl(i); if(!(c>0)){ V.push(V.length?V[V.length-1]:0); I.push(inv); continue }
+      let buy=0;
+      if(p.strategy==='lump'){ if(i===from) buy=p.amount }
+      else if(p.strategy==='dip'){ if(!peak) peak=c; if(c<=peak*(1-p.dip/100)){ buy=p.amount; peak=c } if(c>peak) peak=c }
+      else buy=p.amount*(p.freq==='month'?1:p.freq==='week'?daysIn(i)/7:daysIn(i));
+      if(buy){ u+=buy/c; inv+=buy } V.push(u*c); I.push(inv) }
+    let mx=0,dd=0; for(let i=from;i<=to;i++){ const c=cl(i); if(c>mx) mx=c; if(mx&&c>0) dd=Math.max(dd,1-c/mx) }
+    return {V,I,inv,val:u*cl(to),dd} }
+  function even(P,pr,from,to,total){ const n=to-from+1; return sim(P,pr,from,to,{strategy:'dca',freq:'month',amount:total/n}) }
+  const money=v=>X.fmtUsd(v), pct=v=>X.fmtPct(v);
+  function chart(lines,from,to){ const W=Math.max(300,Math.min(1200,(out.clientWidth||640)-36)),H=W<500?200:260,n=to-from+1; let mx=0; lines.forEach(l=>l.v.forEach(v=>{ if(v>mx) mx=v })); mx=mx||1;
+    const px=i=>8+i/(Math.max(1,n-1))*(W-16), py=v=>H-22-v/mx*(H-40);
+    const path=v=>v.map((y,i)=>`${i?'L':'M'}${px(i).toFixed(1)},${py(y).toFixed(1)}`).join('');
+    const grid=[0,.5,1].map(k=>`<line x1="8" x2="${W-8}" y1="${py(mx*k).toFixed(1)}" y2="${py(mx*k).toFixed(1)}" class="aigl"/><text x="${W-8}" y="${(py(mx*k)-4).toFixed(1)}" text-anchor="end" class="aigt">${E(money(mx*k))}</text>`).join('');
+    return `<svg class="aich2" viewBox="0 0 ${W} ${H}" role="img" aria-label="${E(S.h)}">${grid}`+lines.map(l=>`<path d="${path(l.v)}" fill="none" stroke="${l.c}" stroke-width="2.2" ${l.dash?'stroke-dasharray="5 5"':''} stroke-linejoin="round" vector-effect="non-scaling-stroke"/>`).join('')
+      +`<text x="8" y="${H-4}" class="aigt">${E(DTF.format(i2d(from)))}</text><text x="${W-8}" y="${H-4}" text-anchor="end" class="aigt">${E(DTF.format(i2d(to)))}</text></svg>`
+      +`<div class="ailg">`+lines.map(l=>`<span><i style="background:${l.c}${l.dash?';opacity:.6':''}"></i>${E(l.n)}</span>`).join('')+`</div>` }
+  const label=p=>{ const a=Math.round(p.amount).toLocaleString(); if(p.strategy==='lump') return S.lump.replace('{a}',a);
+    if(p.strategy==='dip') return S.dip.replace('{a}',a).replace('{x}',p.dip); return S.dca.replace('{a}',a).replace('{f}',S.f[p.freq==='week'?1:p.freq==='month'?2:0]) };
+  let tok=0;
+  async function run(text){ text=String(text||'').trim(); if(!text) return; const my=++tok; q.value=text;
+    out.hidden=false; out.innerHTML=`<div class="card aicard"><p class="muted">${E(S.think)}</p></div>`;
+    let r; try{ r=await api({m:'scp',q:text}) }catch(e){ r={s:0,j:{}} } if(my!==tok) return;
+    if(r.s===429){ out.innerHTML=`<div class="card aicard"><p>${E(S.lim)}</p></div>`; return }
+    const p=(r.j&&r.j.p)||{}; const ids=[...new Set((p.assets||[]).map(find).filter(Boolean))].slice(0,3);
+    if(!p.ok||!ids.length){ out.innerHTML=`<div class="card aicard"><p>${E(S.err)}</p></div>`; return }
+    p.strategy=['dca','lump','dip'].includes(p.strategy)?p.strategy:'dca'; p.freq=['day','week','month'].includes(p.freq)?p.freq:'day';
+    p.amount=Math.min(1e7,Math.max(1,+p.amount||(p.strategy==='lump'?1000:p.strategy==='dip'?100:10))); p.dip=Math.min(90,Math.max(1,+p.dip||20));
+    let Ps; try{ Ps=await Promise.all(ids.map(load)) }catch(e){ out.innerHTML=`<div class="card aicard"><p>${E(S.nodata)}</p></div>`; return } if(my!==tok) return;
+    const end=Math.min(...Ps.map(P=>ym2i(P.end))), first=Math.max(...Ps.map(P=>ym2i(P.start)));
+    let from, to=end; const yrs=Math.min(40,Math.max(0.5,+p.years||0));
+    if(p.start&&/^\d{4}-\d{2}$/.test(p.start)){ from=ym2i(p.start); if(p.years) to=Math.min(end,from+Math.round(yrs*12)-1) } else from=end-Math.round((yrs||5)*12)+1;
+    from=Math.max(from,first); if(to-from<1){ out.innerHTML=`<div class="card aicard"><p>${E(S.nodata)}</p></div>`; return }
+    const res=ids.map((id,k)=>({id,a:X.BYID[id],...sim(Ps[k],X.BYID[id].pr,from,to,p)}));
+    const one=res[0], lines=[], boxes=[];
+    if(res.length===1){ lines.push({n:`${X.nm(one.a)} · ${label(p)}`,v:one.V,c:COL[0]});
+      if(p.strategy!=='dca'&&one.inv>0){ const b=even(Ps[0],one.a.pr,from,to,one.inv); one.base=b; lines.push({n:S.base,v:b.V,c:COL[1]}) } else lines.push({n:S.put,v:one.I,c:'#8fa5a0',dash:1});
+      boxes.push([S.inv,money(one.inv)],[S.now,`${money(one.val)} <em class="${X.cls(one.val/one.inv-1)}">${pct(one.inv?one.val/one.inv-1:null)}</em>`],[S.dd,`<span class="bad">−${(one.dd*100).toFixed(0)}%</span>`]) }
+    else { res.forEach((x,k)=>lines.push({n:X.nm(x.a),v:x.V,c:COL[k]})); boxes.push([S.inv,money(one.inv)]);
+      res.forEach(x=>boxes.push([X.nm(x.a),`${money(x.val)} <em class="${X.cls(x.val/x.inv-1)}">${pct(x.inv?x.val/x.inv-1:null)}</em>`])) }
+    if(!one.inv){ out.innerHTML=`<div class="card aicard"><p>${E(S.err)}</p></div>`; return }
+    out.innerHTML=`<div class="card aicard"><div class="aiq2">“${E(text)}”</div><div class="ait muted">${E(label(p))} · ${E(DTF.format(i2d(from)))} – ${E(DTF.format(i2d(to)))}</div>
+      <div class="aiexp"><b>${E(S.ai)}:</b> <span id="aiexp">…</span></div>
+      <div class="aikp">${boxes.map(b=>`<div><small>${E(b[0])}</small><b>${b[1]}</b></div>`).join('')}</div>${chart(lines,from,to)}
+      <p class="muted small">${E(S.asm)} ${E(S.disc)}</p><div class="aibt"><button type="button" class="btn ghost" data-k="chg">${E(S.chg)}</button><button type="button" class="btn" data-k="sh">${E(S.share)}</button></div></div>`;
+    out.querySelector('[data-k=chg]').onclick=()=>{ box.scrollIntoView({behavior:'smooth',block:'center'}); q.focus(); q.select() };
+    out.querySelector('[data-k=sh]').onclick=async e=>{ const u=`${location.origin}${location.pathname}?sc=${encodeURIComponent(text)}#aisc`;
+      try{ if(navigator.share){ await navigator.share({title:S.h,text,url:u}); return } await navigator.clipboard.writeText(u); e.target.textContent=S.copied }catch(err){} };
+    out.scrollIntoView({behavior:'smooth',block:'start'});
+    const data={period:`${i2d(from).toISOString().slice(0,7)} to ${i2d(to).toISOString().slice(0,7)}`,plan:label(p),assets:res.map(x=>({name:X.nm(x.a),invested:Math.round(x.inv),worth_now:Math.round(x.val),
+      return_pct:+((x.val/x.inv-1)*100).toFixed(1),biggest_price_fall_pct:+(x.dd*100).toFixed(0)})),...(one.base?{same_money_evenly_each_month:{worth_now:Math.round(one.base.val),return_pct:+((one.base.val/one.base.inv-1)*100).toFixed(1)}}:{})};
+    try{ const e=await api({m:'sce',q:text,ctx:JSON.stringify(data)}); if(my!==tok) return; const el=document.getElementById('aiexp'); if(el) el.textContent=(e.j&&e.j.a)||'' }catch(err){ const el=document.getElementById('aiexp'); if(el) el.parentNode.remove() } }
+  form.addEventListener('submit',e=>{ e.preventDefault(); run(q.value) });
+  box.querySelectorAll('.aich').forEach(b=>b.onclick=()=>run(b.textContent));
+  const sc=new URLSearchParams(location.search).get('sc'); if(sc) run(sc.slice(0,300));
+})();
