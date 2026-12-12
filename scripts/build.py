@@ -102,7 +102,7 @@ OG_LANGS = {f[:-4] for f in os.listdir(os.path.join(ROOT, 'src', 'og')) if f.end
 END = UPDATED[:7]
 END_DAY = int(UPDATED[8:10])
 PIN_ORDER = {a['id']: k for k, a in enumerate(pinned)}
-RESERVED = set(ORDER) | {'assets', 'blog', 'compare', 'crypto', 'stocks', 'etfs', 'metals', 'converter', 'calendar', 'heatmap', 'news', 'bubbles', 'screener', 'habits', 'millionaire', 'compound-interest', 'inflation', 'ath', 'bitcoin-halving', 'exchanges', 'ai', 'me', 'memes', 'stocks-ukraine', 'stocks-poland', 'stocks-germany', 'world-assets', 'guide', 'commodities', 'widgets', 'embed', 'dividends', 'average-price', 'ovdp', 'largest-companies', 'crypto-exchanges', 'partners', 'buy-stocks-ukraine', 'calculators', 'investors', 'watchlist', 'read', 'deposits-ukraine', 'bonuses', 'taxes', 'trading', 'market-cap-of', 'fear-and-greed'}
+RESERVED = set(ORDER) | {'assets', 'blog', 'compare', 'crypto', 'stocks', 'etfs', 'metals', 'converter', 'calendar', 'heatmap', 'news', 'bubbles', 'screener', 'habits', 'millionaire', 'compound-interest', 'inflation', 'ath', 'bitcoin-halving', 'exchanges', 'ai', 'me', 'memes', 'stocks-ukraine', 'stocks-poland', 'stocks-germany', 'world-assets', 'guide', 'commodities', 'widgets', 'embed', 'dividends', 'average-price', 'ovdp', 'largest-companies', 'crypto-exchanges', 'partners', 'buy-stocks-ukraine', 'calculators', 'investors', 'watchlist', 'read', 'deposits-ukraine', 'bonuses', 'taxes', 'trading', 'market-cap-of', 'fear-and-greed', 'scenarios'}
 RESERVED |= {v[0] for v in MKTS.values()} | {'learn', 'earnings-calendar', 'world-assets', 'activities', 'editorial-policy', 'about', 'portfolios', 'privacy', 'terms', 'categories'}
 # asset ids that clash with a language folder or a section get a suffix (ko -> ko-stock, fil -> fil-crypto)
 _END_I0 = (lambda s: int(s[:4]) * 12 + int(s[5:7]) - 1)(market['updated'][:7])
@@ -286,7 +286,7 @@ def has_page(lang, aid):
         return True
     if aid in ('ai', 'me', 'memes', 'world-assets', 'activities', 'portfolios', 'largest-companies', 'calculators', 'memes/token') or (aid or '').startswith(('portfolios/', 'largest-companies/')):
         return True
-    if aid in ('trading', 'trading/hyperliquid', 'trading/hyperliquid/trader', 'market-cap-of', 'fear-and-greed'):
+    if aid in ('trading', 'trading/hyperliquid', 'trading/hyperliquid/trader', 'market-cap-of', 'fear-and-greed', 'scenarios'):
         return True
     if (aid or '').startswith('market-cap-of/'):
         return lang in MCO_LANGS
@@ -1719,15 +1719,46 @@ SPARK_SVG = ('<svg class="uic" width="18" height="18" viewBox="0 0 24 24" fill="
              'stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>')
 
 
-def scn_block(lang):
-    """AI «what if» scenario box (owner 2026-12-12): question → AI turns it into parameters → app.js computes on real monthly closes → AI explains."""
+# Ready-made scenarios on /scenarios/ (computed in the browser on real monthly closes, no AI needed to show them)
+SCN_LIB = [
+    (0, dict(assets=['btc'], strategy='dip', amount=100, dip=20, start='2018-01')),
+    (0, dict(assets=['eth'], strategy='lump', amount=1000, start='2021-11')),
+    (0, dict(assets=['btc', 'eth', 'sol'], strategy='dca', amount=10, freq='day', years=3)),
+    (1, dict(assets=['nvda', 'spy'], strategy='dca', amount=10, freq='day', years=5)),
+    (1, dict(assets=['aapl', 'msft', 'goog'], strategy='dca', amount=10, freq='day', years=10)),
+    (1, dict(assets=['tsla'], strategy='lump', amount=1000, start='2021-11')),
+    (2, dict(assets=['gold', 'spy'], strategy='dca', amount=10, freq='day', years=10)),
+    (2, dict(assets=['gold', 'silver'], strategy='dca', amount=50, freq='week', years=10)),
+    (3, dict(assets=['btc', 'gold'], strategy='dca', amount=10, freq='day', years=5)),
+    (3, dict(assets=['spy'], strategy='dip', amount=500, dip=10, start='2008-01')),
+]
+
+
+def scn_block(lang, page=False):
+    """AI «what if» scenario box (owner 2026-12-12). On the home page it sends the question to /scenarios/ (owner: the answer opens there,
+    not under the hero); on /scenarios/ it computes: question → AI parameters → app.js on real monthly closes → AI explains."""
     t = SCN.get(lang) or SCN['en']
     cfg = json.dumps(t, ensure_ascii=False).replace("'", '&#39;')
     chips = ''.join(f'<button type="button" class="aich">{esc(x)}</button>' for x in t['ex'])
-    return (f'<div class="aisc" id="aisc" data-s=\'{cfg}\'><div class="aih">{SPARK_SVG}<b>{esc(t["h"])}</b></div><p class="aisub">{esc(t["sub"])}</p>'
+    go = '' if page else f' data-go="{url(lang, "scenarios")}"'
+    head = '' if page else f'<div class="aih">{SPARK_SVG}<b>{esc(t["h"])}</b></div><p class="aisub">{esc(t["sub"])}</p>'
+    return (f'<div class="aisc{" aipage" if page else ""}" id="aisc"{go} data-s=\'{cfg}\'>{head}'
             f'<form class="aif" id="aif"><div class="inp"><input id="aiq" type="text" maxlength="300" autocomplete="off" placeholder="{esc(t["ph"])}" aria-label="{esc(t["h"])}"></div>'
             f'<button class="btn" type="submit">{esc(t["go"])}</button></form><div class="aiex">{chips}</div></div>')
 
+
+def scenarios_page(lang, ver):
+    t = SCN.get(lang) or SCN['en']
+    lib = [dict(c=c, **{k: v for k, v in p.items()}) for c, p in SCN_LIB if all(a in A for a in p['assets'])]
+    libj = json.dumps(lib, separators=(',', ':'))
+    cats = ''.join(f'<section class="section ailibc" data-c="{i}"><h2>{esc(n)}</h2><div class="ailib"></div></section>' for i, n in enumerate(t['cat']))
+    body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(t["h"])}</nav>'
+            f'<div class="aihero"><h1>{SPARK_SVG}{esc(t["h"])}</h1><p class="lead">{esc(t["sub"])}</p>{scn_block(lang, page=True)}</div>'
+            f'<section class="section aires" id="aires" hidden></section>'
+            f'<h2 class="ailibh">{esc(t["lib"])}</h2>{cats}<script type="application/json" id="ailibd">{libj}</script>'
+            f'<p class="muted small">{esc(t["asm"])} {esc(t["disc"])}</p>')
+    # new page type: starts noindex (LESSONS LEARNED rule 1) — opens to Google once the library has written content
+    return noidx(shell(lang, 'scenarios', f'{t["h"]} — {t["sub"]}', t['sub'], body, {}, ver))
 
 def home(lang, ver):
     S, w = TR[lang], TR[lang]['w']
@@ -1830,7 +1861,7 @@ def home(lang, ver):
              f'{mv("crypto", 1)}{mv("crypto", -1)}{mv("stock", 1)}{mv("stock", -1)}{w_news}</div></section>')
     # owner 2026-11-19: right after the hero comes the main ranking with charts; then today's movers and news; DCA extras (battle, habits,
     # top-DCA cards, poll, «start DCA» banner) left the home page — they live on their own pages
-    body = (hero + '<section class="section aires" id="aires" hidden></section>' + my_block(lang) + tg_card(lang, 'home') + f'<section class="section toprank"><div class="tabs" id="tabs"></div>{filt}{top10}</section>'
+    body = (hero + my_block(lang) + tg_card(lang, 'home') + f'<section class="section toprank"><div class="tabs" id="tabs"></div>{filt}{top10}</section>'
             + today + f'<div class="wgrid3">{w_tr if nws else w_fng}<div class="wstack">{w_mcap}{w_dom}</div>{w_fng if nws else ""}</div>'
             + offer_card(lang, 'home') + poly_block(lang) + nl_block(lang, 'home') + f'{rest}'
             f'<section class="card section faq"><h2>{S["faq"]}</h2><details open><summary>{esc(S["q3"])}</summary><p>{esc(S["a3"])}</p></details></section>')
@@ -6610,6 +6641,7 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
         write(pre + 'market-cap-of/index.html', mco_hub(lang, ver))
         extra_pages.append('market-cap-of')
         write(pre + 'fear-and-greed/index.html', fng_page(lang, ver))
+        write(pre + 'scenarios/index.html', scenarios_page(lang, ver))   # noindex for now → not in extra_pages (sitemap)
         extra_pages.append('fear-and-greed')
         if lang in MCO_LANGS:
             for x, y in MCO_PAIRS:
