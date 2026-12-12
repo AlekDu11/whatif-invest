@@ -2376,6 +2376,28 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     return {V,I,inv,val:u*cl(to),dd} }
   function even(P,pr,from,to,total){ const n=to-from+1; return sim(P,pr,from,to,{strategy:'dca',freq:'month',amount:total/n}) }
   const money=v=>X.fmtUsd(v), pct=v=>X.fmtPct(v);
+  // Local parser (2026-12-12): simple questions are understood here, instantly, without the AI (the AI is busy/rate-limited at times).
+  const AL={btc:'bitcoin|биткоин|біткоїн|біткоін|біткойн|биткойн|比特币|btc',eth:'ethereum|ether|эфир|ефір|ефіріум|эфириум|以太坊|eth',sol:'solana|солана|sol',xrp:'xrp|ripple|рипл',doge:'dogecoin|доге|狗狗币|doge',bnb:'bnb',ada:'cardano|кардано|ada',
+    spy:'s&p\\s?500|s&p|sp\\s?500|с&п\\s?500|сп\\s?500|标普500|标普|spy',qqq:'nasdaq|насдак|纳斯达克|qqq',dia:'dow jones|доу|道琼斯|dia',gold:'gold|золото|золота|золоті|oro|黄金|金',silver:'silver|срібло|срібла|серебро|plata|白银|银',
+    nvda:'nvidia|нвидиа|нвідіа|нвідія|英伟达|nvda',aapl:'apple|эппл|епл|苹果|aapl',msft:'microsoft|майкрософт|微软|msft',tsla:'tesla|тесла|特斯拉|tsla',amzn:'amazon|амазон|亚马逊|amzn',goog:'alphabet|google|гугл|谷歌|goog|googl',meta:'meta|facebook|фейсбук|meta',mstr:'microstrategy|mstr'};
+  const ESC=t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+  function local(text){ const s=' '+String(text).toLowerCase().replace(/[«»"“”?!;]/g,' ').replace(/,(?!\d)/g,' ')+' ', B='(^|[^a-zа-яіїєґё0-9])', A2='(?=[^a-zа-яіїєґё0-9]|$)';
+    const hits=[]; const add=(id,i)=>{ if(X.BYID[id]&&!hits.some(h=>h.id===id)) hits.push({id,i}) };
+    for(const id in AL){ const m=new RegExp(B+'('+AL[id]+')'+A2).exec(s)||(/[一-鿿]/.test(AL[id])?new RegExp('('+AL[id].split('|').filter(w=>/[一-鿿]/.test(w)).join('|')+')').exec(s):null); if(m) add(id,m.index) }
+    String(text).split(/[^A-Za-z0-9.&-]+/).forEach(w=>{ if(w.length<2||w.length>6||w!==w.toUpperCase()||!/[A-Z]/.test(w)) return; w=w.toLowerCase(); const a=X.IDX.find(x=>x.t&&x.t.toLowerCase()===w&&(x.o||9999)<600); if(a) add(a.i,s.indexOf(w)) });
+    X.IDX.filter(a=>(a.o||9999)<300).forEach(a=>[a.n,a.ne].forEach(n=>{ n=(n||'').toLowerCase(); if(n.length>=4&&new RegExp(B+ESC(n)+A2).test(s)) add(a.i,s.indexOf(n)) }));
+    if(!hits.length) return null;
+    const p={ok:true,assets:hits.sort((a,b)=>a.i-b.i).map(h=>h.id).slice(0,3),strategy:'dca',freq:'day',amount:null,start:null,years:null,dip:null};
+    const NUM='(\\d{1,3}(?:[ \\u00a0.,]\\d{3})+(?:[.,]\\d{1,2})?|\\d+(?:[.,]\\d{1,2})?)';
+    const am=new RegExp('[$€]\\s?'+NUM+'\\s*(k|к|тис)?(?![\\d])').exec(s)||new RegExp(NUM+'\\s*(k|к|тис)?\\s*(\\$|usd|дол|бакс|dollar|€|美元|евро|євро)').exec(s);
+    if(am){ let v=+am[1].replace(/[  ]/g,'').replace(/[.,](?=\d{3}(\D|$))/g,'').replace(',','.'); if(am[2]) v*=1000; if(v>0&&!(v>=1980&&v<=2030&&!/[$€]/.test(am[0]))) p.amount=v }
+    if(/тижд|тижн|недел|week|semana|每周|每星期/.test(s)) p.freq='week'; else if(/місяц|місячн|месяц|месяч|month|mes\b|mensual|每月/.test(s)) p.freq='month';
+    const dp=/(\d{1,2})\s*%/.exec(s); if(dp&&/падін|паден|просад|dip|drop|fall|caíd|caid|跌|下跌|回调/.test(s)){ p.strategy='dip'; p.dip=+dp[1] }
+    else if(/одразу|відразу|сразу|разом|once|one-time|lump|de una vez|una vez|一次|一次性/.test(s)||(p.amount>=500&&!/день|щодня|ежеднев|day|daily|día|diario|每天|每日|тижд|тижн|недел|week|semana|місяц|месяц|месяч|month|mes/.test(s))) p.strategy='lump';
+    const yr=/(?:^|[^\d])(\d{1,2})\s*(рок|рік|лет|год|year|yr|año|anos|年)/.exec(s); if(yr) p.years=+yr[1];
+    const st=/(?:^|\D)((?:19[89]|20[0-2])\d)(?!\d)/.exec(s); if(st&&!(yr&&st[1]===yr[1])) p.start=st[1]+'-01';
+    if(p.start&&!/за\s*\d|for\s*\d|over\s*\d|durante|\d+\s*(рок|рік|лет|year|año)/.test(s)) p.years=null;
+    if(!p.start&&!p.years) p.years=5; return p }
   function norm(p){ p=Object.assign({},p); p.strategy=['dca','lump','dip'].includes(p.strategy)?p.strategy:'dca'; p.freq=['day','week','month'].includes(p.freq)?p.freq:'day';
     p.amount=Math.min(1e7,Math.max(1,+p.amount||(p.strategy==='lump'?1000:p.strategy==='dip'?100:10))); p.dip=Math.min(90,Math.max(1,+p.dip||20)); return p }
   async function compute(p,ids){ const Ps=await Promise.all(ids.map(load));
@@ -2401,8 +2423,10 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   async function run(text,preset){ text=String(text||'').trim(); if(!text) return; const my=++tok; if(!preset) q.value=text;
     out.hidden=false; out.innerHTML=`<div class="card aicard"><p class="muted">${E(S.think)}</p></div>`; out.scrollIntoView({behavior:'smooth',block:'start'});
     let p=preset;
-    if(!p){ let r; try{ r=await api({m:'scp',q:text}) }catch(e){ r={s:0,j:{}} } if(my!==tok) return;
-      if(r.s===429) return msg(S.lim); p=(r.j&&r.j.p)||{}; if(!p.ok) return msg(S.err) }
+    // simple questions: local parser first (instant); «peak»-type or unknown wording → AI; AI down → local result if any
+    if(!p){ const L0=local(text); if(L0&&!/пік|пик|peak|máximo|maximo|高点|最高|вершин|хай/.test(text.toLowerCase())) p=L0;
+      else { let r; try{ r=await api({m:'scp',q:text}) }catch(e){ r={s:0,j:{}} } if(my!==tok) return;
+        const ap=(r.j&&r.j.p)||{}; if(ap.ok&&(ap.assets||[]).some(a=>find(a))) p=ap; else if(L0) p=L0; else return msg(r.s===429?S.lim:S.err) } }
     p=norm(p); const ids=[...new Set((p.assets||[]).map(find).filter(Boolean))].slice(0,3); if(!ids.length) return msg(S.err);
     let R; try{ R=await compute(p,ids) }catch(e){ R=null } if(my!==tok) return; if(!R) return msg(S.nodata);
     const {res,from,to}=R, one=res[0], lines=[], boxes=[]; if(!one.inv) return msg(S.err);
