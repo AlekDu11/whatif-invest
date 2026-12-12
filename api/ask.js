@@ -108,7 +108,7 @@ module.exports = async (req, res) => {
       const g = await fetch('https://api.groq.com/openai/v1/chat/completions', {
         method: 'POST', signal: ctl.signal,
         headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ model: model.trim(), messages, temperature: scp ? 0 : 0.4, max_tokens: scp ? 200 : sce ? 300 : 700, ...(scp ? { response_format: { type: 'json_object' } } : {}) }),
+        body: JSON.stringify({ model: model.trim(), messages, temperature: scp ? 0 : 0.4, max_tokens: scp ? 400 : sce ? 900 : 700, ...(scp ? { response_format: { type: 'json_object' } } : {}) }),
       });
       clearTimeout(tm);
       if (!g.ok) continue;   // rate-limited / model retired -> next model
