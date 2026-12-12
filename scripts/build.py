@@ -971,7 +971,7 @@ def shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
 <nav class="mnav">{mnav}</nav>{msheet}
 <main class="wrap">
 {body}
-<div class="sharebar" data-l="{esc(SHARE[lang])}"></div>{footer_cols(lang)}<footer><span>{BRAND} · {S['sources']} · <a href="{url(lang if lang in ABOUT else 'en', 'about')}">{NW[lang]['about']}</a> · <a href="{pol_url(lang)}">{ACT[lang]['pol']}</a></span><span>{S['disclaimer']}</span></footer>
+<div class="sharebar" data-l="{esc(SHARE[lang])}"></div>{gfav(lang, 'gfavf')}{footer_cols(lang)}<footer><span>{BRAND} · {S['sources']} · <a href="{url(lang if lang in ABOUT else 'en', 'about')}">{NW[lang]['about']}</a> · <a href="{pol_url(lang)}">{ACT[lang]['pol']}</a></span><span>{S['disclaimer']}</span></footer>
 <nav class="langs">{' · '.join(f'<a href="{url(lg, p) if has_page(lg, p) else url(lg)}" hreflang="{TR[lg]["loc"]}">{esc(TR[lg]["name"])}</a>' for lg in ORDER)}</nav>
 </main>
 {ai_widget(lang, cfg)}
@@ -2079,7 +2079,7 @@ def side_block(lang, aid):
     head = f'<div class="sideh">{icon(a, True)}<div><h2>{esc(nm(a, lang))} <span class="muted">{esc(a["tk"])}</span></h2>' + (f'<span class="badge">#{a["rank"]}</span>' if a.get('rank') else '') + '</div></div>'
     return (f'<aside class="card side">{head}{body}'
             f'<button class="smore" type="button" data-less="{esc(t["less"])}" hidden>{esc(t["more"])}</button>{viz}'
-            + (f'<div class="srows">{"".join(rows)}</div>' if rows else '') + (f'<div class="ilinks">{lk}</div>' if lk else '') + '</aside>')
+            + (f'<div class="srows">{"".join(rows)}</div>' if rows else '') + (f'<div class="ilinks">{lk}</div>' if lk else '') + gfav(lang) + '</aside>')
 
 
 def long_block(lang, aid):
@@ -4921,6 +4921,11 @@ def track_block(lang, ids):
 GFAV_LANG = {'zh': 'zh-CN', 'fil': 'tl'}
 
 
+def gfav(lang, cls=''):
+    """Google «Add to favorites» (Preferred Sources) button (owner 2026-12-13: «as many places as possible»): footer of every page, asset About card, «Track it» block. Google translates the label; app.js loads the script lazily."""
+    return f'<div class="gfav {cls}" google-favorites-btn data-lang="{GFAV_LANG.get(lang, lang)}"></div>'
+
+
 def _track_block(lang, ids):
     """«Track it on WhatIfStack» under news and articles: star + add-to-portfolio per asset, links to the watchlist, portfolio and Telegram (owner 2026-11-20)."""
     k, q = TRK[lang], PF2[lang]
@@ -4932,7 +4937,7 @@ def _track_block(lang, ids):
             f'<div class="trkb"><a class="btn" href="{url(lang, "watchlist")}">★ {esc(q["wl"])}</a><a class="btn ghost" href="{url(lang, "me")}">💼 {esc(q["nav_pf"])}</a>'
             f'<a class="btn ghost" href="https://t.me/WhatIfStack" target="_blank" rel="noopener">✈️ {esc(k["tg"])}</a></div>'
             # owner 2026-12-13: Google «Add to favorites» (Preferred Sources) button, Google translates it itself; script loaded lazily by app.js
-            f'<div class="gfav" google-favorites-btn data-lang="{GFAV_LANG.get(lang, lang)}"></div></section>')
+            f'{gfav(lang)}</section>')
 
 
 def news_page(lang, ver):
