@@ -1,7 +1,7 @@
 ---
 title: "Acciones de Visa (V): la mayor red de tarjetas del mundo y sus 45.900 millones de ingresos en el año fiscal 2026"
 description: "Visa explicada fácil: 45.900 M$ de ingresos en el año fiscal 2026, 281.000 millones de pagos al año, cómo gana con cada uno, rivales, riesgos y consejos."
-date: 2026-11-26
+date: 2026-12-12
 kind: analysis
 ---
 **Visa** es la mayor red de pagos con tarjeta del mundo. Cuando acercas una tarjeta o un móvil Visa, su sistema VisaNet comprueba el pago y lo mueve entre tu banco y el de la tienda en una fracción de segundo. Visa no presta dinero ni emite tarjetas —eso lo hacen los bancos—: cobra una pequeña comisión por cada pago. Con sede en San Francisco, ingresó 45.900 millones de dólares y ganó unos 23.500 millones en el año fiscal cerrado el 30 de septiembre de 2026.

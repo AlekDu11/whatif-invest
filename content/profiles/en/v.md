@@ -1,7 +1,7 @@
 ---
 title: "Visa (V) stock: the world's biggest card network and its $45.9 billion revenue in fiscal 2026"
 description: "Visa in plain language: $45.9 billion revenue in fiscal 2026, 281 billion payments a year, how it earns a slice of each one, rivals and risks."
-date: 2026-11-26
+date: 2026-12-12
 kind: analysis
 ---
 **Visa** is the world's largest card payment network. When you tap a Visa card or phone, its VisaNet system checks the payment and moves it between your bank and the shop's bank in a fraction of a second. Visa does not lend money or issue cards itself — banks do — it earns a small fee on each payment. Based in San Francisco, it had $45.9 billion of revenue and about $23.5 billion of profit in the fiscal year to 30 September 2026.
