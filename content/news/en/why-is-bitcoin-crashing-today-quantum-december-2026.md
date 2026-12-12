@@ -2,10 +2,12 @@
 title: Why is bitcoin crashing today? BTC hits $40,800 on quantum fears and an OpenAI rumour
 description: Why is bitcoin crashing today? BTC fell to about $40,800 on December 4–5, its lowest since January 2024, on quantum fears and a denied OpenAI rumour.
 date: 2026-12-03 12:20
-updated: 2026-12-09 06:40
+updated: 2026-12-12 15:15
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update December 12, 15:15 UTC:** bitcoin is fighting to avoid a record losing streak. It traded near $48,000 on Saturday afternoon UTC, about 5% higher than 24 hours earlier and well above Friday's low near $45,600; the week's high was about $51,100 on Wednesday, before the Fed. Bitcoin has fallen nine weeks in a row, about 46% since early October — equal to the longest streak on record (nine weeks to May 2022, when it lost about 37%). A weekly close below about $46,500 at midnight UTC on Sunday would make it ten, a new record, per CoinDesk. On Wednesday the Fed raised rates to 4–4.25% and signalled more hikes in 2027 ([did the Fed raise rates?]({lang}/news/fed-raises-rates-december-2026-more-hikes-2027/)). US spot bitcoin ETFs lost a net $197 million on Friday, led by Fidelity's FBTC (about −$121 million) and BlackRock's IBIT (about −$76 million), per SoSoValue. GameStop said it sold all its bitcoin — about 3,858 BTC for $328.7 million — in the quarter to October 31. Ledger owners with Taproot (bc1p) addresses should read [is my Ledger safe?]({lang}/news/ledger-taproot-flaw-move-bitcoin-december-2026/). The Fear & Greed index is about 7 out of 100, «extreme fear» ([Fear & Greed page]({lang}/fear-and-greed/)). Next: US producer prices on December 16 and the ECB decision on December 17.
+
 **Update December 9, 06:40 UTC:** money is flowing back into the US bitcoin funds. Spot bitcoin ETFs took in a net $418 million on Tuesday after $214 million on Monday — about $632 million in two days, after the second-largest weekly outflow on record (SoSoValue, via crypto.news). The price has barely moved: bitcoin traded near $47,500 early on Wednesday UTC, about where it was 24 hours earlier. Today at 19:00 UTC the Fed announces its rate decision; Polymarket puts the chance of a 0.25-point hike at about 98% ([will the Fed raise rates?]({lang}/news/will-the-fed-raise-rates-december-2026/)). US November inflation follows on Thursday.
 
 **Update December 8, 15:30 UTC:** bitcoin has been stuck in a narrow range before the Fed. It moved between about $46,000 and $48,500 on Monday and Tuesday and traded near $47,500 on Tuesday afternoon UTC. US spot bitcoin ETFs took in a net $214 million on Monday, their first inflow after three days of outflows — but almost all of it went into Fidelity's FBTC (about +$340 million), while BlackRock's IBIT still lost about $120 million (Farside Investors). In the week to Friday the funds lost about $1.8 billion, the second-largest weekly outflow on record, and their total assets shrank by about 21% to roughly $56 billion, the lowest since October 2024 (SoSoValue, via Cointelegraph). The Fear & Greed index reads about 7 out of 100, still «extreme fear». Strategy, the biggest corporate holder, is now more than $20 billion below what it paid for its coins — read [why MSTR stock is down]({lang}/news/why-is-mstr-stock-down-december-2026/). Next: the Fed's rate decision on Wednesday, December 9, at 19:00 UTC, where a hike of 0.25 percentage points is largely expected ([will the Fed raise rates?]({lang}/news/will-the-fed-raise-rates-december-2026/)), and US November inflation on Thursday.
@@ -54,6 +56,10 @@ Someone who put $10 a day into bitcoin for 5 years has invested {{dcainv:5}} and
 
 ## Sources
 
+- [CoinDesk — Bitcoin is close to setting a record 10th straight weekly loss](https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto)
+- [Live Bitcoin News — Fidelity FBTC leads $197.2M bitcoin ETF outflow on December 11](https://www.livebitcoinnews.com/us-spot-bitcoin-etfs-197-2m-outflow-fbtc/)
+- [CryptoTicker — Bitcoin price: nine losing weeks before the weekly close](https://cryptoticker.io/en/bitcoin-nine-losing-weeks-weekly-close-47500/)
+- [CoinCentral — Weekly recap: historic losing streak, GameStop dumps BTC](https://coincentral.com/weekly-recap-bitcoin-faces-historic-losing-streak-gamestop-dumps-btc-and-quantum-fears-intensify/)
 - [Cointelegraph — Bitcoin ETF assets hit a two-year low amid quantum fears](https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears)
 - [Live Bitcoin News — US spot bitcoin ETFs take in $214M as FBTC covers IBIT exits (Farside data)](https://www.livebitcoinnews.com/us-spot-bitcoin-etfs-214m-inflows-fbtc/)
 - [KuCoin — Crypto daily market report, December 8](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026?lang=en_US)

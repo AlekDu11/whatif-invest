@@ -2,10 +2,12 @@
 title: 比特币今天为什么暴跌？量子恐慌叠加OpenAI传闻，BTC跌至40800美元
 description: 比特币今天为什么暴跌？12月4日至5日，在量子恐慌和已被否认的OpenAI传闻冲击下，BTC跌至约40800美元，创2024年1月以来新低。
 date: 2026-12-03 12:20
-updated: 2026-12-09 06:40
+updated: 2026-12-12 15:15
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**更新 12月12日 15:15 UTC：** 比特币正努力避免创下最长连跌纪录。周六下午（UTC）比特币报约48000美元，比24小时前上涨约5%，明显高于周五约45600美元的低点；本周高点约51100美元，出现在周三美联储决议之前。比特币已连续九周下跌，自10月初以来累计跌约46%，追平历史最长连跌纪录（截至2022年5月的九周，当时跌约37%）。据CoinDesk，如果周日UTC午夜周线收盘低于约46500美元，连跌将达到十周，创下新纪录。美联储周三将利率上调至4%–4.25%，并暗示2027年还会继续加息（[美联储加息了吗？]({lang}/news/fed-raises-rates-december-2026-more-hikes-2027/)）。据SoSoValue，美国比特币现货ETF周五净流出1.97亿美元，主要来自富达的FBTC（约−1.21亿美元）和贝莱德的IBIT（约−7600万美元）。GameStop表示，在截至10月31日的季度里已卖出全部比特币——约3858枚BTC，套现3.287亿美元。使用Taproot（bc1p）地址的Ledger用户请阅读[我的Ledger安全吗？]({lang}/news/ledger-taproot-flaw-move-bitcoin-december-2026/)。恐惧与贪婪指数约为7（满分100），处于“极度恐惧”（[恐惧与贪婪指数页面]({lang}/fear-and-greed/)）。接下来：12月16日美国生产者价格指数，12月17日欧洲央行利率决议。
+
 **更新 12月9日 06:40 UTC：** 资金正回流美国比特币基金。比特币现货ETF周二净流入4.18亿美元，周一为2.14亿美元，两天合计约6.32亿美元；此前一周刚经历了史上第二大单周流出（SoSoValue，经crypto.news）。价格几乎未动：周三早间（UTC）比特币约为47,500美元，与24小时前基本持平。美联储将于今天19:00 UTC公布利率决议，Polymarket给出的加息0.25个百分点概率约为98%（[美联储会加息吗？]({lang}/news/will-the-fed-raise-rates-december-2026/)）。周四将公布美国11月通胀数据。
 
 **更新 12月8日 15:30 UTC：** 在美联储决议前，比特币困在狭窄区间内。周一和周二，它在约46,000至48,500美元之间波动，周二下午（UTC）约为47,500美元。美国现货比特币ETF周一净流入2.14亿美元，是连续三天流出后的首次流入，但几乎全部流向富达的FBTC（约+3.4亿美元），贝莱德的IBIT仍流出约1.2亿美元（Farside Investors）。截至周五的一周，这些基金流出约18亿美元，为有记录以来第二大单周流出；总资产缩水约21%，至约560亿美元，为2024年10月以来最低（SoSoValue，据Cointelegraph）。恐惧与贪婪指数约为7（满分100），仍处于「极度恐惧」。最大的企业持有者Strategy目前账面亏损已超过200亿美元——阅读[MSTR股票为何下跌]({lang}/news/why-is-mstr-stock-down-december-2026/)。接下来：美联储将于12月9日（周三）19:00 UTC公布利率决议，市场普遍预计加息0.25个百分点（[美联储会加息吗？]({lang}/news/will-the-fed-raise-rates-december-2026/)），周四公布美国11月通胀数据。
@@ -53,6 +55,10 @@ assets: btc, eth
 5年来每天定投10美元比特币的人，共投入{{dcainv:5}}，现在持有{{dca:btc:5}}（{{dcaroi:btc:5}}）。这样的日子会拉低定投者的平均成本，但也显示了比特币的跌幅可以有多深，而量子问题没有快速的答案。这是历史，不是预测——在[定投计算器]({lang}/compare/)中把比特币与股票和黄金对比。
 
 ## 来源
+- [CoinDesk — Bitcoin is close to setting a record 10th straight weekly loss](https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto)
+- [Live Bitcoin News — Fidelity FBTC leads $197.2M bitcoin ETF outflow on December 11](https://www.livebitcoinnews.com/us-spot-bitcoin-etfs-197-2m-outflow-fbtc/)
+- [CryptoTicker — Bitcoin price: nine losing weeks before the weekly close](https://cryptoticker.io/en/bitcoin-nine-losing-weeks-weekly-close-47500/)
+- [CoinCentral — Weekly recap: historic losing streak, GameStop dumps BTC](https://coincentral.com/weekly-recap-bitcoin-faces-historic-losing-streak-gamestop-dumps-btc-and-quantum-fears-intensify/)
 - [Cointelegraph — Bitcoin ETF assets hit a two-year low amid quantum fears](https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears)
 - [Live Bitcoin News — US spot bitcoin ETFs take in $214M as FBTC covers IBIT exits (Farside data)](https://www.livebitcoinnews.com/us-spot-bitcoin-etfs-214m-inflows-fbtc/)
 - [KuCoin — Crypto daily market report, December 8](https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026?lang=en_US)
