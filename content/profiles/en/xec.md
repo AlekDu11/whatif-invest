@@ -1,5 +1,5 @@
 ---
-title: eCash (XEC) explained: Bitcoin Cash spin-off since 2020, 21 trillion XEC cap and fast Avalanche finality
+title: eCash (XEC) explained: Bitcoin Cash spin-off since 2020, a bitcoin-style supply cap and fast Avalanche finality
 description: eCash in plain language: how this Bitcoin Cash spin-off works, why it has 21 trillion coins, Avalanche finality and staking, the main risks and what regular buyers should know.
 date: 2026-12-05
 kind: analysis
