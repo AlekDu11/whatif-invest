@@ -2460,3 +2460,10 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
       el.onclick=()=>run(t,p) }) }
   const pq=new URLSearchParams(location.search).get('q'); if(pq) run(pq.slice(0,300));
 })();
+
+/* ---------- Google «Add to favorites» (Preferred Sources) button under news/articles (owner 2026-12-13): load Google's script only when the block is near the screen ---------- */
+(()=>{ const b=document.querySelectorAll('[google-favorites-btn]'); if(!b.length||/bot|crawl|spider|lighthouse/i.test(navigator.userAgent)) return;
+  const th=()=>document.documentElement.dataset.theme==='dark'?'dark':'light'; b.forEach(x=>x.setAttribute('data-theme',th()));
+  let done=0; const go=()=>{ if(done++) return; const s=document.createElement('script'); s.async=true; s.src='https://news.google.com/swg/js/v1/publisher.js'; document.head.appendChild(s) };
+  if('IntersectionObserver' in window){ const io=new IntersectionObserver(e=>{ if(e.some(x=>x.isIntersecting)){ go(); io.disconnect() } },{rootMargin:'600px'}); b.forEach(x=>io.observe(x)) } else go();
+})();

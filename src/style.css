@@ -1459,3 +1459,5 @@ a.storec .frn{color:var(--muted,#9aa)}a.storec .frn small{font-weight:500;font-s
 .aiir i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}.aiir em{font-style:normal}.aiitem .spk{width:100%;height:46px}
 .aiitem .aiim{font-size:12.5px;color:var(--muted);line-height:1.4}.aiitem>.muted.small{font-size:12.5px}
 .aif .inp{min-height:48px}
+
+.gfav{margin-top:12px;min-height:1px}

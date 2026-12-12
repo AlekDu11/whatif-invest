@@ -4918,6 +4918,9 @@ def track_block(lang, ids):
     return whale_for(lang, ids) + _track_block(lang, ids) + xoffer_ph(lang)
 
 
+GFAV_LANG = {'zh': 'zh-CN', 'fil': 'tl'}
+
+
 def _track_block(lang, ids):
     """«Track it on WhatIfStack» under news and articles: star + add-to-portfolio per asset, links to the watchlist, portfolio and Telegram (owner 2026-11-20)."""
     k, q = TRK[lang], PF2[lang]
@@ -4927,7 +4930,9 @@ def _track_block(lang, ids):
                    f'<a class="btn ghost sm" href="{url(lang, "me")}?add={i}">＋ {esc(k["pf"])}</a></span></div>' for i in ids)
     return (f'<section class="card trk"><h2>👀 {esc(k["h"])}</h2><p class="muted">{esc(k["d"])}</p>{rows}'
             f'<div class="trkb"><a class="btn" href="{url(lang, "watchlist")}">★ {esc(q["wl"])}</a><a class="btn ghost" href="{url(lang, "me")}">💼 {esc(q["nav_pf"])}</a>'
-            f'<a class="btn ghost" href="https://t.me/WhatIfStack" target="_blank" rel="noopener">✈️ {esc(k["tg"])}</a></div></section>')
+            f'<a class="btn ghost" href="https://t.me/WhatIfStack" target="_blank" rel="noopener">✈️ {esc(k["tg"])}</a></div>'
+            # owner 2026-12-13: Google «Add to favorites» (Preferred Sources) button, Google translates it itself; script loaded lazily by app.js
+            f'<div class="gfav" google-favorites-btn data-lang="{GFAV_LANG.get(lang, lang)}"></div></section>')
 
 
 def news_page(lang, ver):
