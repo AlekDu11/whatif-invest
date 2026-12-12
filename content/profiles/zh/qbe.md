@@ -1,7 +1,7 @@
 ---
 title: QBE Insurance (QBE)股票：2025年保费达239亿美元的悉尼保险公司
 description: 用大白话看QBE Insurance：一家全球商业保险公司如何赚钱，2025年净利润21.6亿美元，巨灾、费率周期，以及风险。
-date: 2026-11-25
+date: 2026-12-12
 kind: analysis
 ---
 **QBE Insurance Group**是澳大利亚最大的公司之一，也是全球大型商业保险公司之一。总部位于悉尼，在北美、英国和欧洲（包括通过伦敦Lloyd's承保）以及澳大利亚和太平洋地区，为企业、农场、船舶、建筑和员工提供保险，还出售再保险——也就是给其他保险公司的保险。它的历史可追溯到1886年昆士兰州的汤斯维尔。QBE以美元公布业绩，但股票在澳大利亚证券交易所以澳元交易。
@@ -27,9 +27,11 @@ QBE主要做商业保险：财产险、责任险、水险、车险、工伤赔�
 
 2025年巨灾净成本——包括1月的加州山火、澳大利亚的热带气旋"阿尔弗雷德"和飓风"梅利莎"——为7.51亿美元，占净保险收入的4.1%，远低于QBE为此预留的11.6亿美元。全年股息增长约25%，至每股1.09澳元，约为利润的一半。2026年上半年毛承保保费为151亿美元（按固定汇率计增长6%），综合成本率为92.8%，调整后股本回报率为17.7%，中期股息增长6%，至0.33澳元。2026年QBE的目标是保费实现中个位数增长、综合成本率约92.5%。公司于2026年4月完成了4.5亿澳元的股票回购。
 
+QBE在2026年11月27日发布的截至2026年9月30日前九个月业务更新中称，毛承保保费为203亿美元，按固定汇率计算增长6%（国际业务+12%，北美和澳大利亚太平洋各+2%），保费费率总体持平。截至10月的十个月巨灾净成本约7亿美元，而全年预算为11.3亿美元；前九个月投资收入为12.2亿美元。QBE维持2026年目标：综合成本率约92.5%，保费实现中个位数增长。2026年全年业绩定于2027年2月19日公布。
+
 ## 股价故事
 
-QBE几十年来通过在全球各地收购不断壮大，成为澳大利亚为数不多真正意义上的全球性金融公司。到了2010年代，这种扩张适得其反：北美业务亏损、多次发布盈利预警，股价多年远低于2007年的高点。曾执掌伦敦保险公司Beazley的安德鲁·霍顿于2021年出任首席执行官，专注于削减成本、退出表现不佳的业务。随着全行业保险费率上涨，利润强劲反弹：2026年2月20日公布2025年业绩当天，股价上涨约7%。2026年，QBE宣布计划出售贸易信用保险业务，并同意把约16亿美元的旧长尾赔款准备金转给一家再保险公司。
+QBE几十年来通过在全球各地收购不断壮大，成为澳大利亚为数不多真正意义上的全球性金融公司。到了2010年代，这种扩张适得其反：北美业务亏损、多次发布盈利预警，股价多年远低于2007年的高点。曾执掌伦敦保险公司Beazley的安德鲁·霍顿于2021年出任首席执行官，专注于削减成本、退出表现不佳的业务。随着全行业保险费率上涨，利润强劲反弹：2026年2月20日公布2025年业绩当天，股价上涨约7%。2026年，QBE宣布计划出售贸易信用保险业务，并同意把约16亿美元的旧长尾赔款准备金转给一家再保险公司。这两笔交易——把贸易信用和保证保险业务出售给Swiss Re Corporate Solutions以及准备金转移——已于2026年11月前完成。
 
 ## 竞争对手
 
@@ -57,3 +59,4 @@ QBE几十年来通过在全球各地收购不断壮大，成为澳大利亚为�
 - [QBE announces half year 2026 result (QBE newsroom)](https://www.qbe.com/newsroom/news/qbe-announces-half-year-2026-result)
 - [QBE Insurance Group posts higher profit and lifts dividend in 1H26 (The Motley Fool Australia)](https://www.fool.com.au/2026/08/14/qbe-insurance-group-posts-higher-profit-and-lifts-dividend-in-1h26/)
 - [QBE's adjusted profit climbs to $1.03 billion in half-year result (Insurance Business)](https://www.insurancebusinessmag.com/us/news/breaking-news/qbes-adjusted-profit-climbs-to-1-03-billion-in-halfyear-result-586098.aspx)
+- [QBE reaffirms 92.5% combined ratio as catastrophe costs run well below allowance (Insurance Business, November 2026)](https://www.insurancebusinessmag.com/au/news/breaking-news/qbe-reaffirms-92-5-combined-ratio-as-catastrophe-costs-run-well-below-allowance-599164.aspx)
