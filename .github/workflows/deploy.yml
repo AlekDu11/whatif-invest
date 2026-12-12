@@ -52,10 +52,11 @@ jobs:
           elif [ -n "$last" ]; then
             age=$(( $(date +%s) - $(git log -1 --format=%ct "$last") ))
             h=$(date -u +%H)
-            # owner 2026-11-22: ONE deploy a day at a fixed time — 21:00 Kyiv (≥ 18:00 UTC), after the day's content tasks;
-            # ≥ 23 h since the last one (storage); if a day was missed (> 30 h), deploy at the next check whatever the hour
-            if [ "$age" -lt 82800 ]; then echo "Last deploy ${age}s ago — one deploy a day"; exit 0; fi
-            if [ "$h" -lt 18 ] && [ "$age" -lt 108000 ]; then echo "Waiting for the evening slot (18:00 UTC = 21:00 Kyiv)"; exit 0; fi
+            # owner 2026-12-12: «щоденний деплой зараз не потрібен» → ONE deploy a WEEK, evening slot 21:00 Kyiv (≥ 18:00 UTC),
+            # ≥ 6 d 23 h since the last one (new analyses only reach asset pages with a deploy); if missed (> 7 d 7 h), deploy at the next check.
+            # Posts (news, wrap) go live without a deploy (fresh_post). Forced deploys unchanged: only with the owner's «так».
+            if [ "$age" -lt 601200 ]; then echo "Last deploy ${age}s ago — one deploy a week"; exit 0; fi
+            if [ "$h" -lt 18 ] && [ "$age" -lt 630000 ]; then echo "Waiting for the evening slot (18:00 UTC = 21:00 Kyiv)"; exit 0; fi
           fi
           if [ -n "$HOOK" ]; then          # preferred: Vercel Deploy Hook (git auto-deploys are off, so pushes cost nothing)
             curl -fsS -X POST "$HOOK" && git config user.name "whatif-bot" && git config user.email "whatif-bot@users.noreply.github.com" \
