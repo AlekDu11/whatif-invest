@@ -89,8 +89,8 @@ The hub /learn/ lists them by track and step; each lesson links to the next one.
 8. ✅ 2026-12-11 (how-much-to-invest-per-month, 6 languages; existing guide turned into the lesson: key takeaways + watch out + next steps) How much of your salary to invest: simple rules of thumb (no promises)
 9. ✅ 2026-12-12 (inflation-and-real-returns, 6 languages) Inflation and real returns: why 10% is not always 10% (link {lang}/inflation/)
 10. ✅ 2026-12-12 (investment-goals-and-time-horizon, 6 languages) Goals and time horizon: money for 1 year vs 10 years
-11. Fees eat returns: how 1% a year adds up (dated example)
-12. Bonds and government bonds in plain words (Ukraine: link {lang}/ovdp/)
+11. ✅ 2026-12-12 (fees-eat-returns, 5 languages) Fees eat returns: how 1% a year adds up (dated example)
+12. ✅ 2026-12-12 (bonds-explained, 5 languages) Bonds and government bonds in plain words (Ukraine: link {lang}/ovdp/)
 13. Gold as an investment: what it does and does not do (link {lang}/gold/)
 14. A bank deposit or investing? (Ukraine: link /deposits-ukraine/)
 15. Market cycles and crashes: what history shows (dated)
