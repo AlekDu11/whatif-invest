@@ -1,6 +1,6 @@
 ---
 title: WINkLink (WIN) explained: the data oracle of the TRON network, a token sold on Binance Launchpad in 2019
-description: WINkLink in plain language: what a blockchain oracle does, what the WIN token is for, its gaming roots, the 2021 peak, buybacks, rivals like Chainlink, the risks and tips for regular buyers.
+description: WINkLink in plain language: what a blockchain oracle does, what the WIN token is for, its gaming roots, its history, buybacks, rivals like Chainlink, the risks and tips for regular buyers.
 date: 2026-12-13
 kind: analysis
 ---

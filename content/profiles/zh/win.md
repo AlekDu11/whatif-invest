@@ -1,6 +1,6 @@
 ---
 title: WINkLink（WIN）通俗解读：波场TRON网络的数据预言机，2019年在Binance Launchpad发售的代币
-description: 用大白话看WINkLink：区块链预言机做什么、WIN代币有什么用、游戏起源、2021年高点、回购销毁、Chainlink等竞争对手、主要风险，以及定投者需要了解的事。
+description: 用大白话看WINkLink：区块链预言机做什么、WIN代币有什么用、游戏起源、发展历程、回购销毁、Chainlink等竞争对手、主要风险，以及定投者需要了解的事。
 date: 2026-12-13
 kind: analysis
 ---

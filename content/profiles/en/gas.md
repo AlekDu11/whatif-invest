@@ -1,6 +1,6 @@
 ---
 title: Gas (GAS) explained: the fuel token of the Neo blockchain, created with every block since 2016
-description: Neo's GAS token in plain language: what it pays for, how new GAS reaches NEO holders and voters, the N3 upgrade, its 2018 peak, rivals, risks and what regular buyers should know.
+description: Neo's GAS token in plain language: what it pays for, how new GAS reaches NEO holders and voters, the N3 upgrade, its history, rivals, risks and what regular buyers should know.
 date: 2026-12-13
 kind: analysis
 ---
