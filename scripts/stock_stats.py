@@ -140,14 +140,22 @@ def main():
         time.sleep(0.5)
         if n % 50 == 0:
             json.dump(stats, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    mfail = 0
     for s in sorted({a['yahoo'] for a in assets.values() if a.get('cat') == 'stock' and (a.get('yahoo') or '').startswith('MOEX:')}):
         try:
             rec = moex(s.split(':', 1)[1])
+            mfail = 0
             if len(rec) > 3:
                 stats[s] = dict(stats.get(s, {}), **rec)
                 n += 1
         except Exception as e:
             print(f'  {s}: {str(e)[:80]}', flush=True)
+            # 2026-12-13: MOEX ISS is unreachable from GitHub runners (bad certificate / timeouts, ~20 s per stock) — 167 stocks
+            # pushed the job past its 60-min limit and the whole run was cancelled before saving; keep the old MOEX numbers instead
+            mfail += 1
+            if mfail >= 3:
+                print('  MOEX unreachable — skipping the remaining Russian stocks this run (old numbers kept)', flush=True)
+                break
         time.sleep(0.3)
     json.dump(stats, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     print(f'stock stats: updated {n}, failed {fail}, total {len(stats)} of {len(syms)}')
