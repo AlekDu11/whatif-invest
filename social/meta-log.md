@@ -146,3 +146,7 @@ Note (2026-12-11 run): video from GitHub raw by commit SHA (50fb132c) via the x-
 | 2026-12-12 11:5x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
 
 Note (2026-12-12 run): video from GitHub raw by commit SHA (d86aa5c9) via the x-relay hash hand-off; «Новий пост» button ref did nothing → floating pencil (128,426) opened the composer; one synthetic paste attached the video once; switched «українська» → «англійська» before posting. Bluesky likes, posts of the last 7 days (12-05 … 12-11): all 0 likes, 0 reposts (API 2026-12-12). (tsla-nvda-aapl race video of 12-11 17:29 / TG msg 1552 was not cross-posted.)
+| 2026-12-13 11:48 | Bluesky | Race video: $100/mo since Jul 2015 Visa vs PayPal (Visa $38,778 +181.0%, PayPal $11,179 −19.0%, $13,800 in each; same as X 2026-12-13 12:29) + link /en/v/ (langs en) | https://bsky.app/profile/whatifstack.bsky.social/post/3n4k5eihg222j | 0 likes (2026-12-13 11:5x) |
+| 2026-12-13 11:5x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
+
+Note (2026-12-13 run): video from GitHub raw by commit SHA (747ee546) via the x-relay hash hand-off; floating pencil (128,432) opened the composer; one synthetic paste attached the video once; switched «українська» → «англійська» before posting. Bluesky likes, posts of the last 7 days (12-06 … 12-12): all 0 likes, 0 reposts (API 2026-12-13). (coin-hood race video of 12-12 17:29 / TG msg 1555 was not cross-posted.)
