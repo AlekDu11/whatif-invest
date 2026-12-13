@@ -1,6 +1,6 @@
 ---
-title: "Acciones de Banco Santander (SAN): el mayor banco de España y su beneficio récord de 14.100 millones en 2025"
-description: "Banco Santander explicado fácil: beneficio récord de 14.100 M€ en 2025, 189 millones de clientes, cómo gana dinero, rivales y riesgos."
+title: "Acciones de Banco Santander (SAN): el mayor banco de España y su beneficio de 14.100 millones en 2025"
+description: "Banco Santander explicado fácil: beneficio de 14.100 M€ en 2025, 189 millones de clientes, cómo gana dinero, rivales y riesgos."
 date: 2026-12-12
 kind: analysis
 ---

@@ -1,6 +1,6 @@
 ---
-title: "Banco Santander (SAN) stock: Spain's biggest bank and its record €14.1 billion profit in 2025"
-description: "Banco Santander in plain language: a record €14.1 billion profit in 2025, 189 million customers, how it makes money, rivals and the risks."
+title: "Banco Santander (SAN) stock: Spain's biggest bank and its €14.1 billion profit in 2025"
+description: "Banco Santander in plain language: a €14.1 billion profit in 2025, 189 million customers, how it makes money, rivals and the risks."
 date: 2026-12-12
 kind: analysis
 ---

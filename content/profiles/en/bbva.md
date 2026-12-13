@@ -1,6 +1,6 @@
 ---
-title: "BBVA stock: Spain's No. 2 bank, Mexico's biggest, and its record €10.5 billion profit in 2025"
-description: "BBVA in plain language: a record €10.5 billion profit in 2025, more than half of it earned in Mexico, the failed Sabadell bid, the risks and what regular buyers should know."
+title: "BBVA stock: Spain's No. 2 bank, Mexico's biggest, and its €10.5 billion profit in 2025"
+description: "BBVA in plain language: a €10.5 billion profit in 2025, more than half of it earned in Mexico, the failed Sabadell bid, the risks and what regular buyers should know."
 date: 2026-12-13
 kind: analysis
 ---

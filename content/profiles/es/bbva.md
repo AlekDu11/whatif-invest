@@ -1,6 +1,6 @@
 ---
-title: "Acciones de BBVA: el segundo banco de España, el mayor de México, y su beneficio récord de 10.511 millones en 2025"
-description: "BBVA explicado fácil: beneficio récord de 10.511 millones de euros en 2025, más de la mitad en México, la opa fallida sobre Sabadell, riesgos y qué saber si compras con regularidad."
+title: "Acciones de BBVA: el segundo banco de España, el mayor de México, y su beneficio de 10.511 millones en 2025"
+description: "BBVA explicado fácil: beneficio de 10.511 millones de euros en 2025, más de la mitad en México, la opa fallida sobre Sabadell, riesgos y qué saber si compras con regularidad."
 date: 2026-12-13
 kind: analysis
 ---
