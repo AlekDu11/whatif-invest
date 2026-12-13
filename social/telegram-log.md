@@ -81,3 +81,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-12 15:16 | 💵 $10 a day | auto: 5 years of $10/day: JPMorgan Chase +71.6%, Visa Inc. +61.6%, Mastercard +51.1% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-12 21:24 | 📰 Best of the day | auto: article "Bonds and government bonds in plain words: how they pay and when they lose" (backup bot) | whatifstack.com/en/blog/bonds-explained/ | |
 | 2026-12-13 15:09 | 💵 $10 a day | auto: 5 years of $10/day: Broadcom +234%, AMD +223%, TSMC +151% (backup bot) | whatifstack.com/en/compare/ | |
+| 2026-12-13 21:19 | 📰 Best of the day | auto: article "Market wrap Dec 11–12: oil −6%, Broadcom +8.7% and bitcoin back to $48K" (backup bot) | whatifstack.com/en/blog/market-wrap-2026-12-12/ | |
