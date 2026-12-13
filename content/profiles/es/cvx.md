@@ -1,6 +1,6 @@
 ---
 title: Chevron (CVX): la segunda petrolera de EE. UU. y sus 12.300 millones de dólares de beneficio en 2025
-description: Chevron explicada fácil: 12.300 millones de dólares de beneficio en 2025, producción récord tras comprar Hess, 39 años subiendo el dividendo y sus riesgos.
+description: Chevron explicada fácil: 12.300 millones de dólares de beneficio en 2025, más producción tras comprar Hess, casi 40 años subiendo el dividendo y sus riesgos.
 date: 2026-11-27
 kind: analysis
 ---

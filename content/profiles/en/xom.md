@@ -1,6 +1,6 @@
 ---
 title: "ExxonMobil (XOM) stock: America's biggest oil company and its $28.8 billion profit in 2025"
-description: "ExxonMobil in plain language: $28.8 billion profit in 2025, record Permian and Guyana output, a 44-year dividend streak and the risks for regular buyers."
+description: "ExxonMobil in plain language: $28.8 billion profit in 2025, Permian and Guyana growth, a dividend raised for over four decades and the risks for regular buyers."
 date: 2026-11-27
 kind: analysis
 ---

@@ -1,6 +1,6 @@
 ---
 title: Chevron (CVX) stock: America's No. 2 oil company and its $12.3 billion profit in 2025
-description: Chevron in plain language: $12.3 billion profit in 2025, record output after buying Hess, 39 years of dividend rises, the risks and what regular buyers should know.
+description: Chevron in plain language: $12.3 billion profit in 2025, higher output after buying Hess, nearly four decades of dividend rises and the risks for regular buyers.
 date: 2026-11-27
 kind: analysis
 ---

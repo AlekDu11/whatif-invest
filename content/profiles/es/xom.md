@@ -1,6 +1,6 @@
 ---
 title: "Acciones de ExxonMobil (XOM): la mayor petrolera de EE. UU. y sus 28.800 millones de beneficio en 2025"
-description: "ExxonMobil fácil: 28.800 millones de dólares de beneficio en 2025, producción récord en el Pérmico y Guyana, 44 años subiendo el dividendo y los riesgos."
+description: "ExxonMobil fácil: 28.800 millones de dólares de beneficio en 2025, más producción en el Pérmico y Guyana, más de 40 años subiendo el dividendo y los riesgos."
 date: 2026-11-27
 kind: analysis
 ---
