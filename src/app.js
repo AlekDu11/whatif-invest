@@ -1047,7 +1047,7 @@ const DEXW={ key:'wi_dexw',
       <div class="dpp"><b class="dpprice">${fmtPrice(r.pr)}</b><span class="${cls(U.pc(r.c24))}">${fmtPct(U.pc(r.c24))} · 24h</span></div>
       ${[['5m',r.c5],['1h',r.c1],['6h',r.c6],['24h',r.c24]].some(x=>x[1]!=null)?`<div class="dpchg" aria-label="${esc(M6.chg||'')}">${[['5m',r.c5],['1h',r.c1],['6h',r.c6],['24h',r.c24]].filter(x=>x[1]!=null).map(([k,v])=>chg(k,v)).join('')}</div>`:''}</div>
       <div class="dpgrid"><div class="dpl">
-      ${U.BW.has(r.n)&&r.a?`<div class="card dpch"><div class="dpchh"><b>${esc(L.chart)}</b><span class="dpiv">${['1m','5m','15m','1h','4h','1d'].map(i=>`<button type="button" data-i="${i}"${i==='15m'?' class=on':''}>${i}</button>`).join('')}</span></div><div id="dpchart" style="height:380px"><div class="bload"><i></i></div></div><small class="muted">Binance Web3</small></div>`:''}
+      ${U.BW.has(r.n)&&r.a?`<div class="card dpch"><div class="dpchh"><b>${esc(L.chart)}</b><span class="dpiv">${['1m','5m','15m','1h','4h','1d'].map(i=>`<button type="button" data-i="${i}"${i==='15m'?' class=on':''}>${i}</button>`).join('')}<button type="button" class="dptl" title="TradingView">✏️ ${esc(({uk:'Інструменти',ru:'Инструменты',es:'Herramientas',zh:'画图工具',de:'Werkzeuge',pl:'Narzędzia',tr:'Araçlar',pt:'Ferramentas',fr:'Outils',it:'Strumenti',ja:'描画ツール'})[lang]||'Tools')}</button></span></div><div id="dpchart" style="height:380px"><div class="bload"><i></i></div></div><small class="muted">Binance Web3</small></div>`:''}
       </div><div class="dpr"><div class="dpbtn">${U.BW.has(r.n)?`<a class="btn bnw" href="${U.go(r,'binance-web3','token')}" target="_blank" rel="sponsored nofollow noopener">${esc(L.trade)} · Binance Wallet</a>`:''}${['solana','base','bsc','eth','tron'].includes(r.n)?`<a class="btn" href="/go/gmgn?from=memes-token:${encodeURIComponent(r.n)}&l=${lang}&c=${encodeURIComponent(r.n)}&a=${encodeURIComponent(r.a)}" target="_blank" rel="sponsored nofollow noopener">${esc(L.trade)} · GMGN</a>`:''}<a class="btn ghost" href="/go/okx-wallet?from=memes-token:${encodeURIComponent(r.n)}&l=${lang}" target="_blank" rel="sponsored nofollow noopener">${esc(L.trade)} · OKX Wallet</a></div>
       <div class="dpstats">${stat(L.mc,r.mc?U.big(r.mc):'—')}${stat(L.liq,U.big(r.liq))}${stat(L.vol,U.big(r.vol))}${r.h?stat(L.hold,Math.round(r.h).toLocaleString(T.intl||'en')):stat(L.tx,(r.tx||0).toLocaleString(T.intl||'en'))}${stat(L.age,U.age(r.at))}</div>
       ${F5.g?`<div class="card dpsafe"><b class="dpsafeh">🛡 ${esc(M6.safe_h||'')}</b>${U.lightHtml(r,F5)}</div>`:''}</div></div>
@@ -1071,8 +1071,15 @@ const DEXW={ key:'wi_dexw',
   let CHT=null, CS=null, iv='15m', ktok=0, kt=null;
   const lib=()=>window.LightweightCharts?Promise.resolve():new Promise((ok,no)=>{ const s=document.createElement('script'); s.src=`${BASE}/assets/vendor/lwc-5.3.0.js`; s.onload=ok; s.onerror=no; document.head.appendChild(s) });
   async function candles(r){
-    $$('.dpiv button').forEach(b=>b.onclick=()=>{ iv=b.dataset.i; $$('.dpiv button').forEach(x=>x.classList.toggle('on',x===b)); draw(true) });
-    const box=$('#dpchart'), pe=$('.dpprice');
+    const box=$('#dpchart'), pe=$('.dpprice'); let gt=false;
+    $$('.dpiv button[data-i]').forEach(b=>b.onclick=()=>{ iv=b.dataset.i; $$('.dpiv button').forEach(x=>x.classList.toggle('on',x===b)); if(gt){ gt=false; box.innerHTML=''; box.style.height='380px' } draw(true) });
+    // owner 2026-12-14: drawing tools like TradingView → GeckoTerminal's chart (TradingView charting library) of the token's top pool
+    const tl=$('.dptl'); if(tl) tl.onclick=async()=>{ if(gt) return; gt=true; ktok++; clearTimeout(kt); if(CHT){ try{ CHT.remove() }catch(e){} CHT=null; CS=null }
+      $$('.dpiv button').forEach(x=>x.classList.toggle('on',x===tl)); box.style.height='520px'; box.innerHTML='<div class="bload"><i></i></div>';
+      let pl=r.p; if(!pl){ try{ pl=(await U.api(`dex=pool&n=${encodeURIComponent(r.n)}&a=${encodeURIComponent(r.a)}`)).p }catch(e){} }
+      if(!gt) return; if(!pl){ box.innerHTML=`<p class="muted">${esc(L.nodata)}</p>`; return }
+      const dk=document.documentElement.dataset.theme==='dark'?0:1;
+      box.innerHTML=`<iframe title="${esc(r.s||'')} chart" src="https://www.geckoterminal.com/${encodeURIComponent(r.n)}/pools/${encodeURIComponent(pl)}?embed=1&info=0&swaps=0&grayscale=0&light_chart=${dk}" style="width:100%;height:100%;border:0;border-radius:12px" allow="clipboard-write"></iframe>` };
     async function draw(fit){ const tok=++ktok; let d;
       try{ [d]=await Promise.all([U.api(`dex=kline&n=${encodeURIComponent(r.n)}&a=${encodeURIComponent(r.a)}&i=${iv}`),lib()]) }catch(e){ if(!CHT) box.innerHTML=`<p class="muted">${esc(L.nodata)}</p>`; return }
       if(tok!==ktok) return; const k=(d.d||[]); if(k.length<2){ if(!CHT) box.innerHTML=`<p class="muted">${esc(L.nodata)}</p>`; return }
