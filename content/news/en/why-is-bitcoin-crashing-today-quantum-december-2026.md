@@ -2,10 +2,12 @@
 title: Why is bitcoin crashing today? BTC hits $40,800 on quantum fears and an OpenAI rumour
 description: Why is bitcoin crashing today? BTC fell to about $40,800 on December 4–5, its lowest since January 2024, on quantum fears and a denied OpenAI rumour.
 date: 2026-12-03 12:20
-updated: 2026-12-12 15:15
+updated: 2026-12-13 15:40
 tags: movers, bitcoin, markets
 assets: btc, eth
 ---
+**Update December 13, 15:40 UTC:** bitcoin looks set to avoid a record tenth losing week — but only just. It traded near $47,900 on Sunday afternoon UTC after touching about $48,750 earlier in the day, roughly 3% above the line that decides the streak: a weekly close (midnight UTC tonight) below about $46,500 would make it ten weeks of losses in a row, a new record, per CoinDesk. The bounce from Friday's low near $45,600 came as money returned to the funds: US spot bitcoin ETFs took in a net $571 million in the week to December 11, the first weekly inflow after six weeks of outflows, led by Fidelity's FBTC (about +$606 million), per SoSoValue. Leverage is still being flushed out — long liquidations in bitcoin this quarter passed $10 billion, the second-highest quarterly total on record. The Fear & Greed index is still about 7 out of 100, «extreme fear» ([Fear & Greed page]({lang}/fear-and-greed/)). Next: US producer prices on December 16 and the ECB decision on December 17.
+
 **Update December 12, 15:15 UTC:** bitcoin is fighting to avoid a record losing streak. It traded near $48,000 on Saturday afternoon UTC, about 5% higher than 24 hours earlier and well above Friday's low near $45,600; the week's high was about $51,100 on Wednesday, before the Fed. Bitcoin has fallen nine weeks in a row, about 46% since early October — equal to the longest streak on record (nine weeks to May 2022, when it lost about 37%). A weekly close below about $46,500 at midnight UTC on Sunday would make it ten, a new record, per CoinDesk. On Wednesday the Fed raised rates to 4–4.25% and signalled more hikes in 2027 ([did the Fed raise rates?]({lang}/news/fed-raises-rates-december-2026-more-hikes-2027/)). US spot bitcoin ETFs lost a net $197 million on Friday, led by Fidelity's FBTC (about −$121 million) and BlackRock's IBIT (about −$76 million), per SoSoValue. GameStop said it sold all its bitcoin — about 3,858 BTC for $328.7 million — in the quarter to October 31. Ledger owners with Taproot (bc1p) addresses should read [is my Ledger safe?]({lang}/news/ledger-taproot-flaw-move-bitcoin-december-2026/). The Fear & Greed index is about 7 out of 100, «extreme fear» ([Fear & Greed page]({lang}/fear-and-greed/)). Next: US producer prices on December 16 and the ECB decision on December 17.
 
 **Update December 9, 06:40 UTC:** money is flowing back into the US bitcoin funds. Spot bitcoin ETFs took in a net $418 million on Tuesday after $214 million on Monday — about $632 million in two days, after the second-largest weekly outflow on record (SoSoValue, via crypto.news). The price has barely moved: bitcoin traded near $47,500 early on Wednesday UTC, about where it was 24 hours earlier. Today at 19:00 UTC the Fed announces its rate decision; Polymarket puts the chance of a 0.25-point hike at about 98% ([will the Fed raise rates?]({lang}/news/will-the-fed-raise-rates-december-2026/)). US November inflation follows on Thursday.
@@ -56,6 +58,8 @@ Someone who put $10 a day into bitcoin for 5 years has invested {{dcainv:5}} and
 
 ## Sources
 
+- [Coin Alert News — Bitcoin recovers above $48K; spot bitcoin ETFs take in $571M for the week](https://coinalertnews.com/news/2026/12/13/bitcoin-recovers-pi-bitway)
+- [Bacoor — Market in 24h, Dec 13: Q4 bitcoin long liquidations top $10B](https://news.bacoor.io/market/2026-12-12/)
 - [CoinDesk — Bitcoin is close to setting a record 10th straight weekly loss](https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto)
 - [Live Bitcoin News — Fidelity FBTC leads $197.2M bitcoin ETF outflow on December 11](https://www.livebitcoinnews.com/us-spot-bitcoin-etfs-197-2m-outflow-fbtc/)
 - [CryptoTicker — Bitcoin price: nine losing weeks before the weekly close](https://cryptoticker.io/en/bitcoin-nine-losing-weeks-weekly-close-47500/)
