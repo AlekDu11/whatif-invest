@@ -1,6 +1,6 @@
 ---
 title: "China Construction Bank (0939) stock: the state bank built to fund China's building and its 339.8 billion yuan 2025 profit"
-description: "China Construction Bank in plain language: a Chinese state bank, 339.8 billion yuan of net profit in 2025, thin margins, dividends and the risks for regular buyers."
+description: "China Construction Bank in plain language: a Chinese state bank, 339.8 billion yuan of net profit in 2025, thin margins, dividends and the risks."
 date: 2026-12-14
 kind: analysis
 ---
