@@ -12958,5 +12958,17 @@
 "yahoo": "ORKA",
 "name": "Oruka Therapeutics",
 "cat": "stock"
+},
+{
+"tk": "STLA",
+"yahoo": "STLA",
+"name": "Stellantis N.V.",
+"cat": "stock"
+},
+{
+"tk": "VALE",
+"yahoo": "VALE",
+"name": "VALE S.A.",
+"cat": "stock"
 }
 ]
