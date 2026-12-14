@@ -916,8 +916,19 @@ def google_thin(p):
     return parts[0] == 'categories' and len(parts) > 1
 
 
+_LABEL_RE = _re.compile(r'(<label\b[^>]*>)(.*?)(</label>)', _re.S)
+
+
+def fix_labels(h):
+    """Valid HTML (W3C, 2026-12-15): a <label> may not contain <div>; every div inside a label has a flex class, so a span looks identical."""
+    return _LABEL_RE.sub(lambda m: m.group(1) + m.group(2).replace('<div ', '<span ').replace('</div>', '</span>') + m.group(3)
+                         if '<div' in m.group(2) else m.group(0), h)
+
+
 def shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
-    h = _shell(lang, p, title, desc, body, cfg, ver, jsonld)
+    h = fix_labels(_shell(lang, p, title, desc, body, cfg, ver, jsonld))
+    if 'max-image-preview' not in h:   # 2026-12-15: large images in Google Discover / Top Stories (only widens snippets, restricts nothing)
+        h = h.replace('<link rel="canonical"', '<meta name="robots" content="max-image-preview:large"><link rel="canonical"', 1)
     if (lang not in GOOGLE_LANGS or google_thin(p)) and 'name="googlebot"' not in h:
         h = h.replace('<link rel="canonical"', '<meta name="googlebot" content="noindex, follow"><link rel="canonical"', 1)
     return h
@@ -3308,7 +3319,7 @@ def _xlogo(e):
     l0 = esc((e.get('name') or '?')[0])
     if e.get('id') in _XLOGOS:   # self-hosted copy (fetch_exchanges.py)
         e = dict(e, img=f'/assets/xlogo/{e["id"]}.webp')
-    return (f'<span class="ic"><img src="{esc(e["img"])}" alt="{esc(e.get("name") or "")}" loading="lazy" width="26" height="26" referrerpolicy="no-referrer" '
+    return (f'<span class="ic"><img src="{esc(e["img"])}" alt="" loading="lazy" width="26" height="26" referrerpolicy="no-referrer" '
             f'onerror="this.parentNode.textContent=\'{l0}\'"></span>' if e.get('img')
             else f'<span class="ic">{esc((e.get("name") or "?")[0])}</span>')
 
@@ -3575,8 +3586,8 @@ def _qtabs(t, rows_q):
     present = [g for g in _QG if g in rows_q] + (['o'] if 'o' in rows_q else [])
     if len(present) < 2:
         return ''
-    return ('<div class="qtabs" role="tablist"><button type="button" class="on" data-q="">' + esc(t['q_all']) + '</button>'
-            + ''.join(f'<button type="button" data-q="{g}">{esc(t["q_oth"]) if g == "o" else g}</button>' for g in present) + '</div>')
+    return ('<div class="qtabs" role="tablist"><button type="button" role="tab" aria-selected="true" class="on" data-q="">' + esc(t['q_all']) + '</button>'
+            + ''.join(f'<button type="button" role="tab" aria-selected="false" data-q="{g}">{esc(t["q_oth"]) if g == "o" else g}</button>' for g in present) + '</div>')
 
 
 def _pnum(v):
@@ -5750,7 +5761,7 @@ def qconv(lang, aid):
             f'<a class="calc" href="{more}">{esc(t["all"])} →</a></div><div class="qcv">'
             f'<label class="inp"><input type="number" inputmode="decimal" value="1" min="0" step="any" data-q="a" aria-label="{esc(tk)}"><span class="qtk">{icon(a)}{esc(tk)}</span></label>'
             f'<span class="qeq" aria-hidden="true">⇄</span>'
-            f'<label class="inp"><input type="number" inputmode="decimal" min="0" step="any" data-q="c" value="{p0 * r:.6g}" aria-label="{c0}"><select aria-label="currency">{opts}</select></label></div></section>')
+            f'<div class="inp"><input type="number" inputmode="decimal" min="0" step="any" data-q="c" value="{p0 * r:.6g}" aria-label="{c0}"><select aria-label="currency">{opts}</select></div></div></section>')
 
 
 def cv_popular(lang):

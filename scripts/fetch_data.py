@@ -658,7 +658,7 @@ def make_sprite(size=52, cols=16):
     for k, i in enumerate(ids):
         im = Image.open(os.path.join(LOGOS, i + '.webp')).convert('RGBA').resize((size, size), Image.LANCZOS)
         sheet.paste(im, (k % cols * size, k // cols * size), im)
-    sheet.save(os.path.join(ROOT, 'data/logo-sprite.webp'), 'WEBP', quality=88, method=6)
+    sheet.save(os.path.join(ROOT, 'data/logo-sprite.webp'), 'WEBP', quality=76, method=6)   # 2026-12-15 PageSpeed: −25 % size, logos still sharp at 26 px
     json.dump({'cols': cols, 'rows': rows, 'size': size, 'ids': {i: k for k, i in enumerate(ids)}}, open(os.path.join(ROOT, 'data/logo-sprite.json'), 'w'), separators=(',', ':'))
     log(f'sprite: {len(ids)} logos')
 

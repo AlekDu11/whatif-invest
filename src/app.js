@@ -56,7 +56,7 @@ function refFor(a){ const RL=(window.REF_LANG||{})[a.c]; let r=REF[a.i];
   if(!r&&a.c==='crypto'){ if(a.bn) r=(RL&&RL.langs.includes(lang)&&a.o<=150)?RL:REF_DEFAULT.crypto; else r=XREF[a.x]||null }
   if(!r) r=(RL&&RL.langs.includes(lang)?RL:null)||(a.c==='crypto'?null:REF_DEFAULT[a.c]);
   return r&&r.url?Object.assign({},r,{url:goUrl(r.url)}):null }
-function buyBtn(a){ const r=refFor(a); return r?`<a class="buy" href="${esc(r.url)}" target="_blank" rel="sponsored noopener" title="${esc(r.where)} · ${T.aff}">${T.buy}</a>`:'' }
+function buyBtn(a){ const r=refFor(a); return r?`<a class="buy" href="${esc(r.url)}" target="_blank" rel="sponsored noopener" title="${esc(r.where)} · ${T.aff}" aria-label="${esc(T.buy+' · '+r.where)}">${T.buy}</a>`:'' }
 window.WIX={T,nm,url,esc,fmtUsd,fmtPrice,fmtPct,cls,icon,spark,buyBtn,BYID,IDX,lang};
 const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.dataset.id]); if(r) bs.innerHTML=`<a class="btn" href="${esc(r.url)}" target="_blank" rel="sponsored noopener">${T.buy} ${esc(BYID[bs.dataset.id].t)} · ${esc(r.where)}</a>` }
 
@@ -883,7 +883,7 @@ $$('[data-alert]').forEach(b=>{ let C; try{ C=JSON.parse(b.dataset.alert) }catch
 /* ---------- markets tables: quote tabs + show more ---------- */
 $$('section.mkt').forEach(sec=>{ const rows=[...sec.querySelectorAll('tbody tr')], more=sec.querySelector('.mkmore'); let q='', open=false;
   const apply=()=>{ let n=0; rows.forEach(r=>{ const ok=!q||r.dataset.q===q; const show=ok&&(open||q||!r.classList.contains('xh')); r.style.display=show?'':'none'; if(show) n++ }); if(more) more.style.display=(open||q||!rows.some(r=>r.classList.contains('xh')))?'none':'' };
-  sec.querySelectorAll('.qtabs button').forEach(b=>b.onclick=()=>{ q=b.dataset.q; sec.querySelectorAll('.qtabs button').forEach(x=>x.classList.toggle('on',x===b)); apply() });
+  sec.querySelectorAll('.qtabs button').forEach(b=>b.onclick=()=>{ q=b.dataset.q; sec.querySelectorAll('.qtabs button').forEach(x=>{ x.classList.toggle('on',x===b); x.setAttribute('aria-selected',x===b?'true':'false') }); apply() });
   if(more) more.onclick=()=>{ open=true; apply() }; apply() });
 /* ---------- my OVDP (Ukrainian government bonds) in the portfolio ---------- */
 (function(){
