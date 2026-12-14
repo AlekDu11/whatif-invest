@@ -20,6 +20,14 @@ INDEX SLIM-DOWN (owner «так» 2026-12-08, after Google demoted the whole dom
 Allowed every day without asking: new articles/news/lessons/analyses, more text and data on existing pages, translations, live numbers, design that keeps the same text and links, speed fixes, bug fixes.
 Judge results only after 4–6 weeks; a Google update (e.g. November 2026 Core Update, 10–24.11) is not a reason to change the base.
 
+## GOOGLE = UKRAINIAN ONLY (owner «так» 2026-12-14: «давай українська і подаємо всі сторінки тільки українською мовою. І робимо описи, аналіз і все на українській мові»)
+After 2.5 weeks at ~0–20 impressions/day (Search Console: 5.66k indexed, 45.6k «discovered, not indexed», 13.2k «crawled, not indexed», no manual action) we cut what Google sees to a small, strong, Ukrainian-only site:
+- build.py GOOGLE_LANGS = ('uk',): every page in any other language carries <meta name="googlebot" content="noindex, follow"> (googlebot only — Bing/Yandex/Baidu still index all languages). sitemap.xml (robots.txt, Search Console) lists only sitemap-top.xml + sitemap-uk.xml; sitemap-all.xml (every language) is for Bing/Yandex webmaster tools; the Google News sitemap is uk only.
+- Ukrainian asset pages are indexable ONLY with a full Ukrainian analysis (index_ok: the uk top-1000 exception was removed; en keeps it for Bing). google_thin(p) hides from Google even in uk: per-asset data sub-pages (<id>/market-cap|earnings|revenue/), paginated lists (…/2/), country rankings, single exchange pages, category pages.
+- Result: Google sees ~1,000 Ukrainian pages (home, hubs, ~410 analyses, articles, news, OVDP/deposits/taxes, main rankings). Pages, URLs, links and menus are unchanged for people.
+- ALL NEW CONTENT IS UKRAINIAN ONLY (news, market wrap, stock + crypto analyses: tasks rewritten 2026-12-14). Do not write other languages; existing files in other languages stay untouched.
+- Open another language to Google only when the owner says so (plan: English after Google impressions come back, in steps of a few hundred pages). Do not use Search Console «Removals». Judge after 4–8 weeks; change nothing structural before that.
+
 ## LESSONS LEARNED — never repeat (owner 2026-12-08: «запам'ятати, щоб пізніше знову не робити те саме»)
 What happened: 16–23.11.2026 Google tested the site (up to 4,187 impressions/day), then on 24.11 (last day of the November Core Update) demoted the whole domain — even «whatifstack crypto» showed nothing. No manual action, pages indexed, robots fine: a site-wide trust/quality demotion. Cause (most likely): a 1-month-old domain showed Google 114k mostly templated URLs (≈4,300 assets × 20 languages with a short description) and added ~370 new pages a day, mostly the same text in 20 languages.
 Rules from now on — every session and every scheduled task:

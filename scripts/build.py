@@ -888,7 +888,42 @@ SPEC_RULES = ('<script type="speculationrules">{"prefetch":[{"where":{"and":[{"h
               '{"not":{"selector_matches":"[target=_blank],[rel~=nofollow],[download]"}}]},"eagerness":"moderate"}]}</script>')
 
 
+# GOOGLE = UKRAINIAN ONLY (owner «так» 2026-12-14, after the domain-wide demotion): Google indexes only Ukrainian pages; every other
+# language stays live for people and for Bing/Yandex/Baidu but carries <meta name="googlebot" content="noindex, follow">
+# (googlebot only, so Yandex/Bing keep indexing ru/en/…). Sitemaps for Google (sitemap.xml) list only uk; sitemap-all.xml (all
+# languages) is for Bing/Yandex webmaster tools. Add a language here only when the owner says so.
+GOOGLE_LANGS = ('uk',)
+
+
+LC_MAIN = {'largest-companies'} | {f'largest-companies/{t}' for t in ('revenue', 'earnings', 'employees', 'dividend', 'pe-ratio')}
+
+
+def google_thin(p):
+    """Pages Google does not see even in Ukrainian (2026-12-14, «only the ~1,000 strongest»): per-stock data sub-pages
+    (<asset>/market-cap|earnings|revenue/…), paginated lists (…/2/), country rankings, single exchange pages and category pages.
+    They stay live for people and for Bing/Yandex."""
+    if not isinstance(p, str) or not p:
+        return False
+    parts = p.strip('/').split('/')
+    if len(parts) >= 2 and parts[0] in A:
+        return True
+    if parts[-1].isdigit():
+        return True
+    if parts[0] == 'largest-companies':
+        return p.strip('/') not in LC_MAIN
+    if parts[0] == 'crypto-exchanges':
+        return len(parts) > 1 and parts[1] != 'derivatives'
+    return parts[0] == 'categories' and len(parts) > 1
+
+
 def shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
+    h = _shell(lang, p, title, desc, body, cfg, ver, jsonld)
+    if (lang not in GOOGLE_LANGS or google_thin(p)) and 'name="googlebot"' not in h:
+        h = h.replace('<link rel="canonical"', '<meta name="googlebot" content="noindex, follow"><link rel="canonical"', 1)
+    return h
+
+
+def _shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
     og_img = SITE + (cfg.pop('_og', None) or (f'/assets/og/{lang}.jpg' if lang in OG_LANGS else '/assets/og/en.jpg'))
     sec = cfg.pop('_sec', None) or p   # section to highlight in the nav
     S = TR[lang]
@@ -4218,7 +4253,7 @@ def index_ok(aid, lang):
         return False
     if (PROFILES.get(lang, {}).get(aid) or {}).get('kind') == 'analysis':
         return True
-    if lang not in ('uk', 'en'):
+    if lang != 'en':   # 2026-12-14: uk asset pages need a written analysis (Google = uk only); en keeps the top-1000 rule for Bing
         return False
     if INDEX_TOP is None:
         INDEX_TOP = set(ranked('crypto')[:500] + ranked('stock')[:500] + [i for i in A if A[i]['cat'] in ('etf', 'metal', 'cmd')])
@@ -6369,7 +6404,7 @@ def news_sitemap():
     rows = []
     for kind, src in (('blog', POSTS), ('news', NEWS)):
         for lang, posts in src.items():
-            if lang not in TR:
+            if lang not in TR or lang not in GOOGLE_LANGS:   # Google News sitemap: Google languages only (2026-12-14)
                 continue
             for s, m in posts.items():
                 d = m.get('date', '')[:10]
@@ -6712,7 +6747,11 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
         return False
     top, sm_max = [], {}
     for lang, pages in per_lang.items():
+        if lang not in GOOGLE_LANGS:
+            continue
         for p in pages:
+            if google_thin(p):
+                continue
             full = p in A and (PROFILES.get(lang, {}).get(p) or {}).get('kind') == 'analysis' and page_ok(p, lang)
             big = p in A and p in TOPSET and index_ok(p, lang)
             if full or big or (isinstance(p, str) and p.startswith(('blog/', 'news/'))) or p in (None, 'crypto', 'stocks', 'largest-companies', 'learn', 'guide', 'memes', 'bonuses', 'categories', 'investors', 'taxes', 'trading', 'trading/hyperliquid') or (isinstance(p, str) and p.startswith('taxes/')):
@@ -6723,6 +6762,8 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
         for p in pages:
             if (p in A and not index_ok(p, lang)) or thin_page(p):   # incomplete/templated pages: not in the sitemap (index slim-down 2026-12-08)
                 continue
+            if lang in GOOGLE_LANGS and google_thin(p):   # 2026-12-14: Google sitemap = only the strongest Ukrainian pages
+                continue
             if noise(lang, p):
                 continue
             alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{TR[lg]["loc"]}" href="{SITE + url(lg, p)}"/>' for lg in ORDER if has_page(lg, p) and (p not in A or index_ok(p, lg)))
@@ -6732,10 +6773,12 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
         sm.append('</urlset>')
         write(f'sitemap-{lang}.xml', '\n'.join(sm))
     si = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    sa = list(si) + [f'<sitemap><loc>{SITE}{BASE}/sitemap-{lg}.xml</loc><lastmod>{sm_max.get(lg, UPDATED)}</lastmod></sitemap>' for lg in ORDER] + ['</sitemapindex>']
     si.append(f'<sitemap><loc>{SITE}{BASE}/sitemap-top.xml</loc><lastmod>{UPDATED}</lastmod></sitemap>')
-    si += [f'<sitemap><loc>{SITE}{BASE}/sitemap-{lg}.xml</loc><lastmod>{sm_max.get(lg, UPDATED)}</lastmod></sitemap>' for lg in ORDER]
+    si += [f'<sitemap><loc>{SITE}{BASE}/sitemap-{lg}.xml</loc><lastmod>{sm_max.get(lg, UPDATED)}</lastmod></sitemap>' for lg in ORDER if lg in GOOGLE_LANGS]
     si.append('</sitemapindex>')
-    write('sitemap.xml', '\n'.join(si))
+    write('sitemap.xml', '\n'.join(si))   # Google (robots.txt + Search Console): uk only
+    write('sitemap-all.xml', '\n'.join(sa))   # Bing / Yandex webmaster tools: every language
     write('sitemap-news.xml', news_sitemap())
     nf = {'uk': ('Сторінку не знайдено', 'Можливо, актив перейменовано або видалено. Знайди його через пошук угорі або перейди до рейтингу.'),
           'en': ('Page not found', 'The asset may have been renamed or removed. Use the search above or go to the ranking.')}
