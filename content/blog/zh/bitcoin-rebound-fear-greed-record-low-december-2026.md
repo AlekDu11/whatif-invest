@@ -45,6 +45,6 @@ stat_label: 今日恐惧贪婪指数
 
 - [Cointelegraph: BTC price rebounds from $40.8K low (Dec 7, 2026)](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week)
 - [Forklog: Bitcoin rebounds nearly 17% from local low after record capitulation (Glassnode data)](https://forklog.com/en/bitcoin-rebounds-nearly-17-from-local-low-after-record-capitulation/)
-- Fear & Greed Index: alternative.me; daily bitcoin closes: Binance — history computed by WhatIfStack.
+- 恐惧与贪婪指数：alternative.me；比特币每日收盘价：Binance——历史数据由 WhatIfStack 计算。
 
 *本文不构成投资建议。中国大陆禁止加密货币交易，请遵守所在地法律。*

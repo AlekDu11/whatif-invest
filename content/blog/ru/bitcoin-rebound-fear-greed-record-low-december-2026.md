@@ -45,6 +45,6 @@ stat_label: индекс страха сегодня
 
 - [Cointelegraph: BTC price rebounds from $40.8K low (Dec 7, 2026)](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week)
 - [Forklog: Bitcoin rebounds nearly 17% from local low after record capitulation (Glassnode data)](https://forklog.com/en/bitcoin-rebounds-nearly-17-from-local-low-after-record-capitulation/)
-- Fear & Greed Index: alternative.me; daily bitcoin closes: Binance — history computed by WhatIfStack.
+- Индекс страха и жадности: alternative.me; дневные цены закрытия биткоина: Binance — историю рассчитал WhatIfStack.
 
 *Не является инвестиционным советом.*
