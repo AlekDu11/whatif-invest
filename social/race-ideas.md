@@ -26,6 +26,7 @@ Tested 2026-12-06 with msft-googl-amzn (TikTok https://www.tiktok.com/@whatifsta
 - Notes 2026-12-12 evening: all routes worked first time (X fileInput attached in the first call, Ready in ~8 s; TikTok Delete again needed a 2nd Range + Delete; first «Опублікувати» went straight to the content list; YouTube: the file set right after navigation (after a 6-s wait) took at once).
 - Notes 2026-12-13 morning: all routes worked first time (X fileInput attached in the first call, Ready in ~8 s; TikTok Delete again needed a 2nd Range + Delete; first «Опублікувати» went straight to the content list; FB reel on the profile within ~1 min — the newest reel is not always first in the profile's a[href*=/reel/] list, take the link inside the post article that contains the caption; YouTube file took after a 6-s wait).
 - Notes 2026-12-13 evening: all routes worked first time (X fileInput attached in the first call, Ready in ~8 s; TikTok first JS call after the hash hand-off errored «went to a different page» — rerun; Delete again needed a 2nd Range + Delete; first «Опублікувати» went straight to the content list; FB reel link inside the caption's post article; YouTube file took after a 6-s wait).
+- Notes 2026-12-14 morning: all routes worked (X: first attach call found no fileInput (spinner composer), the 2nd call attached at once, Ready in ~8 s; TikTok Delete again needed a 2nd Range + Delete; first «Опублікувати» went straight to the content list; FB reel link inside the caption's post article; YouTube file took after a 6-s wait).
 - Instagram: only when the owner is signed in (instagram.com / studio.youtube.com) — same file + hand-off; if signed out, skip silently and mention it in the final lines. Never type passwords or codes.
 
 ## TikTok / YouTube Shorts copy (owner 2026-11-29)
@@ -104,7 +105,7 @@ Owner 2026-12-04: one folder for TikTok / Instagram / YouTube — `C:\Users\Vali
 - ✅ 2026-12-12 (v3) coin hood | trading apps duel
 - ✅ 2026-12-13 (v3) v pypl --since 2015-07 (V +181.0% → $38,778 vs PYPL −19.0% → $11,179) | payments: old guard vs fintech
 - ✅ 2026-12-13 (v3) nflx dis (NFLX starts May 2002, so since May 2002; NFLX +8,554.8% → $2,561,808 vs DIS +231.8% → $98,215) | streaming wars
-- hd low | home improvement duel
+- ✅ 2026-12-14 (v3) hd low | home improvement duel
 - nvda avgo --since 2009-08 | AI chip duel
 - xrp ada | 2017 alt rivals
 - eth sol --since 2020-04 | ETH vs SOL
@@ -112,6 +113,18 @@ Owner 2026-12-04: one folder for TikTok / Instagram / YouTube — `C:\Users\Vali
 - abnb bkng --since 2020-12 | travel booking duel
 - nke lulu --since 2007-07 | sportswear duel
 - pdd amzn --since 2018-07 | Temu owner vs Amazon
+- meta googl --since 2012-06 | ad giants duel
+- ups fdx | delivery duel
+- crm orcl --since 2004-07 | enterprise software duel
+- t vz | US telecom duel
+- ltc doge --since 2017-12 | OG coins duel
+- shop amzn --since 2015-06 | Shopify vs Amazon
+- mcd yum | fast food duel
+- cat de | heavy machinery duel
+- ba lmt | aerospace duel
+- pg cl | household staples duel
+- hon ge | industrial conglomerates duel
+- nvda amd | GPU rivals (head-to-head)
 
 ## Log
 | date | ids | X URL | Telegram | views |
@@ -162,5 +175,6 @@ Owner 2026-12-04: one folder for TikTok / Instagram / YouTube — `C:\Users\Vali
 | 2026-12-11 17:29 | tsla nvda aapl (since 2010-07) v3 | https://x.com/WhatIfStack/status/2131411077401391468 | msg 1552 | TikTok https://www.tiktok.com/@whatifstack/video/7718069440671157556 · FB https://www.facebook.com/reel/1937487590744336 · YT https://youtube.com/shorts/1GADIzMgwwM (IG signed out) | X 35 · TG 20 · TikTok 110 (2026-12-13 18:35) |
 | 2026-12-12 11:29 | mstr btc (since 2020-08) v3 | https://x.com/WhatIfStack/status/2131682892069691876 | — | TikTok https://www.tiktok.com/@whatifstack/video/7718347644522777877 · FB https://www.facebook.com/reel/30062376150033114 · YT https://youtube.com/shorts/NSEszgcNtmw (IG signed out) | X 39 · TikTok 101 (2026-12-13 18:35) |
 | 2026-12-12 17:29 | coin hood (since 2021-07) v3 | https://x.com/WhatIfStack/status/2131773442118553666 | msg 1555 | TikTok https://www.tiktok.com/@whatifstack/video/7718440339190811924 · FB https://www.facebook.com/reel/1854976272321507 · YT https://youtube.com/shorts/uSYurQ0e_LM (IG signed out) | X 20 · TG 19 · TikTok 88 (2026-12-13 18:35) |
-| 2026-12-13 12:29 | v pypl (since 2015-07) v3 | https://x.com/WhatIfStack/status/2132045293789250036 | — | TikTok https://www.tiktok.com/@whatifstack/video/7718718763679468820 · FB https://www.facebook.com/reel/1852296586012695 · YT https://youtube.com/shorts/xYWkYh0xSPk (IG signed out) | X 43 · TikTok 57 (2026-12-13 18:35) |
-| 2026-12-13 18:30 | nflx dis (since 2002-05) v3 | https://x.com/WhatIfStack/status/2132135997743960459 | msg 1558 | TikTok https://www.tiktok.com/@whatifstack/video/7718811842247691541 · FB https://www.facebook.com/reel/1180588201150666 · YT https://youtube.com/shorts/zI2W1KV9KWE (IG signed out) | |
+| 2026-12-13 12:29 | v pypl (since 2015-07) v3 | https://x.com/WhatIfStack/status/2132045293789250036 | — | TikTok https://www.tiktok.com/@whatifstack/video/7718718763679468820 · FB https://www.facebook.com/reel/1852296586012695 · YT https://youtube.com/shorts/xYWkYh0xSPk (IG signed out) | X 81 · TikTok 105 (2026-12-14 12:35) |
+| 2026-12-13 18:30 | nflx dis (since 2002-05) v3 | https://x.com/WhatIfStack/status/2132135997743960459 | msg 1558 | TikTok https://www.tiktok.com/@whatifstack/video/7718811842247691541 · FB https://www.facebook.com/reel/1180588201150666 · YT https://youtube.com/shorts/zI2W1KV9KWE (IG signed out) | X 22 · TikTok 103 (2026-12-14 12:35) |
+| 2026-12-14 12:30 | hd low (since 2000-01) v3 | https://x.com/WhatIfStack/status/2132407914618863887 | — | TikTok https://www.tiktok.com/@whatifstack/video/7719090064008973588 · FB https://www.facebook.com/reel/2393323104801515 · YT https://youtube.com/shorts/HKPDxanvzjU (IG signed out) | |
