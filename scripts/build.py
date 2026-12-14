@@ -82,6 +82,48 @@ from i18n_bpd import BPD, IDEA as BP_IDEA  # noqa: E402
 from i18n_cmd import CMD, NAMES as CMD_NAMES, NOTE as CMD_NOTE, AB as AUTO_AB, CH as OWN_CH, CH2 as OWN_CH2  # noqa: E402
 SOCIAL = [('Telegram', 'https://t.me/WhatIfStack'), ('X (Twitter)', 'https://x.com/WhatIfStack'), ('Bluesky', 'https://bsky.app/profile/whatifstack.bsky.social'),
           ('YouTube', 'https://www.youtube.com/@whatifstack'), ('Medium', 'https://medium.com/@whatifstack'), ('Pinterest', 'https://www.pinterest.com/whatifstack/')]   # owner 2026-11-20: Instagram + Teletype blocked, only the main networks; # no GitHub link on the site (owner, 2026-11-19)
+# Founder / responsible editor (owner 2026-12-15: «можна і мене під справжнім імʼям і псевдонімом»). Only verified facts (TradingView profile checked
+# 2026-12-15: joined Jun 2019, 344 ideas, 10 scripts, 4.2K followers; links from copy.mytimebox.app). Texts are AI-assisted — the byline says so.
+AUTHOR = {'id': 'aleksdu', 'nick': 'AleksDU',
+          'name': {'uk': 'Олександр Валідуда', 'ru': 'Александр Валидуда', 'en': 'Oleksandr Validuda'},
+          'role': {'uk': 'засновник і відповідальний редактор WhatIfStack', 'ru': 'основатель и ответственный редактор WhatIfStack', 'en': 'founder and responsible editor of WhatIfStack'},
+          'links': [('TradingView', 'https://www.tradingview.com/u/AleksDU/'), ('YouTube', 'https://www.youtube.com/@Aleks_Du'),
+                    ('Telegram', 'https://t.me/AleksDuAdmin'), ('Binance Square', 'https://www.binance.com/en/square/profile/chowtrade'),
+                    ('Binance Copy Trading', 'https://www.binance.com/en/copy-trading/lead-details/4974307081469916928'), ('Copy trading strategy', 'https://copy.mytimebox.app/')],
+          'bio': {
+            'uk': ['Олександр Валідуда (AleksDU) — трейдер і автор ринкової аналітики, засновник WhatIfStack. З 2019 року публікує на TradingView ідеї та власні скрипти-індикатори (понад 340 ідей і 10 скриптів, понад 4 тисячі підписників), веде YouTube і Telegram-канали про трейдинг.',
+                   'Як провідний трейдер веде публічний портфель копітрейдингу на Binance — його результати видно на сторінці портфеля.',
+                   'Зараз досліджує, як штучний інтелект змінює фінанси. WhatIfStack він створює разом із ШІ (Claude Code від Anthropic), щоб пояснювати ринки простою мовою на реальних цифрах і з часом додавати нові інструменти.',
+                   'Як створюються тексти: статті, новини й аналізи готуються з допомогою ШІ за редакційною політикою сайту. Кожен факт має джерело в кінці тексту, ціни й показники беруться з відкритих даних і оновлюються автоматично. Олександр відповідає за сайт і його правила. Ми не даємо порад купувати чи продавати.'],
+            'ru': ['Александр Валидуда (AleksDU) — трейдер и автор рыночной аналитики, основатель WhatIfStack. С 2019 года публикует на TradingView идеи и собственные скрипты-индикаторы (более 340 идей и 10 скриптов, более 4 тысяч подписчиков), ведёт YouTube и Telegram-каналы о трейдинге.',
+                   'Как ведущий трейдер ведёт публичный портфель копитрейдинга на Binance — его результаты видны на странице портфеля.',
+                   'Сейчас изучает, как искусственный интеллект меняет финансы. WhatIfStack он создаёт вместе с ИИ (Claude Code от Anthropic), чтобы объяснять рынки простым языком на реальных цифрах.',
+                   'Как создаются тексты: статьи, новости и аналитика готовятся с помощью ИИ по редакционной политике сайта. У каждого факта есть источник в конце текста, цены и показатели берутся из открытых данных и обновляются автоматически. Мы не даём советов покупать или продавать.'],
+            'en': ['Oleksandr Validuda (AleksDU) is a trader, market analyst and the founder of WhatIfStack. Since 2019 he has published trading ideas and his own indicator scripts on TradingView (more than 340 ideas and 10 scripts, over 4,000 followers) and runs YouTube and Telegram channels about trading.',
+                   'As a lead trader he runs a public copy-trading portfolio on Binance, where its results can be checked.',
+                   'He now explores how artificial intelligence is changing finance. He builds WhatIfStack together with AI (Claude Code by Anthropic) to explain markets in plain language with real numbers.',
+                   'How our texts are made: articles, news and analyses are prepared with the help of AI under the site\'s editorial policy. Every fact has a source at the end of the text; prices and figures come from open data and update automatically. We never give buy or sell advice.']}}
+AUTHOR_L = {'uk': ('Підготовлено з допомогою ШІ', 'Відповідальний редактор'), 'ru': ('Подготовлено с помощью ИИ', 'Ответственный редактор'),
+            'en': ('Prepared with AI', 'Responsible editor')}
+
+
+def author_url(lang):
+    return url(lang if lang in ('uk', 'en') else 'en', 'author/' + AUTHOR['id'])
+
+
+def author_byline(lang):
+    """Visible byline under every article / news brief / analysis (E-E-A-T for finance pages, 2026-12-15)."""
+    l = lang if lang in AUTHOR_L else 'en'
+    ai, ed = AUTHOR_L[l]
+    return (f'<span class="aby">{esc(ai)} · {esc(ed)}: <a href="{author_url(lang)}" rel="author">{esc(AUTHOR["name"][l if l in AUTHOR["name"] else "en"])} ({AUTHOR["nick"]})</a></span>')
+
+
+def author_ld(lang):
+    l = lang if lang in AUTHOR['name'] else 'en'
+    return {"@type": "Person", "name": AUTHOR['name'][l], "alternateName": AUTHOR['nick'], "url": SITE + author_url(lang), "sameAs": [u for _, u in AUTHOR['links']],
+            "jobTitle": AUTHOR['role'][l]}
+
+
 CONTACT_EMAIL = 'support@whatifstack.com'   # public contact address shown under 'Follow us' (set when the owner confirms which mailbox)   # [(label, url)], e.g. ('Telegram', 'https://t.me/WhatIfStack'); the 'Follow us' column appears when filled
 from i18n_h import H as HB, PRICES as HPRICE, SCEN as HSCEN, UNITS as HUNITS, CONV as HCONV  # noqa: E402
 
@@ -103,7 +145,7 @@ END = UPDATED[:7]
 END_DAY = int(UPDATED[8:10])
 PIN_ORDER = {a['id']: k for k, a in enumerate(pinned)}
 RESERVED = set(ORDER) | {'assets', 'blog', 'compare', 'crypto', 'stocks', 'etfs', 'metals', 'converter', 'calendar', 'heatmap', 'news', 'bubbles', 'screener', 'habits', 'millionaire', 'compound-interest', 'inflation', 'ath', 'bitcoin-halving', 'exchanges', 'ai', 'me', 'memes', 'stocks-ukraine', 'stocks-poland', 'stocks-germany', 'world-assets', 'guide', 'commodities', 'widgets', 'embed', 'dividends', 'average-price', 'ovdp', 'largest-companies', 'crypto-exchanges', 'partners', 'buy-stocks-ukraine', 'calculators', 'investors', 'watchlist', 'read', 'deposits-ukraine', 'bonuses', 'taxes', 'trading', 'market-cap-of', 'fear-and-greed', 'scenarios'}
-RESERVED |= {v[0] for v in MKTS.values()} | {'learn', 'earnings-calendar', 'world-assets', 'activities', 'editorial-policy', 'about', 'portfolios', 'privacy', 'terms', 'categories'}
+RESERVED |= {v[0] for v in MKTS.values()} | {'learn', 'earnings-calendar', 'world-assets', 'activities', 'editorial-policy', 'about', 'author', 'portfolios', 'privacy', 'terms', 'categories'}
 # asset ids that clash with a language folder or a section get a suffix (ko -> ko-stock, fil -> fil-crypto)
 _END_I0 = (lambda s: int(s[:4]) * 12 + int(s[5:7]) - 1)(market['updated'][:7])
 # owner 2026-11-23 quality filter: crypto only if it trades on an exchange we read (Binance/Gate/MEXC/OKX/Kraken/Yahoo);
@@ -331,6 +373,8 @@ def has_page(lang, aid):
         if aid == 'ovdp':
             return lang in OV
         return aid != 'inflation' or bool(CPI['c'])
+    if aid == 'author/' + AUTHOR['id']:
+        return lang in ABOUT
     if aid == 'habits' or (aid or '').startswith('habits/'):
         return True
     if (aid or '').startswith('news/'):
@@ -3072,7 +3116,7 @@ def analysis_block(lang, aid):
         return ''
     # owner 2026-11-23: the text looked like «half a page» — wide screens get a sticky table of contents on the right (filled by app.js)
     return (f'<section class="section card anl"><div class="anlw"><div class="anlm"><h2>{esc(prof.get("title", ""))}</h2>'
-            f'<p class="muted anld">{esc(prof.get("date", ""))}</p><div class="artbody clamp" data-more="{esc(XC[lang]["more"])}">{md(prof["body"], lang)}</div></div>'
+            f'<p class="muted anld">{author_byline(lang)} · {esc(prof.get("date", ""))}</p><div class="artbody clamp" data-more="{esc(XC[lang]["more"])}">{md(prof["body"], lang)}</div></div>'
             f'<aside class="anltoc" data-h="{esc(TOCW.get(lang, TOCW["en"]))}" hidden></aside></div></section>'
             + _track_block(lang, [aid]) + xoffer_ph(lang))   # the analysis reads like an article (whale box is already higher on the coin page): same «Track it» call to action as news and articles
 
@@ -5012,7 +5056,7 @@ def news_article(lang, slug, ver):
     about = url(lang if lang in ABOUT else 'en', 'about')
     cv = cover('news', lang, slug)
     body = (f'<nav class="crumbs"><a href="{url(lang, "news")}">{n["n_nav"]}</a></nav><article class="art"><h1>{esc(title)}</h1>'
-            f'<div class="muted byline"><a href="{about}">WhatIfStack Research</a> · <time data-t="{esc(m.get("date", ""))}">{esc(m.get("date", ""))}</time> · {tags}</div>'
+            f'<div class="muted byline">{author_byline(lang)} · <time data-t="{esc(m.get("date", ""))}">{esc(m.get("date", ""))}</time> · {tags}</div>'
             + (f'<img class="cover" src="{cv}" alt="" width="1200" height="630">' if cv else '') +
             f'<p class="lead">{esc(desc)}</p><div class="postcards">{cards}</div><div class="artbody">{md(m["body"], lang)}</div>{track_block(lang, m["assets"])}{nl_block(lang, 'news')}{follow_block(lang)}</article>'
             f'{poll_block(lang)}<section class="banner section"><div><b>{w["cta"]}</b><p>{w["cta_text"]}</p></div><a class="btn" id="ctaBuy2" href="{url(lang, "exchanges")}">{EX[lang]["nav"]} →</a></section>'
@@ -5020,7 +5064,7 @@ def news_article(lang, slug, ver):
     d = m.get('date', '').replace(' ', 'T')
     jsonld = [{"@context": "https://schema.org", "@type": "NewsArticle", "headline": title, "description": desc, "inLanguage": S['loc'],
                "datePublished": d, "dateModified": d, "mainEntityOfPage": SITE + url(lang, 'news/' + slug), "image": [SITE + (cv or '/assets/og.jpg')],
-               "author": {"@type": "Organization", "name": "WhatIfStack Research", "url": SITE + about},
+               "author": {"@type": "Organization", "name": "WhatIfStack Research", "url": SITE + about}, "editor": author_ld(lang),
                "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": SITE + '/assets/icon-512.png'}}}]
     return shell(lang, 'news/' + slug, f'{title} | {BRAND}', desc, body, {'_og': cv} if cv else {}, ver, jsonld)
 
@@ -5041,9 +5085,28 @@ ABOUT = {
 }
 
 
+def author_page(lang, ver):
+    l = lang if lang in AUTHOR['bio'] else 'en'
+    nm, role = AUTHOR['name'][l], AUTHOR['role'][l]
+    photo = '/assets/author/aleksdu.jpg' if os.path.exists(os.path.join(ROOT, 'src/author/aleksdu.jpg')) else ''
+    av = (f'<img class="auph" src="{photo}" alt="{esc(nm)}" width="96" height="96">' if photo
+          else f'<span class="auph aui">{"".join(w[0] for w in nm.split()[:2])}</span>')
+    links = ''.join(f'<a class="chip" href="{u}" target="_blank" rel="me noopener">{esc(t)} ↗</a>' for t, u in AUTHOR['links'])
+    body = (f'<article class="art"><div class="auhead">{av}<div><h1>{esc(nm)} ({AUTHOR["nick"]})</h1><p class="muted">{esc(role)}</p></div></div>'
+            f'<div class="artbody">' + ''.join(f'<p>{esc(x)}</p>' for x in AUTHOR['bio'][l]) + f'<p class="chips">{links}</p>'
+            f'<p><a href="{url(lang if lang in ABOUT else "en", "about")}">{esc(ABOUT[lang if lang in ABOUT else "en"][0])} →</a> · <a href="{pol_url(lang)}">{esc(ACT[lang]["pol"])} →</a></p></div></article>')
+    per = dict(author_ld(lang), **{"@context": "https://schema.org", "description": AUTHOR['bio'][l][0], "worksFor": {"@type": "Organization", "name": BRAND, "url": SITE + '/'}})
+    if photo:
+        per['image'] = SITE + photo
+    pp = {"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": per}
+    return shell(lang, 'author/' + AUTHOR['id'], f'{nm} ({AUTHOR["nick"]}) — {role} | {BRAND}', AUTHOR['bio'][l][0][:158], body, {}, ver, [pp])
+
+
 def about_page(lang, ver):
     h1, secs = ABOUT[lang]
-    body = f'<article class="art"><h1>{esc(h1)}</h1><div class="artbody">' + ''.join(f'<h2>{esc(h)}</h2><p>{esc(t)}</p>' for h, t in secs) + f'<p><a href="{pol_url(lang)}">{esc(ACT[lang]["pol"])} →</a></p><p class="muted" style="font-size:13px">Flags: <a href="https://github.com/jdecked/twemoji" rel="nofollow noopener" target="_blank">Twemoji</a> (CC-BY 4.0)</p></div></article>'
+    l_ = lang if lang in AUTHOR['bio'] else 'en'
+    fnd = f'<h2>{esc({"uk": "Хто стоїть за сайтом", "ru": "Кто стоит за сайтом"}.get(l_, "Who is behind the site"))}</h2><p>{esc(AUTHOR["bio"][l_][0])} <a href="{author_url(lang)}" rel="author">→</a></p>'
+    body = f'<article class="art"><h1>{esc(h1)}</h1><div class="artbody">' + ''.join(f'<h2>{esc(h)}</h2><p>{esc(t)}</p>' for h, t in secs[:1]) + fnd + ''.join(f'<h2>{esc(h)}</h2><p>{esc(t)}</p>' for h, t in secs[1:]) + f'<p><a href="{pol_url(lang)}">{esc(ACT[lang]["pol"])} →</a></p><p class="muted" style="font-size:13px">Flags: <a href="https://github.com/jdecked/twemoji" rel="nofollow noopener" target="_blank">Twemoji</a> (CC-BY 4.0)</p></div></article>'
     org = {"@context": "https://schema.org", "@type": "Organization", "name": BRAND, "url": SITE + '/', "logo": SITE + '/assets/icon-512.png', "sameAs": [u for _, u in SOCIAL]}
     return shell(lang, 'about', f'{h1} | {BRAND}', secs[0][1], body, {}, ver, [org])
 
@@ -6356,14 +6419,14 @@ def blog_post(lang, slug, ver):
         nxt += f'<p><a class="chip" href="{url(lang, "learn")}">🎓 {esc(LRN[lang]["back"])}</a></p>'
     body = (f'<nav class="crumbs"><a href="{crumb[0]}">{crumb[1]}</a></nav><article class="art"><h1>{esc(title)}</h1>'
             + (f'<img class="cover" src="{cv}" alt="" width="1200" height="630">' if cv else '') +
-            f'<div class="muted byline"><a href="{url(lang if lang in ABOUT else "en", "about")}">WhatIfStack Research</a> · {esc(m.get("date", ""))} · {S["updated"]} {UPDATED} · <a href="{pol_url(lang)}">{esc(ACT[lang]["pol"])}</a></div>'
+            f'<div class="muted byline">{author_byline(lang)} · {esc(m.get("date", ""))} · {S["updated"]} {UPDATED} · <a href="{pol_url(lang)}">{esc(ACT[lang]["pol"])}</a></div>'
             + (act_facts(lang, m) + f'<div class="card awarn">⚠️ {esc(ACT[lang]["warn"])}</div>' if m.get('category') == 'activities' else '') + f'<div class="artbody">{html_body}</div>{nxt}{track_block(lang, m["assets"])}{nl_block(lang, 'blog')}{follow_block(lang)}</article>'
             f'<div class="postcards">{cards}</div>{poll_block(lang)}'
             f'<section class="banner section"><div><b>{w["cta"]}</b><p>{w["cta_text"]}</p></div><a class="btn" id="ctaBuy2" href="{url(lang, "exchanges")}">{w["cta"]} →</a></section>'
             + (f'<section class="section"><h2>{X["related"]}</h2><div class="posts">{rel_html}</div></section>' if rel else ''))
     jsonld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "inLanguage": S['loc'],
                "datePublished": m.get('date'), "dateModified": UPDATED, "mainEntityOfPage": SITE + url(lang, 'blog/' + slug),
-               "author": {"@type": "Organization", "name": "WhatIfStack Research", "url": SITE + url(lang if lang in ABOUT else 'en', 'about')},
+               "author": {"@type": "Organization", "name": "WhatIfStack Research", "url": SITE + url(lang if lang in ABOUT else 'en', 'about')}, "editor": author_ld(lang),
                "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": SITE + '/assets/icon-512.png'}}}]
     if cv:
         jsonld[0]['image'] = [SITE + cv]
@@ -6500,6 +6563,8 @@ def main():
     json.dump(ORDERED[:160], open(os.path.join(ROOT, 'data/sprite_ids.json'), 'w'))   # next data run packs these logos into one sprite
     if SPRITE['ids']:
         shutil.copy(os.path.join(ROOT, 'data/logo-sprite.webp'), os.path.join(OUT, 'assets', 'logo-sprite.webp'))
+    if os.path.isdir(os.path.join(ROOT, 'src/author')):   # author photo(s)
+        shutil.copytree(os.path.join(ROOT, 'src/author'), os.path.join(OUT, 'assets', 'author'), dirs_exist_ok=True)
     index_js = 'window.WI=' + json.dumps({'sp': SPRITE['ids'], 'spc': [SPRITE.get('cols'), SPRITE.get('rows')], 'u': UPDATED, 'v': dv, 'a': idx, 'fx': FX.get('rates', {}), 'fxu': FX.get('updated')}, ensure_ascii=False, separators=(',', ':')) + ';'
     write('assets/index.js', index_js); write('assets/style.css', css); write('assets/app.js', js); write('assets/ref.js', ref)
     for _l in BONX:
@@ -6605,6 +6670,8 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
                         write(f'{pre}{_ai}/{_k}/index.html', sm_page(lang, _ai, _k, ver))
                         _smx.append(f'{_ai}/{_k}')
         extra_pages = ['habits'] + ['habits/' + HSLUG[k] for k in HSCEN] + [c for c in CALCS if has_page(lang, c)] + ['portfolios/' + k for k, _ in bp_sets()]
+        if lang in ABOUT:
+            extra_pages.append('author/' + AUTHOR['id'])   # 2026-12-15 author page (E-E-A-T)
         extra_pages += [cv_slug(i, c) for i, c in cv_pairs(lang)] + _smx
         for k, c in bp_sets():
             write(f'{pre}portfolios/{k}/index.html', portfolio_detail(lang, k, c, ver))
@@ -6719,6 +6786,8 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
         extra_pages += ['news/' + k for k in NEWS.get(lang, {})]
         if lang in ABOUT:
             write(pre + 'about/index.html', about_page(lang, ver))
+            if lang in ('uk', 'ru', 'en'):
+                write(pre + 'author/' + AUTHOR['id'] + '/index.html', author_page(lang, ver))
         write(pre + 'habits/index.html', habits_hub(lang, ver))
         for k in HSCEN:
             write(f'{pre}habits/{HSLUG[k]}/index.html', habit_page(lang, k, ver))
