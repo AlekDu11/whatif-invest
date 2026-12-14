@@ -94,7 +94,7 @@ AUTHOR = {'id': 'aleksdu', 'nick': 'AleksDU',
             'uk': ['Олександр Валідуда (AleksDU) — трейдер і автор ринкової аналітики, засновник WhatIfStack. З 2019 року публікує на TradingView ідеї та власні скрипти-індикатори (понад 340 ідей і 10 скриптів, понад 4 тисячі підписників), веде YouTube і Telegram-канали про трейдинг.',
                    'Як провідний трейдер веде публічний портфель копітрейдингу на Binance — його результати видно на сторінці портфеля.',
                    'Зараз досліджує, як штучний інтелект змінює фінанси. WhatIfStack він створює разом із ШІ (Claude Code від Anthropic), щоб пояснювати ринки простою мовою на реальних цифрах і з часом додавати нові інструменти.',
-                   'Як створюються тексти: статті, новини й аналізи готуються з допомогою ШІ за редакційною політикою сайту. Кожен факт має джерело в кінці тексту, ціни й показники беруться з відкритих даних і оновлюються автоматично. Олександр відповідає за сайт і його правила. Ми не даємо порад купувати чи продавати.'],
+                   'Як створюються тексти: статті, новини й аналізи готуються з допомогою ШІ за редакційною політикою сайту. Кожен факт має джерело в кінці тексту, ціни й показники беруться з відкритих даних і оновлюються автоматично. Автоматичний аналіз налаштував і контролює Олександр (AleksDU): він відповідає за сайт і його правила. Ми не даємо порад купувати чи продавати.'],
             'ru': ['Александр Валидуда (AleksDU) — трейдер и автор рыночной аналитики, основатель WhatIfStack. С 2019 года публикует на TradingView идеи и собственные скрипты-индикаторы (более 340 идей и 10 скриптов, более 4 тысяч подписчиков), ведёт YouTube и Telegram-каналы о трейдинге.',
                    'Как ведущий трейдер ведёт публичный портфель копитрейдинга на Binance — его результаты видны на странице портфеля.',
                    'Сейчас изучает, как искусственный интеллект меняет финансы. WhatIfStack он создаёт вместе с ИИ (Claude Code от Anthropic), чтобы объяснять рынки простым языком на реальных цифрах.',
@@ -102,9 +102,9 @@ AUTHOR = {'id': 'aleksdu', 'nick': 'AleksDU',
             'en': ['Oleksandr Validuda (AleksDU) is a trader, market analyst and the founder of WhatIfStack. Since 2019 he has published trading ideas and his own indicator scripts on TradingView (more than 340 ideas and 10 scripts, over 4,000 followers) and runs YouTube and Telegram channels about trading.',
                    'As a lead trader he runs a public copy-trading portfolio on Binance, where its results can be checked.',
                    'He now explores how artificial intelligence is changing finance. He builds WhatIfStack together with AI (Claude Code by Anthropic) to explain markets in plain language with real numbers.',
-                   'How our texts are made: articles, news and analyses are prepared with the help of AI under the site\'s editorial policy. Every fact has a source at the end of the text; prices and figures come from open data and update automatically. We never give buy or sell advice.']}}
-AUTHOR_L = {'uk': ('Підготовлено з допомогою ШІ', 'Відповідальний редактор'), 'ru': ('Подготовлено с помощью ИИ', 'Ответственный редактор'),
-            'en': ('Prepared with AI', 'Responsible editor')}
+                   'How our texts are made: articles, news and analyses are prepared with the help of AI under the site\'s editorial policy. Every fact has a source at the end of the text; prices and figures come from open data and update automatically. Oleksandr (AleksDU) set up and oversees this automated analysis and is responsible for the site and its rules. We never give buy or sell advice.']}}
+AUTHOR_L = {'uk': ('Автоматичний аналіз', 'Відповідальний редактор'), 'ru': ('Автоматический анализ', 'Ответственный редактор'),
+            'en': ('Automated analysis', 'Responsible editor')}   # owner 2026-12-15: «просто Відповідальний редактор AleksDU, налаштував автоматичний аналіз»
 
 
 def author_url(lang):
@@ -115,7 +115,7 @@ def author_byline(lang):
     """Visible byline under every article / news brief / analysis (E-E-A-T for finance pages, 2026-12-15)."""
     l = lang if lang in AUTHOR_L else 'en'
     ai, ed = AUTHOR_L[l]
-    return (f'<span class="aby">{esc(ai)} · {esc(ed)}: <a href="{author_url(lang)}" rel="author">{esc(AUTHOR["name"][l if l in AUTHOR["name"] else "en"])} ({AUTHOR["nick"]})</a></span>')
+    return (f'<span class="aby">{esc(ai)} · {esc(ed)}: <a href="{author_url(lang)}" rel="author">{AUTHOR["nick"]}</a></span>')
 
 
 def author_ld(lang):
