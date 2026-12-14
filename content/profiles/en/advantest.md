@@ -1,6 +1,6 @@
 ---
-title: Advantest (6857) stock: the Japanese maker of chip testers and its ¥1.13 trillion fiscal 2025
-description: Advantest in plain language: ¥1.13 trillion of revenue in fiscal 2025, testers for AI chips, a record first half of fiscal 2026, the risks and what regular buyers should know.
+title: "Advantest (6857) stock: the Japanese maker of testers for AI and memory chips, founded in 1954"
+description: "Advantest in plain language: how the chip-tester maker earns money, its fiscal 2025 results, its role in AI chips, the risks and what buyers should know."
 date: 2026-12-04
 kind: analysis
 ---

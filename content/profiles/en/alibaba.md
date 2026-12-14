@@ -1,6 +1,6 @@
 ---
-title: "Alibaba (9988) stock: China's e-commerce and cloud giant and its 1.02 trillion yuan fiscal 2026"
-description: "Alibaba in plain language: Taobao, Tmall and Alibaba Cloud, 1.02 trillion yuan of revenue in fiscal 2026, the costly AI push, the risks for buyers."
+title: "Alibaba (9988) stock: China's e-commerce and cloud giant, founded in 1999"
+description: "Alibaba in plain language: Taobao, Tmall and Alibaba Cloud, its fiscal 2026 results, the costly AI push, the risks and what regular buyers should know."
 date: 2026-12-09
 kind: analysis
 ---
