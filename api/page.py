@@ -93,6 +93,9 @@ def fresh_profile(lang, aid):
     have = (build.PROFILES.get(lang) or {}).get(aid)
     if have and have.get('kind') == 'analysis' and not have.get('_fresh'):
         return True
+    an = (feed_index().get('an') or {}).get(lang)
+    if an is not None and aid not in an:   # the feed index lists every analysis on main → no GitHub request for the rest
+        return bool(have and have.get('kind') == 'analysis')
     t, meta = _PROF.get((lang, aid), (0, None))
     if time.time() - t > 1800:
         meta = None
@@ -108,6 +111,34 @@ def fresh_profile(lang, aid):
     if meta:
         build.PROFILES.setdefault(lang, {})[aid] = meta
     return bool(meta and meta.get('kind') == 'analysis')
+
+
+_AUTH = {}
+
+
+def fresh_author():
+    """Owner 2026-12-15: the author bio (data/author.json) changes without a deploy — read from GitHub, cached 10 min per instance."""
+    import time
+    if time.time() - _AUTH.get('t', 0) > 600:
+        _AUTH['t'] = time.time()
+        try:
+            with urllib.request.urlopen(RAW + 'data/author.json', timeout=4) as r:
+                build.author_update(json.loads(r.read()))
+        except Exception as e:
+            print('author json failed', repr(e))   # keep the bundled copy
+
+
+def uk_new_sitemap():
+    """Owner 2026-12-15 («живий sitemap»): Ukrainian asset pages whose analysis was written after the deploy, so Google finds them
+    the same day. The deploy moves them into sitemap-uk.xml. Same rule as the static one: index_ok + not google_thin."""
+    an = (feed_index().get('an') or {}).get('uk') or {}
+    out = []
+    for aid, d in sorted(an.items(), key=lambda x: x[1], reverse=True):
+        if aid not in build.A or build.has_analysis(aid, 'uk') or build.google_thin(aid) or not build.page_ok(aid, 'uk'):
+            continue
+        lm = f'<lastmod>{d}</lastmod>' if len(d) == 10 else ''
+        out.append(f'<url><loc>{build.SITE}{build.url("uk", aid)}</loc>{lm}</url>')
+    return '\n'.join(['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'] + out[:5000] + ['</urlset>'])
 
 
 def ver(host):
@@ -141,6 +172,14 @@ def not_found(host):
 class handler(BaseHTTPRequestHandler):
     def do_GET(self):
         q = parse_qs(urlparse(self.path).query)
+        if (q.get('sm') or [''])[0] == 'uk-new':
+            body = uk_new_sitemap().encode('utf-8')
+            self.send_response(200)
+            self.send_header('Content-Type', 'application/xml; charset=utf-8')
+            self.send_header('CDN-Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400')
+            self.end_headers()
+            self.wfile.write(body)
+            return
         lang, aid = (q.get('l') or [''])[0], unquote((q.get('a') or [''])[0]).lower()
         host = self.headers.get('x-forwarded-host') or self.headers.get('host') or 'whatifstack.com'
         lc, pg = (q.get('lc') or [None])[0], (q.get('p') or [''])[0]
@@ -181,6 +220,21 @@ class handler(BaseHTTPRequestHandler):
                 return
             except Exception as e:
                 print('post render failed', lang, aid, sub, repr(e))
+        if lang in ('uk', 'ru', 'en') and aid == 'author' and sub == build.AUTHOR['id']:   # author page: bio text live from data/author.json
+            try:
+                fresh_author()
+                build.set_numfmt(lang)
+                body = build.author_page(lang, ver(host)).encode('utf-8')
+                self.send_response(200)
+                self.send_header('Content-Type', 'text/html; charset=utf-8')
+                self.send_header('Cache-Control', 'public, max-age=0, must-revalidate')
+                self.send_header('CDN-Cache-Control', 'public, s-maxage=600, stale-while-revalidate=86400')
+                self.send_header('X-Rendered', 'on-demand-author')
+                self.end_headers()
+                self.wfile.write(body)
+                return
+            except Exception as e:
+                print('author render failed', lang, repr(e))
         loc = None   # old URLs Google still crawls (Search Console 404 report, 2026-11-26) → closest live page, never a 404
         if lang in LANGS and sub in ('null', 'undefined', 'nan'):   # broken links «/<lang>/<page>/null/» seen in logs (2026-12-10) → the page itself
             loc = (f'/{lang}' if lang != 'uk' else '') + f'/{aid}/'

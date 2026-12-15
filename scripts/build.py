@@ -103,6 +103,15 @@ AUTHOR = {'id': 'aleksdu', 'nick': 'AleksDU',
                    'As a lead trader he runs a public copy-trading portfolio on Binance, where its results can be checked.',
                    'He now explores how artificial intelligence is changing finance. He builds WhatIfStack together with AI (Claude Code by Anthropic) to explain markets in plain language with real numbers.',
                    'How our texts are made: articles, news and analyses are prepared with the help of AI under the site\'s editorial policy. Every fact has a source at the end of the text; prices and figures come from open data and update automatically. Oleksandr (AleksDU) set up and oversees this automated analysis and is responsible for the site and its rules. We never give buy or sell advice.']}}
+def author_update(d):
+    """data/author.json (owner 2026-12-15: bio edits go live without a deploy) overrides name/role/links/bio."""
+    for k in ('name', 'role', 'bio'):
+        if isinstance(d.get(k), dict):
+            AUTHOR[k].update(d[k])
+    if isinstance(d.get('links'), list) and d['links']:
+        AUTHOR['links'] = [tuple(x) for x in d['links']]
+
+
 AUTHOR_L = {'uk': ('Автоматичний аналіз', 'Відповідальний редактор'), 'ru': ('Автоматический анализ', 'Ответственный редактор'),
             'en': ('Automated analysis', 'Responsible editor')}   # owner 2026-12-15: «просто Відповідальний редактор AleksDU, налаштував автоматичний аналіз»
 
@@ -128,6 +137,8 @@ CONTACT_EMAIL = 'support@whatifstack.com'   # public contact address shown under
 from i18n_h import H as HB, PRICES as HPRICE, SCEN as HSCEN, UNITS as HUNITS, CONV as HCONV  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if os.path.exists(os.path.join(ROOT, 'data', 'author.json')):
+    author_update(json.load(open(os.path.join(ROOT, 'data', 'author.json'), encoding='utf-8')))
 DIST = os.path.join(ROOT, 'dist')
 OUT = DIST
 BASE = ''
@@ -6794,8 +6805,7 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
         extra_pages += ['news/' + k for k in NEWS.get(lang, {})]
         if lang in ABOUT:
             write(pre + 'about/index.html', about_page(lang, ver))
-            if lang in ('uk', 'ru', 'en'):
-                write(pre + 'author/' + AUTHOR['id'] + '/index.html', author_page(lang, ver))
+            # author page is rendered by api/page.py (bio text live from data/author.json, owner 2026-12-15) — no static file
         write(pre + 'habits/index.html', habits_hub(lang, ver))
         for k in HSCEN:
             write(f'{pre}habits/{HSLUG[k]}/index.html', habit_page(lang, k, ver))
@@ -6864,6 +6874,7 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
     sa = list(si) + [f'<sitemap><loc>{SITE}{BASE}/sitemap-{lg}.xml</loc><lastmod>{sm_max.get(lg, UPDATED)}</lastmod></sitemap>' for lg in ORDER] + ['</sitemapindex>']
     si.append(f'<sitemap><loc>{SITE}{BASE}/sitemap-top.xml</loc><lastmod>{UPDATED}</lastmod></sitemap>')
     si += [f'<sitemap><loc>{SITE}{BASE}/sitemap-{lg}.xml</loc><lastmod>{sm_max.get(lg, UPDATED)}</lastmod></sitemap>' for lg in ORDER if lg in GOOGLE_LANGS]
+    si.append(f'<sitemap><loc>{SITE}{BASE}/sitemap-uk-new.xml</loc></sitemap>')   # live (api/page.py): uk analyses written after this deploy
     si.append('</sitemapindex>')
     write('sitemap.xml', '\n'.join(si))   # Google (robots.txt + Search Console): uk only
     write('sitemap-all.xml', '\n'.join(sa))   # Bing / Yandex webmaster tools: every language

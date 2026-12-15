@@ -5,7 +5,7 @@ name: Fresh posts feed
 on:
   push:
     branches: [main]
-    paths: ['content/news/**', 'content/blog/**', 'content/covers/**']
+    paths: ['content/news/**', 'content/blog/**', 'content/covers/**', 'content/profiles/uk/**']
   workflow_dispatch: {}
 permissions:
   contents: write

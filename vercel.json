@@ -164,6 +164,10 @@
   ],
   "rewrites": [
     {
+      "source": "/sitemap-uk-new.xml",
+      "destination": "/api/page?sm=uk-new"
+    },
+    {
       "source": "/assets/covers/:path*",
       "destination": "https://raw.githubusercontent.com/AlekDu11/whatif-invest/main/content/covers/:path*"
     },

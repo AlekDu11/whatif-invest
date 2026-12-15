@@ -63,5 +63,8 @@ for lang in sorted(langs):
     json.dump({'u': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M'), 'items': items},
               open(os.path.join(out_dir, lang + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f'{lang}: {len(items)} items')
+# 2026-12-15 (owner: live sitemap): every Ukrainian asset analysis on main → api/page.py lists the ones newer than the deploy
+# in /sitemap-uk-new.xml and fetches them for the asset page without a deploy
+INDEX['an'] = {'uk': {a: str(m.get('updated') or m.get('date') or '')[:10] for a, m in (B.PROFILES.get('uk') or {}).items() if m.get('kind') == 'analysis'}}
 json.dump(INDEX, open(os.path.join(out_dir, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('index:', sum(len(v) for v in INDEX.values()), 'posts')
