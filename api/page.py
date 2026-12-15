@@ -206,8 +206,8 @@ class handler(BaseHTTPRequestHandler):
                 self.send_response(200)
                 self.send_header('Content-Type', 'text/html; charset=utf-8')
                 self.send_header('Cache-Control', 'public, max-age=0, must-revalidate')
-                # a Ukrainian page still waiting for its analysis is re-checked hourly; with an analysis (or another language) it is cached a week
-                self.send_header('CDN-Cache-Control', 'public, s-maxage=604800, stale-while-revalidate=604800' if full else 'public, s-maxage=3600, stale-while-revalidate=600')
+                # a Ukrainian page still waiting for its analysis is re-checked every 6 h (fewer function calls; analyses land ~hourly); with an analysis (or another language) it is cached a week
+                self.send_header('CDN-Cache-Control', 'public, s-maxage=604800, stale-while-revalidate=604800' if full else 'public, s-maxage=21600, stale-while-revalidate=86400')
                 self.send_header('X-Rendered', 'on-demand')
                 self.end_headers()
                 self.wfile.write(body)
