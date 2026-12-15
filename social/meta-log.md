@@ -154,3 +154,7 @@ Note (2026-12-13 run): video from GitHub raw by commit SHA (747ee546) via the x-
 | 2026-12-14 11:5x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
 
 Note (2026-12-14 run): video from GitHub raw by commit SHA (ad672e9d) via the x-relay hash hand-off; «Новий пост» generic ref did nothing → floating pencil (130,432) opened the composer; one synthetic paste attached the video once; switched «українська» → «англійська» before posting. Bluesky likes, posts of the last 7 days (12-07 … 12-13): all 0 likes, 0 reposts (API 2026-12-14). (nflx-dis race video of 12-13 18:30 / TG msg 1558 was not cross-posted.)
+| 2026-12-15 11:49 | Bluesky | Race video: $100/mo since Nov 2017 XRP vs Cardano (XRP $16,680 +51.6%, Cardano $8,529 −22.5%, $11,000 in each; same as X 2026-12-15 12:31) + link /en/xrp/ (langs en) | https://bsky.app/profile/whatifstack.bsky.social/post/3n4p6d4cz422a | 0 likes (2026-12-15 11:5x) |
+| 2026-12-15 11:4x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
+
+Note (2026-12-15 run): video from GitHub raw by commit SHA (52fde644) via the x-relay hash hand-off; first pencil click (130,432) landed before the page loaded → second click opened the composer; one synthetic paste attached the video once; switched «українська» → «англійська» before posting. Bluesky likes, posts of the last 7 days (12-08 … 12-14): all 0 likes, 0 reposts (API 2026-12-15). (nvda-avgo race video of 12-14 18:30 / TG msg 1561 was not cross-posted.)
