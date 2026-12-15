@@ -2,10 +2,12 @@
 title: Звіт Oracle за 2-й квартал: виручка $22,1 млрд, хмара OCI +146%, акції ростуть
 description: Звіт Oracle вийшов: виручка $22,1 млрд (+38%) краща за прогноз, хмарна інфраструктура +146%, але портфель замовлень $638 млрд і мінусовий грошовий потік.
 date: 2026-12-14 07:40
-updated: 2026-12-15 06:40
+updated: 2026-12-15 15:30
 tags: ai, markets
 assets: orcl, nvda, spy
 ---
+**Оновлення 15 грудня, 15:30 UTC:** на основних торгах реакція виявилася сильнішою, ніж уночі: після відкриття о 14:30 UTC акції Oracle злетіли приблизно на 8–10% — це найбільший внесок у зростання Nasdaq (близько +0,7% на старті) після понеділкового падіння S&P 500 і Nasdaq приблизно на 1,2%. Інвесторів заспокоїли прогноз виручки на поточний квартал вище за очікування і $42 млрд нових хмарних контрактів, зокрема з Google і Meta: страх, що гроші на ШІ-дата-центри закінчуються, трохи відступив. Але він не зник — в опитуванні Bank of America 56% керуючих фондами чекають, що хтось із великих ШІ-інвесторів скоротить капітальні витрати протягом півроку. Того ж ранку ціни виробників у США за листопад знизилися на 0,1% за місяць, а без їжі та енергії зросли на 0,4% — більше, ніж чекали.
+
 **Оновлення 15 грудня, 06:40 UTC:** Oracle відзвітувала краще за очікування — виручка $22,1 млрд (+38% за рік) проти прогнозу близько $21,3 млрд, скоригований прибуток $2,04 на акцію проти $1,89. На позабіржових торгах акції підскакували більш ніж на 6%, а потім трималися приблизно на 4–5% вище за закриття ($98,62). Ринок опціонів готувався до значно сильнішого руху.
 
 ## Що показав звіт Oracle
@@ -43,6 +45,9 @@ assets: orcl, nvda, spy
 
 ## Джерела
 
+- [Invezz — Nasdaq opens higher as Oracle jumps 10% on upbeat revenue forecast](https://invezz.com/news/2026/12/15/nasdaq-opens-higher-as-oracle-jumps-10-on-upbeat-revenue-forecast/)
+- [Yahoo Finance — Stock market today, December 15: Oracle, PPI, bitcoin](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-ppi-bitcoin-135520987.html)
+- [StockAnalysis — US producer inflation eases to 5.7% in November](https://stockanalysis.com/news/ppi-inflation-november-2026/)
 - [The Bay Area Brief — Oracle earnings: AI cloud up 146%, stock rises after hours](https://thebayareabrief.com/articles/oracle-earnings-q2-fiscal-2027-cloud-infrastructure-146-percent-rpo-638-billion-stock-after-hours-dec-14-2026)
 - [TradingKey — Oracle Q2: OCI and free cash flow](https://www.tradingkey.com/analysis/stocks/us-stocks/262348498-oracle-q2-earnings-oci-free-cash-flow-tradingkey)
 - [Benzinga — Oracle tops Q2 estimates as cloud revenue jumps 80%](https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80)
