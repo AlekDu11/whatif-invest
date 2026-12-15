@@ -82,6 +82,34 @@ def fresh_post(kind, lang, slug):
     return True
 
 
+_PROF = {}   # (lang, id) -> (fetched at, meta or None)
+
+
+def fresh_profile(lang, aid):
+    """2026-12-15 (owner: «точково, без оновлення всього сайту»): an analysis written after the deploy is read from GitHub
+    (content/profiles/<lang>/<id>.md, cached 30 min per instance) and shown on the on-demand page right away; it also lifts the
+    page's noindex (index_ok) because PROFILES now has it. Returns True when the page has a full analysis."""
+    import time
+    have = (build.PROFILES.get(lang) or {}).get(aid)
+    if have and have.get('kind') == 'analysis' and not have.get('_fresh'):
+        return True
+    t, meta = _PROF.get((lang, aid), (0, None))
+    if time.time() - t > 1800:
+        meta = None
+        try:
+            with urllib.request.urlopen(f'{RAW}content/profiles/{lang}/{urllib.parse.quote(aid)}.md', timeout=4) as r:
+                meta = build.parse_post(r.read().decode('utf-8'))
+                meta['_fresh'] = 1
+        except Exception as e:   # 404 = no analysis yet (the usual case)
+            if '404' not in repr(e):
+                print('fresh profile failed', lang, aid, repr(e))
+            meta = have   # keep what the bundle has
+        _PROF[(lang, aid)] = (time.time(), meta)
+    if meta:
+        build.PROFILES.setdefault(lang, {})[aid] = meta
+    return bool(meta and meta.get('kind') == 'analysis')
+
+
 def ver(host):
     if not _VER:
         v = None
@@ -173,11 +201,13 @@ class handler(BaseHTTPRequestHandler):
         if lang in LANGS and 0 < len(aid) <= 80 and '/' not in aid and aid in build.A and not sub:   # ids can be non-Latin (Chinese memecoins)
             try:
                 build.set_numfmt(lang)
+                full = fresh_profile(lang, aid) if lang in build.GOOGLE_LANGS else True
                 body = build.asset(aid, lang, ver(host)).encode('utf-8')
                 self.send_response(200)
                 self.send_header('Content-Type', 'text/html; charset=utf-8')
                 self.send_header('Cache-Control', 'public, max-age=0, must-revalidate')
-                self.send_header('CDN-Cache-Control', 'public, s-maxage=604800, stale-while-revalidate=604800')
+                # a Ukrainian page still waiting for its analysis is re-checked hourly; with an analysis (or another language) it is cached a week
+                self.send_header('CDN-Cache-Control', 'public, s-maxage=604800, stale-while-revalidate=604800' if full else 'public, s-maxage=3600, stale-while-revalidate=600')
                 self.send_header('X-Rendered', 'on-demand')
                 self.end_headers()
                 self.wfile.write(body)

@@ -387,7 +387,15 @@ def has_page(lang, aid):
 def static_asset(lang, aid):
     """Asset pages written as static files; the long tail in other languages is rendered by api/page.py (CDN-cached) to keep each deploy small."""
     # 2026-11-22 (going to 10k stocks): uk/en static only for complete pages (page_ok) — incomplete ones are noindex anyway and render on demand
+    # 2026-12-15 «точкове оновлення» (owner): in the Google language a page is static only once it has its written analysis; until then
+    # api/page.py renders it on demand and picks up a new analysis from GitHub within ~1 h, so analyses go live without a deploy
+    if lang in GOOGLE_LANGS:
+        return has_analysis(aid, lang)
     return aid in TOP or (lang in FULL and page_ok(aid, lang)) or (aid in A and MKT_LANG.get(A[aid].get('mkt')) == lang)
+
+
+def has_analysis(aid, lang):
+    return (PROFILES.get(lang, {}).get(aid) or {}).get('kind') == 'analysis'
 
 
 # ---------------- math (mirrors src/app.js) ----------------
