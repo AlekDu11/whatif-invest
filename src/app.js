@@ -33,7 +33,7 @@ function fmtPrice(v){ if(v==null) return '—'; const x=v*ccyRate(); const d=x>=
 function fmtPct(p,dec){ if(p==null||!isFinite(p)) return '—'; const a=Math.abs(p*100);
   return (p>=0?'+':'−')+NF('p'+(dec!=null?dec:(a>=100?0:a>=10?1:2)),{maximumFractionDigits:dec!=null?dec:(a>=100?0:a>=10?1:2)}).format(a)+'%' }
 const cls = p => p==null?'':p>=0?'good':'bad';
-window.WIF={fmtUsd:v=>fmtUsd(v),fmtPct:(p,d)=>fmtPct(p,d),cls,BYID};   // for IIFEs appended outside the main scope
+window.WIF={fmtUsd:v=>fmtUsd(v),fmtPct:(p,d)=>fmtPct(p,d),fmtPrice:v=>fmtPrice(v),cls,BYID};   // for IIFEs appended outside the main scope
 function hue(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))%360;return h}
 function icon(a,big){ const c=big?' lg':''; if(a.mi) return `<span class="ic${c} mi" style="background:${a.mi[0]}">${a.mi[1]}</span>`; const k=(WI.sp||{})[a.i];
   if(k!=null){ const [C,R]=WI.spc; return `<span class="ic sp${c}" style="background-position:${(k%C*100/(C-1)).toFixed(3)}% ${(Math.floor(k/C)*100/Math.max(1,R-1)).toFixed(3)}%"></span>` }
@@ -367,7 +367,7 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
     <div class="mygrid"><div id="mypf">${pf()}</div><div class="card wd mywl"><div class="wt">★ ${esc(C.watch)}</div>${top}<a class="mymore" href="${C.wlu}">${esc(C.wl_all)}${wids.length>3?` (${wids.length})`:''} →</a></div><div class="card wd" id="mynews" hidden><div class="wt">📰 ${esc(C.news)}</div><div class="nlist own"></div></div></div>`;
   if(!Object.keys(hold).length) box.querySelector('#mypf').remove(); else bindEye();
   box.hidden=false;
-  let t; document.addEventListener('wi:tick',()=>{ clearTimeout(t); t=setTimeout(()=>{ const el=$('#mypf'); if(el){ el.innerHTML=pf(); bindEye() } },1200) });
+  let t=0; document.addEventListener('wi:tick',()=>{ if(t) return; t=setTimeout(()=>{ t=0; const el=$('#mypf'); if(el){ el.innerHTML=pf(); bindEye() } },1200) });   // throttle: a debounce never fired while prices stream every second
   fetch(C.nf+'?v='+WI.v).then(r=>r.json()).then(L=>{ const w=new Set(ids), f=L.filter(n=>(n.a||[]).some(x=>w.has(x))).slice(0,3); if(!f.length) return;
     const n=$('#mynews'); n.querySelector('.nlist').innerHTML=f.map(x=>`<a class="nrow" href="${x.u}"><b>${esc(x.t)}</b><span class="muted"><time data-t="${esc(x.d)}">${esc(x.d)}</time> · ${esc(x.a.map(i=>BYID[i]?BYID[i].t:i).slice(0,3).join(', '))}</span></a>`).join(''); n.hidden=false }).catch(()=>{});
 })();
@@ -819,7 +819,7 @@ new MutationObserver(()=>{ clearTimeout(window._wiStar); window._wiStar=setTimeo
     if(d.pfs&&Array.isArray(d.pfs.list)) w('wi_pfs',d.pfs); else if(Array.isArray(d.hold)){ try{ localStorage.removeItem('wi_pfs') }catch(e){} w('wi_hold',d.hold) }
     if(d.wls&&Array.isArray(d.wls.list)) w('wi_wls',d.wls); else if(Array.isArray(d.watch)){ try{ localStorage.removeItem('wi_wls') }catch(e){} w('wi_watch',d.watch) }
     if(Array.isArray(d.plans)) w('wi_plans',d.plans); if(Array.isArray(d.bonds)) w('wi_bonds',d.bonds); location.reload() }).catch(()=>{}) });
-  let ht; document.addEventListener('wi:tick',()=>{ clearTimeout(ht); ht=setTimeout(()=>{ R=model(); drawSum(); if(!document.activeElement||document.activeElement.id!=='pffilter') drawTable(); if(tab==='alloc') drawAlloc() },1500) });
+  let ht=0; document.addEventListener('wi:tick',()=>{ if(ht) return; ht=setTimeout(()=>{ ht=0; R=model(); drawSum(); if(!document.activeElement||document.activeElement.id!=='pffilter') drawTable(); if(tab==='alloc') drawAlloc() },1500) });
   drawPlans(); STBL().then(()=>drawHold()); drawHold();
 })();
 /* ---------- watchlists page (/watchlist/): several lists, summary cards, add asset, market columns ---------- */
@@ -1088,7 +1088,7 @@ const DEXW={ key:'wi_dexw',
           grid:{vertLines:{visible:false},horzLines:{color:cv('--line2')||'#eee'}},rightPriceScale:{borderVisible:false},timeScale:{borderVisible:false,timeVisible:true},crosshair:{mode:LW.CrosshairMode.Normal},localization:{locale:T.intl||'en',priceFormatter:v=>fmtPrice(v)}});
         CS=CHT.addSeries(LW.CandlestickSeries,{upColor:up,downColor:dn,borderVisible:false,wickUpColor:up,wickDownColor:dn,priceFormat:{type:'custom',formatter:v=>fmtPrice(v),minMove:1e-12}}) }
       const seen=new Set(); CS.setData(k.filter(c=>!seen.has(c[0])&&seen.add(c[0])).sort((a,b)=>a[0]-b[0]).map(c=>({time:c[0],open:c[1],high:c[2],low:c[3],close:c[4]})));
-      if(fit) CHT.timeScale().fitContent();
+      if(fit){ CHT.timeScale().fitContent(); requestAnimationFrame(()=>requestAnimationFrame(()=>{ try{ CHT&&CHT.timeScale().fitContent() }catch(e){} })) }
       const last=k[k.length-1][4]; if(pe&&last>0){ pe.textContent=fmtPrice(last); document.title=document.title.replace(/— [^|]+\|/,`— ${fmtPrice(last)} |`) }
       clearTimeout(kt); const tick=()=>{ if(wiAway()) kt=setTimeout(tick,30000); else draw(false) }; kt=setTimeout(tick,30000) }
     draw(true) }
@@ -1409,6 +1409,10 @@ document.addEventListener('click',async e=>{
   document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!P.hidden){ open(false); btn.focus() } });
   const place=()=>{ const ai=$('.aibtn'); if(!ai) return; const r=ai.getBoundingClientRect(); btn.style.right=(innerWidth-r.left+8)+'px'; btn.style.bottom=(innerHeight-r.bottom)+'px' };
   place(); addEventListener('resize',place); setTimeout(place,500);
+  // owner 2026-12-15: on wide screens the two floating buttons covered the side card → after scrolling they shrink to icons (label on hover)
+  let mini=null; const fit=()=>{ const m=scrollY>300; if(m===mini) return; mini=m; document.documentElement.classList.toggle('fabmini',m); requestAnimationFrame(place) };
+  addEventListener('scroll',fit,{passive:true}); fit();
+  [btn,$('.aibtn')].forEach(b=>b&&b.addEventListener('mouseenter',()=>{ if(mini){ document.documentElement.classList.remove('fabmini'); mini=null; requestAnimationFrame(place) } }));
   if(location.hash==='#support') open(true);
 })();
 
@@ -2183,12 +2187,16 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const F=window.WIF||{}, rg=[...document.querySelectorAll('[data-rg]')], fa=[...document.querySelectorAll('[data-fa]')];
   if(!rg.length&&!fa.length) return;
   const run=()=>{ const B=F.BYID||{};
-    rg.forEach(el=>{ const a=B[el.dataset.rg]; if(!a||!(a.pr>0)) return; const lo=+el.dataset.lo, hi=+el.dataset.hi, i=el.querySelector('i');
+    rg.forEach(el=>{ const a=B[el.dataset.rg]; if(!a||!(a.pr>0)) return; const i=el.querySelector('i');
+      // owner 2026-12-15: the live price can leave the monthly-close range (ETH $1,409 under «min $1,422») → the range follows it
+      if(a.pr<+el.dataset.lo){ el.dataset.lo=a.pr; const v=el.parentNode.querySelector('.rlo'); if(v) v.textContent=F.fmtPrice(a.pr) }
+      if(a.pr>+el.dataset.hi){ el.dataset.hi=a.pr; const v=el.parentNode.querySelector('.rhi'); if(v) v.textContent=F.fmtPrice(a.pr) }
+      const lo=+el.dataset.lo, hi=+el.dataset.hi;
       if(i&&hi>lo) i.style.left=Math.max(0,Math.min(100,(a.pr-lo)/(hi-lo)*100)).toFixed(1)+'%' });
     fa.forEach(el=>{ const a=B[el.dataset.fa]; if(!a||!(a.pr>0)) return; const ath=+el.dataset.ath; if(a.pr>=ath) { el.hidden=true; return }
       const t=el.querySelector('.frt'), b=el.querySelector('.frb');
       if(t) t.textContent=el.dataset.t.replace('{p}',F.fmtPct(1-a.pr/ath).replace('+','')); if(b) b.textContent=F.fmtPct(ath/a.pr-1) }) };
-  let t; document.addEventListener('wi:tick',()=>{ clearTimeout(t); t=setTimeout(run,800) }); run();
+  let t=0; document.addEventListener('wi:tick',()=>{ if(t) return; t=setTimeout(()=>{ t=0; run() },800) }); run();   // throttle (a debounce starved while prices stream)
 })();
 
 // ===== /ath/: every asset with a record + search + tabs (owner 2026-11-29) =====

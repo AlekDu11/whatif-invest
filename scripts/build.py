@@ -2178,7 +2178,7 @@ def side_block(lang, aid):
         lo, hi = min(ps + [pr]), max(ps + [pr])
         if hi > lo:
             viz += (f'<div class="sviz" title="{esc(X["rng"])}: {esc(X["mnote"])}"><div class="svh"><span>{esc(X["rng"])}</span><span>{esc(X["now"])} <b data-p="{aid}">{price(pr)}</b></span></div><div class="srng" data-rg="{aid}" data-lo="{lo:.6g}" data-hi="{hi:.6g}">'
-                    f'<i style="left:{(pr - lo) / (hi - lo) * 100:.1f}%"></i></div><div class="svl"><span>{esc(X["lo"])} {price(lo)}</span><span>{esc(X["hi"])} {price(hi)}</span></div><div class="svl"><small>{esc(X["mnote"])}</small></div></div>')
+                    f'<i style="left:{(pr - lo) / (hi - lo) * 100:.1f}%"></i></div><div class="svl"><span>{esc(X["lo"])} <span class="rlo">{price(lo)}</span></span><span>{esc(X["hi"])} <span class="rhi">{price(hi)}</span></span></div><div class="svl"><small>{esc(X["mnote"])}</small></div></div>')
     if a['cat'] == 'crypto' and a.get('circ') and a.get('maxs') and a['maxs'] >= a['circ']:
         sh = a['circ'] / a['maxs']
         viz += (f'<div class="sviz"><div class="sbar"><i style="width:{sh * 100:.1f}%"></i></div><div class="svl"><span>{esc(X["issued"].format(p=pctu(sh)))}</span></div></div>')

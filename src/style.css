@@ -1463,3 +1463,6 @@ a.storec .frn{color:var(--muted,#9aa)}a.storec .frn small{font-weight:500;font-s
 .gfav{margin-top:12px;min-height:1px}.gfavf{display:flex;justify-content:center;margin:18px auto 6px}.side .gfav{margin-top:14px}
 
 .aby a{color:inherit;text-decoration:underline;text-underline-offset:2px}.auhead{display:flex;gap:16px;align-items:center;margin-bottom:14px}.auhead h1{margin:0}.auph{width:96px;height:96px;border-radius:50%;flex:none;object-fit:cover}.aui{display:flex;align-items:center;justify-content:center;background:var(--accent);color:#fff;font:700 32px var(--fb)}
+
+/* 2026-12-15: floating AI/support buttons shrink to round icons after scrolling, so they do not cover page content */
+.fabmini .aibtn span,.fabmini .supbtn span{display:none}.fabmini .aibtn,.fabmini .supbtn{padding:11px}
