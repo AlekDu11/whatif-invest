@@ -76,6 +76,7 @@ from i18n_mkt import MKT, LEAD as MLEAD, FG as MFG, CALC as MCALC  # noqa: E402
 from i18n_st import ST as STX  # noqa: E402
 from i18n_xc2 import XC2  # noqa: E402
 from i18n_bonus import BON, BON_LANGS, BONX  # noqa: E402
+from i18n_trader import TS, TRL, TRB  # noqa: E402
 from i18n_tax import TAX  # noqa: E402
 from i18n_ua import UA_LANGS, UA_ASOF, OB, OBI, OBT, UA_SRC, BUYG, BUYG_SRC, OVP, OB_GO, INZ  # noqa: E402
 from i18n_bpd import BPD, IDEA as BP_IDEA  # noqa: E402
@@ -155,7 +156,7 @@ OG_LANGS = {f[:-4] for f in os.listdir(os.path.join(ROOT, 'src', 'og')) if f.end
 END = UPDATED[:7]
 END_DAY = int(UPDATED[8:10])
 PIN_ORDER = {a['id']: k for k, a in enumerate(pinned)}
-RESERVED = set(ORDER) | {'assets', 'blog', 'compare', 'crypto', 'stocks', 'etfs', 'metals', 'converter', 'calendar', 'heatmap', 'news', 'bubbles', 'screener', 'habits', 'millionaire', 'compound-interest', 'inflation', 'ath', 'bitcoin-halving', 'exchanges', 'ai', 'me', 'memes', 'stocks-ukraine', 'stocks-poland', 'stocks-germany', 'world-assets', 'guide', 'commodities', 'widgets', 'embed', 'dividends', 'average-price', 'ovdp', 'largest-companies', 'crypto-exchanges', 'partners', 'buy-stocks-ukraine', 'calculators', 'investors', 'watchlist', 'read', 'deposits-ukraine', 'bonuses', 'taxes', 'trading', 'market-cap-of', 'fear-and-greed', 'scenarios'}
+RESERVED = set(ORDER) | {'assets', 'blog', 'compare', 'crypto', 'stocks', 'etfs', 'metals', 'converter', 'calendar', 'heatmap', 'news', 'bubbles', 'screener', 'habits', 'millionaire', 'compound-interest', 'inflation', 'ath', 'bitcoin-halving', 'exchanges', 'ai', 'me', 'memes', 'stocks-ukraine', 'stocks-poland', 'stocks-germany', 'world-assets', 'guide', 'commodities', 'widgets', 'embed', 'dividends', 'average-price', 'ovdp', 'largest-companies', 'crypto-exchanges', 'partners', 'buy-stocks-ukraine', 'calculators', 'investors', 'watchlist', 'read', 'deposits-ukraine', 'bonuses', 'taxes', 'trading', 'market-cap-of', 'fear-and-greed', 'scenarios', 'congress-trades', 'budget-calculator'}
 RESERVED |= {v[0] for v in MKTS.values()} | {'learn', 'earnings-calendar', 'world-assets', 'activities', 'editorial-policy', 'about', 'author', 'portfolios', 'privacy', 'terms', 'categories'}
 # asset ids that clash with a language folder or a section get a suffix (ko -> ko-stock, fil -> fil-crypto)
 _END_I0 = (lambda s: int(s[:4]) * 12 + int(s[5:7]) - 1)(market['updated'][:7])
@@ -349,6 +350,8 @@ def has_page(lang, aid):
         return lang in PARTNER_TXT
     if aid == 'buy-stocks-ukraine' or aid == 'ovdp/brokers':
         return lang in UA_LANGS
+    if aid in ('congress-trades', 'budget-calculator'):   # trader-skill pages (owner 2026-12-16)
+        return lang in TRL and (aid != 'congress-trades' or bool(CONG.get('docs')))
     if aid == 'bonuses':
         return lang in BON_LANGS and bool(BONUS.get('countries'))
     if aid == 'taxes':
@@ -3117,6 +3120,157 @@ def stock_block(lang, aid):
 
 
 
+# ===== trader-skill features (owner 2026-12-16; github.com/Jakeschincariol/trader-skill, MIT) =====
+# SEC reported numbers (data/secfacts.json ← scripts/fetch_sec_facts.py) and U.S. House members' trades
+# (data/congress.json ← scripts/fetch_congress.py) on US stock pages; /congress-trades/ and /budget-calculator/ pages.
+SECF = _jload('secfacts.json')
+CONG = _jload('congress.json')
+_TKN = lambda t: (t or '').upper().replace('.', '').replace('-', '').replace('/', '')
+TK2A = {}
+for _i, _a in A.items():   # congress tickers → our US stock ids (BRK.B → brk-b)
+    if _a.get('cat') == 'stock' and _a.get('mkt') in (None, 'us'):
+        TK2A.setdefault(_TKN(_a.get('tk')), _i)
+
+
+def cong_rows():
+    """Every House trade with a ticker, newest trade first: (member, district, filed, url, row, our asset id or None)."""
+    if '_rows' not in CONG:
+        out = []
+        for d in (CONG.get('docs') or {}).values():
+            for r in d.get('rows') or []:
+                if r.get('t') and r.get('k') in ('P', 'S', 'S (partial)', 'E') and (r.get('dt') or '') <= (d.get('f') or '9999'):   # a trade dated after its report = a typo in the PDF
+                    out.append((' '.join(w for w in _re.sub(r'^Hon\.\s*', '', d.get('m') or '').split() if w.rstrip('.') not in ('Mr', 'Mrs', 'Ms', 'Dr')), d.get('st') or '', d.get('f') or '', d.get('url') or '', r, TK2A.get(_TKN(r['t']))))
+        out.sort(key=lambda x: (x[4].get('dt') or '', x[2]), reverse=True)
+        CONG['_rows'] = out
+    return CONG['_rows']
+
+
+def _ckind(t, k):
+    return t['SP'] if k == 'S (partial)' else t.get(k, k)
+
+
+def _camt(r):
+    lo, hi = r.get('lo'), r.get('hi')
+    if lo and hi:
+        return f'{usd_h(lo)} – {usd_h(hi)}'
+    return esc(r.get('a') or '—')
+
+
+def _cdate(d):
+    return '.'.join(reversed(d.split('-'))) if d and len(d) == 10 else (d or '—')
+
+
+def _ctable(lang, rows, who=True, asset=True, cls_=''):
+    t = TS[lang]
+    head = ''.join(f'<th>{esc(x)}</th>' for x in ([t['mem']] if who else []) + ([t['b_asset']] if asset and 'b_asset' in t else [TS['en']['b_asset']] if asset else []) + [t['kind'], t['dt'], t['amt'], t['fl']])
+    body = ''
+    for m, st, f, u, r, aid in rows:
+        k = r.get('k')
+        kc = 'good' if k == 'P' else 'bad' if k.startswith('S') else ''
+        own = t['own'].get(r.get('o') or '', '')
+        nm_ = f'<a href="{url(lang, aid)}">{esc(r["t"])}</a>' if aid and has_page(lang, aid) else esc(r['t'])
+        cells = ([f'<td>{esc(m)} <small class="muted">{esc(st)}</small></td>'] if who else []) + ([f'<td><b>{nm_}</b> <small class="muted">{esc(r.get("n", "")[:48])}</small></td>'] if asset else [])
+        cells += [f'<td class="{kc}">{esc(_ckind(t, k))}{" · " + esc(own) if own and own != t["own"][""] else ""}</td>', f'<td>{_cdate(r.get("dt"))}</td>', f'<td>{_camt(r)}</td>',
+                  f'<td><a href="{esc(u)}" target="_blank" rel="nofollow noopener">{_cdate(f)}</a></td>']
+        body += f'<tr data-q="{esc((m + " " + r["t"] + " " + r.get("n", "")).lower())}">{"".join(cells)}</tr>'
+    return f'<div class="tw"><table class="tbl ctbl{cls_}"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
+
+
+def congress_block(lang, aid):
+    """Trades by U.S. House members in this stock over the last year (stock pages, content languages)."""
+    if lang not in TRB or not CONG.get('docs'):
+        return ''
+    rows = [x for x in cong_rows() if x[5] == aid]
+    if not rows:
+        return ''
+    t, a = TS[lang], A[aid]
+    b = sum(1 for x in rows if x[4]['k'] == 'P')
+    s = sum(1 for x in rows if x[4]['k'].startswith('S'))
+    more = f'<p><a href="{url(lang, "congress-trades")}">{esc(t["c_all"])} →</a></p>' if has_page(lang, 'congress-trades') else ''
+    return (f'<section class="section card cong"><h2>🏛️ {esc(t["ch"].format(tk=a["tk"]))}</h2><p class="muted">{esc(t["c_sub"].format(b=b, s=s))}</p>'
+            f'{_ctable(lang, rows[:12], who=True, asset=False)}<p class="muted" style="font-size:13px">{esc(t["c_note"])}</p>{more}</section>')
+
+
+def _m(v):
+    if v is None:
+        return '—'
+    return ('−' if v < 0 else '') + usd_h(abs(v))
+
+
+def sec_block(lang, aid):
+    """Reported revenue / net income / EPS from SEC XBRL filings (US stocks, content languages)."""
+    if lang not in TRB:
+        return ''
+    s = (SECF.get('s') or {}).get(aid) or {}
+    if not s.get('q'):
+        return ''
+    t = TS[lang]
+    pc = lambda v: f'<span class="{cls(v / 100)}">{pct(v / 100)}</span>' if v is not None else '—'
+    eps = lambda v: (f'{"−" if v < 0 else ""}${_num(abs(v), 2)}' if v is not None else '—')
+    yr = ''.join(f'<tr><td>{esc(t["fy"])} {x["e"][:4]} <small class="muted">({_cdate(x["e"])})</small></td><td>{_m(x.get("rev"))}</td><td>{_m(x.get("ni"))}</td><td>{eps(x.get("eps"))}</td></tr>' for x in s.get('y') or [])
+    qs = ''.join(f'<tr><td>{esc(x["fq"])}{"*" if x.get("dv") else ""} <small class="muted">({_cdate(x["e"])})</small></td><td>{_m(x.get("rev"))}</td><td>{pc(x.get("ry"))}</td><td>{_m(x.get("ni"))}</td>'
+                 f'<td>{pctu(x["nm"] / 100) if x.get("nm") is not None else "—"}</td><td>{eps(x.get("eps"))}</td></tr>' for x in (s['q'] or [])[:4])
+    tt = s.get('ttm') or {}
+    ttm = (f'<p class="kttm"><b>{esc(t["ttm"])}:</b> {esc(t["rev"])} {_m(tt.get("revenue"))} · {esc(t["ni"])} {_m(tt.get("net_income"))}'
+           + (f' · {esc(t["eps"])} {eps(tt.get("eps_diluted"))}' if tt.get('eps_diluted') is not None else '') + '</p>') if tt else ''
+    der = f'<p class="muted" style="font-size:13px">{esc(t["der"])}</p>' if any(x.get('dv') for x in (s['q'] or [])[:4]) else ''
+    ed = f'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={s["cik"]}&type=10-&dateb=&owner=include&count=40'
+    th = lambda xs: '<tr>' + ''.join(f'<th>{esc(x)}</th>' for x in xs) + '</tr>'
+    return (f'<section class="section card secf"><h2>📑 {esc(t["sec_h"])} · {esc(A[aid]["tk"])}</h2><p class="muted">{esc(t["sec_sub"].format(n=nm(A[aid], lang)))}</p>{ttm}'
+            f'<div class="secg"><div><h3>{esc(t["qt"])}</h3><div class="tw"><table class="tbl"><thead>{th([t["per"], t["rev"], t["ry"], t["ni"], t["nm"], t["eps"]])}</thead><tbody>{qs}</tbody></table></div></div>'
+            + (f'<div><h3>{esc(t["yr"])}</h3><div class="tw"><table class="tbl"><thead>{th([t["per"], t["rev"], t["ni"], t["eps"]])}</thead><tbody>{yr}</tbody></table></div></div>' if yr else '')
+            + f'</div>{der}<p class="muted" style="font-size:13px">{esc(t["src"].format(d=_cdate((s.get("at") or "")[:10])))} · <a href="{ed}" target="_blank" rel="nofollow noopener">{esc(t["all"])} ↗</a></p></section>')
+
+
+TRCSS = ('<style>.ctbl td,.ctbl th{white-space:nowrap}.ctbl td small{white-space:normal}.secg{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}.secg h3{margin:6px 0 8px;font-size:15px}'
+         '.kttm{margin:8px 0 4px}@media(max-width:900px){.secg{grid-template-columns:1fr}}.ctop{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}.ctop a,.ctop span{display:inline-flex;gap:6px;align-items:center}'
+         '</style>')
+
+
+def congress_page(lang, ver):
+    t = TS[lang]
+    rows = cong_rows()
+    n = len(rows)
+    today = date.today()
+    c90 = (today - timedelta(days=90)).isoformat()
+    from collections import Counter
+    buys = Counter(x[4]['t'] for x in rows if x[4]['k'] == 'P' and (x[4].get('dt') or '') >= c90)
+    top = ''.join(f'<a class="chip" href="{url(lang, TK2A[_TKN(k)])}">{esc(k)} <small>{c}</small></a>' if TK2A.get(_TKN(k)) and has_page(lang, TK2A[_TKN(k)]) else f'<span class="chip">{esc(k)} <small>{c}</small></span>' for k, c in buys.most_common(24))
+    who = Counter((x[0], x[1]) for x in rows)
+    whos = ''.join(f'<span class="chip" data-who="{esc(m.lower())}">{esc(m)} <small>{esc(st)} · {c} {esc(t["p_trades"])}</small></span>' for (m, st), c in who.most_common(16))
+    upd = (CONG.get('updated') or '')[:10]
+    how = '<section class="section card"><h2>' + esc(t['p_how']) + '</h2><ul>' + ''.join(f'<li>{esc(x)}</li>' for x in t['p_how_l']) + '</ul></section>'
+    js = ('<script>(function(){var i=document.getElementById("cfind");if(!i)return;var rs=[].slice.call(document.querySelectorAll(".ctbl tbody tr"));'
+          'function f(){var q=i.value.trim().toLowerCase();rs.forEach(function(r){r.hidden=q&&r.dataset.q.indexOf(q)<0})}i.addEventListener("input",f);'
+          '[].forEach.call(document.querySelectorAll("[data-who]"),function(c){c.style.cursor="pointer";c.onclick=function(){i.value=c.dataset.who;f();i.scrollIntoView({block:"center"})}})})()</script>')
+    body = (f'{TRCSS}<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(t["nav"])}</nav><h1>🏛️ {esc(t["p_h1"])}</h1><p class="lead">{esc(t["p_lead"])}</p>'
+            f'<p class="muted">{esc(t["p_upd"])}: {_cdate(upd)} · {esc(t["p_src"])} (<a href="{esc(CONG.get("src", ""))}" target="_blank" rel="nofollow noopener">disclosures-clerk.house.gov</a>)</p>'
+            f'<section class="section"><h2>{esc(t["p_top"])}</h2><div class="ctop">{top}</div></section>'
+            f'<section class="section"><h2>{esc(t["p_who"])}</h2><div class="ctop">{whos}</div></section>'
+            f'<section class="section card"><h2>{esc(t["p_last"])}</h2><div class="inp" style="max-width:420px;margin:6px 0 10px"><input id="cfind" type="search" placeholder="{esc(t["p_find"])}" aria-label="{esc(t["p_find"])}"></div>{_ctable(lang, rows[:400])}'
+            f'<p class="muted" style="font-size:13px">{esc(t["c_note"])}</p></section>{how}<p class="muted" style="font-size:13px">{esc(t["credit"])} <a href="https://github.com/Jakeschincariol/trader-skill" target="_blank" rel="nofollow noopener">trader-skill</a></p>{js}')
+    ld = {"@context": "https://schema.org", "@type": "Dataset", "name": t['p_h1'], "description": t['p_d'].format(n=n), "url": SITE + url(lang, 'congress-trades'),
+          "creator": {"@type": "Organization", "name": BRAND}, "isBasedOn": CONG.get('src', ''), "dateModified": upd}
+    return shell(lang, 'congress-trades', t['p_title'].format(n=f'{n:,}'.replace(',', ' ')) + ' | ' + BRAND, t['p_d'].format(n=f'{n:,}'.replace(',', ' ')), body, {}, ver, [ld])
+
+
+def budget_page(lang, ver):
+    """Budget calculator (trader-budget logic: cash buffer, cap per position, whole shares at live prices) — runs in app.js."""
+    t = TS[lang]
+    cfg = {'bud': {k: t[k] for k in ('b_asset', 'b_price', 'b_qty', 'b_cost', 'b_share', 'b_left', 'b_tot', 'b_w', 'b_ph', 'b_add')}}
+    body = (f'{TRCSS}<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / <a href="{url(lang, "calculators")}">{esc(CH[lang][0])}</a> / {esc(t["b_nav"])}</nav>'
+            f'<h1>🧮 {esc(t["b_h1"])}</h1><p class="lead">{esc(t["b_lead"])}</p>'
+            f'<section class="section card" id="bud"><div class="budf"><label>{esc(t["b_sum"])} ($)<div class="inp"><input type="number" id="bsum" value="5000" min="1" step="100" inputmode="decimal"></div></label>'
+            f'<label>{esc(t["b_cash"])}<div class="inp"><input type="number" id="bcash" value="5" min="0" max="90" step="1"></div></label><label>{esc(t["b_cap"])}<div class="inp"><input type="number" id="bcap" value="40" min="1" max="100" step="1"></div></label>'
+            f'<label class="chk"><input type="checkbox" id="bfrac"> {esc(t["b_frac"])}</label></div>'
+            f'<div class="budadd"><label>＋ {esc(t["b_add"])}<div class="inp"><input type="text" id="bq" placeholder="{esc(t["b_ph"])}" aria-label="{esc(t["b_add"])}" list="palist" autocomplete="off"></div></label></div>'
+            f'<div id="bout"></div><p class="muted" style="font-size:13px">{esc(t["b_note"])} {esc(t["credit"])}</p></section>'
+            '<style>.budf{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:12px}.budf label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted)}'
+            '.budf label.chk{flex-direction:row;align-items:center;gap:8px}.budadd{max-width:460px;margin:4px 0 12px}.budadd label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted)}#bout table input,#pfreb input[type=number]{width:74px;height:34px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font:600 14px var(--fb);padding:0 8px}#bout .bx{border:0;background:none;color:var(--muted);cursor:pointer;font-size:18px}</style>')
+    return shell(lang, 'budget-calculator', t['b_title'] + ' | ' + BRAND, t['b_d'], body, cfg, ver)
+
+
+
 ANW = {'en': 'analysis', 'uk': 'аналіз', 'ru': 'анализ', 'es': 'análisis', 'de': 'Analyse', 'pt': 'análise', 'pl': 'analiza', 'tr': 'analiz',
        'fr': 'analyse', 'it': 'analisi', 'nl': 'analyse', 'id': 'analisis', 'vi': 'phân tích', 'th': 'บทวิเคราะห์', 'hi': 'विश्लेषण', 'ja': '分析',
        'ko': '분석', 'zh': '分析', 'ar': 'تحليل', 'fil': 'pagsusuri'}
@@ -4474,7 +4628,7 @@ def asset(aid, lang, ver):
         lead_top = f'<p class="lead" style="margin-top:10px">{ml}{"" if lang in ("ja", "zh") else "."}</p>'
     else:
         lead_top = dca_lead
-    body = (f'{head}{lead_top}{hot_block(lang, aid)}<div class="chartside section">{tv}{side_block(lang, aid)}</div>{qconv(lang, aid)}{mco_asset_block(lang, aid)}{(whale_box(lang, hl_coin(aid)) if hl_coin(aid) else '') if cr else ''}{coin_markets_block(lang, aid) if cr else ""}{'' if 'timeline' in tech_news else hot_more(lang, aid)}{stock_block(lang, aid)}{analysis_block(lang, aid)}{offer_card(lang, 'asset-' + aid) if cr else ''}{'' if cr or analysis_block(lang, aid) else xoffer_ph(lang)}{tg_card(lang, 'asset-' + a['cat'])}{dca_lead if cr else ""}{dviz}{long_block(lang, aid)}{seas_block(lang, aid)}{calc_block(lang)}{tech_news}{"" if cr else coin_markets_block(lang, aid)}'
+    body = (f'{head}{lead_top}{hot_block(lang, aid)}<div class="chartside section">{tv}{side_block(lang, aid)}</div>{qconv(lang, aid)}{mco_asset_block(lang, aid)}{(whale_box(lang, hl_coin(aid)) if hl_coin(aid) else '') if cr else ''}{coin_markets_block(lang, aid) if cr else ""}{'' if 'timeline' in tech_news else hot_more(lang, aid)}{stock_block(lang, aid)}{sec_block(lang, aid) if not cr else ''}{congress_block(lang, aid) if not cr else ''}{analysis_block(lang, aid)}{offer_card(lang, 'asset-' + aid) if cr else ''}{'' if cr or analysis_block(lang, aid) else xoffer_ph(lang)}{tg_card(lang, 'asset-' + a['cat'])}{dca_lead if cr else ""}{dviz}{long_block(lang, aid)}{seas_block(lang, aid)}{calc_block(lang)}{tech_news}{"" if cr else coin_markets_block(lang, aid)}'
             f'<div class="cols2 section"><section class="card"><h2>{S["a_periods"].format(**fe)}</h2>{ptable}</section>'
             f'<section class="card faq"><h2>{S["faq"]}</h2>' + ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(x)}</p></details>' for q, x in faq) + '</section></div>'
             + (f'<section class="section">{table_block(lang, peers, esc(KS[lang]["peers"]), interactive=False)}</section>' if (peers := stock_peers(aid)) else '') +
@@ -4569,6 +4723,9 @@ def tools_menu(lang):
     items.insert(1, ('trading', '🐋 ' + TRD[lang]['nav']))
     items.insert(3, ('market-cap-of', '⚖️ ' + MCO[lang]['hub_h1'].rstrip('…. ')))
     items.insert(4, ('fear-and-greed', '😨 ' + TR[lang]['w']['fng']))
+    if lang in TRL:   # trader-skill pages (owner 2026-12-16)
+        items.append(('congress-trades', '🏛️ ' + TS[lang]['nav']))
+        items.append(('budget-calculator', '🧮 ' + TS[lang]['b_nav']))
     if lang == 'uk':
         items.append(('ovdp', '🇺🇦 ОВДП і акції з України'))
     return items
@@ -5267,10 +5424,10 @@ def me_page(lang, ver):
             f'<button class="btn ghost sm" id="pfnew" type="button">＋ {esc(q["new"])}</button><button class="btn ghost sm" id="pfren" type="button">✎ {esc(q["rename"])}</button>'
             f'<button class="btn ghost sm" id="pfdel" type="button">🗑 {esc(q["delete"])}</button><label class="pfccy"><span class="muted">{esc(TRK[lang]["ccy"])}</span><select id="pfccy"></select></label><button class="btn pfaddb" id="pfadd" type="button">＋ {esc(q["addtx"])}</button></div>'
             f'<div class="pfgrid"><div class="card pfsum" id="pfsum"></div><div class="card pfmain"><div class="pftabs" role="tablist">'
-            f'<button class="on" data-tab="bal" type="button">{esc(q["t_bal"])}</button><button data-tab="alloc" type="button">{esc(q["t_alloc"])}</button><button data-tab="tx" type="button">{esc(q["t_tx"])}</button></div>'
+            f'<button class="on" data-tab="bal" type="button">{esc(q["t_bal"])}</button><button data-tab="alloc" type="button">{esc(q["t_alloc"])}</button><button data-tab="tx" type="button">{esc(q["t_tx"])}</button>' + (f'<button data-tab="reb" type="button">⚖️ {esc(TS[lang]["r_h"])}</button>' if lang in TRL else '') + '</div>'
             f'<div class="pfpane" data-pane="bal"><div class="pfrng">' + ''.join(f'<button type="button" data-r="{r}"{" class=on" if r == "30" else ""}>{lbl}</button>' for r, lbl in (("7", "7D"), ("30", "30D"), ("90", "90D"), ("365", "1Y"), ("all", q["all"]))) +
             f'</div><div id="pfchart"></div><p class="muted pfest">{esc(q["est"])}</p></div>'
-            f'<div class="pfpane" data-pane="alloc" hidden><div id="pfalloc"></div></div><div class="pfpane" data-pane="tx" hidden><div id="pftx"></div></div></div></div>'
+            f'<div class="pfpane" data-pane="alloc" hidden><div id="pfalloc"></div></div><div class="pfpane" data-pane="tx" hidden><div id="pftx"></div></div>' + (f'<div class="pfpane" data-pane="reb" hidden><div id="pfreb" data-s="{esc(json.dumps({k: TS[lang][k] for k in ("r_sub", "r_cur", "r_tgt", "r_act", "r_buy", "r_sell", "r_ok", "r_cash", "r_sum", "r_nosell", "credit")}, ensure_ascii=False))}"></div></div>' if lang in TRL else '') + '</div></div>'
             f'<div class="charthead pfah"><h2>{esc(q["yours"])}</h2><div class="pftools"><input id="pffilter" type="search" placeholder="{esc(q["filter"])}"><button class="btn ghost sm" id="pfcsv" type="button">⬇ {esc(q["csv"])}</button></div></div>'
             f'<div id="hold"><p class="muted">{esc(q["empty"])}</p></div>'
             f'<dialog id="txm" class="txm"><form method="dialog" id="txf"><div class="txh"><b>{esc(q["addtx"])}</b><button type="button" class="txx" aria-label="{esc(q["cancel"])}">✕</button></div>'
@@ -6731,6 +6888,10 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
             for _b in OB:
                 write(f'{pre}ovdp/brokers/{_b["id"]}/index.html', ovdp_broker_page(lang, _b, ver))
                 extra_pages.append('ovdp/brokers/' + _b['id'])
+        for _tp, _tf in (('congress-trades', congress_page), ('budget-calculator', budget_page)):   # trader-skill pages
+            if has_page(lang, _tp):
+                write(pre + _tp + '/index.html', _tf(lang, ver))
+                extra_pages.append(_tp)
         if has_page(lang, 'bonuses'):
             write(pre + 'bonuses/index.html', bonuses_page(lang, ver))
             extra_pages.append('bonuses')

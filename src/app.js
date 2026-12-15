@@ -780,7 +780,21 @@ new MutationObserver(()=>{ clearTimeout(window._wiStar); window._wiStar=setTimeo
       SER=CH.addSeries(L.AreaSeries,{lineWidth:2}) }
     SER.applyOptions({lineColor:col,topColor:col+'40',bottomColor:col+'05',priceFormat:{type:'custom',formatter:v=>hide?'•••':nfc(v)}});
     const seen=new Set(); SER.setData(pts.filter(x=>{ if(seen.has(x.time)) return false; seen.add(x.time); return true })); CH.timeScale().fitContent() }
-  function paneDraw(){ if(tab==='bal') chart(); else if(tab==='alloc') drawAlloc(); else drawTx() }
+  // owner 2026-12-16: rebalancing (after trader-rebalance, github.com/Jakeschincariol/trader-skill, MIT) — targets per portfolio in wi_rebt
+  function drawReb(){ const box=$('#pfreb'); if(!box) return;  const S=JSON.parse(box.dataset.s||'{}'), r=R, pk=pname(r.p,PFS.S.cur);
+    if(!r.live.length){ box.innerHTML=`<p class="muted">${esc(q.nochart)}</p>`; return }
+    let all={}; try{ all=JSON.parse(localStorage.getItem('wi_rebt')||'{}') }catch(e){} const tg=all[pk]||{};
+    const cash=+(box.dataset.cash||0)/(rateOf(CC)||1), nos=box.dataset.nos==='1', tv=r.tv||1, TT=tv+cash, q4=v=>(+v).toLocaleString(T.intl||'en',{maximumSignificantDigits:4});
+    const rows=r.live.map(g=>({g,w:g.val/tv*100,t:tg[g.a.i]!=null?+tg[g.a.i]:Math.round(g.val/tv*1000)/10})), st=rows.reduce((s,x)=>s+x.t,0)||1;
+    rows.forEach(x=>{ x.d=TT*x.t/st-x.g.val });
+    if(nos){ const need=rows.reduce((s,x)=>s+Math.max(0,x.d),0); rows.forEach(x=>{ x.d=x.d>0&&need>0?Math.min(x.d,cash*x.d/need):0 }) }
+    const act=x=>Math.abs(x.d)<Math.max(1,TT*0.002)?`<span class="muted">${esc(S.r_ok)}</span>`:x.d>0?`<b class="good">${esc(S.r_buy.replace('{v}',H(usd(x.d))))}</b> <small class="muted">≈ ${H(q4(x.d/x.g.a.pr))} ${esc(x.g.a.t)}</small>`:`<b class="bad">${esc(S.r_sell.replace('{v}',H(usd(-x.d))))}</b> <small class="muted">≈ ${H(q4(-x.d/x.g.a.pr))} ${esc(x.g.a.t)}</small>`;
+    box.innerHTML=`<p class="muted">${esc(S.r_sub)}</p><div class="rebf"><label>${esc(S.r_cash)} <input type="number" min="0" step="10" id="rbcash" value="${box.dataset.cash||''}" placeholder="0"></label><label class="chk"><input type="checkbox" id="rbnos"${nos?' checked':''}> ${esc(S.r_nosell)}</label></div>
+      <div class="tw"><table class="mt"><thead><tr><th class="l">${esc(q.asset)}</th><th>${esc(S.r_cur)}</th><th>${esc(S.r_tgt)}</th><th class="l">${esc(S.r_act)}</th></tr></thead><tbody>${rows.map(x=>`<tr><td class="l">${icon(x.g.a)} <b>${esc(x.g.a.t)}</b></td><td class="num">${x.w.toFixed(1)}%<br><small class="muted">${H(usd(x.g.val))}</small></td><td class="num"><input type="number" min="0" max="100" step="0.5" value="${x.t}" data-rt="${x.g.a.i}" style="width:74px"></td><td class="l">${act(x)}</td></tr>`).join('')}</tbody></table></div>
+      <p class="${Math.abs(st-100)>0.5?'bad':'muted'}">${esc(S.r_sum.replace('{p}',(Math.round(st*10)/10)))}</p><p class="muted" style="font-size:12px">${esc(S.credit)}</p>`;
+    box.querySelectorAll('[data-rt]').forEach(i=>i.onchange=()=>{ tg[i.dataset.rt]=Math.max(0,+i.value||0); all[pk]=tg; try{ localStorage.setItem('wi_rebt',JSON.stringify(all)) }catch(e){} drawReb() });
+    $('#rbcash').onchange=e=>{ box.dataset.cash=Math.max(0,+e.target.value||0); drawReb() }; $('#rbnos').onchange=e=>{ box.dataset.nos=e.target.checked?'1':''; drawReb() } }
+  function paneDraw(){ if(tab==='bal') chart(); else if(tab==='alloc') drawAlloc(); else if(tab==='reb') drawReb(); else drawTx() }
   function drawHold(){ bar(); R=model(); drawSum(); drawTable(); paneDraw() }
   /* add / edit transaction (modal) */
   const M=$('#txm'); let side=1, editK=null;
@@ -2481,4 +2495,35 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const th=()=>document.documentElement.dataset.theme==='dark'?'dark':'light'; b.forEach(x=>x.setAttribute('data-theme',th()));
   let done=0; const go=()=>{ if(done++) return; const s=document.createElement('script'); s.async=true; s.src='https://news.google.com/swg/js/v1/publisher.js'; document.head.appendChild(s) };
   if('IntersectionObserver' in window){ const io=new IntersectionObserver(e=>{ if(e.some(x=>x.isIntersecting)){ go(); io.disconnect() } },{rootMargin:'600px'}); b.forEach(x=>io.observe(x)) } else go();
+})();
+
+// ===== Budget calculator /budget-calculator/ (owner 2026-12-16; logic after trader-budget, github.com/Jakeschincariol/trader-skill, MIT) =====
+(function(){
+  const box=document.getElementById('bud'); if(!box||!window.WIX) return;
+  const X=window.WIX, BYID=X.BYID, IDX=X.IDX, L=(window.PAGE||{}).bud||{}, esc=X.esc, $=s=>box.querySelector(s);
+  let items=[]; try{ items=JSON.parse(localStorage.getItem('wi_bud')||'null')||[] }catch(e){}
+  if(!items.length) items=['aapl','msft','nvda','spy'].filter(i=>BYID[i]).map(i=>({id:i,w:25}));
+  const save=()=>{ try{ localStorage.setItem('wi_bud',JSON.stringify(items)) }catch(e){} };
+  const money=v=>X.fmtUsd(v);
+  function calc(){ const sum=Math.max(0,+$('#bsum').value||0), cash=Math.min(90,Math.max(0,+$('#bcash').value||0))/100, cap=Math.min(100,Math.max(1,+$('#bcap').value||100))/100, frac=$('#bfrac').checked;
+    const L0=items.filter(x=>BYID[x.id]&&BYID[x.id].pr>0), W=L0.reduce((s,x)=>s+Math.max(0,+x.w||0),0)||1, inv=sum*(1-cash), capV=sum*cap;
+    const R=L0.map(x=>{ const a=BYID[x.id], tgt=Math.min(inv*Math.max(0,+x.w||0)/W,capV), q=frac?Math.floor(tgt/a.pr*1e4)/1e4:Math.floor(tgt/a.pr); return {x,a,tgt,q} });
+    if(!frac){ let spend=inv-R.reduce((s,r)=>s+r.q*r.a.pr,0), guard=0;   // whole shares: top up the most under-filled position while money and the cap allow
+      while(guard++<500){ const c=R.filter(r=>r.a.pr<=spend+1e-9&&(r.q+1)*r.a.pr<=capV+1e-9).sort((p,q)=>(p.q*p.a.pr/(p.tgt||1))-(q.q*q.a.pr/(q.tgt||1)))[0]; if(!c||c.q*c.a.pr>=c.tgt*1.15) break; c.q++; spend-=c.a.pr } }
+    const tot=R.reduce((s,r)=>s+r.q*r.a.pr,0);
+    $('#bout').innerHTML=`<div class="tw"><table class="tbl"><thead><tr><th>${esc(L.b_asset)}</th><th>${esc(L.b_w)}</th><th>${esc(L.b_price)}</th><th>${esc(L.b_qty)}</th><th>${esc(L.b_cost)}</th><th>${esc(L.b_share)}</th><th></th></tr></thead><tbody>`+
+      R.map((r,k)=>`<tr><td><a class="asset" href="${X.url(r.a.i)}">${X.icon(r.a)}<span><span class="nm">${esc(X.nm(r.a))}</span><span class="tk">${esc(r.a.t)}</span></span></a></td><td><input type="number" min="0" step="1" value="${+r.x.w||0}" data-w="${k}"></td>
+        <td data-p="${r.a.i}">${X.fmtPrice(r.a.pr)}</td><td><b>${frac?r.q.toFixed(4):r.q}</b></td><td>${money(r.q*r.a.pr)}</td><td>${sum?(r.q*r.a.pr/sum*100).toFixed(1)+'%':'—'}</td><td><button class="bx" type="button" data-x="${k}" aria-label="×">×</button></td></tr>`).join('')+
+      `</tbody><tfoot><tr><th colspan="4">${esc(L.b_tot)}</th><th>${money(tot)}</th><th>${sum?(tot/sum*100).toFixed(1)+'%':''}</th><th></th></tr><tr><th colspan="4">${esc(L.b_left)}</th><th>${money(sum-tot)}</th><th>${sum?((sum-tot)/sum*100).toFixed(1)+'%':''}</th><th></th></tr></tfoot></table></div>`;
+    box.querySelectorAll('[data-w]').forEach(i=>i.onchange=()=>{ L0[+i.dataset.w].w=+i.value||0; save(); calc() });
+    box.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{ const it=L0[+b.dataset.x]; items=items.filter(x=>x!==it); save(); calc() }) }
+  ['#bsum','#bcash','#bcap','#bfrac'].forEach(s=>$(s).addEventListener('input',calc));
+  const q=$('#bq');
+  // the site's asset picker panel (any input with a list attribute) fills «Name (TICKER)»
+  q.addEventListener('input',()=>{ const v=q.value.trim(); const mt=v.match(/\(([^()]+)\)\s*$/); if(!mt) return;
+    const m=IDX.find(a=>a.t===mt[1]&&`${X.nm(a)} (${a.t})`===v); if(!m) return;
+    if(!items.some(x=>x.id===m.i)) items.push({id:m.i,w:items.length?Math.round(items.reduce((s,x)=>s+(+x.w||0),0)/items.length):25});
+    q.value=''; save(); calc() });
+  let t=0; document.addEventListener('wi:tick',()=>{ if(t) return; t=setTimeout(()=>{ t=0; if(document.activeElement&&box.contains(document.activeElement)&&document.activeElement.tagName==='INPUT') return; calc() },2000) });
+  calc();
 })();

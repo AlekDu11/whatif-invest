@@ -1466,3 +1466,5 @@ a.storec .frn{color:var(--muted,#9aa)}a.storec .frn small{font-weight:500;font-s
 
 /* 2026-12-15: floating AI/support buttons shrink to round icons after scrolling, so they do not cover page content */
 .fabmini .aibtn span,.fabmini .supbtn span{display:none}.fabmini .aibtn,.fabmini .supbtn{padding:11px}
+/* 2026-12-16 rebalancing tab (/me/) */
+#pfreb input[type=number]{width:74px;height:34px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font:600 14px var(--fb);padding:0 8px}.rebf{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:8px 0 12px}.rebf label{display:flex;align-items:center;gap:8px}#pfreb #rbcash{width:120px}
