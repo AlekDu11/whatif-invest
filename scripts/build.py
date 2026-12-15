@@ -5010,7 +5010,8 @@ def own_news_rows(lang, aid):
 
 
 def news_items(lang):
-    return sorted(NEWS.get(lang, {}).items(), key=lambda kv: kv[1].get('date', ''), reverse=True)
+    # owner 2026-12-16 («новини не виходять»): an updated brief rises to the top by its update time, not by its first date
+    return sorted(NEWS.get(lang, {}).items(), key=lambda kv: max(str(kv[1].get('date', '')), str(kv[1].get('updated') or '')), reverse=True)
 
 
 def news_row(lang, slug, m, tl, thumb=False):

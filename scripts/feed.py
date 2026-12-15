@@ -28,7 +28,7 @@ for lang in sorted(langs):
     items = []
     for kind, src in (('news', B.NEWS), ('blog', B.POSTS)):
         for slug, m in (src.get(lang) or {}).items():
-            d = (m.get('date') or '')[:16]
+            d = max(str(m.get('date') or ''), str(m.get('updated') or ''))[:16]   # updated briefs count as fresh
             if d[:10] < cut:
                 continue
             cv = None
