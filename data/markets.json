@@ -12970,5 +12970,29 @@
 "yahoo": "VALE",
 "name": "VALE S.A.",
 "cat": "stock"
+},
+{
+"tk": "KOD",
+"yahoo": "KOD",
+"name": "Kodiak Sciences Inc",
+"cat": "stock"
+},
+{
+"tk": "RLAY",
+"yahoo": "RLAY",
+"name": "Relay Therapeutics",
+"cat": "stock"
+},
+{
+"tk": "MANE",
+"yahoo": "MANE",
+"name": "Veradermics, Incorporated",
+"cat": "stock"
+},
+{
+"tk": "ABVX",
+"yahoo": "ABVX",
+"name": "Abivax SA",
+"cat": "stock"
 }
 ]
