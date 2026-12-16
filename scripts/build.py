@@ -3222,7 +3222,7 @@ def sec_block(lang, aid):
             + f'</div>{der}<p class="muted" style="font-size:13px">{esc(t["src"].format(d=_cdate((s.get("at") or "")[:10])))} · <a href="{ed}" target="_blank" rel="nofollow noopener">{esc(t["all"])} ↗</a></p></section>')
 
 
-TRCSS = ('<style>.ctbl td,.ctbl th{white-space:nowrap}.ctbl td small{white-space:normal}.secg{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}.secg h3{margin:6px 0 8px;font-size:15px}'
+TRCSS = ('<style>.ctbl td,.ctbl th{white-space:nowrap;text-align:left;padding:7px 14px 7px 0}#bout th,#bout td{text-align:left;padding:7px 14px 7px 0}.ctbl td small{white-space:normal}.secg{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}.secg h3{margin:6px 0 8px;font-size:15px}'
          '.kttm{margin:8px 0 4px}@media(max-width:900px){.secg{grid-template-columns:1fr}}.ctop{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}.ctop a,.ctop span{display:inline-flex;gap:6px;align-items:center}'
          '</style>')
 
