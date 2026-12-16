@@ -13000,5 +13000,23 @@
 "yahoo": "STM",
 "name": "STMicroelectronics N.V.",
 "cat": "stock"
+},
+{
+"tk": "PRAX",
+"yahoo": "PRAX",
+"name": "Praxis Precision Medicines, Inc",
+"cat": "stock"
+},
+{
+"tk": "AG",
+"yahoo": "AG",
+"name": "First Majestic Silver",
+"cat": "stock"
+},
+{
+"tk": "HEI",
+"yahoo": "HEI",
+"name": "Heico",
+"cat": "stock"
 }
 ]
