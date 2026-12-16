@@ -12994,5 +12994,11 @@
 "yahoo": "ABVX",
 "name": "Abivax SA",
 "cat": "stock"
+},
+{
+"tk": "STM",
+"yahoo": "STM",
+"name": "STMicroelectronics N.V.",
+"cat": "stock"
 }
 ]
