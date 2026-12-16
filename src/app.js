@@ -1319,11 +1319,22 @@ document.addEventListener('click',async e=>{
   const host=$('#aiw'); if(!host) return; let C; try{ C=JSON.parse(host.dataset.cfg) }catch(e){ return }
   const KEY='wi_ai_'+lang; let H=[]; try{ H=JSON.parse(sessionStorage.getItem(KEY)||'[]') }catch(e){}
   const save=()=>{ try{ sessionStorage.setItem(KEY,JSON.stringify(H.slice(-20))) }catch(e){} };
+  // owner 2026-12-16: long structured answers — headings, lists, [links](url), bold
   const md=t=>{ let h=esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')
-      .replace(/(https:\/\/(?:www\.)?whatifstack\.com[^\s<)"]*)/g,'<a href="$1">$1</a>');
-    return h.split(/\n{2,}/).map(p=>{ const ls=p.split('\n');
-      if(ls.every(l=>/^\s*([-*•]|\d+[.)])\s+/.test(l))) return '<ul>'+ls.map(l=>'<li>'+l.replace(/^\s*([-*•]|\d+[.)])\s+/,'')+'</li>').join('')+'</ul>';
-      return '<p>'+ls.join('<br>')+'</p>' }).join('') };
+      .replace(/\[([^\]]+)\]\((https:\/\/(?:www\.)?whatifstack\.com[^\s)]*)\)/g,'<a href="$2">$1</a>')
+      .replace(/(^|[\s(])(https:\/\/(?:www\.)?whatifstack\.com[^\s<)"]*)/g,'$1<a href="$2">$2</a>');
+    return h.split(/\n{2,}/).map(p=>{ const ls=p.split('\n').filter(l=>l.trim()); let o='', li=[];
+      const fl=()=>{ if(li.length){ o+='<ul>'+li.map(x=>'<li>'+x+'</li>').join('')+'</ul>'; li=[] } };
+      for(const l of ls){ const hd=l.match(/^\s*#{1,4}\s+(.*)$/), it=l.match(/^\s*([-*•]|\d+[.)])\s+(.*)$/);
+        if(hd){ fl(); o+='<h4>'+hd[1]+'</h4>' } else if(it) li.push(it[2]); else if(/^\s*(-{3,}|\*{3,})\s*$/.test(l)){ fl() } else { fl(); o+='<p>'+l+'</p>' } }
+      fl(); return o }).join('') };
+  // knowledge base: the assets the question names (name, ticker or alias) → live numbers here + our analysis/news on the server
+  const findIds=t=>{ const X=window.WIX; if(!X||!X.IDX) return []; const s=' '+String(t).toLowerCase().replace(/[^\p{L}\p{N}.$-]+/gu,' ')+' ', hits=[];
+    for(const a of X.IDX){ if(hits.length>=3) break; const tk=(a.t||'').toLowerCase(), nm=(a.n||'').toLowerCase();
+      const ok=(tk.length>=3&&(s.includes(' '+tk+' ')||s.includes(' $'+tk+' ')))||(tk.length===2&&new RegExp('(^|[^A-Za-z])\\$?'+a.t+'([^A-Za-z]|$)').test(t))
+        ||(nm.length>=4&&s.includes(' '+nm+' '))||(a.al||'').split(' ').some(w=>w.length>=4&&s.includes(' '+w)); if(ok&&!hits.includes(a)) hits.push(a) }
+    return hits };
+  const kbLive=as=>as.map(a=>{ const X=window.WIX; return `${X.nm(a)} (${a.t}, ${a.c}): price ${X.fmtPrice(a.pr)}${a.ch!=null?`, 24h ${(a.ch*100).toFixed(2)}%`:''} — ${location.origin}${X.url(a.i)}` }).join('\n');
   const btn=document.createElement('button'); btn.type='button'; btn.className='aibtn'; btn.setAttribute('aria-haspopup','dialog'); btn.setAttribute('aria-label',C.btn);
   btn.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9zM19 14l.9 2.6 2.6.9-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9z"/></svg><span>'+esc(C.btn)+'</span>';
   const P=document.createElement('section'); P.className='aip'; P.hidden=true; P.setAttribute('role','dialog'); P.setAttribute('aria-label',C.title);
@@ -1343,7 +1354,7 @@ document.addEventListener('click',async e=>{
   const ask=async q=>{ q=q.trim(); if(!q||busy) return; busy=true; H.push({r:'u',t:q}); render(); ta.value='';
     box.insertAdjacentHTML('beforeend','<div class="aim a typing"><i></i><i></i><i></i></div>'); box.scrollTop=box.scrollHeight;
     let a, err;
-    try{ const r=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q,lang,ctx:ctx(),hist:H.slice(-7,-1)})});
+    try{ const r=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q,lang,ctx:ctx(),hist:H.slice(-9,-1),...(as=>({ids:as.map(a=>a.i),kb:kbLive(as)}))(findIds(q+' '+((H.filter(m=>m.r==='u').slice(-2,-1)[0]||{}).t||'')))})});
       const j=await r.json().catch(()=>({})); if(r.ok&&j.a) a=j.a; else err=r.status===429?C.limit:C.err }catch(e){ err=C.err }
     if(a){ H.push({r:'a',t:a}); save(); render() } else { H.pop(); render(); box.insertAdjacentHTML('beforeend',`<div class="aim err">${esc(err)}</div>`); ta.value=q }
     busy=false; ta.focus() };

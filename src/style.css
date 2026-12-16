@@ -1466,3 +1466,6 @@ a.storec .frn{color:var(--muted,#9aa)}a.storec .frn small{font-weight:500;font-s
 
 /* 2026-12-15: floating AI/support buttons shrink to round icons after scrolling, so they do not cover page content */
 .fabmini .aibtn span,.fabmini .supbtn span{display:none}.fabmini .aibtn,.fabmini .supbtn{padding:11px}
+/* 2026-12-16: AI answers are longer and structured — wider panel on desktop, headings and lists inside answers */
+@media (min-width:1181px){.aip{width:min(560px,calc(100vw - 40px));height:min(720px,calc(100vh - 80px))}}
+.aim.a{max-width:96%}.aim h4{margin:10px 0 4px;font-size:15px}.aim h4:first-child{margin-top:2px}.aim ul{margin:4px 0 6px;padding-left:18px}.aim li{margin:2px 0}.aim p{margin:0 0 6px}
