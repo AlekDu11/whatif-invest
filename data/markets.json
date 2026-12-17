@@ -13036,5 +13036,11 @@
 "yahoo": "XENE",
 "name": "Xenon Pharmaceuticals",
 "cat": "stock"
+},
+{
+"tk": "TXG",
+"yahoo": "TXG",
+"name": "10x Genomics",
+"cat": "stock"
 }
 ]
