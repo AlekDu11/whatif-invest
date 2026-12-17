@@ -13018,5 +13018,23 @@
 "yahoo": "HEI",
 "name": "Heico",
 "cat": "stock"
+},
+{
+"tk": "ALKS",
+"yahoo": "ALKS",
+"name": "Alkermes plc",
+"cat": "stock"
+},
+{
+"tk": "CLS",
+"yahoo": "CLS",
+"name": "Celestica",
+"cat": "stock"
+},
+{
+"tk": "XENE",
+"yahoo": "XENE",
+"name": "Xenon Pharmaceuticals",
+"cat": "stock"
 }
 ]
