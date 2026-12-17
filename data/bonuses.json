@@ -14,15 +14,15 @@
      "id": "inzhur",
      "go": "inzhur",
      "kind": "invest",
-     "v": 400,
+     "v": 230,
      "cur": "₴",
-     "until": "2026-12-09",
-     "checked": "2026-11-26",
+     "until": null,
+     "checked": "2026-12-18",
      "name": "Inzhur REIT",
      "you": {
-      "uk": "35 сертифікатів фонду Inzhur REIT (~400 грн) до 9.12.2026, потім зазвичай 20",
-      "ru": "35 сертификатов фонда Inzhur REIT (~400 грн) до 9.12.2026, потом обычно 20",
-      "en": "35 Inzhur REIT certificates (~₴400) until 9 Dec 2026, usually 20 after that"
+      "uk": "20 сертифікатів фонду Inzhur REIT (~230 грн)",
+      "ru": "20 сертификатов фонда Inzhur REIT (~230 грн)",
+      "en": "20 Inzhur REIT certificates (~₴230)"
      },
      "friend": {
       "uk": "Стільки ж тому, хто запросив. Друзів — без обмежень",
