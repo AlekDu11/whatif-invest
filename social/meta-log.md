@@ -162,3 +162,7 @@ Note (2026-12-15 run): video from GitHub raw by commit SHA (52fde644) via the x-
 | 2026-12-16 11:4x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
 
 Note (2026-12-16 run): video from GitHub raw by commit SHA (1707aff0) via the x-relay hash hand-off; floating pencil (130,432) opened the composer on the first click; one synthetic paste attached the video once; switched «українська» → «англійська» before posting. Bluesky likes, posts of the last 7 days (12-09 … 12-15): all 0 likes, 0 reposts (API 2026-12-16). (eth-sol race video of 12-15 18:30 / TG msg 1564 was not cross-posted.)
+| 2026-12-17 11:49 | Bluesky | Race video: $100/mo since Jul 2007 Lululemon vs Nike (Lululemon $54,357 +132.3%, Nike $26,179 +11.9%, $23,400 in each; same as X 2026-12-17 12:30) + link /en/lulu/ (langs en) | https://bsky.app/profile/whatifstack.bsky.social/post/3n4u7beucg22d | 0 likes (2026-12-17 11:5x) |
+| 2026-12-17 11:4x | Threads | NOT POSTED — account checkpoint (still /accounts/suspended/, phone + SMS/WhatsApp code) | — | |
+
+Note (2026-12-17 run): video from GitHub raw by commit SHA (837888ea) via the x-relay hash hand-off; first pencil click (128,488) missed after a layout shift → pencil at (128,428) opened the composer; one synthetic paste attached the video once; switched «українська» → «англійська» before posting. Bluesky likes, posts of the last 7 days (12-10 … 12-16): all 0 likes, 0 reposts (API 2026-12-17). (abnb-bkng race video of 12-16 18:30 / TG msg 1567 was not cross-posted.)
