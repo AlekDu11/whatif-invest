@@ -1501,3 +1501,5 @@ details.srcs summary{cursor:pointer;font-weight:700;font-size:17px;padding:12px 
 @media(max-width:640px){.art .artbody{font-size:17px}.art .artbody>p:first-child{font-size:18px}.art .artbody h2{font-size:22px;margin-top:34px}.art .artbody blockquote{padding:14px 16px}.art .artbody table.mdt{font-size:14.5px}.art .artbody table.mdt td,.art .artbody table.mdt th{padding:10px}}
 .art .artbody table.mdt td{font:400 15.5px/1.45 inherit;font-family:inherit}.art .artbody table.mdt td:first-child{font-weight:600}
 .art .artbody figure.shot{max-width:760px;margin:24px 0}.art .artbody figure.shot img{width:auto;max-width:100%;max-height:80vh;display:block;margin:0 auto}
+/* live chart fills its card next to a taller «About» card (owner 2026-12-17: empty gap under the chart) */
+.chartside>.tvcard{display:flex;flex-direction:column}.chartside>.tvcard>.tvw{flex:1 1 auto;min-height:480px}

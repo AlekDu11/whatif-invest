@@ -2517,3 +2517,11 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
         const pr=el.querySelector('[data-p]'); if(pr){ pr.dataset.p=a.i; pr.textContent=X.fmtPrice(L.p) }
         const sp=el.querySelector('.hlsp'); if(sp&&!same&&L.w!=null) sp.innerHTML=`<div class="hl7"><span>${({uk:"за 7 днів",ru:"за 7 дней",es:"7 días",zh:"7天"})[lang]||"7d"}</span><b class="${X.cls(L.w)}">${X.fmtPct(L.w)}</b></div>` }) }) }).catch(()=>{});
 })();
+
+// ===== markets: live prices (owner 2026-12-17): each exchange pair keeps its ratio to the snapshot median, shown × the live price
+(function(){
+  const box=document.querySelector('#markets[data-aid]'); if(!box||!window.WIX) return;
+  const id=box.dataset.aid, tds=[...box.querySelectorAll('td[data-r]')]; if(!tds.length) return;
+  let t=0; const run=()=>{ t=0; const a=WIX.BYID[id]; if(!a||!(a.pr>0)) return; tds.forEach(td=>{ td.textContent=WIX.fmtPrice(a.pr*(+td.dataset.r)) }) };
+  run(); document.addEventListener('wi:tick',e=>{ if(e.detail&&e.detail.i!==id) return; if(!t) t=setTimeout(run,1500) });
+})();

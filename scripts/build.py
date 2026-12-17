@@ -3744,8 +3744,10 @@ def coin_markets_block(lang, aid):
                 r = have.get((xid, pr.get('q')))
                 if r:
                     r[4], r[5], r[6] = px or r[4], pr['usd'], pr.get('spread', r[6])
+                    if px:
+                        r.append('api')
                 else:
-                    rows.append([xid, nm_.get(xid, xid), pr.get('b'), pr.get('q'), px, pr['usd'], pr.get('spread'), None, ''])
+                    rows.append([xid, nm_.get(xid, xid), pr.get('b'), pr.get('q'), px, pr['usd'], pr.get('spread'), None, '', 'api'])
     # owner 2026-11-20: for now only USDT and USDC pairs (other quote currencies are still being collected)
     rows = [r for r in rows if (r[3] or '').upper() in ('USDT', 'USDC')]
     if len(rows) < 2:
@@ -3757,9 +3759,19 @@ def coin_markets_block(lang, aid):
         v = sc.get(r[0])
         r[7] = r[7] or ('green' if v and v >= 8 else 'yellow' if v and v >= 5 else 'red' if v else None)
     tot = sum(r[5] for r in rows) or 1
+    # owner 2026-12-17 (BTC: Binance 46 761 $ next to Poloniex 59 537 $): prices come from snapshots of different days, so each row keeps only
+    # its ratio to the median of its own snapshot and the browser shows ratio × the live price (app.js «markets: live prices»)
+    _grp = {}
+    for r in rows:
+        if r[4]:
+            _grp.setdefault(len(r) > 9, []).append(r[4])
+    _med = {g: sorted(v)[len(v) // 2] for g, v in _grp.items()}
     tr = ''
     qs = set()
-    for k, (xid, xn, b, q, px, vol, spr, trust, _u) in enumerate(rows[:25]):   # 25 rows: lighter pages (all 20 languages)
+    for k, (xid, xn, b, q, px, vol, spr, trust, _u, *_x) in enumerate(rows[:25]):
+        _rt = px / _med[bool(_x)] if px and _med.get(bool(_x)) else None
+        if _rt and not 0.9 < _rt < 1.1:   # a dead or mismatched pair: no price rather than a wrong one
+            px = _rt = None   # 25 rows: lighter pages (all 20 languages)
         g = _qg(q)
         qs.add(g)
         lg = _xlogo(XSP.get(xid) or {'id': xid, 'name': xn, 'img': ''})
@@ -3769,10 +3781,10 @@ def coin_markets_block(lang, aid):
             xl += f' <a class="xgo" href="/go/{go}?from=mk-{aid}&l={lang}" target="_blank" rel="sponsored noopener" title="{esc(t["go"].format(x=xn))}">↗</a>'
         dot = {'green': 'up', 'yellow': 'mid', 'red': 'dn'}.get(trust or '', '')
         tr += (f'<tr data-q="{g}"{" class=xh" if k >= 5 else ""}><td class="l n">{k + 1}</td><td class="l">{xl}</td><td class="l"><b>{esc(b or "")}/{esc(q or "")}</b></td>'
-               f'<td class="num">{usd(px) if px else "—"}</td><td class="num"><b>{usd_h(vol)}</b></td><td class="num hide-sm">{pctu(vol / tot)}</td>'
+               f'<td class="num"{f' data-r="{_rt:.5f}"' if _rt else ""}>{usd(a["price"] * _rt) if _rt else "—"}</td><td class="num"><b>{usd_h(vol)}</b></td><td class="num hide-sm">{pctu(vol / tot)}</td>'
                f'<td class="num hide-sm">{pctu(spr / 100) if spr is not None else "—"}</td><td class="hide-sm">{f"<i class=tdot title={dot}></i>" if dot else ""}</td></tr>')
     more = f'<button type="button" class="btn ghost mkmore">{esc(t["more"])}</button>' if len(rows) > 5 else ''
-    return (f'<section class="section mkt" id="markets"><h2>{esc(t["mk_h"].format(x=nm(a, lang)))}</h2>{_qtabs(t, qs)}<div class="tw"><table class="mt mkt-t"><thead><tr>'
+    return (f'<section class="section mkt" id="markets" data-aid="{aid}"><h2>{esc(t["mk_h"].format(x=nm(a, lang)))}</h2>{_qtabs(t, qs)}<div class="tw"><table class="mt mkt-t"><thead><tr>'
             f'<th class="l n">#</th><th class="l">{esc(t["name"])}</th><th class="l">{esc(t["pair"])}</th><th>{esc(t["price"])}</th><th>{esc(t["vol"])}</th>'
             f'<th class="hide-sm">{esc(t["share"])}</th><th class="hide-sm">{esc(t["spread"])}</th><th class="hide-sm">{esc(t["trust"])}</th></tr></thead><tbody>{tr}</tbody></table></div>'
             f'{more}<p class="note">{esc(t["mk_src"].format(x=a["tk"], d=src_d))}</p></section>')
@@ -4502,7 +4514,7 @@ def asset(aid, lang, ver):
         tech_news = ''
     elif tvs:
         tv = (f'<section class="card tvcard"><div class="charthead"><h2>{w["live_chart"]} · {esc(tk)}</h2><span class="livebadge"><i></i>{w["live"]}</span><a class="tvref" href="https://www.tradingview.com/chart/?symbol={_up.quote(tvs)}&share_your_love=AleksDu" target="_blank" rel="sponsored noopener" title="TradingView">TradingView ↗</a></div>'
-              + tvw('advanced-chart', dict(autosize=True, symbol=tv_symbol(a), interval='D', timezone='Etc/UTC', theme='light', style='1', locale=loc,
+              + tvw('advanced-chart', dict(autosize=True, symbol=tv_symbol(a), interval='D', range='12M', timezone='Etc/UTC', theme='light', style='1', locale=loc,
                                            allow_symbol_change=False, hide_side_toolbar=False, withdateranges=True, save_image=False), 480) + '</section>')
         tech_news = (f'<div class="cols2 section"><section class="card"><h2>{X["tech"]} · {esc(tk)}</h2>'
                      + tvw('technical-analysis', dict(interval='1D', width='100%', height='100%', isTransparent=True, symbol=tv_symbol(a), showIntervalTabs=True,
