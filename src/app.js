@@ -2493,3 +2493,24 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   let done=0; const go=()=>{ if(done++) return; const s=document.createElement('script'); s.async=true; s.src='https://news.google.com/swg/js/v1/publisher.js'; document.head.appendChild(s) };
   if('IntersectionObserver' in window){ const io=new IntersectionObserver(e=>{ if(e.some(x=>x.isIntersecting)){ go(); io.disconnect() } },{rootMargin:'600px'}); b.forEach(x=>io.observe(x)) } else go();
 })();
+
+// ===== live 24h leaders (owner 2026-12-17: «вікна монет MON, STRK — не актуальні дані»): the 4 «biggest 24h rise» cards on /crypto/
+// and crypto category pages were picked at build time; the browser re-picks them from the live top-1000 list (/api/quote?gl=1, CDN 5 min)
+(function(){
+  const pools=document.querySelectorAll('.glpool'); if(!pools.length||!window.WIX) return;
+  const X=window.WIX, BY=X.BYID;
+  fetch('/api/quote?gl=1').then(r=>r.ok?r.json():null).then(d=>{ if(!d||!Array.isArray(d.c)) return;
+    const bySym={}; d.c.forEach(r=>{ if(r[0]&&!bySym[r[0]]) bySym[r[0]]=r });   // highest market cap wins a shared ticker
+    pools.forEach(pool=>{ const box=pool.parentElement, cards=[...box.querySelectorAll('a.hlc2[data-hk="chg"]')]; if(!cards.length) return;
+      const live=pool.dataset.ids.split(',').map(i=>{ const a=BY[i], r=a&&bySym[String(a.t).toUpperCase()];
+          if(!r||r[3]==null||!(r[2]>0)) return null; if(a.pr>0&&(r[2]/a.pr>1.4||r[2]/a.pr<0.7)) return null;   // another coin with the same ticker
+          return {a,p:r[2],c:r[3],w:r[4]} }).filter(Boolean);
+      if(live.length<cards.length*2) return;   // too few matches: keep the built cards
+      live.sort((x,y)=>y.c-x.c);
+      cards.forEach((el,k)=>{ const L=live[k]; if(!L) return; const a=L.a; a.pr=L.p; a.ch=L.c;
+        const same=el.dataset.aid===a.i; el.dataset.aid=a.i; el.href=X.url(a.i);
+        const ic=el.querySelector('.k'); if(ic&&!same){ const kn=ic.querySelector('.kn'); ic.innerHTML=X.icon(a,true)+(kn?`<span class="kn"><b>${X.esc(X.nm(a))}</b><small>${X.esc(a.t)}</small></span>`:'') }
+        const v=el.querySelector('.hlrow .v'); if(v){ v.className='v '+X.cls(L.c); v.textContent=X.fmtPct(L.c) }
+        const pr=el.querySelector('[data-p]'); if(pr){ pr.dataset.p=a.i; pr.textContent=X.fmtPrice(L.p) }
+        const sp=el.querySelector('.hlsp'); if(sp&&!same&&L.w!=null) sp.innerHTML=`<div class="hl7"><span>${({uk:"за 7 днів",ru:"за 7 дней",es:"7 días",zh:"7天"})[lang]||"7d"}</span><b class="${X.cls(L.w)}">${X.fmtPct(L.w)}</b></div>` }) }) }).catch(()=>{});
+})();

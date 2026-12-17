@@ -1469,3 +1469,4 @@ a.storec .frn{color:var(--muted,#9aa)}a.storec .frn small{font-weight:500;font-s
 /* 2026-12-16: AI answers are longer and structured — wider panel on desktop, headings and lists inside answers */
 @media (min-width:1181px){.aip{width:min(560px,calc(100vw - 40px));height:min(720px,calc(100vh - 80px))}}
 .aim.a{max-width:96%}.aim h4{margin:10px 0 4px;font-size:15px}.aim h4:first-child{margin-top:2px}.aim ul{margin:4px 0 6px;padding-left:18px}.aim li{margin:2px 0}.aim p{margin:0 0 6px}
+.hl7{display:flex;align-items:flex-end;justify-content:space-between;height:56px;padding:0 2px 4px;font-size:13px;color:var(--muted)}.hl7 b{font-size:18px}

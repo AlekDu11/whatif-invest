@@ -1745,7 +1745,7 @@ def hl_card(lang, aid, label, key, sub):
     m = METRICS[aid]
     sub_ = sub if label == nm(A[aid], lang) else f'{esc(nm(A[aid], lang))} · {sub}'   # no name twice (owner 2026-11-28: coin avatars on the movers cards)
     ch = m.get('chg')   # owner 2026-12-02: richer cards — big icon, live price, 24h chip, bigger chart
-    return (f'<a class="card hlc2" href="{aurl(lang, aid)}"><div class="k">{icon(A[aid], True)}<span class="kn"><b>{esc(label)}</b><small>{esc(A[aid]["tk"])}</small></span></div>'
+    return (f'<a class="card hlc2" href="{aurl(lang, aid)}" data-hk="{key}" data-aid="{aid}"><div class="k">{icon(A[aid], True)}<span class="kn"><b>{esc(label)}</b><small>{esc(A[aid]["tk"])}</small></span></div>'
             f'<div class="hlrow"><div class="v {cls(m[key])}">{pct(m[key])}</div><div class="hlpr"><span data-p="{aid}">{price(m["price"]) if m.get("price") else ""}</span>'
             + (f'<em class="{cls(ch)}">24h {pct(ch)}</em>' if ch is not None and key != 'chg' else '') + f'</div></div>'
             f'<div class="s">{sub_}</div><div class="hlsp">{spark(m["spark"], 240, 56)}</div></a>')
@@ -2669,6 +2669,7 @@ def category_page(lang, k, ver):
     ids = CAT_IDS[k]
     big = [i for i in ids if METRICS[i]['chg'] is not None][:60]
     cards = ''.join(hl_card(lang, i, nm(A[i], lang), 'chg', TR[lang]['ui']['chg']) for i in sorted(big, key=lambda i: -METRICS[i]['chg'])[:4])
+    cards += f'<i class="glpool" hidden data-ids="{",".join(big)}"></i>'   # live 24h leaders (app.js)
     others = ''.join(f'<a class="chip" href="{url(lang, "categories/" + o)}">{esc(CATS[o][2][lang])}</a>' for o in CAT_IDS if o != k and CATS[o][0] == CATS[k][0])
     filt = f'<div class="toolbar"><div class="filter">{SEARCH_ICON}<input id="flt" type="search" autocomplete="off"></div></div>'
     h1, d = t['h1'].format(name=name), t['d'].format(name=name, n=len(ids))
@@ -5538,6 +5539,7 @@ def hub(lang, slug, ver):
 
         big = [i for i in ids[:100] if METRICS[i]['chg'] is not None]
         cards = ''.join(hl_card(lang, i, nm(A[i], lang), 'chg', S['ui']['chg']) for i in sorted(big, key=lambda i: -METRICS[i]['chg'])[:4])
+        cards += f'<i class="glpool" hidden data-ids="{",".join(big)}"></i>'   # owner 2026-12-17: the browser re-picks today's 4 leaders live (app.js «live 24h leaders»)
     title = h1 + ' | ' + BRAND
     filt = f'<div class="toolbar"><div class="filter">{SEARCH_ICON}<input id="flt" type="search" autocomplete="off"></div></div>'
     if cat == 'stock' and lc_ids('mcap', None):   # owner 2026-11-20: the stocks page = the «largest companies» ranking + a DCA calculator table
