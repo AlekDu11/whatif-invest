@@ -6,14 +6,9 @@ name: Scheduled deploy
 # 36 h on 2026-11-19), so the check also runs on every push to main and after the data workflows finish: whichever
 # comes first after the 5 h 50 min mark deploys. A plain manual run follows the same rule; only force=true deploys
 # now, and even then at most 6 deploys per 24 h.
+# Owner 2026-12-17: «не треба планові деплої робити» — NO automatic deploys any more (schedule / push / workflow_run triggers removed).
+# Deploys only when the owner says «так»: gh workflow run deploy.yml -f force=true
 on:
-  schedule:
-    - cron: '23 * * * *'
-  push:
-    branches: [main]
-  workflow_run:
-    workflows: ['Fetch market data', 'Crypto exchange rankings']
-    types: [completed]
   workflow_dispatch:
     inputs:
       force:
