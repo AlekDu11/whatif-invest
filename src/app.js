@@ -2179,9 +2179,10 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   if(ub){
     const C=JSON.parse(ub.dataset.cfg||'{}'), a=(new URLSearchParams(location.search).get('a')||'').toLowerCase();
     const side=s=>`<span class="hls ${s==='L'?'up':'dn'}">${esc(s==='L'?C.long:C.short)}</span>`;
-    if(!/^0x[0-9a-f]{40}$/.test(a)){ $('#hlus').innerHTML=''; return }
+    if(!/^0x[0-9a-f]{40}$/.test(a)){ location.replace(location.pathname.replace(/trader\/?$/,'')); return }   // no wallet in the link: the whale list, not an empty page
     $('#hlua').textContent=a; const x=$('#hlux'); if(x) x.href='https://app.hyperliquid.xyz/explorer/address/'+a;
-    fetch('/api/quote?hl=u&a='+a).then(r=>r.ok?r.json():null).then(d=>{ if(!d) return;
+    const none=()=>{ $('#hlus').innerHTML=''; $('#hlup').innerHTML=$('#hluf').innerHTML=`<tr><td class="muted">${esc(C.tr_none)}</td></tr>` };
+    fetch('/api/quote?hl=u&a='+a).then(r=>r.ok?r.json():null).then(d=>{ if(!d){ none(); return }
       if(d.nm){ $('#hluh').textContent='🐋 '+d.nm; document.title=d.nm+' · '+document.title }
       const h=d.hist||{}, st=(lab,v)=>`<div class="hlst"><small>${esc(lab)}</small><b>${v}</b></div>`;
       $('#hlus').innerHTML=st(C.acct,U(d.av))+['day','week','month','allTime'].map((k,i)=>st([C.p_d,C.p_w,C.p_m,C.p_t][i],PN((h[k]||{}).pnl))).join('');
@@ -2189,7 +2190,7 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
         d.pos.map(p=>`<tr><td class="l"><b>${esc(p.c)}</b></td><td>${side(p.s)}</td><td class="num"><b>${U(p.ntl)}</b></td><td class="num hide-sm">${P(p.e)}</td><td class="num">${P(p.mk)}</td><td class="num">${PN(p.u)}</td><td class="num hide-sm">${p.lev?p.lev+'×':'—'}</td><td class="num">${P(p.liq)}${p.dist!=null?` <small class="muted">${F.fmtPct(p.dist).replace('+','')}</small>`:''}</td></tr>`).join('')
         :`<tr><td class="muted">${esc(C.tr_none)}</td></tr>`;
       $('#hluf').innerHTML=(d.fills||[]).slice(0,40).map(f=>`<tr><td class="l muted">${new Date(f.t).toLocaleString(undefined,{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'})}</td><td class="l"><b>${esc(f.c)}</b></td><td class="l">${f.liq?'💥 ':''}${esc(f.d)}</td><td class="num">${U(f.ntl)}</td><td class="num">${P(f.px)}</td><td class="num">${f.pnl?PN(f.pnl):''}</td></tr>`).join('');
-    }).catch(()=>{});
+    }).catch(none);
   }
 })();
 
