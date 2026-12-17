@@ -163,6 +163,15 @@
           "value": "public, max-age=86400"
         }
       ]
+    },
+    {
+      "source": "/assets/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
     }
   ],
   "rewrites": [
@@ -173,6 +182,10 @@
     {
       "source": "/assets/covers/:path*",
       "destination": "https://raw.githubusercontent.com/AlekDu11/whatif-invest/main/content/covers/:path*"
+    },
+    {
+      "source": "/assets/img/:path*",
+      "destination": "https://raw.githubusercontent.com/AlekDu11/whatif-invest/main/content/img/:path*"
     },
     {
       "source": "/v/:ch/:vid",
