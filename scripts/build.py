@@ -133,6 +133,48 @@ def author_ld(lang):
             "jobTitle": AUTHOR['role'][l]}
 
 
+# article layout strings (owner 2026-12-17: «приховуй джерела, підпис автора, зручніше оформлення статей»): by, toc, sources, min read, about the author
+ARTX = {'uk': ('Автор', 'Зміст', 'Джерела', 'хв читання', 'Про автора'), 'en': ('Author', 'Contents', 'Sources', 'min read', 'About the author'),
+        'es': ('Autor', 'Contenido', 'Fuentes', 'min de lectura', 'Sobre el autor'), 'pt': ('Autor', 'Conteúdo', 'Fontes', 'min de leitura', 'Sobre o autor'),
+        'de': ('Autor', 'Inhalt', 'Quellen', 'Min. Lesezeit', 'Über den Autor'), 'fr': ('Auteur', 'Sommaire', 'Sources', 'min de lecture', "À propos de l'auteur"),
+        'it': ('Autore', 'Indice', 'Fonti', 'min di lettura', "Sull'autore"), 'pl': ('Autor', 'Spis treści', 'Źródła', 'min czytania', 'O autorze'),
+        'tr': ('Yazar', 'İçindekiler', 'Kaynaklar', 'dk okuma', 'Yazar hakkında'), 'nl': ('Auteur', 'Inhoud', 'Bronnen', 'min lezen', 'Over de auteur'),
+        'ru': ('Автор', 'Содержание', 'Источники', 'мин чтения', 'Об авторе'), 'id': ('Penulis', 'Daftar isi', 'Sumber', 'mnt baca', 'Tentang penulis'),
+        'vi': ('Tác giả', 'Mục lục', 'Nguồn', 'phút đọc', 'Về tác giả'), 'th': ('ผู้เขียน', 'สารบัญ', 'แหล่งที่มา', 'นาทีในการอ่าน', 'เกี่ยวกับผู้เขียน'),
+        'hi': ('लेखक', 'विषय-सूची', 'स्रोत', 'मिनट पढ़ने का समय', 'लेखक के बारे में'), 'ja': ('著者', '目次', '出典', '分で読めます', '著者について'),
+        'ko': ('작성자', '목차', '출처', '분 읽기', '작성자 소개'), 'zh': ('作者', '目录', '来源', '分钟阅读', '关于作者'),
+        'ar': ('الكاتب', 'المحتويات', 'المصادر', 'دقائق للقراءة', 'عن الكاتب'), 'fil': ('May-akda', 'Nilalaman', 'Mga pinagmulan', 'minutong basa', 'Tungkol sa may-akda')}
+_SRC_WORDS = {'джерела', 'источники', 'sources', 'fuentes', 'fontes', 'quellen', 'fonti', 'źródła', 'kaynaklar', 'bronnen', 'sumber', 'nguồn', 'แหล่งที่มา',
+              'स्रोत', '出典', '출처', '来源', 'المصادر', 'mga pinagmulan', 'джерела даних', 'источники данных', 'data sources'}
+
+
+def fold_sources(h, lang):
+    """«## Sources» + its list → a closed <details> (long source lists were hard to read; links stay in the HTML for search engines)."""
+    def rep(m):
+        n = m.group(2).count('<li>')
+        return f'<details class="srcs"><summary>{m.group(1)} <span class="muted">({n})</span></summary>{m.group(2)}</details>'
+    return _re.sub(r'<h2>([^<]{2,40})</h2>\s*(<ul>.*?</ul>)', lambda m: rep(m) if m.group(1).strip().lower() in _SRC_WORDS else m.group(0), h, flags=_re.S)
+
+
+def read_min(text):
+    return max(1, round(len(_re.findall(r'\w+', text)) / 200))
+
+
+def author_card(lang, top=True, mins=None):
+    """Byline card with the author's initials avatar, name → author page, role (and reading time on top)."""
+    l = lang if lang in AUTHOR['name'] else 'en'
+    t = ARTX.get(lang, ARTX['en'])
+    av = f'<a class="auav" href="{author_url(lang)}" aria-hidden="true" tabindex="-1">AD</a>'
+    nm_ = f'<a href="{author_url(lang)}" rel="author"><b>{esc(AUTHOR["name"][l])}</b></a> <span class="muted">({AUTHOR["nick"]})</span>'
+    if top:
+        return f'<div class="aucard">{av}<div><small class="muted">{esc(t[0])}</small><div>{nm_}</div><small class="muted">{esc(AUTHOR["role"][l])}' + (f' · ⏱ {mins} {esc(t[3])}' if mins else '') + '</small></div></div>'
+    bio = AUTHOR.get('bio', {}).get(lang if lang in AUTHOR.get('bio', {}) else 'en') or []
+    bio = bio[0] if isinstance(bio, list) and bio else (bio if isinstance(bio, str) else '')
+    links = ' '.join(f'<a class="chip" href="{esc(u)}" target="_blank" rel="noopener me">{esc(n)}</a>' for n, u in AUTHOR['links'][:4])
+    return (f'<section class="aucard aubox">{av}<div><small class="muted">{esc(t[4])}</small><div>{nm_}</div><small class="muted">{esc(AUTHOR["role"][l])}</small>'
+            + (f'<p>{esc(bio)}</p>' if bio else '') + f'<div class="aul">{links}</div></div></section>')
+
+
 CONTACT_EMAIL = 'support@whatifstack.com'   # public contact address shown under 'Follow us' (set when the owner confirms which mailbox)   # [(label, url)], e.g. ('Telegram', 'https://t.me/WhatIfStack'); the 'Follow us' column appears when filled
 from i18n_h import H as HB, PRICES as HPRICE, SCEN as HSCEN, UNITS as HUNITS, CONV as HCONV  # noqa: E402
 
@@ -6433,7 +6475,8 @@ def blog_post(lang, slug, ver):
     m = POSTS[lang][slug]
     title = post_meta_title(m, lang)
     desc = post_meta_title(dict(title=m.get('description', '')), lang)
-    html_body = md(m['body'], lang)
+    html_body = fold_sources(md(m['body'], lang), lang)
+    by_me = (m.get('author') or '').strip().lower() == AUTHOR['id']   # front matter «author: aleksdu» = a signed article
     rel = [s for s in POSTS.get(lang, {}) if s != slug][:3]
     rel_html = ''.join(f'<a class="card post" href="{url(lang, "blog/" + s)}"><h3>{esc(post_meta_title(POSTS[lang][s], lang))}</h3></a>' for s in rel)
     cards = ''.join(sc_block('card', [i], lang) for i in m['assets'][:4])
@@ -6451,15 +6494,16 @@ def blog_post(lang, slug, ver):
             nxt = f'<a class="card lnext" href="{url(lang, "blog/" + seq[k + 1])}"><span class="muted">{esc(LRN[lang]["next"])} →</span><b>{esc(nm_)}</b></a>'
         nxt += f'<p><a class="chip" href="{url(lang, "learn")}">🎓 {esc(LRN[lang]["back"])}</a></p>'
     body = (f'<nav class="crumbs"><a href="{crumb[0]}">{crumb[1]}</a></nav><article class="art"><h1>{esc(title)}</h1>'
+            + (author_card(lang, True, read_min(m['body'])) if by_me else '')
             + (f'<img class="cover" src="{cv}" alt="" width="1200" height="630">' if cv else '') +
-            f'<div class="muted byline">{author_byline(lang)} · {esc(m.get("date", ""))} · {S["updated"]} {UPDATED} · <a href="{pol_url(lang)}">{esc(ACT[lang]["pol"])}</a></div>'
-            + (act_facts(lang, m) + f'<div class="card awarn">⚠️ {esc(ACT[lang]["warn"])}</div>' if m.get('category') == 'activities' else '') + f'<div class="artbody">{html_body}</div>{nxt}{track_block(lang, m["assets"])}{nl_block(lang, 'blog')}{follow_block(lang)}</article>'
+            f'<div class="muted byline">{"" if by_me else author_byline(lang) + " · "}{esc(m.get("date", "")[:10])} · {S["updated"]} {UPDATED} · <a href="{pol_url(lang)}">{esc(ACT[lang]["pol"])}</a></div>'
+            + (act_facts(lang, m) + f'<div class="card awarn">⚠️ {esc(ACT[lang]["warn"])}</div>' if m.get('category') == 'activities' else '') + f'<details class="atoc" hidden><summary>{esc(ARTX.get(lang, ARTX["en"])[1])}</summary></details><div class="artw"><div class="artbody">{html_body}</div><aside class="anltoc" data-h="{esc(ARTX.get(lang, ARTX["en"])[1])}" hidden></aside></div>{author_card(lang, False) if by_me else ""}{nxt}{track_block(lang, m["assets"])}{nl_block(lang, 'blog')}{follow_block(lang)}</article>'
             f'<div class="postcards">{cards}</div>{poll_block(lang)}'
             f'<section class="banner section"><div><b>{w["cta"]}</b><p>{w["cta_text"]}</p></div><a class="btn" id="ctaBuy2" href="{url(lang, "exchanges")}">{w["cta"]} →</a></section>'
             + (f'<section class="section"><h2>{X["related"]}</h2><div class="posts">{rel_html}</div></section>' if rel else ''))
     jsonld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "inLanguage": S['loc'],
                "datePublished": m.get('date'), "dateModified": UPDATED, "mainEntityOfPage": SITE + url(lang, 'blog/' + slug),
-               "author": {"@type": "Organization", "name": "WhatIfStack Research", "url": SITE + url(lang if lang in ABOUT else 'en', 'about')}, "editor": author_ld(lang),
+               "author": author_ld(lang) if by_me else {"@type": "Organization", "name": "WhatIfStack Research", "url": SITE + url(lang if lang in ABOUT else 'en', 'about')}, "editor": author_ld(lang),
                "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": SITE + '/assets/icon-512.png'}}}]
     if cv:
         jsonld[0]['image'] = [SITE + cv]

@@ -4,6 +4,7 @@ description: Штучний інтелект замінює цілі коман�
 date: 2026-12-17T17:00:00Z
 category: ai
 assets: nvda, msft, crm, googl
+author: aleksdu
 stat: 121401
 stat_label: звільнень через ШІ в США за 10 місяців 2026 року
 ---

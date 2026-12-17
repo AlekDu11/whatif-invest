@@ -852,10 +852,12 @@ new MutationObserver(()=>{ clearTimeout(window._wiStar); window._wiStar=setTimeo
 })();
 /* ---------- long texts (stock analyses): show the first screen, «Show more» opens the rest ---------- */
 /* analysis: sticky table of contents on wide screens (owner 2026-11-23); a click opens the clamped text and scrolls to the section */
-$$('.anltoc').forEach(as=>{ const body=as.closest('.anl')&&as.closest('.anl').querySelector('.artbody'); if(!body) return;
+$$('.anltoc').forEach(as=>{ const box=as.closest('.anl')||as.closest('.art'), body=box&&box.querySelector('.artbody'); if(!body) return;
   const hs=[...body.querySelectorAll('h2')]; if(hs.length<3) return;
   hs.forEach((h,i)=>{ if(!h.id) h.id='s-'+(i+1) });
   as.innerHTML=`<b>${esc(as.dataset.h||'')}</b><ol>${hs.map(h=>`<li><a href="#${h.id}">${esc(h.textContent)}</a></li>`).join('')}</ol>`; as.hidden=false;
+  const mt=box.querySelector('.atoc'); if(mt){ mt.insertAdjacentHTML('beforeend',`<ol>${hs.map(h=>`<li><a href="#${h.id}">${esc(h.textContent)}</a></li>`).join('')}</ol>`); mt.hidden=false; box.classList.add('hastoc');
+    mt.addEventListener('click',e=>{ const a=e.target.closest('a'); if(!a) return; e.preventDefault(); mt.open=false; const t=document.getElementById(a.getAttribute('href').slice(1)); t&&t.scrollIntoView({block:'start',behavior:'smooth'}) }) }
   as.addEventListener('click',e=>{ const a=e.target.closest('a'); if(!a) return; e.preventDefault(); const t=document.getElementById(a.getAttribute('href').slice(1));
     if(body.classList.contains('clamped')){ const b=body.parentNode.querySelector('.clampbtn'); if(b) b.click() }
     setTimeout(()=>t&&t.scrollIntoView({block:'start',behavior:'smooth'}),60) }) });
