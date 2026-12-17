@@ -70,7 +70,7 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
       if(n.split(/[\s.-]+/).some(w=>w.startsWith(q))||ne.split(/[\s.-]+/).some(w=>w.startsWith(q))) return 3; if(q.length>=3&&(n.includes(q)||ne.includes(q))) return 4; return 9 };
     items=IDX.map(a=>[sc(a),a]).filter(x=>x[0]<9).sort((x,y)=>x[0]-y[0]||x[1].o-y[1].o).slice(0,8).map(x=>x[1]);
     sel=0;
-    box.innerHTML=items.length?items.map((a,k)=>`<a href="${url(a.i)}" class="${k?'':'on'}">${icon(a)}<span>${esc(nm(a))} <span class="t">${esc(a.t)}</span></span><span class="t" style="margin-left:auto">${fmtPrice(a.pr)}</span></a>`).join(''):`<div class="empty">${T.nothing}</div>`;
+    box.innerHTML=items.length?items.map((a,k)=>`<a href="${url(a.i)}" class="${k?'':'on'}">${icon(a)}<span>${esc(nm(a))} <span class="t">${esc(a.t)}${a.xl?' · '+esc(a.xl):''}</span></span><span class="t" style="margin-left:auto">${fmtPrice(a.pr)}</span></a>`).join(''):`<div class="empty">${T.nothing}</div>`;
     box.style.display='block' };
   inp.addEventListener('input',run);
   inp.addEventListener('keydown',e=>{ const ls=$$('a',box);

@@ -192,10 +192,21 @@ def crypto_drop(aid, a):
     return None
 
 
+# the same stock added twice with the same Yahoo symbol (owner 2026-12-17: «два Shopify»): the copy is dropped and its URL
+# redirects to the kept page (redirect stubs below). Different listings of one company (SHOP on NYSE + SHOP.TO) stay, labelled by exchange.
+DUP_STOCK = {'rkt-etf': 'rkt', 'sn-etf': 'sn', 'bb-etf': 'bb', '11-bit-studios': '11b', 'g-it': 'g', 'alpha-gr': 'alpha', 'mft-nz': 'mft'}
 # delisted or stale series (last price older than a month) are dropped: "today" numbers would be false
 A = {(f"{aid}-{a['cat']}" if aid in RESERVED else aid): a for aid, a in market['assets'].items()
      if a.get('p') and (lambda s: int(s[:4]) * 12 + int(s[5:7]) - 1)(a['end']) >= _END_I0 - 1
-     and not crypto_drop(aid, a)}
+     and not crypto_drop(aid, a) and aid not in DUP_STOCK}
+_tkc = {}
+for _a in A.values():
+    if _a.get('cat') == 'stock' and _a.get('yahoo'):
+        _tkc.setdefault(_a.get('tk'), set()).add(_a['yahoo'])
+_DUAL = {t: 1 for t, v in _tkc.items() if len(v) > 1}
+XCH_LABEL = {'': 'US', 'TO': 'TSX', 'DE': 'XETRA', 'L': 'LSE', 'MC': 'BME', 'AS': 'Euronext', 'PA': 'Euronext', 'MI': 'Borsa Italiana', 'SW': 'SIX',
+             'HK': 'HKEX', 'T': 'Tokyo', 'AX': 'ASX', 'NS': 'NSE', 'KS': 'KRX', 'SA': 'B3', 'ST': 'Nasdaq Stockholm', 'CO': 'Copenhagen', 'OL': 'Oslo',
+             'HE': 'Helsinki', 'WA': 'GPW', 'BR': 'Euronext', 'VI': 'Vienna', 'IR': 'Euronext Dublin', 'NZ': 'NZX', 'ME': 'MOEX', 'IS': 'Borsa Istanbul'}
 # Yahoo quotes grains, softs and livestock futures in US cents (595 = $5.95 a bushel): show them in dollars
 CENT_FUT = {'ZW=F', 'ZC=F', 'ZS=F', 'ZL=F', 'ZO=F', 'SB=F', 'KC=F', 'CT=F', 'OJ=F', 'LE=F', 'HE=F', 'KE=F', 'GF=F'}
 for _a in A.values():
@@ -6548,6 +6559,8 @@ def main():
                 e['x'], e['xs'] = {'kucoin': 'k', 'bitget': 'b', 'htx': 'h', 'bingx': 'n'}[v['x']], v['s']   # polled via /api/quote?xt=
             elif v.get('dex'):
                 e['x'], e['xs'] = 'd', '/'.join(v['dex'])   # DEX pool price via /api/chart?dex=pool
+        if a['cat'] == 'stock' and _DUAL.get(a.get('tk')):   # one company listed twice (SHOP + SHOP.TO): say which exchange
+            e['xl'] = XCH_LABEL.get(a['yahoo'].rsplit('.', 1)[1] if '.' in a['yahoo'] else '', 'US')
         if a['cat'] in ('stock', 'etf', 'metal', 'cmd') and a.get('yahoo') and not any(ch in a['yahoo'] for ch in '.:'):
             e['y'] = a['yahoo']   # USD-listed: live quote via /api/quote
         SPK[aid] = [e.pop('sp')] + [round(e[k], 4) if isinstance(e.get(k), float) else e.get(k) for k in ('r1', 'r3', 'r5')]
@@ -6638,7 +6651,7 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
         json.dump(dict(TOUR.get(_lg) or TOUR['en'], gu=url(_lg if _lg in GUIDE else 'en', 'guide')), open(os.path.join(DIST, f'assets/tour/{_lg}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     # Pages of assets that dropped out (stale / delisted / renamed) must not turn into 404s that Google already knows:
     # write a redirect stub (instant meta refresh + canonical) to the renamed asset or to the category list.
-    RENAMED = {'ton': 'gram'}
+    RENAMED = {'ton': 'gram', **DUP_STOCK}
     _cat2hub = {v: k for k, v in HUBS.items()}
     _stub = 0
     for _aid, _a in market['assets'].items():
