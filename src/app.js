@@ -395,7 +395,7 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
     if($('#hold')) try{ JSON.parse(localStorage.getItem('wi_hold')||'[]').forEach(x=>ids.add(x.id)) }catch(e){}
     return [...ids].map(id=>BYID[id]).filter(a=>a&&a.c==='crypto'&&a.bn).map(a=>a.t.toLowerCase()+'usdt@miniTicker').slice(0,200) }
   function apply(k){ const a=IDX.find(x=>x.c==='crypto'&&x.t+'USDT'===k.s); if(!a) return; const p=+k.c, o=+k.o; if(!p) return;
-    const old=a.pr; a.pr=p; a.ch=o?p/o-1:a.ch;
+    const old=a.pr; a.pr=p; a.ch=o?p/o-1:a.ch; if(+k.h>0&&+k.l>0){ a.h24=+k.h; a.l24=+k.l }
     $$(`[data-p="${a.i}"]`).forEach(el=>{ el.textContent=fmtPrice(p); if(old&&p!==old){ el.classList.remove('flash-up','flash-dn'); void el.offsetWidth; el.classList.add(p>old?'flash-up':'flash-dn') } });
     $$(`[data-c="${a.i}"]`).forEach(el=>{ el.textContent=fmtPct(a.ch); el.classList.remove('good','bad'); el.classList.add(cls(a.ch)) });
     $$(`[data-h="${a.i}"]`).forEach(el=>{ el.style.background=heat(a.ch); el.classList.toggle('dk',Math.abs(a.ch)>.04) });
@@ -2524,4 +2524,24 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const id=box.dataset.aid, tds=[...box.querySelectorAll('td[data-r]')]; if(!tds.length) return;
   let t=0; const run=()=>{ t=0; const a=WIX.BYID[id]; if(!a||!(a.pr>0)) return; tds.forEach(td=>{ td.textContent=WIX.fmtPrice(a.pr*(+td.dataset.r)) }) };
   run(); document.addEventListener('wi:tick',e=>{ if(e.detail&&e.detail.i!==id) return; if(!t) t=setTimeout(run,1500) });
+})();
+
+// ===== asset header v2 (owner 2026-12-17): absolute 24 h change, 24 h range from the Binance stream, section bar =====
+(function(){
+  const hd=document.querySelector('.ahead2'); if(!hd||!window.WIX) return;
+  const X=window.WIX, F=window.WIF||{};
+  const run=()=>{ document.querySelectorAll('[data-dc]').forEach(el=>{ const a=X.BYID[el.dataset.dc]; if(!a||!(a.pr>0)||a.ch==null) return; const d=a.pr-a.pr/(1+a.ch);
+      el.textContent=(d>=0?'+':'−')+X.fmtPrice(Math.abs(d)) });
+    document.querySelectorAll('[data-r24]').forEach(el=>{ const a=X.BYID[el.dataset.rg]; if(!a||!(a.h24>a.l24)) return; el.hidden=false; const lb=el.querySelector('.ahrh b'); if(lb&&el.dataset.r24) lb.textContent=el.dataset.r24;
+      el.dataset.lo=Math.min(a.l24,a.pr); el.dataset.hi=Math.max(a.h24,a.pr);
+      const lo=el.querySelector('.rlo'), hi=el.querySelector('.rhi'); if(lo) lo.textContent=X.fmtPrice(+el.dataset.lo); if(hi) hi.textContent=X.fmtPrice(+el.dataset.hi);
+      const i=el.querySelector('i'); if(i) i.style.left=Math.max(0,Math.min(100,(a.pr-el.dataset.lo)/(el.dataset.hi-el.dataset.lo)*100)).toFixed(1)+'%' }) };
+  run(); let t=0; document.addEventListener('wi:tick',()=>{ if(!t) t=setTimeout(()=>{ t=0; run() },700) });
+  const nav=document.querySelector('.atabs'); if(!nav) return;
+  const ls=[...nav.querySelectorAll('a')].filter(l=>{ const ok=document.getElementById(l.getAttribute('href').slice(1)); if(!ok) l.remove(); return !!ok });
+  nav.addEventListener('click',e=>{ const l=e.target.closest('a'); if(!l) return; e.preventDefault(); const el=document.getElementById(l.getAttribute('href').slice(1));
+    if(el) window.scrollTo({top:el.getBoundingClientRect().top+scrollY-(l.getAttribute('href')==='#top'?90:120),behavior:'smooth'}) });
+  if('IntersectionObserver' in window){ const io=new IntersectionObserver(es=>es.forEach(en=>{ if(!en.isIntersecting) return;
+      ls.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+en.target.id)) }),{rootMargin:'-45% 0px -50% 0px'});
+    ls.forEach(l=>io.observe(document.getElementById(l.getAttribute('href').slice(1)))) }
 })();

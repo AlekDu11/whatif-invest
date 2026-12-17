@@ -1162,7 +1162,7 @@ def own_chart(lang, a, aid):
     if len(ps) < 3:   # «spot only» coin: no monthly series yet, the daily chart comes from CoinGecko (api/chart?s=cg:<id>)
         lw = dict(y='cg:' + a['cgid'], t=OWN_CH2[lang][0], avg=OWN_CH2[lang][1], all=OWN_CH[lang][1],
                   yrs=[BP[lang]['yrs'].format(n=n) for n in (1, 3, 5)], intl=TR[lang]['loc'])
-        return (f'<section class="card tvcard ownchart" data-lw="{esc(json.dumps(lw, ensure_ascii=False))}"><div class="charthead"><h2>{esc(OWN_CH[lang][0])} · {esc(a["tk"])}</h2></div>'
+        return (f'<section class="card tvcard ownchart" id="chart-live" data-lw="{esc(json.dumps(lw, ensure_ascii=False))}"><div class="charthead"><h2>{esc(OWN_CH[lang][0])} · {esc(a["tk"])}</h2></div>'
                 f'<div class="oc"><p class="muted">…</p></div></section>')
     y0, m0 = map(int, st.split('-'))
     W, H, L, R, T, B = 720, 300, 8, 80, 12, 26
@@ -1208,7 +1208,7 @@ def own_chart(lang, a, aid):
     ysrc = f"x:{xs}:{a['tk']}" if a.get('cat') == 'crypto' and xs else (('cg:' + a['cgid']) if cg else (a.get('yahoo') or ''))
     lw = dict(y=ysrc, t=OWN_CH2[lang][0], avg=OWN_CH2[lang][1], all=OWN_CH[lang][1],
               yrs=[BP[lang]['yrs'].format(n=n) for n in (1, 3, 5)], intl=TR[lang]['loc'])
-    return (f'<section class="card tvcard ownchart" data-lw="{esc(json.dumps(lw, ensure_ascii=False))}"><div class="charthead"><h2>{esc(OWN_CH[lang][0])} · {esc(a["tk"])}</h2></div>'
+    return (f'<section class="card tvcard ownchart" id="chart-live" data-lw="{esc(json.dumps(lw, ensure_ascii=False))}"><div class="charthead"><h2>{esc(OWN_CH[lang][0])} · {esc(a["tk"])}</h2></div>'
             f'<div class="oc">{tabs}<div class="ocs">{svgs}</div></div></section>')
 
 
@@ -3188,7 +3188,7 @@ def analysis_block(lang, aid):
     if not prof or prof.get('kind') != 'analysis':
         return ''
     # owner 2026-11-23: the text looked like «half a page» — wide screens get a sticky table of contents on the right (filled by app.js)
-    return (f'<section class="section card anl"><div class="anlw"><div class="anlm"><h2>{esc(prof.get("title", ""))}</h2>'
+    return (f'<section class="section card anl" id="analysis"><div class="anlw"><div class="anlm"><h2>{esc(prof.get("title", ""))}</h2>'
             f'<p class="muted anld">{author_byline(lang)} · {esc(prof.get("date", ""))}</p><div class="artbody clamp" data-more="{esc(XC[lang]["more"])}">{md(prof["body"], lang)}</div></div>'
             f'<aside class="anltoc" data-h="{esc(TOCW.get(lang, TOCW["en"]))}" hidden></aside></div></section>'
             + _track_block(lang, [aid]) + xoffer_ph(lang))   # the analysis reads like an article (whale box is already higher on the coin page): same «Track it» call to action as news and articles
@@ -4412,6 +4412,78 @@ def thin_page(p):
 def noidx(html):
     return html.replace('<link rel="canonical"', '<meta name="robots" content="noindex, follow"><link rel="canonical"', 1)
 
+
+# asset page header v2 (owner 2026-12-17, CryptoRank-style «все чітко і ясно»): icon + title + rank, big live price with the change,
+# a range bar (24 h live for Binance coins, 52 weeks for stocks, 1 year of monthly closes otherwise) and a section bar under it.
+AHX = {'uk': ('Ціна {tk}', '24 год', '52 тижні', 'Рік', 'Мін.', 'Макс.', 'Огляд', 'Графік', 'Ринки', 'Аналіз', 'Калькулятор'),
+       'en': ('{tk} price', '24h', '52 weeks', '1 year', 'Low', 'High', 'Overview', 'Chart', 'Markets', 'Analysis', 'Calculator'),
+       'ru': ('Цена {tk}', '24 ч', '52 недели', 'Год', 'Мин.', 'Макс.', 'Обзор', 'График', 'Рынки', 'Анализ', 'Калькулятор'),
+       'es': ('Precio de {tk}', '24 h', '52 semanas', '1 año', 'Mín.', 'Máx.', 'Resumen', 'Gráfico', 'Mercados', 'Análisis', 'Calculadora'),
+       'pt': ('Preço de {tk}', '24 h', '52 semanas', '1 ano', 'Mín.', 'Máx.', 'Visão geral', 'Gráfico', 'Mercados', 'Análise', 'Calculadora'),
+       'de': ('{tk} Kurs', '24 Std.', '52 Wochen', '1 Jahr', 'Tief', 'Hoch', 'Überblick', 'Chart', 'Märkte', 'Analyse', 'Rechner'),
+       'fr': ('Prix {tk}', '24 h', '52 semaines', '1 an', 'Bas', 'Haut', 'Aperçu', 'Graphique', 'Marchés', 'Analyse', 'Calculateur'),
+       'it': ('Prezzo {tk}', '24 ore', '52 settimane', '1 anno', 'Min.', 'Max.', 'Panoramica', 'Grafico', 'Mercati', 'Analisi', 'Calcolatore'),
+       'pl': ('Cena {tk}', '24 h', '52 tygodnie', '1 rok', 'Min.', 'Maks.', 'Przegląd', 'Wykres', 'Rynki', 'Analiza', 'Kalkulator'),
+       'tr': ('{tk} fiyatı', '24 sa', '52 hafta', '1 yıl', 'Düşük', 'Yüksek', 'Genel bakış', 'Grafik', 'Piyasalar', 'Analiz', 'Hesaplayıcı'),
+       'nl': ('{tk} koers', '24 u', '52 weken', '1 jaar', 'Laag', 'Hoog', 'Overzicht', 'Grafiek', 'Markten', 'Analyse', 'Calculator'),
+       'id': ('Harga {tk}', '24 jam', '52 minggu', '1 tahun', 'Terendah', 'Tertinggi', 'Ikhtisar', 'Grafik', 'Pasar', 'Analisis', 'Kalkulator'),
+       'vi': ('Giá {tk}', '24 giờ', '52 tuần', '1 năm', 'Thấp', 'Cao', 'Tổng quan', 'Biểu đồ', 'Thị trường', 'Phân tích', 'Máy tính'),
+       'th': ('ราคา {tk}', '24 ชม.', '52 สัปดาห์', '1 ปี', 'ต่ำสุด', 'สูงสุด', 'ภาพรวม', 'กราฟ', 'ตลาด', 'บทวิเคราะห์', 'เครื่องคำนวณ'),
+       'hi': ('{tk} की कीमत', '24 घंटे', '52 सप्ताह', '1 वर्ष', 'न्यूनतम', 'अधिकतम', 'अवलोकन', 'चार्ट', 'बाज़ार', 'विश्लेषण', 'कैलकुलेटर'),
+       'ja': ('{tk} の価格', '24時間', '52週', '1年', '安値', '高値', '概要', 'チャート', '市場', '分析', '計算機'),
+       'ko': ('{tk} 가격', '24시간', '52주', '1년', '최저', '최고', '개요', '차트', '시장', '분석', '계산기'),
+       'zh': ('{tk} 价格', '24小时', '52周', '1年', '最低', '最高', '概览', '图表', '市场', '分析', '计算器'),
+       'ar': ('سعر {tk}', '24 ساعة', '52 أسبوعًا', 'سنة', 'الأدنى', 'الأعلى', 'نظرة عامة', 'الرسم البياني', 'الأسواق', 'التحليل', 'الحاسبة'),
+       'fil': ('Presyo ng {tk}', '24 oras', '52 linggo', '1 taon', 'Pinakamababa', 'Pinakamataas', 'Buod', 'Tsart', 'Mga merkado', 'Pagsusuri', 'Calculator')}
+_SRANK = None
+
+
+def stock_rank(aid):
+    global _SRANK
+    if _SRANK is None:
+        try:
+            _SRANK = {i: k + 1 for k, i in enumerate(lc_ids('mcap'))}
+        except Exception:
+            _SRANK = {}
+    return _SRANK.get(aid)
+
+
+def asset_head(lang, aid, a, m, n, tk, badges):
+    t = AHX.get(lang, AHX['en'])
+    pr = m['price']
+    rk = a.get('rank') if a['cat'] == 'crypto' else stock_rank(aid) if a['cat'] == 'stock' else None
+    st = STOCKSTATS.get(a.get('yahoo') or '') if a['cat'] == 'stock' else None
+    if st and st.get('l52') and st.get('h52'):
+        lab, lo, hi, live = t[2], min(st['l52'], pr), max(st['h52'], pr), ''
+    else:
+        ps = [v for v in (a.get('p') or [])[-13:] if v] + [pr]
+        lab, lo, hi, live = t[3], min(ps), max(ps), ''
+        if a['cat'] == 'crypto' and (a.get('binance') or a.get('src') in ('yahoo', 'binance')):
+            live = f' data-r24="{esc(t[1])}"'          # switches to the 24 h high/low once the Binance stream sends it (app.js)
+    if lo is not None and hi > lo:
+        bar = (f'<div class="ahr"{live} data-rg="{aid}" data-lo="{lo:.6g}" data-hi="{hi:.6g}"><div class="ahrh"><span>{esc(t[4])}</span><b>{esc(lab)}</b><span>{esc(t[5])}</span></div>'
+               f'<div class="srng"><i style="left:{(pr - lo) / (hi - lo) * 100:.1f}%"></i></div><div class="ahrv"><span class="rlo">{price(lo)}</span><span class="rhi">{price(hi)}</span></div></div>')
+    elif live:
+        bar = (f'<div class="ahr"{live} data-rg="{aid}" hidden><div class="ahrh"><span>{esc(t[4])}</span><b>{esc(lab)}</b><span>{esc(t[5])}</span></div>'
+               f'<div class="srng"><i style="left:50%"></i></div><div class="ahrv"><span class="rlo">—</span><span class="rhi">—</span></div></div>')
+    else:
+        bar = ''
+    pf = esc(json.dumps(dict(code=hccy(lang)[0], rate=hccy(lang)[1], me=url(lang, 'me'), t={k: PF[lang][k] for k in ('addpf', 'added', 'open', 'cancel', 'qty_or_sum')}, d=ME[lang]['date']), ensure_ascii=False))
+    tabs = [('#top', t[6]), ('#chart-live', t[7])]
+    if a['cat'] == 'crypto':
+        tabs.append(('#markets', t[8]))
+    if has_analysis(aid, lang):
+        tabs.append(('#analysis', t[9]))
+    tabs.append(('#calc', t[10]))
+    nav = '<nav class="atabs" aria-label="sections">' + ''.join(f'<a href="{h}"{" class=on" if k == 0 else ""}>{esc(x)}</a>' for k, (h, x) in enumerate(tabs)) + '</nav>'
+    return (f'<header class="ahead2" id="top"><div class="ahid">{icon(a, True)}<div><h1>{esc(AP[lang]["h1"].format(name=n, tk=tk))}</h1>'
+            f'<div class="ahb">' + (f'<span class="badge rk">№ {rk}</span> ' if rk else '') + f'{badges}</div>'
+            f'<div class="aha"><button class="star big" data-s="{aid}" title="{esc(ME[lang]["star"])}">☆</button><button class="addpf" type="button" data-add="{aid}" data-cfg="{pf}">＋ {esc(PF[lang]["addpf"])}</button>{alert_btn(lang, aid)}</div></div></div>'
+            f'<div class="ahp price ahp2"><small class="muted">{esc(t[0].format(tk=tk))}</small><span class="v" data-p="{aid}">{price(pr)}</span>'
+            f'<div class="ahc"><span class="pill {cls(m["chg"])}" data-c="{aid}">{pct(m["chg"])}</span><span class="ahd {cls(m["chg"])}" data-dc="{aid}"></span><span class="muted">{esc(t[1])}</span></div>{local_price(a, lang)}<span id="buyslot" data-id="{aid}"></span></div>'
+            f'{bar}</header>{nav}')
+
+
 def asset(aid, lang, ver):
     S, u = TR[lang], TR[lang]['ui']
     a, m = A[aid], METRICS[aid]
@@ -4494,9 +4566,7 @@ def asset(aid, lang, ver):
     cat = S['cat_' + a['cat']]
     crumbs = f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(cat)} / {esc(n)}</nav>'
     badges = f'<span class="badge">{esc(tk)}</span> <span class="badge">{esc(cat)}</span>' + (cat_chips(lang, aid) or (f' <span class="badge">{esc(a["sector"])}</span>' if a.get('sector') else ''))
-    head = (f'{crumbs}<div class="ahead">{icon(a, True)}<div><h1>{esc(AP[lang]["h1"].format(name=n, tk=tk))}</h1><div style="margin-top:4px">{badges}</div></div>'
-            f'<div class="price"><span class="v" data-p="{aid}">{price(m["price"])}</span><span class="pill {cls(m["chg"])}" data-c="{aid}">{pct(m["chg"])}</span>{local_price(a, lang)}<span id="buyslot" data-id="{aid}"></span><button class="star big" data-s="{aid}" title="{esc(ME[lang]["star"])}">☆</button>'
-            f'<button class="addpf" type="button" data-add="{aid}" data-cfg="{esc(json.dumps(dict(code=hccy(lang)[0], rate=hccy(lang)[1], me=url(lang, "me"), t={k: PF[lang][k] for k in ("addpf", "added", "open", "cancel", "qty_or_sum")}, d=ME[lang]["date"]), ensure_ascii=False))}">＋ {esc(PF[lang]["addpf"])}</button>{alert_btn(lang, aid)}</div></div>')
+    head = crumbs + asset_head(lang, aid, a, m, n, tk, badges)
     if (a.get('yahoo') or '').endswith('=F') and a['tk'] not in ('XAU', 'XAG'):
         head += f'<p class="note">{esc(CMD_NOTE[lang])}</p>'
     w = S['w']
@@ -4504,7 +4574,7 @@ def asset(aid, lang, ver):
     tvs = tv_symbol(a)
     if tvs and tvs.startswith('GT:'):   # DEX-only coin: GeckoTerminal's chart (TradingView charting library) of its most liquid pool
         net, pool = tvs[3:].split('/', 1)
-        tv = (f'<section class="card tvcard"><div class="charthead"><h2>{w["live_chart"]} · {esc(tk)}</h2><span class="livebadge"><i></i>{w["live"]}</span>'
+        tv = (f'<section class="card tvcard" id="chart-live"><div class="charthead"><h2>{w["live_chart"]} · {esc(tk)}</h2><span class="livebadge"><i></i>{w["live"]}</span>'
               f'<a class="tvref" href="https://www.geckoterminal.com/{esc(net)}/pools/{esc(pool)}" target="_blank" rel="noopener">GeckoTerminal ↗</a></div>'
               f'<iframe class="gtchart" loading="lazy" title="{esc(tk)} chart" src="https://www.geckoterminal.com/{esc(net)}/pools/{esc(pool)}?embed=1&info=0&swaps=0&grayscale=0&light_chart=0" '
               f'style="width:100%;height:480px;border:0;border-radius:12px" allow="clipboard-write"></iframe></section>')
@@ -4513,7 +4583,7 @@ def asset(aid, lang, ver):
         tv = own_chart(lang, a, aid)
         tech_news = ''
     elif tvs:
-        tv = (f'<section class="card tvcard"><div class="charthead"><h2>{w["live_chart"]} · {esc(tk)}</h2><span class="livebadge"><i></i>{w["live"]}</span><a class="tvref" href="https://www.tradingview.com/chart/?symbol={_up.quote(tvs)}&share_your_love=AleksDu" target="_blank" rel="sponsored noopener" title="TradingView">TradingView ↗</a></div>'
+        tv = (f'<section class="card tvcard" id="chart-live"><div class="charthead"><h2>{w["live_chart"]} · {esc(tk)}</h2><span class="livebadge"><i></i>{w["live"]}</span><a class="tvref" href="https://www.tradingview.com/chart/?symbol={_up.quote(tvs)}&share_your_love=AleksDu" target="_blank" rel="sponsored noopener" title="TradingView">TradingView ↗</a></div>'
               + tvw('advanced-chart', dict(autosize=True, symbol=tv_symbol(a), interval='D', range='12M', timezone='Etc/UTC', theme='light', style='1', locale=loc,
                                            allow_symbol_change=False, hide_side_toolbar=False, withdateranges=True, save_image=False), 480) + '</section>')
         tech_news = (f'<div class="cols2 section"><section class="card"><h2>{X["tech"]} · {esc(tk)}</h2>'

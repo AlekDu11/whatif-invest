@@ -1503,3 +1503,24 @@ details.srcs summary{cursor:pointer;font-weight:700;font-size:17px;padding:12px 
 .art .artbody figure.shot{max-width:760px;margin:24px 0}.art .artbody figure.shot img{width:auto;max-width:100%;max-height:80vh;display:block;margin:0 auto}
 /* live chart fills its card next to a taller «About» card (owner 2026-12-17: empty gap under the chart) */
 .chartside>.tvcard{display:flex;flex-direction:column}.chartside>.tvcard>.tvw{flex:1 1 auto;min-height:480px}
+/* asset header v2 (owner 2026-12-17, CryptoRank-style) */
+.ahead2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;margin:10px 0 14px;padding:22px 24px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+.ahid{display:flex;gap:18px;align-items:center;min-width:0}.ahid>.ic{width:76px!important;height:76px!important;flex:0 0 76px;font-size:30px}.ahid>.ic img{width:76px;height:76px}
+.ahead2 h1{font-size:24px;line-height:1.2;margin:0 0 8px}
+.ahb{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.ahb .badge.rk{background:var(--accent-soft,rgba(47,208,138,.15));color:var(--accent);font-weight:700}
+.aha{display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap}.aha .addpf{margin:0}
+.ahp{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
+.ahp>small{font-size:13.5px}.ahp .v{font-size:44px;line-height:1.05;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.ahc{display:flex;gap:10px;align-items:center;font-weight:700}.ahd{font-size:15px}.ahd.good{color:var(--good)}.ahd.bad{color:var(--bad)}
+.ahp #buyslot .btn{margin-top:4px}
+.ahr{min-width:0}.ahrh{display:flex;justify-content:space-between;align-items:baseline;font-size:13.5px;color:var(--muted);margin-bottom:10px}.ahrh b{color:var(--accent);font-size:15px}
+.ahr .srng{height:8px;border-radius:6px}.ahrv{display:flex;justify-content:space-between;margin-top:10px;font-weight:700;font-size:15.5px}
+.atabs{position:sticky;top:64px;z-index:20;display:flex;gap:4px;overflow-x:auto;margin:0 0 16px;padding:6px;border:1px solid var(--line);border-radius:14px;background:var(--bg);scrollbar-width:none}
+.atabs::-webkit-scrollbar{display:none}.atabs a{flex:0 0 auto;padding:9px 16px;border-radius:10px;color:var(--muted);text-decoration:none;font-weight:600;font-size:15px}
+.atabs a:hover{color:var(--text)}.atabs a.on{color:var(--text);background:var(--card2,rgba(127,127,127,.12));box-shadow:inset 0 -2px 0 var(--accent)}
+#top,#chart-live,#markets,#analysis,#calc{scroll-margin-top:130px}
+@media(max-width:1000px){.ahead2{grid-template-columns:1fr 1fr}.ahid{grid-column:1/-1}}
+@media(max-width:640px){.ahead2{grid-template-columns:1fr;gap:18px;padding:16px}.ahid>.ic{width:56px!important;height:56px!important;flex-basis:56px}.ahead2 h1{font-size:20px}.ahp .v{font-size:36px}.atabs{top:56px}}
+.ahead2 .price{margin:0;display:flex;flex-direction:column;align-items:flex-start;gap:6px;flex-wrap:nowrap}.ahead2 .price .v{font:800 44px/1.05 var(--fn);letter-spacing:-.02em}
+@media(max-width:640px){.ahead2 .price .v{font-size:36px}.ahead2 .price .btn{flex:0 0 auto}}
+@media(max-width:640px){.ahid{align-items:flex-start;gap:12px}.ahid>.ic{width:44px!important;height:44px!important;flex-basis:44px;font-size:20px}.ahid>.ic img{width:44px;height:44px}.ahb .badge:nth-child(n+5){display:none}.aha{margin-top:8px}.ahr .ahrv{font-size:14.5px}}
