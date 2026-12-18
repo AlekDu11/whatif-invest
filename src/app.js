@@ -1440,7 +1440,7 @@ document.addEventListener('click',async e=>{
     const up=v('--good')||'#16a34a', dn=v('--bad')||'#dc2626';
     sec.classList.add('lw');
     const ranges=[[C.yrs[0],365],[C.yrs[1],365*3],[C.yrs[2],365*5],[C.all,0]];
-    sec.innerHTML=`<div class="charthead"><h2>${esc(C.t)} · ${esc($('.ahead .badge')?.textContent||'')}${D5.cur&&D5.cur!=='USD'?` <span class="lwcur">${esc(D5.cur)}</span>`:''}</h2><span class="lwchg"></span></div>
+    sec.innerHTML=`<div class="charthead"><h2>${esc(C.t)} · ${esc($('.ahead .badge,.ahead2 .ahb .badge:not(.rk)')?.textContent||'')}${D5.cur&&D5.cur!=='USD'?` <span class="lwcur">${esc(D5.cur)}</span>`:''}</h2><span class="lwchg"></span></div>
       <div class="lwbar"><div class="lwr">${ranges.map((r,i)=>`<button type="button" data-i="${i}"${i===0?' class="on"':''}>${esc(r[0])}</button>`).join('')}</div>
       <div class="lwr lwt"><button type="button" data-t="c" class="on" aria-label="candles"><svg viewBox="0 0 16 16" width="14" height="14"><path fill="currentColor" d="M4 1h1v3h1v7H5v4H4v-4H3V4h1zm7 2h1v2h1v6h-1v4h-1v-4h-1V5h1z"/></svg></button><button type="button" data-t="l" aria-label="line"><svg viewBox="0 0 16 16" width="14" height="14"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M1 12l4-5 3 3 4-6 3 3"/></svg></button></div></div>
       <div class="lwbox"></div><p class="lwnote"><span class="lwavg"></span></p>`;
@@ -1448,8 +1448,9 @@ document.addEventListener('click',async e=>{
     const ch=L.createChart(box,{autoSize:true,layout:{background:{color:'transparent'},textColor:v('--muted')||'#666',fontFamily:getComputedStyle(document.body).fontFamily,attributionLogo:true},
       grid:{vertLines:{visible:false},horzLines:{color:v('--line2')||'#eee'}},rightPriceScale:{borderVisible:false},timeScale:{borderVisible:false},
       crosshair:{mode:L.CrosshairMode.Normal},localization:{locale:C.intl}});
-    const cs=ch.addSeries(L.CandlestickSeries,{upColor:up,downColor:dn,borderVisible:false,wickUpColor:up,wickDownColor:dn});
-    const ls=ch.addSeries(L.AreaSeries,{lineColor:v('--accent')||up,topColor:'rgba(63,209,155,.25)',bottomColor:'rgba(63,209,155,0)',lineWidth:2,visible:false});
+    const PF={type:'custom',formatter:x=>fmtPrice(x),minMove:1e-12};   // owner 2026-12-17: sub-cent coins showed «0.00» on the price scale
+    const cs=ch.addSeries(L.CandlestickSeries,{upColor:up,downColor:dn,borderVisible:false,wickUpColor:up,wickDownColor:dn,priceFormat:PF});
+    const ls=ch.addSeries(L.AreaSeries,{lineColor:v('--accent')||up,topColor:'rgba(63,209,155,.25)',bottomColor:'rgba(63,209,155,0)',lineWidth:2,visible:false,priceFormat:PF});
     let all=null, type='c', ri=0, pl=null;
     const show=async()=>{
       let d=D5.d;

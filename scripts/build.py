@@ -1156,11 +1156,12 @@ def tvw(kind, cfg, height):
 def own_chart(lang, a, aid):
     """Monthly price chart drawn from our own data (no TradingView symbol available). CSS-only range tabs."""
     ps, st = a.get('p') or [], a.get('start')
-    cg = a.get('cat') == 'crypto' and a.get('src') in ('coingecko', 'cg-spot') and a.get('cgid')
+    xsrc = a.get('src') in ('binance', 'gate', 'mexc', 'okx', 'bybit') and _re.fullmatch(r'[A-Z0-9]{1,20}', (a.get('tk') or '').upper())
+    cg = a.get('cat') == 'crypto' and (xsrc or a.get('cgid'))   # owner 2026-12-17 (DCTY): young MEXC/Gate coins (< 3 months) had no chart -> daily candles
     if (len(ps) < 3 or not st) and not cg:
         return ''
     if len(ps) < 3:   # «spot only» coin: no monthly series yet, the daily chart comes from CoinGecko (api/chart?s=cg:<id>)
-        lw = dict(y='cg:' + a['cgid'], t=OWN_CH2[lang][0], avg=OWN_CH2[lang][1], all=OWN_CH[lang][1],
+        lw = dict(y=(f"x:{a['src']}:{a['tk'].upper()}" if xsrc else 'cg:' + a['cgid']), t=OWN_CH2[lang][0], avg=OWN_CH2[lang][1], all=OWN_CH[lang][1],
                   yrs=[BP[lang]['yrs'].format(n=n) for n in (1, 3, 5)], intl=TR[lang]['loc'])
         return (f'<section class="card tvcard ownchart" id="chart-live" data-lw="{esc(json.dumps(lw, ensure_ascii=False))}"><div class="charthead"><h2>{esc(OWN_CH[lang][0])} · {esc(a["tk"])}</h2></div>'
                 f'<div class="oc"><p class="muted">…</p></div></section>')
