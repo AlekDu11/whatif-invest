@@ -1057,7 +1057,7 @@ GOOGLE_LANGS = ('uk',)
 LC_MAIN = {'largest-companies'} | {f'largest-companies/{t}' for t in ('revenue', 'earnings', 'employees', 'dividend', 'pe-ratio')}
 
 
-BING_LANGS = ('uk', 'en', 'ru', 'es', 'zh')   # sitemap-bing.xml languages (owner 2026-12-18); add the other 15 after 3–4 weeks if Bing impressions grow
+BING_LANGS = None   # sitemap-bing.xml languages: all 20 (owner «так» 2026-12-18: «для Bing усі 20 мов, лише якісні сторінки»); set below once ORDER exists
 BING_HUBS = (None, 'crypto', 'stocks', 'largest-companies', 'news', 'blog', 'learn', 'guide', 'calculators', 'compare', 'fear-and-greed',
              'investors', 'taxes', 'ovdp', 'ovdp/brokers', 'deposits-ukraine', 'buy-stocks-ukraine', 'crypto-exchanges', 'about')
 
@@ -7057,7 +7057,7 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
     # Bing quality sitemap (owner «так» 2026-12-18: «у Bing всі сторінки, але лише якісні»): only pages a template cannot give —
     # a full analysis in that language, articles, news, main hubs — in the languages with demand (BING_LANGS, grow step by step).
     bing = []
-    for lang in BING_LANGS:
+    for lang in (BING_LANGS or ORDER):
         for p in per_lang.get(lang, []):
             if noise(lang, p) or thin_page(p):
                 continue
@@ -7066,7 +7066,7 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
             if full or post or p in BING_HUBS or (isinstance(p, str) and p.startswith('taxes/')):
                 bing.append(f'<url><loc>{SITE + url(lang, p)}</loc><lastmod>{lastmod(lang, p)}</lastmod></url>')
     write('sitemap-bing.xml', '\n'.join(['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'] + bing[:45000] + ['</urlset>']))
-    print(f'sitemap-bing.xml: {len(bing)} quality URLs in {", ".join(BING_LANGS)}')
+    print(f'sitemap-bing.xml: {len(bing)} quality URLs in {len(BING_LANGS or ORDER)} languages')
     for lang, pages in per_lang.items():
         sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
         for p in pages:
