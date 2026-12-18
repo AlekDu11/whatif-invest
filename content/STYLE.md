@@ -53,3 +53,18 @@ Read this before writing any article, news brief, guide, profile or post. The go
 
 ## 8. Final check before commit
 - Title delivers on the promise; lead answers the question; numbers come from data or sources; takeaways box present; "what it means if you buy regularly" present; sources listed; cover rendered; `python3 scripts/build.py` succeeds.
+
+## VISUAL QUALITY — every new article, news brief and analysis (owner 2026-12-18: «не над кількістю, а над якістю — кожна кнопка і дизайн гарні»)
+- Quality over quantity: one finished, good-looking piece beats three average ones. If a run has time for only one great piece, publish one.
+- Cover v2 is automatic (scripts/cover.py): a short hook + big number on the left, a real chart on the right. Always fill:
+  - `cover_title:` — the hook for the cover, ≤ 45 characters, a question or a surprise («1000 ₴ у 2022 році: хто виграв за 5 років?»). Without it the long title is squeezed onto the cover.
+  - `stat:` + `stat_label:` — one number and what it means (≤ 60 characters).
+  - Comparisons / rankings / «what would X have become» → `bars: Name=value, Name=value, …` (2–7 bars, first = winner, short names) and optional `bars_line: <value> <label>` (e.g. inflation «1803 ціни +80%»: bars below the line turn red). Otherwise the cover shows the price chart of the first asset in `assets:` (news: 1 year, articles: 5 years).
+  - Look at the rendered cover before committing (Read the .jpg): nothing cut off, numbers right.
+- No emoji «widgets»: never write bullet lists that start with emoji (📈 🧮 🇺🇦 📰) and never put 🥇🥈🥉 or a «place» column in tables. Tables are plain; bold the winner row.
+- Links to assets = live cards: put {{card:<id>}} on its own line (1–3 per piece, the assets the piece is about) — live price + calculator button. Other pages = normal text links inside a sentence.
+- Closing block: one short paragraph — what to check on WhatIfStack (cards above + 2–3 links) and the bookmark + https://t.me/WhatIfStack line. No long «what else is on the site» lists.
+- Sources: «## Джерела» (uk) with 3–6 SHORT lines — short link titles, several sources may share a line with « · ». The section folds into one closed «Джерела (N)» line on the page.
+- Footnotes: start the line with «Примітка:», never «\*» (a backslash shows on the page).
+- Inline images only as ![caption](/assets/img/<file>.webp) with the file in content/img/ (live after the next deploy); one clear chart beats several decorative pictures.
+- `author: aleksdu` in the front matter for articles (signed article with the author card).
