@@ -1084,6 +1084,13 @@ def fix_labels(h):
                          if '<div' in m.group(2) else m.group(0), h)
 
 
+# Ad landing mode (owner 2026-12-18: «ми заберемо посилання, будемо лише наш сайт рекламувати»): a visitor who came from a
+# Google Ads click (gclid / gbraid / wbraid or utm_medium=cpc) sees the site without exchange links, bonuses and partner
+# banners for the whole browser session (Google Ads policy for finance/crypto landing pages). Runs before the first paint.
+ADS_JS = ('<script>try{var q=location.search;if(/[?&](gclid|gbraid|wbraid)=|[?&]utm_medium=cpc/.test(q))sessionStorage.setItem("wi_ads","1");'
+          'if(sessionStorage.getItem("wi_ads"))document.documentElement.classList.add("ads")}catch(e){}</script>')
+
+
 def shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
     h = fix_labels(_shell(lang, p, title, desc, body, cfg, ver, jsonld))
     if 'max-image-preview' not in h:   # 2026-12-15: large images in Google Discover / Top Stories (only widens snippets, restricts nothing)
@@ -1148,7 +1155,7 @@ def _shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
 <html lang="{S['loc']}" dir="{S['dir']}">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">{AHREFS if p is None else ""}
+<meta name="viewport" content="width=device-width, initial-scale=1">{AHREFS if p is None else ""}{ADS_JS}
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canon}">

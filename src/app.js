@@ -2555,3 +2555,11 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     document.querySelectorAll('[data-fngl]').forEach(e=>{ const L=(e.dataset.fngl||'').split('|'); if(L.length===5) e.textContent=L[v<25?0:v<45?1:v<56?2:v<76?3:4] });
     document.querySelectorAll('[data-fngi]').forEach(e=>e.style.left=v+'%'); }).catch(()=>{});
 })();
+
+/* «read 30+ seconds» = a real reader (owner 2026-12-18: measure Google Ads by readers, not clicks). Counts only visible time; once per page. */
+(()=>{ let t=0, last=document.visibilityState==='visible'?Date.now():0, done=false;
+  const tick=()=>{ if(done) return; if(last){ t+=Date.now()-last; last=Date.now() }
+    if(t>=30000){ done=true; try{ window.gtag&&gtag('event','read_30s',{page_path:location.pathname,ads:document.documentElement.classList.contains('ads')?1:0}) }catch(e){} } };
+  document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible') last=Date.now(); else { tick(); last=0 } });
+  const iv=setInterval(()=>{ tick(); if(done) clearInterval(iv) },2000);
+})();

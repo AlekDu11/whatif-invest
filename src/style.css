@@ -1552,3 +1552,6 @@ details.srcs summary{cursor:pointer;font-weight:700;font-size:17px;padding:12px 
 /* header search: the whole placeholder stays visible */
 .gsearch{min-width:192px}.gsearch input{font-size:14px;text-overflow:ellipsis;padding-left:34px}
 .dd summary{white-space:nowrap}.nav{flex-shrink:0}
+/* ad landing mode: no partner links / bonuses for visitors from Google Ads (html.ads, set in <head>) */
+html.ads .pstrip,html.ads #bonbtn,html.ads .bonbtn,html.ads .xoffer,html.ads .offer,html.ads .offerbig,html.ads #buyslot,html.ads .buybtn,
+html.ads a[href^="/go/"],html.ads a[href*="/go/"][rel~="sponsored"],html.ads a[rel~="sponsored"]{display:none!important}
