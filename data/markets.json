@@ -13042,5 +13042,11 @@
 "yahoo": "TXG",
 "name": "10x Genomics",
 "cat": "stock"
+},
+{
+"tk": "NVO",
+"yahoo": "NVO",
+"name": "Novo Nordisk A/S",
+"cat": "stock"
 }
 ]
