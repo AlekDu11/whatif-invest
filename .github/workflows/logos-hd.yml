@@ -1,0 +1,44 @@
+name: Logos HD (one-time 128 px upgrade)
+# Owner 2026-12-18: «не всі назви мають картинки, а якщо є — не якісні». Re-fetches logos at 128 px (was 64 px) from the
+# big sources (CoinGecko large, FMP, company site icons). A failed upgrade keeps the old logo. Run by hand; the daily
+# price update also upgrades 300 a day (LOGO_HD in fetch_data.py).
+on:
+  workflow_dispatch:
+    inputs:
+      n:
+        description: how many logos to upgrade in this run
+        default: '2500'
+permissions:
+  contents: write
+concurrency:
+  group: logos-hd
+  cancel-in-progress: false
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - name: Upgrade logos
+        env:
+          LOGO_HD: ${{ inputs.n }}
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          sys.path.insert(0, 'scripts')
+          import fetch_data as f
+          f.fetch_logos(json.load(open('data/market.json', encoding='utf-8'))['assets'])
+          f.make_sprite()
+          PY
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/logos data/logo-sprite.webp data/logo-sprite.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Logos: HD 128 px upgrade"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin main && break; sleep 5; done

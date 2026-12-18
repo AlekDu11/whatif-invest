@@ -109,7 +109,50 @@ def author_update(d):
         if isinstance(d.get(k), dict):
             AUTHOR[k].update(d[k])
     if isinstance(d.get('links'), list) and d['links']:
-        AUTHOR['links'] = [tuple(x) for x in d['links']]
+        AUTHOR['links'] = [tuple(x[:2]) for x in d['links']]
+    for k in ('social', 'photo', 'avatar'):   # 2026-12-18: photo + social widgets (owner: «віджети на соцмережі, а не просто написи»)
+        if d.get(k):
+            AUTHOR[k] = d[k]
+
+
+# brand icons for the author's social widgets (simple single-colour marks)
+SOC_IC = {
+    'tg': ('#229ED9', '<path d="M21.5 4.3 2.9 11.5c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5ZM9 14.2l9.4-5.9c.4-.3.8-.1.5.2l-7.6 6.9-.3 3.2L9 14.2Z" fill="#fff"/>'),
+    'ig': ('linear-gradient(45deg,#f9a73d,#e1306c 50%,#8a3ab9)', '<rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16.9" cy="7.2" r="1.2" fill="#fff"/>'),
+    'yt': ('#FF0000', '<path d="M9.5 8.3v7.4L16 12z" fill="#fff"/>'),
+    'bn': ('#F0B90B', '<path d="m12 4 2.3 2.3-2.3 2.3-2.3-2.3L12 4Zm-4.2 4.2 2.3 2.3-2.3 2.3-2.3-2.3 2.3-2.3Zm8.4 0 2.3 2.3-2.3 2.3-2.3-2.3 2.3-2.3ZM12 12.4l2.3 2.3-2.3 2.3-2.3-2.3 2.3-2.3Zm0-4.2 2.3 2.3L12 12.8l-2.3-2.3L12 8.2Zm0 8.4 2.3 2.3L12 21.2l-2.3-2.3 2.3-2.3Z" fill="#181A20"/>'),
+    'tv': ('#131722', '<path d="M3.5 7.5h7v2.6H8.4V17H5.6v-6.9H3.5V7.5Zm11.3 0h3.1l-3.6 9.5h-2.9l1.4-3.6-2.4-5.9h3l1.3 3.4 1.1-3.4Z" fill="#fff"/><circle cx="12.3" cy="9.3" r="1.6" fill="#fff"/>'),
+    'x': ('#000', '<path d="M5 4h4.3l3.3 4.6L16.4 4H19l-5.2 6.1L19.6 20h-4.3l-3.6-5.1L7.3 20H4.7l5.7-6.6L5 4Z" fill="#fff"/>'),
+}
+
+
+def author_social(lang, compact=False):
+    """Social widgets (icon + name + short line) like on the owner's site; «main» = the dark «message me» tile."""
+    items = AUTHOR.get('social') or []
+    if not items:
+        return ''
+    l = lang if lang in ('uk', 'ru', 'en') else 'en'
+    out = []
+    for it in items:
+        bg, ic = SOC_IC.get(it.get('k'), SOC_IC['tg'])
+        T = lambda f: (it.get(f) or {}).get(l) or (it.get(f) or {}).get('en') or ''
+        out.append(f'<a class="soc{" main" if it.get("main") else ""}" href="{esc(it["u"])}" target="_blank" rel="me noopener">'
+                   f'<span class="socic" style="background:{bg}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">{ic}</svg></span>'
+                   f'<span><b>{esc(T("t"))}</b><small>{esc(T("s"))}</small></span></a>')
+    return f'<div class="socg{" sm" if compact else ""}">' + ''.join(out) + '</div>'
+
+
+def _noemo(v):
+    """Menu labels without leading emoji/flags (owner 2026-12-18: some items had icons, some not, 🇺🇦 showed as «UA» on Windows)."""
+    v = str(v)
+    return v if v.startswith('<') else (_re.sub(r'^[^\w(«"<]+', '', v).strip() or v)
+
+
+def author_av(lang, cls='auav', big=False):
+    ph = AUTHOR.get('photo' if big else 'avatar')
+    if ph and os.path.exists(os.path.join(ROOT, 'src', ph.replace('/assets/', '', 1))):
+        return f'<a class="{cls} ph" href="{author_url(lang)}" aria-hidden="true" tabindex="-1"><img src="{ph}" alt="" width="{96 if big else 60}" height="{96 if big else 60}" loading="lazy"></a>'
+    return f'<a class="{cls}" href="{author_url(lang)}" aria-hidden="true" tabindex="-1">AD</a>'
 
 
 AUTHOR_L = {'uk': ('Автоматичний аналіз', 'Відповідальний редактор'), 'ru': ('Автоматический анализ', 'Ответственный редактор'),
@@ -164,15 +207,15 @@ def author_card(lang, top=True, mins=None):
     """Byline card with the author's initials avatar, name → author page, role (and reading time on top)."""
     l = lang if lang in AUTHOR['name'] else 'en'
     t = ARTX.get(lang, ARTX['en'])
-    av = f'<a class="auav" href="{author_url(lang)}" aria-hidden="true" tabindex="-1">AD</a>'
+    av = author_av(lang)
     nm_ = f'<a href="{author_url(lang)}" rel="author"><b>{esc(AUTHOR["name"][l])}</b></a> <span class="muted">({AUTHOR["nick"]})</span>'
     if top:
         return f'<div class="aucard">{av}<div><small class="muted">{esc(t[0])}</small><div>{nm_}</div><small class="muted">{esc(AUTHOR["role"][l])}' + (f' · ⏱ {mins} {esc(t[3])}' if mins else '') + '</small></div></div>'
     bio = AUTHOR.get('bio', {}).get(lang if lang in AUTHOR.get('bio', {}) else 'en') or []
     bio = bio[0] if isinstance(bio, list) and bio else (bio if isinstance(bio, str) else '')
-    links = ' '.join(f'<a class="chip" href="{esc(u)}" target="_blank" rel="noopener me">{esc(n)}</a>' for n, u in AUTHOR['links'][:4])
+    links = author_social(lang, compact=True) or ('<div class="aul">' + ' '.join(f'<a class="chip" href="{esc(u)}" target="_blank" rel="noopener me">{esc(n)}</a>' for n, u in AUTHOR['links'][:4]) + '</div>')
     return (f'<section class="aucard aubox">{av}<div><small class="muted">{esc(t[4])}</small><div>{nm_}</div><small class="muted">{esc(AUTHOR["role"][l])}</small>'
-            + (f'<p>{esc(bio)}</p>' if bio else '') + f'<div class="aul">{links}</div></div></section>')
+            + (f'<p>{esc(bio)}</p>' if bio else '') + f'{links}</div></section>')
 
 
 CONTACT_EMAIL = 'support@whatifstack.com'   # public contact address shown under 'Follow us' (set when the owner confirms which mailbox)   # [(label, url)], e.g. ('Telegram', 'https://t.me/WhatIfStack'); the 'Follow us' column appears when filled
@@ -741,7 +784,7 @@ def strip(lang, home=False):
         tot += f'<span>{esc(w["dom"])} <b>{G["btc_dom"]:.1f}%</b></span>'
     fv = (G.get('fng') or [None])[0]
     if fv is not None and not home:
-        tot += f'<a class="stfng" href="{url(lang, "fear-and-greed")}">{esc(MFG[lang])} <b>{fv}/100</b></a>'
+        tot += f'<a class="stfng" href="{url(lang, "fear-and-greed")}">{esc(MFG[lang])} <b><span data-fng>{fv}</span>/100</b></a>'
     return (f'<div class="strip"><div class="in">{tot}{"".join(items)}'
             f'<span>{S["updated"]} <b>{UPDATED}</b></span></div></div>')
 
@@ -1090,8 +1133,8 @@ def _shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
            + f'<a href="{url(lang, "news")}">{NW[lang]["n_nav"]}</a><a href="{url(blog_l, "blog")}">{NW[lang]["i_nav"]}</a>'
            + f'<a href="{url(lang, "ai")}">{AIS[lang]["nav"]}</a><a href="{url(lang, "activities")}">{ACT[lang]["nav"]}</a></div></details>'
            + f'<details class="dd ddt"><summary class="{"on" if tools_on else ""}">{X["nav_tools"]}</summary><div>'
-           + f'<a href="#tour" data-tour>{esc(TOUR[lang]["nav"])}</a>'
-           + ''.join(f'<a href="{url(lang, k)}">{v}</a>' for k, v in [('portfolios', BP[lang]['nav']), ('compound-interest', IC[lang]['nav'])] + [x for x in tools_menu(lang) if x]) + '</div></details>')
+           + f'<a href="#tour" data-tour>{esc(_noemo(TOUR[lang]["nav"]))}</a>'
+           + ''.join(f'<a href="{url(lang, k)}">{_noemo(v)}</a>' for k, v in [('portfolios', BP[lang]['nav']), ('compound-interest', IC[lang]['nav'])] + [x for x in tools_menu(lang) if x]) + '</div></details>')
     i18n = dict(S['ui'], months=S['months'], intl=S['intl'], torec=ATHC[lang][0], torect=ATHC[lang][1], **{'mk_' + k: v for k, v in MKT[lang].items() if k in ('d7', 'mcap', 'vol', 'k7', 'stable')})
     mnav = ''.join(f'<a href="{h}" class="{"on" if on else ""}"><span>{ic}</span>{esc(lb)}</a>' for h, ic, lb, on in (
         (url(lang), ic('mkt', 20), HM[lang]['nav'], p is None), (url(lang, 'news'), ic('news', 20), NW[lang]['n_nav'], p == 'news'),
@@ -1943,8 +1986,8 @@ def home(lang, ver):
                 f'{spark(mm["spark"], 120, 30, smooth=True)}</a>')
     pulse = ''.join(ptile(i) for i in ('btc', 'eth', 'spy', 'gold') if i in A)
     if fv0 is not None:
-        pulse += (f'<a class="pt ptf" href="{url(lang, "fear-and-greed")}"><span class="ptn"><b>{w["fng"]}</b></span><span class="ptp">{fv0}<small>/100</small></span>'
-                  f'<span class="ptc">{fng_label(lang, fv0)}</span><span class="fbar"><i style="left:{fv0}%"></i></span></a>')
+        pulse += (f'<a class="pt ptf" href="{url(lang, "fear-and-greed")}"><span class="ptn"><b>{w["fng"]}</b></span><span class="ptp"><span data-fng>{fv0}</span><small>/100</small></span>'
+                  f'<span class="ptc" data-fngl="{esc(TR[lang]['w']['fng_l'])}">{fng_label(lang, fv0)}</span><span class="fbar"><i data-fngi style="left:{fv0}%"></i></span></a>')
     tools = [('compare', '⇅', S['nav_cmp']), ('compound-interest', '📈', IC[lang]['nav']), ('dividends', '💸', DV[lang]['nav']),
              ('portfolios', '🧺', BP[lang]['nav']), ('exchanges', '🏦', EX[lang]['nav'])]
     tchips = ''.join(f'<a class="tch" href="{url(lang, k)}"><span>{ic}</span>{esc(lb)}</a>' for k, ic, lb in tools)
@@ -5245,12 +5288,13 @@ ABOUT = {
 def author_page(lang, ver):
     l = lang if lang in AUTHOR['bio'] else 'en'
     nm, role = AUTHOR['name'][l], AUTHOR['role'][l]
-    photo = '/assets/author/aleksdu.jpg' if os.path.exists(os.path.join(ROOT, 'src/author/aleksdu.jpg')) else ''
-    av = (f'<img class="auph" src="{photo}" alt="{esc(nm)}" width="96" height="96">' if photo
+    photo = AUTHOR.get('photo') or '/assets/author/aleksdu.jpg'
+    photo = photo if os.path.exists(os.path.join(ROOT, 'src', photo.replace('/assets/', '', 1))) else ''
+    av = (f'<img class="auph" src="{photo}" alt="{esc(nm)}" width="132" height="132">' if photo
           else f'<span class="auph aui">{"".join(w[0] for w in nm.split()[:2])}</span>')
-    links = ''.join(f'<a class="chip" href="{u}" target="_blank" rel="me noopener">{esc(t)} ↗</a>' for t, u in AUTHOR['links'])
+    links = author_social(lang) or ('<p class="chips">' + ''.join(f'<a class="chip" href="{u}" target="_blank" rel="me noopener">{esc(t)} ↗</a>' for t, u in AUTHOR['links']) + '</p>')
     body = (f'<article class="art"><div class="auhead">{av}<div><h1>{esc(nm)} ({AUTHOR["nick"]})</h1><p class="muted">{esc(role)}</p></div></div>'
-            f'<div class="artbody">' + ''.join(f'<p>{esc(x)}</p>' for x in AUTHOR['bio'][l]) + f'<p class="chips">{links}</p>'
+            f'<div class="artbody">' + ''.join(f'<p>{esc(x)}</p>' for x in AUTHOR['bio'][l][:3]) + links + ''.join(f'<p>{esc(x)}</p>' for x in AUTHOR['bio'][l][3:]) +
             f'<p><a href="{url(lang if lang in ABOUT else "en", "about")}">{esc(ABOUT[lang if lang in ABOUT else "en"][0])} →</a> · <a href="{pol_url(lang)}">{esc(ACT[lang]["pol"])} →</a></p></div></article>')
     per = dict(author_ld(lang), **{"@context": "https://schema.org", "description": AUTHOR['bio'][l][0], "worksFor": {"@type": "Organization", "name": BRAND, "url": SITE + '/'}})
     if photo:
@@ -5434,7 +5478,7 @@ def me_page(lang, ver):
                  f'<div class="card hcalc" id="bform"><div class="hrow brow">'
                  f'<label class="f">{esc(o["name"])}<div class="inp"><input id="bn" autocomplete="off" placeholder="{esc(o["name_ph"])}"></div></label>'
                  f'<label class="f">{esc(o["broker"])}<div class="inp"><select id="bb">{bopt}</select></div></label>'
-                 f'<label class="f">{esc(o["ccy"])}<div class="inp"><select id="bc"><option>UAH</option><option>USD</option><option>EUR</option></select></div></label>'
+                 f'<div class="f"><span>{esc(o["ccy"])}</span><div class="seg" role="radiogroup" data-for="bc">' + ''.join(f'<button type="button" role="radio" data-v="{c}"{" class=on aria-checked=true" if c == "UAH" else ""}>{sy} {c}</button>' for c, sy in (('UAH', '₴'), ('USD', '$'), ('EUR', '€'))) + '</div><select id="bc" hidden><option>UAH</option><option>USD</option><option>EUR</option></select></div>'
                  f'<label class="f">{esc(o["amt"])}<div class="inp"><input id="ba" type="number" min="0" step="any" value="10000"><span class="muted" id="bcs">₴</span></div></label>'
                  f'<label class="f">{esc(o["rate"])}<div class="inp"><input id="br" type="number" min="0" max="100" step="0.01" value="15"></div></label>'
                  f'<label class="f">{esc(o["start"])}<div class="inp"><input id="bs" type="date" value="{today}"></div></label>'

@@ -20,6 +20,14 @@
    "https://www.youtube.com/@Aleks_Du"
   ],
   [
+   "Instagram",
+   "https://www.instagram.com/aleks__du/"
+  ],
+  [
+   "Telegram AleksDU",
+   "https://t.me/Aleks1Du"
+  ],
+  [
    "Telegram",
    "https://t.me/AleksDuAdmin"
   ],
@@ -55,5 +63,94 @@
    "He now explores how artificial intelligence is changing finance. He builds WhatIfStack together with AI (Claude Code by Anthropic) to explain markets in plain language with real numbers.",
    "How our texts are made: articles, news and analyses are prepared with the help of AI under the site's editorial policy. Every fact has a source at the end of the text; prices and figures come from open data and update automatically. Oleksandr (AleksDU) set up and oversees this automated analysis and is responsible for the site and its rules. We never give buy or sell advice."
   ]
- }
+ },
+ "social": [
+  {
+   "k": "tg",
+   "u": "https://t.me/AleksDuAdmin",
+   "t": {
+    "uk": "Написати особисто",
+    "ru": "Написать лично",
+    "en": "Message me"
+   },
+   "s": {
+    "uk": "@AleksDuAdmin",
+    "ru": "@AleksDuAdmin",
+    "en": "@AleksDuAdmin"
+   },
+   "main": true
+  },
+  {
+   "k": "tg",
+   "u": "https://t.me/Aleks1Du",
+   "t": {
+    "uk": "Telegram AleksDU",
+    "ru": "Telegram AleksDU",
+    "en": "Telegram AleksDU"
+   },
+   "s": {
+    "uk": "Канал українською",
+    "ru": "Канал на украинском",
+    "en": "Channel in Ukrainian"
+   }
+  },
+  {
+   "k": "ig",
+   "u": "https://www.instagram.com/aleks__du/",
+   "t": {
+    "uk": "Instagram",
+    "ru": "Instagram",
+    "en": "Instagram"
+   },
+   "s": {
+    "uk": "@aleks__du",
+    "ru": "@aleks__du",
+    "en": "@aleks__du"
+   }
+  },
+  {
+   "k": "yt",
+   "u": "https://www.youtube.com/@Aleks_Du",
+   "t": {
+    "uk": "YouTube",
+    "ru": "YouTube",
+    "en": "YouTube"
+   },
+   "s": {
+    "uk": "Огляди та розбори",
+    "ru": "Обзоры и разборы",
+    "en": "Reviews and breakdowns"
+   }
+  },
+  {
+   "k": "bn",
+   "u": "https://www.binance.com/en/square/profile/chowtrade",
+   "t": {
+    "uk": "Binance Square",
+    "ru": "Binance Square",
+    "en": "Binance Square"
+   },
+   "s": {
+    "uk": "Пости та угоди",
+    "ru": "Посты и сделки",
+    "en": "Posts and trades"
+   }
+  },
+  {
+   "k": "tv",
+   "u": "https://www.tradingview.com/u/AleksDU/",
+   "t": {
+    "uk": "TradingView",
+    "ru": "TradingView",
+    "en": "TradingView"
+   },
+   "s": {
+    "uk": "Індикатори та ідеї",
+    "ru": "Индикаторы и идеи",
+    "en": "Indicators and ideas"
+   }
+  }
+ ],
+ "photo": "/assets/author/aleksdu.jpg",
+ "avatar": "/assets/author/aleksdu-128.jpg"
 }

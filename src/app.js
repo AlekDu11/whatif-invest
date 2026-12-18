@@ -931,7 +931,8 @@ $$('section.mkt').forEach(sec=>{ const rows=[...sec.querySelectorAll('tbody tr')
       $('#bn').value=b.n||''; $('#bb').value=b.b&&BR[b.b]?b.b:''; $('#bc').value=b.c||'UAH'; $('#ba').value=b.a; $('#br').value=b.r; $('#bs').value=b.s||''; $('#be').value=b.e||''; sym();
       $('#bsave').textContent=t.save; $('#bform').scrollIntoView({behavior:'smooth',block:'center'}) });
   }
-  const sym=()=>{ $('#bcs').textContent=SYM[$('#bc').value]||'' };
+  const sym=()=>{ $('#bcs').textContent=SYM[$('#bc').value]||''; document.querySelectorAll('.seg[data-for="bc"] button').forEach(b=>{ const on=b.dataset.v===$('#bc').value; b.classList.toggle('on',on); b.setAttribute('aria-checked',on) }) };
+  document.querySelectorAll('.seg[data-for="bc"] button').forEach(b=>b.onclick=()=>{ $('#bc').value=b.dataset.v; sym() });
   const reset=()=>{ edit=-1; $('#bsave').textContent=t.add; $('#bn').value=''; $('#be').value='' };
   $('#bc').onchange=sym;
   $('#bsave').onclick=()=>{ const a=+$('#ba').value, r=+$('#br').value, s_=$('#bs').value, e_=$('#be').value;
@@ -2545,4 +2546,12 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   if('IntersectionObserver' in window){ const io=new IntersectionObserver(es=>es.forEach(en=>{ if(!en.isIntersecting) return;
       ls.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+en.target.id)) }),{rootMargin:'-45% 0px -50% 0px'});
     ls.forEach(l=>io.observe(document.getElementById(l.getAttribute('href').slice(1)))) }
+})();
+
+/* Fear & Greed everywhere stays live (owner 2026-12-18: the strip and the home tile showed the value from the deploy day) */
+(()=>{ const els=document.querySelectorAll('[data-fng]'); if(!els.length) return;
+  fetch('https://api.alternative.me/fng/?limit=1').then(r=>r.json()).then(d=>{ const v=+d.data[0].value; if(!isFinite(v)) return;
+    els.forEach(e=>e.textContent=v);
+    document.querySelectorAll('[data-fngl]').forEach(e=>{ const L=(e.dataset.fngl||'').split('|'); if(L.length===5) e.textContent=L[v<25?0:v<45?1:v<56?2:v<76?3:4] });
+    document.querySelectorAll('[data-fngi]').forEach(e=>e.style.left=v+'%'); }).catch(()=>{});
 })();

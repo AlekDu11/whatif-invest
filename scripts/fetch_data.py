@@ -485,8 +485,9 @@ def fx_rates():
     rates = {c: d['rates'][c] for c in FIATS if c in d.get('rates', {})}
     return rates if len(rates) > 20 else None
 
-# ---------------- logos: downloaded once, stored as 64px webp in data/logos/ ----------------
+# ---------------- logos: downloaded once, stored as 128px webp in data/logos/ (64px before 2026-12-18) ----------------
 LOGOS = os.path.join(ROOT, 'data/logos')
+LOGO_PX = 128
 
 
 def get_bytes(url):
@@ -569,6 +570,22 @@ def fetch_logos(assets):
                 redo.add(aid)
         except Exception:
             redo.add(aid)
+    # HD upgrade (owner 2026-12-18: «картинки не якісні, треба чітко»): logos were stored at 64 px — re-fetch up to LOGO_HD
+    # of them per run at 128 px from the big sources; a failed upgrade keeps the old logo.
+    hd = set()
+    budget = int(os.environ.get('LOGO_HD', '300'))
+    if budget > 0:
+        for aid in sorted(have - redo):
+            if len(hd) >= budget:
+                break
+            if aid not in assets:
+                continue
+            try:
+                if Image.open(os.path.join(LOGOS, aid + '.webp')).width < LOGO_PX:
+                    hd.add(aid)
+            except Exception:
+                pass
+    redo |= hd
     sinfo = {}
     try:
         sinfo = json.load(open(os.path.join(ROOT, 'data/stockinfo.json'), encoding='utf-8'))
@@ -590,8 +607,8 @@ def fetch_logos(assets):
         urls = []
         if aid in LOGO_URL:
             urls.append(LOGO_URL[aid])
-        if a.get('logo'):
-            urls.append(a['logo'].replace('/large/', '/small/'))
+        if a.get('logo') and not a['logo'].startswith('/'):
+            urls.append(a['logo'].replace('/small/', '/large/').replace('/thumb/', '/large/'))
         if a.get('mkt') == 'ru' and isin.get(aid):
             urls.append(f'https://invest-brands.cdn-tinkoff.ru/{isin[aid]}x160.png')
         if a.get('cat') == 'crypto':
@@ -623,16 +640,19 @@ def fetch_logos(assets):
                 continue
         if best:
             im, q = best
-            im.thumbnail((64, 64))
-            bg = Image.new('RGBA', (64, 64), (255, 255, 255, 0))
+            if aid in hd and max(im.size) < LOGO_PX * 0.9:   # the source is not sharper than what we have: keep the old one
+                checked.add(aid); continue
+            P = LOGO_PX
+            im.thumbnail((P, P), Image.LANCZOS)
+            bg = Image.new('RGBA', (P, P), (255, 255, 255, 0))
             if q == 'white':   # white logo: bake in a dark round backing so it is visible everywhere
-                ImageDraw.Draw(bg).ellipse((0, 0, 63, 63), fill=(31, 41, 55, 255))
-                im.thumbnail((44, 44))
-            bg.paste(im, ((64 - im.width) // 2, (64 - im.height) // 2), im)
-            bg.save(os.path.join(LOGOS, aid + '.webp'), 'WEBP', quality=85)
+                ImageDraw.Draw(bg).ellipse((0, 0, P - 1, P - 1), fill=(31, 41, 55, 255))
+                im.thumbnail((P * 11 // 16, P * 11 // 16), Image.LANCZOS)
+            bg.paste(im, ((P - im.width) // 2, (P - im.height) // 2), im)
+            bg.save(os.path.join(LOGOS, aid + '.webp'), 'WEBP', quality=88)
             n += 1
             fixed += aid in redo
-        elif aid in redo:
+        elif aid in redo and aid not in hd:
             try:
                 os.remove(os.path.join(LOGOS, aid + '.webp'))   # a blank logo is worse than our initials badge
             except Exception:
