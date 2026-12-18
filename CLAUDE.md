@@ -26,6 +26,7 @@ After 2.5 weeks at ~0–20 impressions/day (Search Console: 5.66k indexed, 45.6k
 - Ukrainian asset pages are indexable ONLY with a full Ukrainian analysis (index_ok: the uk top-1000 exception was removed; en keeps it for Bing). google_thin(p) hides from Google even in uk: per-asset data sub-pages (<id>/market-cap|earnings|revenue/), paginated lists (…/2/), country rankings, single exchange pages, category pages.
 - Result: Google sees ~1,000 Ukrainian pages (home, hubs, ~410 analyses, articles, news, OVDP/deposits/taxes, main rankings). Pages, URLs, links and menus are unchanged for people.
 - ALL NEW CONTENT IS UKRAINIAN ONLY (news, market wrap, stock + crypto analyses: tasks rewritten 2026-12-14). Do not write other languages; existing files in other languages stay untouched.
+- BING QUALITY SITEMAP (owner «так» 2026-12-18): sitemap-bing.xml (build.py, BING_LANGS uk en ru es zh, BING_HUBS) = only full analyses, articles, news, main hubs (~4,400 URLs) — submitted in Bing Webmaster instead of sitemap-all.xml; add the other 15 languages after 3–4 weeks if Bing impressions grow. Google sitemaps unchanged.
 - Open another language to Google only when the owner says so (plan: English after Google impressions come back, in steps of a few hundred pages). Do not use Search Console «Removals». Judge after 4–8 weeks; change nothing structural before that.
 
 ## LESSONS LEARNED — never repeat (owner 2026-12-08: «запам'ятати, щоб пізніше знову не робити те саме»)
