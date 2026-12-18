@@ -90,3 +90,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-16 20:31 | 📰 Best of the day | auto: article "Goals and time horizon: money for 1 year vs 10 years" (backup bot) | whatifstack.com/en/blog/investment-goals-and-time-horizon/ | |
 | 2026-12-17 15:17 | 💵 $10 a day | auto: 5 years of $10/day: Nvidia +172%, Tesla +36.3%, BYD −31.9% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-17 21:18 | 📰 Best of the day | auto: article "Inflation and real returns: why 10% is not always 10%" (backup bot) | whatifstack.com/en/blog/inflation-and-real-returns/ | |
+| 2026-12-18 14:29 | 💵 $10 a day | auto: 5 years of $10/day: Nvidia +204%, Apple +65.6%, Microsoft +24.0% (backup bot) | whatifstack.com/en/compare/ | |
