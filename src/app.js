@@ -2563,3 +2563,16 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible') last=Date.now(); else { tick(); last=0 } });
   const iv=setInterval(()=>{ tick(); if(done) clearInterval(iv) },2000);
 })();
+
+/* layout stability (owner 2026-12-18: «коли міняється ціна — рухає весь текст»):
+   --toph = real header height for sticky bars; live numbers inside text never shrink, so the line does not re-wrap on every tick */
+(()=>{ const top=document.querySelector('.top');
+  const setH=()=>{ if(top) document.documentElement.style.setProperty('--toph', top.offsetHeight+'px') };
+  setH(); addEventListener('resize', setH, {passive:true}); addEventListener('load', setH);
+  const lock=()=>document.querySelectorAll('p [data-p],p [data-c],p [data-dc],.ahead2 [data-p],.ahead2 [data-c],.ahead2 [data-dc],li [data-p],li [data-c],td [data-p],td [data-c]').forEach(e=>{
+    const w=e.getBoundingClientRect().width; if(!w) return;
+    if(getComputedStyle(e).display==='inline') e.style.display='inline-block';
+    const m=parseFloat(e.style.minWidth)||0; if(w>m) e.style.minWidth=Math.ceil(w)+'px' });
+  addEventListener('load', ()=>{ lock(); setTimeout(lock, 4000) });
+  document.addEventListener('wi:tick', ()=>{ if(lock.t) return; lock.t=setTimeout(()=>{ lock.t=0; lock() }, 1500) });   // throttle (ticks stream every second)
+})();

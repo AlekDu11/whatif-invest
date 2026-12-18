@@ -1545,13 +1545,17 @@ details.srcs summary{cursor:pointer;font-weight:700;font-size:17px;padding:12px 
 /* live numbers keep their width when the price ticks (2026-12-18: «скаче вікно, міняється порядок текстів») */
 [data-p],[data-c],[data-dc],[data-du],[data-r],.ahp2,.price,.ahrv,.mt td,.rt td,.tick b,.chg,.pill{font-variant-numeric:tabular-nums}
 .ahp2{white-space:nowrap}
-/* 2026-12-18 (owner: «графік не на весь екран»): the live chart takes the full width, the «about» card goes under it */
-.chartside{grid-template-columns:minmax(0,1fr)}
-.chartside>.tvcard>.tvw{min-height:560px}
-@media (min-width:901px){.chartside>.side{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:28px;align-items:start}.chartside>.side>*{min-width:0}}
 /* header search: the whole placeholder stays visible */
 .gsearch{min-width:192px}.gsearch input{font-size:14px;text-overflow:ellipsis;padding-left:34px}
 .dd summary{white-space:nowrap}.nav{flex-shrink:0}
 /* ad landing mode: no partner links / bonuses for visitors from Google Ads (html.ads, set in <head>) */
 html.ads .pstrip,html.ads #bonbtn,html.ads .bonbtn,html.ads .xoffer,html.ads .offer,html.ads .offerbig,html.ads #buyslot,html.ads .buybtn,
 html.ads a[href^="/go/"],html.ads a[href*="/go/"][rel~="sponsored"],html.ads a[rel~="sponsored"]{display:none!important}
+
+/* 2026-12-18 fixes after the deploy (owner): header dropdowns above the sticky section bar; bar sits right under the header */
+.top{z-index:60}.dd>div{z-index:70}
+.atabs{top:calc(var(--toph,64px) + 6px);z-index:15}
+.anl .artbody h2,.art h2{scroll-margin-top:calc(var(--toph,64px) + 70px)}
+/* analysis block: text + contents side by side without a big empty gap */
+@media(min-width:1100px){.anlw{grid-template-columns:minmax(0,860px) 250px;gap:44px;justify-content:start}.anl .artbody{max-width:none}
+  .anltoc:not([hidden]){top:calc(var(--toph,64px) + 80px)}}
