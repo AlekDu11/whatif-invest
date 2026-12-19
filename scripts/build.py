@@ -1869,7 +1869,11 @@ def big_usd(v):
     if v is None:
         return '—'
     w = NUMFMT[CUR_FMT[0]][3]
-    return _money(_num(v / 1e12, 2) + NBSP + w[3]) if v >= 1e12 else _money(_num(v / 1e9, 1) + NBSP + w[2])
+    if v >= 1e12:
+        return _money(_num(v / 1e12, 2) + NBSP + w[3])
+    if v >= 1e9:
+        return _money(_num(v / 1e9, 1) + NBSP + w[2])
+    return _money(_num(v / 1e6, 1) + NBSP + w[1])   # small caps: «28,4 млн $», not «0,0 млрд $»
 
 
 def mini_row(lang, aid, val_html):
