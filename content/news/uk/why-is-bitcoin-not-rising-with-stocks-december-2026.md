@@ -2,9 +2,12 @@
 title: Чому біткоїн не росте разом з акціями? S&P 500 +1,46%, а BTC −0,7% до $44 447
 description: Чому біткоїн не росте разом з акціями? 18 грудня S&P 500 додав 1,46%, а BTC подешевшав на 0,7%, до $44 447. Долар, дохідність облігацій і продажі на відскоках.
 date: 2026-12-19 06:50
+updated: 2026-12-19 15:45
 tags: bitcoin, markets
 assets: btc, eth, spy
 ---
+**Оновлення 19 грудня, 15:45 UTC:** у ніч на суботу біткоїн таки наздогнав акції: о 08:00 UTC він дійшов до $47 445 на Kraken (близько +5–7% за добу), а ефір додав ~10%, до $1 574 ([чому росте ефір]({lang}/news/why-is-ethereum-up-today-10-percent-december-2026/)). Головний рушій — закриття ставок на падіння: за добу ліквідовано близько $430 млн шортів проти $108 млн лонгів (CoinGlass). Окремої новини про біткоїн так і не з'явилося.
+
 Біткоїн не росте разом з акціями, бо його тиснуть сильний долар, висока дохідність облігацій США і продажі тих, хто купив біля осіннього максимуму. У п'ятницю, 18 грудня, S&P 500 піднявся на 1,46% ([чому ростуть акції]({lang}/news/why-is-the-stock-market-up-sp-500-three-day-rally-december-2026/)), а BTC закрив день на рівні близько $44 447 — на 0,73% нижче. Окремої новини саме про біткоїн, яка б пояснила розрив, немає.
 
 ## Що сталося
@@ -32,6 +35,7 @@ assets: btc, eth, spy
 
 ## Джерела
 
+- [CryptoTicker — Ether jumps 10% to $1,574](https://cryptoticker.io/en/ethereum-rally-crypto-news-1574-dollars/)
 - [The Rio Times — Bitcoin falls 0.7% to US$44,447 as stocks rally](https://www.riotimesonline.com/crypto-markets-bitcoin-majors-friday-december-18-2026/)
 - [CryptoTicker — Crypto market December 18, 2026](https://cryptoticker.io/en/crypto-market-december-18-2026/)
 - [The Crypto Times — Bitcoin miners CLSK, MARA, Riot, IREN surge](https://www.cryptotimes.io/2026/12/19/bitcoin-miners-clsk-mara-riot-iren-surge-as-btc-trades-at-45-6k/)
