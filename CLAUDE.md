@@ -68,6 +68,13 @@ AD LANDING MODE (owner 2026-12-18): a visit with gclid/gbraid/wbraid or utm_medi
 
 AI CONNECTOR (owner «так» 2026-12-19: «і на сайті, і заявки в ШІ»): remote MCP server api/mcp.js at https://whatifstack.com/mcp/ (vercel.json rewrite; Streamable HTTP stateless JSON, no auth, 7 read-only tools: find_asset, get_price, what_if, compare_assets, get_analysis, market_overview, ukraine_savings; data = /assets/index.js, mkt.json, /assets/p/<id>.json, GitHub raw profiles/deposits/taxes; live prices Binance data-api / Yahoo). Page /ai/connect/ (uk en ru, CONN in build.py, in the Tools menu): how to add it to Claude and ChatGPT + ready questions that open in Claude/ChatGPT. Privacy section «AI assistant connector» in content/privacy/. Listing text + test cases for the Claude Connectors Directory and the ChatGPT plugin directory: docs/connector-listing.md (owner submits).
 
+## WAITING FOR THE NEXT DEPLOY (owner 2026-12-19: «запам'ятай, коли зберемось більше — так і зробимо»)
+Committed, not live yet — goes out with the next deploy the owner approves (collect more changes first, do not deploy for these alone):
+- AI connector /mcp/ (api/mcp.js) + page /ai/connect/ (uk en ru) + privacy section; after the deploy: test live in Claude, then help the owner submit to the Claude and ChatGPT directories (docs/connector-listing.md).
+- sitemap-bing.xml (20 languages, ~13.8k quality URLs); the indexing task submits it in Bing Webmaster once it is live.
+- Fixes after the 18.12 deploy: chart back to the old layout, sticky bar no longer covers menus, text no longer jumps on price ticks, analysis layout.
+Idea under the owner's consideration (not built): «Ask AI» buttons → our own assistant first, partner card under the answer, ChatGPT/Claude as a small secondary link.
+
 ## Principles (check every decision against them)
 1. Usefulness first — every page answers a real question ("what would I have…", "what to buy…", "what's the market doing").
 2. Speed — <1 s load, no jank, works on every device (mobile first).
