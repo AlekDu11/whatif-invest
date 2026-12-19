@@ -15,6 +15,9 @@
     },
     "api/ask.js": {
       "maxDuration": 60
+    },
+    "api/mcp.js": {
+      "maxDuration": 30
     }
   },
   "redirects": [
@@ -175,6 +178,14 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/mcp",
+      "destination": "/api/mcp"
+    },
+    {
+      "source": "/mcp/",
+      "destination": "/api/mcp"
+    },
     {
       "source": "/sitemap-uk-new.xml",
       "destination": "/api/page?sm=uk-new"

@@ -439,6 +439,8 @@ def has_page(lang, aid):
         return True
     if (aid or '').startswith('market-cap-of/'):
         return lang in MCO_LANGS
+    if aid == 'ai/connect':
+        return lang in ('uk', 'en', 'ru')
     if aid == 'memes/glossary':
         return lang in GLOSS
     if aid == 'partners':
@@ -4763,6 +4765,8 @@ def tools_menu(lang):
     items.insert(4, ('fear-and-greed', '😨 ' + TR[lang]['w']['fng']))
     if lang == 'uk':
         items.append(('ovdp', '🇺🇦 ОВДП і акції з України'))
+    if lang in CONN:
+        items.append(('ai/connect', CONN[lang]['nav']))
     return items
 
 
@@ -5369,6 +5373,64 @@ def ai_page(lang, ver):
             f'<section class="section">{table_block(lang, AI_CRYPTO, t["crypto"], interactive=False)}</section>{news_html}{posts_html}{poll_block(lang)}{poly_block(lang)}')
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": t['h1'], "acceptedAnswer": {"@type": "Answer", "text": ' '.join(sents)}}]}
     return shell(lang, 'ai', f'{t["h1"]} | {BRAND}', t['d'], body, {}, ver, [faq])
+
+
+
+# /ai/connect/ — WhatIfStack inside Claude and ChatGPT (owner 2026-12-19: «і на сайті, і заявки в ШІ»): the MCP connector at
+# /mcp/ (api/mcp.js), how to add it, what it can do, ready questions that open in Claude / ChatGPT. uk, en, ru.
+MCP_URL = SITE + '/mcp/'
+CONN = {
+    'uk': dict(nav='WhatIfStack у Claude і ChatGPT', h1='WhatIfStack у Claude і ChatGPT',
+               d='Підключіть WhatIfStack до свого ШІ-помічника: Claude чи ChatGPT відповідатимуть на питання про ринки нашими живими цифрами — ціни, «що було б, якби», порівняння, аналізи, ОВДП і депозити. Безкоштовно, без реєстрації.',
+               url='Адреса конектора', copy='Копіювати', copied='Скопійовано',
+               claude='Як додати в Claude', claude_s=['Відкрийте Claude → «Налаштування» → «Конектори».', 'Натисніть «Додати власний конектор» (Add custom connector).', 'Назва — WhatIfStack, адреса — ця, що вище. Збережіть.', 'У новому чаті увімкніть WhatIfStack у меню інструментів і питайте.'],
+               claude_n='Власні конектори доступні на платних планах Claude. Коли WhatIfStack з’явиться в каталозі конекторів, його можна буде додати в один клік.',
+               gpt='Як додати в ChatGPT', gpt_s=['Відкрийте chatgpt.com → «Плагіни» (або «Налаштування» → «Застосунки» → «Додаткові» → увімкніть режим розробника).', 'Натисніть «+» → «Додати власний MCP-сервер» (Add custom MCP server).', 'Назва — WhatIfStack, адреса — ця, що вище, без авторизації.', 'У чаті оберіть WhatIfStack в інструментах або напишіть @WhatIfStack.'],
+               gpt_n='Власні MCP-сервери в ChatGPT доступні на платних планах; назви пунктів меню можуть трохи відрізнятися.',
+               can='Що вміє WhatIfStack у чаті', tools=['Ціна зараз: криптовалюти, акції 49 ринків, ETF, золото', '«Що було б, якби»: разова сума або щомісяця з будь-якої дати', 'Порівняння двох активів за роки', 'Наші аналізи компаній і монет простою мовою', 'Настрій ринку: індекс страху і жадібності', 'Україна: ОВДП, найкращі депозити, податки з інвестицій'],
+               try_h='Спробуйте запитати', qs=['Що було б, якби я з 2022 року щомісяця вкладав $100 у золото? Скористайся WhatIfStack.', 'Порівняй золото і S&P 500 за 5 років за даними WhatIfStack.', 'Яка зараз дохідність ОВДП і де найвищі депозити в Україні? Дані WhatIfStack.', 'Поясни простими словами аналіз Apple від WhatIfStack.'],
+               open_c='Відкрити в Claude', open_g='Відкрити в ChatGPT',
+               priv='Конектор лише читає публічні дані сайту: він нічого не купує, не просить входу й не зберігає ваших питань. Відповіді — не інвестиційна порада.'),
+    'en': dict(nav='WhatIfStack in Claude and ChatGPT', h1='WhatIfStack in Claude and ChatGPT',
+               d='Connect WhatIfStack to your AI assistant: Claude or ChatGPT will answer market questions with our live numbers — prices, «what if», comparisons, analyses. Free, no sign-up.',
+               url='Connector URL', copy='Copy', copied='Copied',
+               claude='Add it to Claude', claude_s=['Open Claude → Settings → Connectors.', 'Click «Add custom connector».', 'Name: WhatIfStack, URL: the one above. Save.', 'In a new chat turn WhatIfStack on in the tools menu and ask away.'],
+               claude_n='Custom connectors are available on paid Claude plans. Once WhatIfStack is in the Connectors Directory you will be able to add it in one click.',
+               gpt='Add it to ChatGPT', gpt_s=['Open chatgpt.com → Plugins (or Settings → Apps → Advanced → turn on developer mode).', 'Click «+» → «Add custom MCP server».', 'Name: WhatIfStack, URL: the one above, no authentication.', 'In a chat pick WhatIfStack in the tools or type @WhatIfStack.'],
+               gpt_n='Custom MCP servers in ChatGPT need a paid plan; menu names may differ slightly.',
+               can='What WhatIfStack can do in your chat', tools=['Price now: crypto, stocks from 49 markets, ETFs, gold', '«What if»: a one-time amount or every month from any date', 'Compare two assets over the years', 'Our plain-language analyses of companies and coins', 'Market mood: the Fear & Greed index', 'Ukraine: OVDP bonds, best deposits, investment taxes'],
+               try_h='Try asking', qs=['What would $100 a month in gold since 2022 be worth now? Use WhatIfStack.', 'Compare gold and the S&P 500 over 5 years with WhatIfStack data.', 'What would $1,000 in Nvidia in 2015 be worth today? Use WhatIfStack.', 'Explain the WhatIfStack analysis of Apple in simple words.'],
+               open_c='Open in Claude', open_g='Open in ChatGPT',
+               priv='The connector only reads public site data: it buys nothing, asks for no sign-in and stores none of your questions. Answers are not investment advice.'),
+    'ru': dict(nav='WhatIfStack в Claude и ChatGPT', h1='WhatIfStack в Claude и ChatGPT',
+               d='Подключите WhatIfStack к своему ИИ-помощнику: Claude или ChatGPT будут отвечать на вопросы о рынках нашими живыми цифрами — цены, «что было бы, если», сравнения, анализы. Бесплатно, без регистрации.',
+               url='Адрес коннектора', copy='Копировать', copied='Скопировано',
+               claude='Как добавить в Claude', claude_s=['Откройте Claude → «Настройки» → «Коннекторы».', 'Нажмите «Добавить свой коннектор» (Add custom connector).', 'Название — WhatIfStack, адрес — тот, что выше. Сохраните.', 'В новом чате включите WhatIfStack в меню инструментов и спрашивайте.'],
+               claude_n='Свои коннекторы доступны на платных планах Claude. Когда WhatIfStack появится в каталоге коннекторов, его можно будет добавить в один клик.',
+               gpt='Как добавить в ChatGPT', gpt_s=['Откройте chatgpt.com → «Плагины» (или «Настройки» → «Приложения» → «Дополнительно» → включите режим разработчика).', 'Нажмите «+» → «Добавить свой MCP-сервер» (Add custom MCP server).', 'Название — WhatIfStack, адрес — тот, что выше, без авторизации.', 'В чате выберите WhatIfStack в инструментах или напишите @WhatIfStack.'],
+               gpt_n='Свои MCP-серверы в ChatGPT доступны на платных планах; названия пунктов меню могут немного отличаться.',
+               can='Что умеет WhatIfStack в чате', tools=['Цена сейчас: криптовалюты, акции 49 рынков, ETF, золото', '«Что было бы, если»: разовая сумма или каждый месяц с любой даты', 'Сравнение двух активов за годы', 'Наши анализы компаний и монет простым языком', 'Настроение рынка: индекс страха и жадности', 'Украина: ОВДП, лучшие депозиты, налоги с инвестиций'],
+               try_h='Попробуйте спросить', qs=['Что было бы, если бы я с 2022 года каждый месяц вкладывал $100 в золото? Используй WhatIfStack.', 'Сравни золото и S&P 500 за 5 лет по данным WhatIfStack.', 'Сколько стоила бы сегодня $1000 в Nvidia в 2015 году? Используй WhatIfStack.', 'Объясни простыми словами анализ Apple от WhatIfStack.'],
+               open_c='Открыть в Claude', open_g='Открыть в ChatGPT',
+               priv='Коннектор только читает публичные данные сайта: ничего не покупает, не просит входа и не хранит ваших вопросов. Ответы — не инвестиционный совет.'),
+}
+
+
+def connect_page(lang, ver):
+    t = CONN[lang]
+    from urllib.parse import quote as _q
+    steps = lambda xs: '<ol class="cnsteps">' + ''.join(f'<li>{esc(x)}</li>' for x in xs) + '</ol>'
+    qs = ''.join(f'<div class="card cnq"><p>{esc(q)}</p><div class="cnqb"><a class="btn ghost sm" href="https://claude.ai/new?q={_q(q)}" target="_blank" rel="noopener">{esc(t["open_c"])} ↗</a>'
+                 f'<a class="btn ghost sm" href="https://chatgpt.com/?q={_q(q)}" target="_blank" rel="noopener">{esc(t["open_g"])} ↗</a></div></div>' for q in t['qs'])
+    body = (f'<h1>{esc(t["h1"])}</h1><p class="lead">{esc(t["d"])}</p>'
+            f'<div class="card cnurl"><div class="muted">{esc(t["url"])}</div><div class="cnrow"><code id="cnu">{MCP_URL}</code>'
+            f'<button class="btn sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(\'{MCP_URL}\').then(()=>{{this.textContent=\'{esc(t["copied"])}\'}})">{esc(t["copy"])}</button></div></div>'
+            f'<div class="cngrid"><section class="card"><h2>{esc(t["claude"])}</h2>{steps(t["claude_s"])}<p class="muted">{esc(t["claude_n"])}</p></section>'
+            f'<section class="card"><h2>{esc(t["gpt"])}</h2>{steps(t["gpt_s"])}<p class="muted">{esc(t["gpt_n"])}</p></section></div>'
+            f'<section class="section"><h2>{esc(t["can"])}</h2><ul class="cntools">' + ''.join(f'<li>{esc(x)}</li>' for x in t['tools']) + '</ul></section>'
+            f'<section class="section"><h2>{esc(t["try_h"])}</h2><div class="cnqs">{qs}</div></section>'
+            f'<p class="muted">{esc(t["priv"])}</p>')
+    return shell(lang, 'ai/connect', f'{t["h1"]} | {BRAND}', t['d'], body, {}, ver)
 
 
 def watch_page(lang, ver):
@@ -6946,6 +7008,9 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
         write(pre + 'bitcoin-halving/index.html', halving_page(lang, ver))
         write(pre + 'exchanges/index.html', exchanges_page(lang, ver))
         write(pre + 'ai/index.html', ai_page(lang, ver))
+        if lang in CONN:
+            write(pre + 'ai/connect/index.html', connect_page(lang, ver))
+            extra_pages.append('ai/connect')
         write(pre + 'me/index.html', me_page(lang, ver))
         write(pre + 'watchlist/index.html', watch_page(lang, ver))
         write(pre + 'memes/index.html', memes_page(lang, ver))

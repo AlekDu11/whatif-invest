@@ -26,6 +26,10 @@ You can sign in with Google, Telegram or an e-mail link — there are no passwor
 - The @WhatIfStack_bot keeps your chat ID, chosen language, price alerts and any support message you send.
 - If you subscribe to the weekly e-mail, we keep your address until you unsubscribe.
 
+## AI assistant connector (MCP)
+
+WhatIfStack offers a read-only connector for AI assistants such as Claude and ChatGPT at https://whatifstack.com/mcp/. When you use it, your AI assistant sends us only the request it needs answered (for example an asset name, an amount and a start month). The connector needs no sign-in, does not receive your name, e-mail or chat history, and we do not store the requests: our hosting keeps only short-lived technical logs (time, IP address of the AI provider, errors) for security and debugging. The connector returns public market data from this site and never buys, sells or changes anything.
+
 ## What we never do
 
 We do not sell or rent your data, and we do not show your data to advertisers. Links to exchanges and brokers may be referral links: if you follow them, those companies have their own privacy policies.

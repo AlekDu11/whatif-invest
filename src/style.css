@@ -1559,3 +1559,9 @@ html.ads a[href^="/go/"],html.ads a[href*="/go/"][rel~="sponsored"],html.ads a[r
 /* analysis block: text + contents side by side without a big empty gap */
 @media(min-width:1100px){.anlw{grid-template-columns:minmax(0,860px) 250px;gap:44px;justify-content:start}.anl .artbody{max-width:none}
   .anltoc:not([hidden]){top:calc(var(--toph,64px) + 80px)}}
+/* /ai/connect/ (2026-12-19) */
+.cnurl{margin:18px 0}.cnrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px}.cnrow code{font-size:18px;padding:8px 12px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.cngrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.cngrid h2{margin-top:0;font-size:19px}.cnsteps{padding-left:20px;display:grid;gap:8px;line-height:1.45}
+.cntools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 20px;padding-left:20px;line-height:1.45}
+.cnqs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.cnq p{margin:0 0 10px;line-height:1.45}.cnqb{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:760px){.cngrid,.cntools,.cnqs{grid-template-columns:1fr}}
