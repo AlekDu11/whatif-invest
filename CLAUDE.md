@@ -72,6 +72,7 @@ AI CONNECTOR (owner «так» 2026-12-19: «і на сайті, і заявки
 Committed, not live yet — goes out with the next deploy the owner approves (collect more changes first, do not deploy for these alone):
 - AI connector /mcp/ (api/mcp.js) + page /ai/connect/ (uk en ru) + privacy section; after the deploy: test live in Claude, then help the owner submit to the Claude and ChatGPT directories (docs/connector-listing.md).
 - sitemap-bing.xml (20 languages, ~13.8k quality URLs); the indexing task submits it in Bing Webmaster once it is live.
+- No auto onboarding tour for ad visitors (html.ads, app.js) — owner 2026-12-20, after the first Google Ads traffic showed 16 tour pop-ups over the landing article.
 - Fixes after the 18.12 deploy: chart back to the old layout, sticky bar no longer covers menus, text no longer jumps on price ticks, analysis layout.
 Idea under the owner's consideration (not built): «Ask AI» buttons → our own assistant first, partner card under the answer, ChatGPT/Claude as a small secondary link.
 

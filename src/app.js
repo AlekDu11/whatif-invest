@@ -2025,7 +2025,8 @@ if(innerWidth<640) $$('.fcols details').forEach(d=>d.open=false);
     welcome(); ev(auto?'shown':'replay') }).catch(()=>{}) }
   document.addEventListener('click',e=>{ const a=e.target.closest('[data-tour]'); if(!a) return; e.preventDefault(); const d=a.closest('details'); if(d) d.open=false; const sh=document.getElementById('msheet'); if(sh) sh.hidden=true; start(false) });
   if(location.hash==='#tour') setTimeout(()=>start(false),800);
-  else if(!get('wi_tour')) setTimeout(()=>{ (window.requestIdleCallback||setTimeout)(()=>{ if(!get('wi_tour')&&!document.querySelector('.aip:not([hidden]),.nudge')) start(true) }) },2500);
+  else if(!get('wi_tour')&&!document.documentElement.classList.contains('ads')) setTimeout(   // no auto tour for ad visitors (owner 2026-12-20): they came to read the article
+()=>{ (window.requestIdleCallback||setTimeout)(()=>{ if(!get('wi_tour')&&!document.querySelector('.aip:not([hidden]),.nudge')) start(true) }) },2500);
 })();
 
 /* ---------- quick converter under every asset chart (owner 2026-11-23): amount ⇄ value, live price, reader's currencies ---------- */
