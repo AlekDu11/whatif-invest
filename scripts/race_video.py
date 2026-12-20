@@ -107,6 +107,7 @@ def main():
     ap.add_argument('--lang', default='en', choices=list(TXT))
     ap.add_argument('--secs', type=float, default=16)
     ap.add_argument('--out', required=True)
+    ap.add_argument('--music', default='auto', help='auto = random track from social/music (scripts/bgmusic.py), none = silent, or a track name')
     ap.add_argument('--fmt', default='4x5', choices=('4x5', '9x16'), help='4x5 = X/Telegram (1080x1350); 9x16 = TikTok/YouTube Shorts/Reels (1080x1920, UI-safe margins, higher bitrate)')
     a = ap.parse_args()
     global H
@@ -275,6 +276,10 @@ def main():
         proc.stdin.write(im.tobytes())
     proc.stdin.close()
     proc.wait()
+    if a.music != 'none':   # owner 2026-12-20: videos must not be silent on X, YouTube, Telegram
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import bgmusic
+        bgmusic.add(a.out, None if a.music == 'auto' else a.music)
     res = {i: dict(val=round(S[i][-1]), roi=round(S[i][-1] / inv[-1] - 1, 4)) for i in ids}
     print(json.dumps(dict(out=a.out, since=d0, invested=inv[-1], months=n, res=res), ensure_ascii=False))
 

@@ -83,6 +83,7 @@ def main():
     ap.add_argument('--secs', type=float, default=23)
     ap.add_argument('--fmt', default='4x5', choices=('4x5', '9x16'))
     ap.add_argument('--out', required=True)
+    ap.add_argument('--music', default='auto', help='auto = random track from social/music (scripts/bgmusic.py), none = silent, or a track name')
     a = ap.parse_args()
     W, H, OY, BOT = (1080, 1350, 0, 0) if a.fmt == '4x5' else (1080, 1920, 190, 320)
     A = json.load(open(os.path.join(ROOT, 'data', 'market.json')))
@@ -335,6 +336,10 @@ def main():
         proc.stdin.write(im.tobytes())
     proc.stdin.close()
     proc.wait()
+    if a.music != 'none':   # owner 2026-12-20: videos must not be silent on X, YouTube, Telegram
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import bgmusic
+        bgmusic.add(a.out, None if a.music == 'auto' else a.music)
     res = {i: dict(val=round(S[i][-1]), roi=round(S[i][-1] / inv[-1] - 1, 4), profit=round(S[i][-1] - inv[-1])) for i in ids}
     print(json.dumps(dict(out=a.out, since=since_txt, end=str(d1), invested=inv[-1], res=res, events=[(str(days[k]), t) for k, t, _ in events])))
 
