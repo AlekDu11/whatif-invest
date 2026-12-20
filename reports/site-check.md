@@ -1,5 +1,5 @@
-# Site check 2026-12-19 10:09 UTC
+# Site check 2026-12-20 10:19 UTC
 
-Checked **950** pages in 14 s (daily sample: 150 uk + 150 en + 15 per other language; full check on Sundays, 19 hubs × 20 languages).
+Checked **10066** pages in 319 s (all 3493 assets in uk + en, 150 random per other language, 19 hubs × 20 languages).
 Broken: **0** ✅
 
