@@ -38,6 +38,7 @@ Tested 2026-12-06 with msft-googl-amzn (TikTok https://www.tiktok.com/@whatifsta
 - Notes 2026-12-18 evening: all routes worked first time (X fileInput attached in the first call, Ready in ~6 s; TikTok Delete again needed a 2nd Range + Delete, first «Опублікувати» went straight to the content list; FB reel link inside the caption's post; YouTube: JS execCommand selectAll on the title selected the whole page — use the real click + ctrl+a; «Доступ» header coordinate click worked; Telegram msg 1574 after clicking the chat row).
 - Notes 2026-12-19 morning: X hash route landed on /compose/post with a spinner composer and no fileInput for 2 calls — the floating «Post» button (≈924,694 in the 1024 frame) gave the inline /home composer, fileInput attached at once, Ready in ~9 s. TikTok Delete again needed a 2nd Range + Delete; «Опублікувати» = coordinate click after scrollIntoView, went straight to the content list. FB reel link inside the caption's post. YouTube: the first «Открытый доступ» click landed before the layout shifted (a banner appeared) — screenshot, click again.
 - Notes 2026-12-19 evening: all routes worked first time (X fileInput attached in the first call, Ready in ~8 s; TikTok Delete again needed a 2nd Range + Delete, then «Продовжити публікацію?» → its «Опублікувати» by coordinate click; FB reel link inside the caption's post; YouTube file took after a 6-s wait, «Доступ» header coordinate click worked; Telegram msg 1577 after clicking the chat row).
+- Notes 2026-12-20 morning: all routes worked (X: first attach call found no fileInput (spinner composer), the 2nd call attached at once, Ready in ~9 s; TikTok Delete again needed a 2nd Range + Delete, then «Продовжити публікацію?» → its «Опублікувати» by coordinate click; FB reel link inside the caption's post; YouTube file took after a 6-s wait, «Доступ» header coordinate click worked; X profile timeline gave no analytics links — pushState to /status/<id> pages gave views).
 - Instagram: only when the owner is signed in (instagram.com / studio.youtube.com) — same file + hand-off; if signed out, skip silently and mention it in the final lines. Never type passwords or codes.
 
 ## TikTok / YouTube Shorts copy (owner 2026-11-29)
@@ -128,7 +129,7 @@ Owner 2026-12-04: one folder for TikTok / Instagram / YouTube — `C:\Users\Vali
 - ✅ 2026-12-18 (v3) ups fdx (since Jan 2000; FDX +338.9% → $142,201 vs UPS +124.9% → $72,874) | delivery duel
 - ✅ 2026-12-19 (v3) crm orcl --since 2004-07 (CRM +573.4% → $181,825 vs ORCL +344.9% → $120,119) | enterprise software duel
 - ✅ 2026-12-19 (v3) t vz (since Jan 2000; T +194.2% → $95,305 vs VZ +178.1% → $90,108; the lead swapped several times) | US telecom duel
-- ltc doge --since 2017-12 | OG coins duel
+- ✅ 2026-12-20 (v3) ltc doge --since 2017-12 (DOGE +525.6% → $68,190 vs LTC −41.0% → $6,436) | OG coins duel
 - shop amzn --since 2015-06 | Shopify vs Amazon
 - mcd yum | fast food duel
 - cat de | heavy machinery duel
@@ -136,6 +137,19 @@ Owner 2026-12-04: one folder for TikTok / Instagram / YouTube — `C:\Users\Vali
 - pg cl | household staples duel
 - hon ge | industrial conglomerates duel
 - nvda amd | GPU rivals (head-to-head)
+
+- amzn wmt | retail giants duel
+- avgo qcom --since 2009-08 | chip designers duel
+- nflx spot --since 2018-04 | streaming duel (video vs music)
+- hood schw --since 2021-07 | brokers: new vs old
+- btc mstr --since 2020-08 | Bitcoin vs its biggest corporate holder
+- pltr snow --since 2020-09 | data platforms duel
+- sol trx --since 2020-04 | busy chains duel
+- adbe intu | software classics duel
+- ibm csco | old-tech giants duel
+- pypl xyz --since 2015-11 | payments duel (PayPal vs Block)
+- bnb sol --since 2020-04 | exchange chain vs Solana
+- eth btc --since 2020-01 | the big two since 2020
 
 ## Log
 | date | ids | X URL | Telegram | views |
@@ -196,7 +210,8 @@ Owner 2026-12-04: one folder for TikTok / Instagram / YouTube — `C:\Users\Vali
 | 2026-12-16 18:30 | abnb bkng (since 2020-12) v3 | https://x.com/WhatIfStack/status/2133223142428672347 | msg 1567 | TikTok https://www.tiktok.com/@whatifstack/video/7719924994276445461 · FB https://www.facebook.com/reel/3126717611013159 · YT https://youtube.com/shorts/zQFPBHGa0TQ (IG signed out) | X 17 · TG 19 · TikTok 125 (2026-12-19 12:35) |
 | 2026-12-17 12:30 | nke lulu (since 2007-07) v3 | https://x.com/WhatIfStack/status/2133494816323391702 | — | TikTok https://www.tiktok.com/@whatifstack/video/7720203185620798772 · FB https://www.facebook.com/reel/1168398742263397 · YT https://youtube.com/shorts/8h9Y4gXBSm4 (IG signed out) | X 39 · TikTok 131 (2026-12-19 18:40) |
 | 2026-12-17 18:30 | pdd amzn (since 2018-07) v3 | https://x.com/WhatIfStack/status/2133585409833869476 | msg 1570 | TikTok https://www.tiktok.com/@whatifstack/video/7720295987800968500 · FB https://www.facebook.com/reel/1638989341335026 · YT https://youtube.com/shorts/QZe3dPgVx8g (IG signed out) | X 38 · TG 21 · TikTok 91 (2026-12-19 18:40) |
-| 2026-12-18 12:29 | meta googl (since 2012-06) v3 | https://x.com/WhatIfStack/status/2133857172706791808 | — | TikTok https://www.tiktok.com/@whatifstack/video/7720574087562595605 · FB https://www.facebook.com/reel/1476775570654017 · YT https://youtube.com/shorts/JEx_TxDUO-U (IG signed out) | X 20 · TikTok 82 (2026-12-19 18:40) |
-| 2026-12-18 18:30 | ups fdx (since 2000-01) v3 | https://x.com/WhatIfStack/status/2133947903349862578 | msg 1574 | TikTok https://www.tiktok.com/@whatifstack/video/7720667063022259462 · FB https://www.facebook.com/reel/1945270186849763 · YT https://youtube.com/shorts/kqPzx_MD2Vg (IG signed out) | X 52 · TG 18 · TikTok 94 (2026-12-19 18:40) |
-| 2026-12-19 12:31 | crm orcl (since 2004-07) v3 | https://x.com/WhatIfStack/status/2134220068984906183 | — | TikTok https://www.tiktok.com/@whatifstack/video/7720945913216388358 · FB https://www.facebook.com/reel/1946529673375792 · YT https://youtube.com/shorts/2z94oe41w6w (IG signed out) | X 30 · TikTok 76 (2026-12-19 18:40) |
-| 2026-12-19 18:30 | t vz (since 2000-01) v3 | https://x.com/WhatIfStack/status/2134310289013412161 | msg 1577 | TikTok https://www.tiktok.com/@whatifstack/video/7721038220586257685 · FB https://www.facebook.com/reel/1707537534494063 · YT https://youtube.com/shorts/Qro1gzzyGhw (IG signed out) | |
+| 2026-12-18 12:29 | meta googl (since 2012-06) v3 | https://x.com/WhatIfStack/status/2133857172706791808 | — | TikTok https://www.tiktok.com/@whatifstack/video/7720574087562595605 · FB https://www.facebook.com/reel/1476775570654017 · YT https://youtube.com/shorts/JEx_TxDUO-U (IG signed out) | X 22 · TikTok 82 (2026-12-20 12:40) |
+| 2026-12-18 18:30 | ups fdx (since 2000-01) v3 | https://x.com/WhatIfStack/status/2133947903349862578 | msg 1574 | TikTok https://www.tiktok.com/@whatifstack/video/7720667063022259462 · FB https://www.facebook.com/reel/1945270186849763 · YT https://youtube.com/shorts/kqPzx_MD2Vg (IG signed out) | X 103 · TG 18 · TikTok 97 (2026-12-20 12:40) |
+| 2026-12-19 12:31 | crm orcl (since 2004-07) v3 | https://x.com/WhatIfStack/status/2134220068984906183 | — | TikTok https://www.tiktok.com/@whatifstack/video/7720945913216388358 · FB https://www.facebook.com/reel/1946529673375792 · YT https://youtube.com/shorts/2z94oe41w6w (IG signed out) | X 67 · TikTok 92 (2026-12-20 12:40) |
+| 2026-12-19 18:30 | t vz (since 2000-01) v3 | https://x.com/WhatIfStack/status/2134310289013412161 | msg 1577 | TikTok https://www.tiktok.com/@whatifstack/video/7721038220586257685 · FB https://www.facebook.com/reel/1707537534494063 · YT https://youtube.com/shorts/Qro1gzzyGhw (IG signed out) | X 48 · TikTok 101 (2026-12-20 12:40) |
+| 2026-12-20 12:30 | ltc doge (since 2017-12) v3 | https://x.com/WhatIfStack/status/2134582268022641030 | — | TikTok https://www.tiktok.com/@whatifstack/video/7721316867754790165 · FB https://www.facebook.com/reel/1550771627108466 · YT https://youtube.com/shorts/doVwbAtYJZg (IG signed out) | |
