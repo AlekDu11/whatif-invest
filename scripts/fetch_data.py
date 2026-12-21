@@ -664,7 +664,7 @@ def fetch_logos(assets):
     log(f'logos: {n} new/replaced ({fixed} repaired), {len(redo)} were bad')
 
 
-def make_sprite(size=52, cols=16):
+def make_sprite(size=88, cols=16):
     """Pack the logos of the ~160 most visible assets (data/sprite_ids.json, written by build.py) into one image: one request instead of dozens."""
     from PIL import Image
     ids_f = os.path.join(ROOT, 'data/sprite_ids.json')
@@ -677,8 +677,22 @@ def make_sprite(size=52, cols=16):
     sheet = Image.new('RGBA', (cols * size, rows * size), (0, 0, 0, 0))
     for k, i in enumerate(ids):
         im = Image.open(os.path.join(LOGOS, i + '.webp')).convert('RGBA').resize((size, size), Image.LANCZOS)
+        # owner 2026-12-21 («логотипи неякісні, плями»): logos with a transparent background get a white round backing,
+        # so dark marks (Ethereum, Apple, Tesla…) stay visible on the dark theme and look like the other round logos
+        a = im.getchannel('A')
+        if sum(1 for v in a.getdata() if v < 200) > size * size * 0.18:
+            from PIL import ImageDraw
+            cell = Image.new('RGBA', (size, size), (0, 0, 0, 0))
+            px = [(r, g, b) for (r, g, b, al) in im.getdata() if al > 160]
+            light = px and sum(0.299 * r + 0.587 * g + 0.114 * b for r, g, b in px) / len(px) > 185   # white mark (Amazon…) → dark backing
+            ImageDraw.Draw(cell).ellipse((0, 0, size - 1, size - 1), fill=(31, 41, 55, 255) if light else (255, 255, 255, 255))
+            pad = max(2, size // 9)
+            inner = im.resize((size - 2 * pad, size - 2 * pad), Image.LANCZOS)
+            cell.alpha_composite(inner, (pad, pad))
+            im = cell
         sheet.paste(im, (k % cols * size, k // cols * size), im)
-    sheet.save(os.path.join(ROOT, 'data/logo-sprite.webp'), 'WEBP', quality=76, method=6)   # 2026-12-15 PageSpeed: −25 % size, logos still sharp at 26 px
+    # 88 px cells = sharp on retina even in the 44 px asset header; near-lossless so there are no blotches around the edges
+    sheet.save(os.path.join(ROOT, 'data/logo-sprite.webp'), 'WEBP', quality=90, alpha_quality=100, method=6)
     json.dump({'cols': cols, 'rows': rows, 'size': size, 'ids': {i: k for k, i in enumerate(ids)}}, open(os.path.join(ROOT, 'data/logo-sprite.json'), 'w'), separators=(',', ':'))
     log(f'sprite: {len(ids)} logos')
 
