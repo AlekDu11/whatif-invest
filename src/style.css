@@ -1955,3 +1955,5 @@ a.thm.acctb{position:relative}
 .obn.obn2{flex-direction:row!important}
 .inz h2{display:flex;align-items:center;gap:10px}.inz h2 .bkic{width:30px;height:30px;border-radius:8px}
 .inz h2 .bkic{border-radius:9px}
+.obh1{display:flex;align-items:center;gap:12px}.obh1 .bkic{width:40px;height:40px;border-radius:10px}
+.obtiles .ks b{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.3}

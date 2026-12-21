@@ -1391,6 +1391,13 @@ def _hcards_to_list(lang, html):
     return f'<section class="section"><div class="clist">{rows}</div></section>' if rows else html
 
 
+def _tidy_body(lang, body):
+    """Page polish (owner 2026-12-21): emoji-card grids → tidy link list, no emoji in section headings. Links stay."""
+    body = _re.sub(r'<section class="section">(<h2>[^<]*</h2>)?<div class="hgrid">.*?</div></section>',
+                   lambda m: _hcards_to_list(lang, m.group(0)).replace('<section class="section">', '<section class="section">' + (m.group(1) or ''), 1), body, flags=_re.S)
+    return _re.sub(r'(<h2[^>]*>)\s*(?:[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF][\uFE0F\u200D]?)+\s*', r'\1', body)
+
+
 def _calc_shell(t, cards, left, right, links, lang=None, cur=None):
     """Calculator pages v2 (owner 2026-12-21): no emoji in panel headings, related tools as the same tidy list as the invest calculator."""
     left, right = _EMO_HEAD.sub(r'\1', left), _EMO_HEAD.sub(r'\1', right)
@@ -1778,7 +1785,7 @@ def ovdp_broker_page(lang, b, ver):
     st = '<ol class="obsteps">' + ''.join(f'<li>{esc(x.format(name=nm_))}</li>' for x in steps) + '</ol>'
     li = lambda xs, c: f'<ul class="{c}">' + ''.join(f'<li>{esc(x)}</li>' for x in xs) + '</ul>'
     others = [x for x in _ob_rank() if x['id'] != b['id']][:5]
-    vs = ''.join(f'<tr><td class="l"><a href="{url(lang, "ovdp/brokers/" + x["id"])}">{esc(x["name"])}</a></td><td class="l">{esc(x[lang]["fee"])}</td><td>{_ccy_badges(x["ccy"])}</td><td class="num"><span class="obsc">{x["score"]:.1f}</span></td></tr>' for x in others)
+    vs = ''.join(f'<tr><td class="l"><a class="obn obn2" href="{url(lang, "ovdp/brokers/" + x["id"])}">{bank_ic(x["name"])}<b>{esc(x["name"])}</b></a></td><td class="l">{esc(x[lang]["fee"])}</td><td>{_ccy_badges(x["ccy"])}</td><td class="num"><span class="obsc {"hi" if x["score"] >= 8.5 else "md" if x["score"] >= 7.5 else "lo"}">{x["score"]:.1f}</span></td></tr>' for x in others)
     faq = [(t['b_h1'].format(name=nm_) + '?', ' '.join(s.format(name=nm_) for s in steps)), (t['tiles'][0] + ' — ' + nm_ + '?', L['fee'] + '. ' + L['short'])]
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / <a href="{url(lang, "ovdp/brokers")}">{esc(t["nav"])}</a> / {esc(nm_)}</nav>'
             f'<h1>{esc(t["b_h1"].format(name=nm_))}</h1><p class="lead">{esc(L["short"].rstrip(".") + ".")} {esc(L["who"])}</p>{tl}'
@@ -1789,6 +1796,7 @@ def ovdp_broker_page(lang, b, ver):
             f'<section class="section"><h2>{esc(t["vs"])}</h2><div class="tw"><table class="mt obt"><tbody>{vs}</tbody></table></div><p><a class="calc" href="{url(lang, "ovdp/brokers")}">{esc(t["all"])} →</a></p></section>'
             f'<section class="section"><div class="hgrid"><a class="card hcard" href="{url(lang, "ovdp")}"><span>🧮</span><b>{esc(t["calc"])}</b></a><a class="card hcard" href="{url(lang, "buy-stocks-ukraine")}"><span>🇺🇦</span><b>{esc(BUYG[lang]["nav"])}</b></a></div></section>'
             f'{_ua_faq_html(faq)}{_ua_src(lang, t["src"], UA_SRC)}')
+    body = _tidy_body(lang, body).replace('<h1>', f'<h1 class="obh1">{bank_ic(b["name"])}', 1)
     return shell(lang, 'ovdp/brokers/' + b['id'], t['b_title'].format(name=nm_) + ' | ' + BRAND, t['b_d'].format(name=nm_, fee=L['fee'], ccy=', '.join(b['ccy'].split())),
                  body, {'_sec': 'ovdp'}, ver, [_ua_faq(lang, faq)])
 
@@ -1833,6 +1841,7 @@ def buyg_page(lang, ver):
             f'{_ua_faq_html(t["faq"])}{_ua_src(lang, t["src"], BUYG_SRC)}<p class="note">{esc(t["note"])}</p></article>')
     art = {"@context": "https://schema.org", "@type": "Article", "headline": t['h1'], "description": t['d'], "inLanguage": TR[lang]['loc'], "dateModified": UPDATED[:10],
            "author": {"@type": "Organization", "name": BRAND}, "publisher": {"@type": "Organization", "name": BRAND}}
+    body = _tidy_body(lang, body)
     return shell(lang, 'buy-stocks-ukraine', t['title'] + ' | ' + BRAND, t['d'], body, {}, ver, [art, _ua_faq(lang, t['faq'])])
 
 
@@ -4903,7 +4912,7 @@ CALC_DESC = {'uk': {'compound-interest': 'Скільки виросте сума
                      'converter': 'Перевести крипту, акції чи золото в гривні й долари', 'taxes': 'Скільки податку з крипти й акцій у твоїй країні',
                      'widgets': 'Живі ціни й калькулятор для свого сайту', 'bonuses': 'Чесні бонуси банків і бірж за реєстрацію',
                      'ovdp/brokers': 'Порівняння банків і брокерів: комісії, валюти, випуски', 'me': 'Записуй свої ОВДП і депозити, бач дохід і дати виплат',
-                     'buy-stocks-ukraine': 'Як українцю купити акції США і світу: крок за кроком'},
+                     'buy-stocks-ukraine': 'Як українцю купити акції США і світу: крок за кроком', 'stocks-ukraine': 'Акції українських компаній: ціни і графіки'},
              'ru': {'compound-interest': 'Сколько вырастет сумма с пополнениями, налогом и инфляцией', 'compare': 'Сколько бы у тебя было, если бы регулярно покупал акции, крипту или золото',
                     'deposits-ukraine': 'Лучшие ставки банков и чистый доход после налога', 'ovdp': 'Сколько заработаешь на ОВГЗ в гривне, долларах или евро',
                     'millionaire': 'Сколько откладывать в месяц, чтобы собрать миллион', 'habits': 'Сколько собрал бы без трат на кофе или сигареты',
