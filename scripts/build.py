@@ -1186,7 +1186,7 @@ def _shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
   <a class="thm me" href="{url(lang, 'me')}" title="{esc(PF[lang]['h1'])}" aria-label="{esc(PF[lang]['h1'])}">{ic('case')}</a>
   {acct_btn(lang)}<button class="thm" id="thm" type="button" aria-label="theme"><span class="m">{ic('moon')}</span><span class="s">{ic('sun')}</span></button>
   {lang_menu(lang, p)}
-</div></div>{bon_strip(lang)}
+</div></div>{bon_strip(lang) if p is not None else ''}
 <nav class="mnav">{mnav}</nav>{msheet}
 <main class="wrap">
 {body}
@@ -2009,7 +2009,7 @@ def home(lang, ver):
              ('portfolios', '🧺', BP[lang]['nav']), ('exchanges', '🏦', EX[lang]['nav'])]
     tchips = ''.join(f'<a class="tch" href="{url(lang, k)}"><span>{ic}</span>{esc(lb)}</a>' for k, ic, lb in tools)
     hero = (f'<section class="herox hx2"><div class="hx"><h1>{esc(hm["h1"])}</h1><p class="lead">{esc(hm["lead"])}</p>'
-            f'<div class="pulse">{pulse}</div>{country_chips(lang, limit=8)}{scn_block(lang)}</div>'
+            f'<div class="pulse">{pulse}</div>{country_chips(lang, limit=8)}</div>'
             f'<div class="card qcalc" id="qcalc"><div class="qt qth">{S["home_h1"].format(ten=TEN)}</div>'
             f'<div class="qrow"><label class="f">{w["q_asset"]}<div class="inp"><select id="qa">{qopts}</select></div></label>'
             f'<label class="f">{S["ui"]["amount"]}<div class="inp"><span>$</span><input id="qm" type="number" min="1" value="{AMOUNT}"></div></label></div>'
@@ -2082,11 +2082,12 @@ def home(lang, ver):
                 + ''.join(mini_row(lang, i, f'<span class="mc {"good" if sign > 0 else "bad"}">{pct(METRICS[i]["chg"])}</span>') for i in pool) + '</div>')
     today = (f'<section class="section today"><h2>{esc(hm["today"])}</h2><div class="tgrid">'
              f'{mv("crypto", 1)}{mv("crypto", -1)}{mv("stock", 1)}{mv("stock", -1)}{w_news}</div></section>')
+    # owner 2026-12-21 (quality pass): home without the AI-scenario box, Telegram banner, offer card (Inzhur) and partner strip
     # owner 2026-11-19: right after the hero comes the main ranking with charts; then today's movers and news; DCA extras (battle, habits,
     # top-DCA cards, poll, «start DCA» banner) left the home page — they live on their own pages
-    body = (hero + my_block(lang) + tg_card(lang, 'home') + f'<section class="section toprank"><div class="tabs" id="tabs"></div>{filt}{top10}</section>'
+    body = (hero + my_block(lang) + f'<section class="section toprank"><div class="tabs" id="tabs"></div>{filt}{top10}</section>'
             + today + f'<div class="wgrid3">{w_tr if nws else w_fng}<div class="wstack">{w_mcap}{w_dom}</div>{w_fng if nws else ""}</div>'
-            + offer_card(lang, 'home') + poly_block(lang) + nl_block(lang, 'home') + f'{rest}'
+            + poly_block(lang) + nl_block(lang, 'home') + f'{rest}'
             f'<section class="card section faq"><h2>{S["faq"]}</h2><details open><summary>{esc(S["q3"])}</summary><p>{esc(S["a3"])}</p></details></section>')
     jsonld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": BRAND, "url": SITE + url(lang),
                "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": S['loc'],

@@ -3,7 +3,7 @@
 _K = ('title', 'desc', 'h1', 'lead', 'today', 'news', 'all', 'nav')
 _V = {
  'uk': ('Ринки сьогодні: ціни крипти, акцій і золота, новини та калькулятори', 'Що відбувається на ринках зараз: ціни {n} активів наживо, що росте й падає, новини простою мовою і калькулятори, щоб порахувати свій варіант.',
-        'Що відбувається на ринках сьогодні', 'Крипта, акції й золото в одному місці: ціни наживо, хто росте й падає, новини простою мовою — і калькулятори, щоб порахувати свій варіант.',
+        'Що відбувається на ринках сьогодні', 'Ціни на криптовалюту, акції та золото наживо, хто сьогодні виріс і хто впав, новини простими словами. А ще калькулятор: скільки ви мали б, якби щодня купували потроху.',
         'Сьогодні на ринку', 'Свіжі новини', 'Усі новини', 'Ринки'),
  'en': ('Markets today: crypto, stock and gold prices, news and calculators', 'What’s happening in the markets now: live prices for {n} assets, top gainers and losers, news in plain English and calculators to run your own numbers.',
         'What’s happening in the markets today', 'Crypto, stocks and gold in one place: live prices, who’s up and down, news in plain English — and calculators to run your own numbers.',
