@@ -5799,6 +5799,12 @@ def habits_hub(lang, ver):
     return shell(lang, 'habits', f'{h["h1"]} | {BRAND}', h['d'], body, {}, ver)
 
 
+HUB_HERO = {('uk', 'stock'): ('Акції всього світу в одному місці',
+                             'Найбільші компанії США, Європи, Азії та України: ціна наживо, капіталізація, виручка, прибуток і дивіденди. Відсортуй рейтинг або обери країну.'),
+            ('uk', 'crypto'): ('Курси криптовалют сьогодні за капіталізацією',
+                              'Ціни наживо, зміна за добу й тиждень, капіталізація та обсяг торгів. Видно, скільки бракує до рекорду і хто сьогодні росте найшвидше.')}
+
+
 def hub(lang, slug, ver):
     S, X = TR[lang], TR[lang]['x']
     cat = HUBS[slug]
@@ -5815,6 +5821,7 @@ def hub(lang, slug, ver):
         cards = ''.join(hl_card(lang, i, nm(A[i], lang), 'chg', S['ui']['chg']) for i in sorted(big, key=lambda i: -METRICS[i]['chg'])[:4])
         cards += f'<i class="glpool" hidden data-ids="{",".join(big)}"></i>'   # owner 2026-12-17: the browser re-picks today's 4 leaders live (app.js «live 24h leaders»)
     title = h1 + ' | ' + BRAND
+    h1, desc_v = HUB_HERO.get((lang, cat), (h1, desc))   # owner 2026-12-21: own visible H1/lead (no asset counts); <title> and meta description stay
     filt = f'<div class="toolbar"><div class="filter">{SEARCH_ICON}<input id="flt" type="search" autocomplete="off"></div></div>'
     if cat == 'stock' and lc_ids('mcap', None):   # owner 2026-11-20: the stocks page = the «largest companies» ranking + a DCA calculator table
         t = LC[lang]
@@ -5831,14 +5838,15 @@ def hub(lang, slug, ver):
             return (f'<div class="card wd" data-mv="stock{"+" if sign > 0 else "-"}"><div class="wt">{esc(ttl)}</div>'
                     + ''.join(mini_row(lang, i, f'<span class="mc {"good" if sign > 0 else "bad"}">{pct(METRICS[i]["chg"])}</span>') for i in pool[:5]) + '</div>')
         today = f'<section class="section today stoday"><h2>{esc(EARN[lang]["today"])}</h2><div class="sgrid">{smv(1)}{smv(-1)}</div></section>'
+        rank = rank.replace('<div class="cchips lcchips"><b>', '<div class="cchips lcchips lctabs"><b>', 1)
         body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(label)}</nav><h1>{esc(h1)}</h1>'
-                f'<p class="lead">{esc(desc)}</p>{rank}{earn_block(lang)}{today}')   # owner 2026-11-22: ranking → earnings this week → «Stocks today»; the DCA table is gone (each stock page has the calculator)
+                f'<p class="lead">{esc(desc_v)}</p>{rank}{earn_block(lang)}{today}')   # owner 2026-11-22: ranking → earnings this week → «Stocks today»; the DCA table is gone (each stock page has the calculator)
         return shell(lang, slug, title, desc, body, dict(tab=cat, stx=1), ver)
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(label)}</nav><h1>{esc(h1)}</h1>'
-            f'<p class="lead">{esc(desc)}</p>{country_chips(lang) if cat == "stock" else ""}'
-            f'{f"<p><a class=chip href={url(lang, chr(115) + "tablecoins")}>💵 {esc(STX[lang]["nav"])} →</a></p>" if cat == "crypto" and SB else ""}'
-            + ('<div class="chips">' + f'<a class="chip" href="{url(lang, "crypto/gainers-losers")}">🚀 {esc(GL[lang]["nav"])}</a>' + ''.join(f'<a class="chip" href="{url(lang, "categories/" + k)}">{esc(CATS[k][2][lang])}</a>' for k in CAT_IDS if CATS[k][0] == 'c') + '</div>' if cat == 'crypto' else '')
-            + f'<div class="hl">{cards}</div><div class="tabs" id="tabs"></div>{filt}{table_block(lang, ids[:150])}')
+            f'<p class="lead">{esc(desc_v)}</p>{country_chips(lang) if cat == "stock" else ""}'
+            + ('<div class="chips hubchips">' + f'<a class="chip" href="{url(lang, "crypto/gainers-losers")}">{esc(GL[lang]["nav"])}</a>'
+               + (f'<a class="chip" href="{url(lang, "stablecoins")}">{esc(STX[lang]["nav"])}</a>' if SB else '') + ''.join(f'<a class="chip" href="{url(lang, "categories/" + k)}">{esc(CATS[k][2][lang])}</a>' for k in CAT_IDS if CATS[k][0] == 'c') + '</div>' if cat == 'crypto' else '')
+            + f'<div class="hl hubhl">{cards}</div><div class="tabs" id="tabs"></div>{filt}{table_block(lang, ids[:150])}')
     return shell(lang, slug, title, desc, body, dict(tab=cat), ver)
 
 

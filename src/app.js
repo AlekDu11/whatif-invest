@@ -93,7 +93,7 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
   try{ const sq=new URLSearchParams(location.search).get('q'); if(sq){ f.value=sq; f.oninput() } }catch(e){}
   // two views: market (CoinMarketCap-style: 7d, market cap, volume, 7-day chart) and DCA returns (tabs «DCA leaders/laggards»)
   const COLS_DCA=[['n','#','l n hide-sm'],['name',T.name,'l'],['buy','','hide-sm'],['pr',T.price,''],['ch',T.chg,''],['ta',T.torec||'To record','hide-sm'],['r3',T.d3,'hide-sm'],['r5',T.d5,''],['sp',T.spark,'hide-sm'],['go','','hide-sm']];
-  const COLS_MKT=[['n','#','l n hide-sm'],['name',T.name,'l'],['buy','','hide-sm'],['pr',T.price,''],['ch',T.chg,''],['w7',T.mk_d7||'7d','hide-sm'],['ta',T.torec||'To record','hide-sm'],['mc',T.mk_mcap||'Market cap','hide-sm'],['vo',T.mk_vol||'Volume','hide-md'],['k7',T.mk_k7||'7d','hide-sm'],['go','','hide-sm']];
+  const COLS_MKT=[['n','#','l n hide-sm'],['name',T.name,'l'],['buy','','hide-sm'],['pr',T.price,''],['ch',T.chg,''],['w7',T.mk_d7||'7d','hide-sm'],['ta',T.torec||'To record','hide-sm'],['mc',T.mk_mcap||'Market cap','hide-sm'],['vo',T.mk_vol||'Volume','hide-md'],['k7',T.mk_k7||'7d','hide-sm']];
   let COLS=COLS_MKT, ST=[];
   fetch(`${BASE}/assets/mkt.json?v=${WI.v}`).then(r=>r.json()).then(M=>{
     Object.entries(M.a||{}).forEach(([i,v])=>{ const a=BYID[i]; if(a){ a.mc=v[0]; a.vo=v[1]; a.w7=v[2]; a.k7=v[3]; a.rk=v[4]; if(v[5]) a.sp=v[5]; if(v.length>6){ a.r1=v[6]; a.r3=v[7]; a.r5=v[8] } if(v[9]) a.ah=v[9] } });
@@ -143,7 +143,7 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
       <td class="hide-sm">${buyBtn(a)}</td>
       <td class="num" data-p="${a.i}">${fmtPrice(a.pr)}</td>
       <td class="num ${cls(a.ch)}" data-c="${a.i}">${fmtPct(a.ch)}</td>${cells(a)}
-      <td class="hide-sm"><a class="calc" href="${url(a.i)}">${T.calc} →</a></td></tr>`;
+      ${COLS.some(c=>c[0]==='go')?`<td class="hide-sm"><a class="calc" href="${url(a.i)}">${T.calc} →</a></td>`:''}</tr>`;
     tb.innerHTML=top.length?top.map(tr).join(''):`<tr><td colspan="${COLS.length}" class="empty">${T.nothing}</td></tr>`;
     if(split){ $('#mt2').innerHTML=rest.map((a,i)=>tr(a,i+10)).join(''); $('#rank2').hidden=!rest.length;
       $('#mttop').innerHTML=total>10?`<a class="more" href="#rank2">${T.more} ↓</a>`:''; }
