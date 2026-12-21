@@ -2744,3 +2744,12 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   cards.forEach(c=>c.addEventListener('click',e=>{ e.preventDefault(); pick(c.dataset.t,false); try{ history.replaceState(null,'','#'+c.dataset.t) }catch(x){} c.scrollIntoView({block:'nearest',inline:'center'}) }));
   window.addEventListener('hashchange',()=>pick(location.hash.slice(1),true));
 })();
+/* live v1 (owner 2026-12-22): sparklines draw in once when they come into view; cheap (IntersectionObserver, ≤400 lines) */
+(function(){ if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const seen=new WeakSet();
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting) return; const svg=e.target; io.unobserve(svg);
+    svg.querySelectorAll('path.l').forEach(p=>{ try{ const n=Math.ceil(p.getTotalLength()); p.style.setProperty('--len',n); p.style.strokeDasharray=n; p.classList.add('lvd'); setTimeout(()=>{p.style.strokeDasharray='';p.classList.remove('lvd')},1300) }catch(x){} });
+    svg.querySelectorAll('path.a').forEach(p=>p.classList.add('lvd')) }),{rootMargin:'0px 0px -40px 0px'});
+  const scan=()=>{ let k=0; document.querySelectorAll('svg.spk').forEach(s=>{ if(k>400||seen.has(s)) return; seen.add(s); k++; io.observe(s) }) };
+  scan(); new MutationObserver(()=>{ clearTimeout(scan.t); scan.t=setTimeout(scan,250) }).observe(document.body,{childList:true,subtree:true});
+})();

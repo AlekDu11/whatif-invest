@@ -2215,3 +2215,33 @@ blockquote a[href^="https://t.me/Aleks1Du"] strong,blockquote a[href^="https://t
 .fngl .btn .ic{width:20px;height:20px}
 @media(max-width:640px){.fngnow{flex-direction:column;align-items:flex-start;gap:8px}.fngnb{align-items:flex-start}.fngt th,.fngt td{padding:9px 6px!important;font-size:12.5px}.fngt td b{font-size:13px}.fngzp{font-size:12.5px;white-space:normal}}
 @media (prefers-reduced-motion:reduce){#fngnd{animation:none}}
+/* ===== LIVE v1 (owner 2026-12-22: «застосувати живість до всього сайту + шрифти») ===== */
+/* typography: one scale for headings, readable body, numbers in Geologica with tabular figures */
+h1{letter-spacing:-.028em;line-height:1.12;font-weight:800}
+h2{letter-spacing:-.02em;line-height:1.2;font-weight:700}
+h3{letter-spacing:-.01em;line-height:1.3}
+.section>h2{margin:0 0 8px}
+.section>h2+p,.section>h2+.muted,.section>h2+p.muted{margin:0 0 14px;font-size:15.5px;line-height:1.55;color:color-mix(in srgb,var(--text) 62%,var(--muted))}
+.lead{line-height:1.55;color:color-mix(in srgb,var(--text) 72%,var(--muted))}
+.muted{color:color-mix(in srgb,var(--muted) 88%,var(--text))}
+.num,.v,b[data-p],[data-p] b{font-variant-numeric:tabular-nums}
+@media(min-width:900px){h1{font-size:clamp(30px,2.6vw,40px)}.section>h2{font-size:24px}}
+/* cards come alive on hover (pointer devices only) */
+@media(hover:hover){
+  a.card,.card a.hcard,.lcard,.mcoc,.vsc,.hli,.clrow{transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+  a.card:hover,.lcard:hover,.mcoc:hover,.clrow:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent,#2dd4a0) 55%,var(--line));box-shadow:0 10px 28px -14px color-mix(in srgb,var(--accent,#2dd4a0) 45%,transparent)}
+  .btn{transition:transform .15s ease,box-shadow .15s ease,background .15s ease}.btn:hover{transform:translateY(-1px)}
+}
+/* result numbers glow softly in their colour */
+.v.good,.v.bad,.dps b,.mcov,.vsr em,.fngnb b{text-shadow:0 0 22px color-mix(in srgb,currentColor 35%,transparent)}
+/* bars grow in once (any bar with an inline width) */
+.fnghb s,.lprog i,.mebar i,.hlsplit i,.hlrisk i,.depbar i,.bar i,.prog i,.mbar2 i,.share i,.dbar i,.rng i{transform-origin:left center;animation:lvgrow 1s cubic-bezier(.4,0,.2,1) both}
+@keyframes lvgrow{from{transform:scaleX(0)}}
+/* sparklines draw in when they scroll into view (app.js «live v1» adds .lvd) */
+svg.spk path.l.lvd{animation:lvdraw 1.1s cubic-bezier(.4,0,.2,1) both}
+svg.spk path.a.lvd{animation:lvfade 1.2s ease both}
+@keyframes lvdraw{from{stroke-dashoffset:var(--len,300)}}
+@keyframes lvfade{from{opacity:0}}
+/* live price change flash: a soft pill behind the number */
+.flash-up,.flash-dn{border-radius:6px}
+@media (prefers-reduced-motion:reduce){.fnghb s,.lprog i,.mebar i,.hlsplit i,.hlrisk i,.depbar i,.bar i,.prog i,.mbar2 i,.share i,.dbar i,.rng i,svg.spk path.lvd{animation:none!important}a.card:hover,.lcard:hover{transform:none}}
