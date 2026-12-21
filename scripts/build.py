@@ -2958,19 +2958,44 @@ def vs_slug(a, b):
     return f'compare/{a}-vs-{b}'
 
 
+def _vs_duel(lang, a, b):
+    """Head-to-head hero (owner 2026-12-22 «щоб кидалось в очі»): two big cards with live price + 24 h, a VS badge,
+    and the 5-year «$10 a day» result as two bars; the winner gets the accent."""
+    ra, rb = METRICS[a]['r5'], METRICS[b]['r5']
+    def card(i, r, win):
+        m = METRICS[i]
+        return (f'<a class="card vsc{" win" if win else ""}" href="{aurl(lang, i)}">{icon(A[i])}<b>{esc(nm(A[i], lang))}</b>'
+                f'<span class="vsp" data-p="{i}">{price(m["price"])}</span><span class="vsd {cls(m["chg"])}" data-c="{i}">{pct(m["chg"])}</span>'
+                + (f'<span class="vsr"><small>{esc(VSD.get(lang, VSD["en"]))}</small><em class="{cls(r)}">{pct(r)}</em></span>' if r is not None else '') + '</a>')
+    wa = ra is not None and rb is not None and ra >= rb
+    wb = ra is not None and rb is not None and rb > ra
+    bars = ''
+    if ra is not None and rb is not None:
+        mx = max(abs(ra), abs(rb)) or 1
+        bar = lambda i, r, w: (f'<div class="vsbar{" win" if w else ""}"><span>{esc(nm(A[i], lang))}</span><i><b style="width:{max(3, abs(r) / mx * 100):.1f}%"'
+                               f' class="{"neg" if r < 0 else ""}"></b></i><em class="{cls(r)}">{pct(r)}</em></div>')
+        bars = f'<div class="vsbars">{bar(a, ra, wa)}{bar(b, rb, wb)}</div>'
+    return f'<div class="vsduel">{card(a, ra, wa)}<span class="vsx">VS</span>{card(b, rb, wb)}</div>{bars}'
+
+
+VSD = dict(uk='$10 щодня, 5 років', ru='$10 в день, 5 лет', en='$10 a day, 5 years', es='$10 al día, 5 años', de='10 $ täglich, 5 Jahre', pl='10 $ dziennie, 5 lat')
+
+
 def vs_page(lang, a, b, ver):
     S, v = TR[lang], VS[lang]
     na, nb = nm(A[a], lang), nm(A[b], lang)
-    def cell(fn, i):
+    def cell(fn, i, o=None):
         x = fn(i)
-        return f'<td class="num {cls(x or 0) if isinstance(x, float) else ""}">{pct(x) if isinstance(x, float) else x}</td>'
+        y = fn(o) if o else None
+        win = isinstance(x, float) and isinstance(y, float) and x > y   # owner 2026-12-22: the better value of each row stands out
+        return f'<td class="num {cls(x or 0) if isinstance(x, float) else ""}{" vwin" if win else ""}">{pct(x) if isinstance(x, float) else x}</td>'
     rows = [(S['ui']['price'], lambda i: price(METRICS[i]['price'])), (S['ui']['chg'], lambda i: METRICS[i]['chg']),
             (v['row_mc'], lambda i: usd_h(_mc(i)) if _mc(i) else '—'),
             (v['row_y1'], lambda i: _pchg(i, 12)), (v['row_y3'], lambda i: _pchg(i, 36)), (v['row_y5'], lambda i: _pchg(i, 60)),
             (v['row_d1'], lambda i: METRICS[i]['r1']), (v['row_d3'], lambda i: METRICS[i]['r3']), (v['row_d5'], lambda i: METRICS[i]['r5']),
             (v['row_start'], lambda i: mlabel(A[i]['start'], lang))]
     th = f'<tr><th></th><th><a href="{aurl(lang, a)}">{icon(A[a])} {esc(na)}</a></th><th><a href="{aurl(lang, b)}">{icon(A[b])} {esc(nb)}</a></th></tr>'
-    tb = ''.join(f'<tr><td class="l">{esc(lab)}</td>{cell(fn, a)}{cell(fn, b)}</tr>' for lab, fn in rows)
+    tb = ''.join(f'<tr><td class="l">{esc(lab)}</td>{cell(fn, a, b if k else None)}{cell(fn, b, a if k else None)}</tr>' for k, (lab, fn) in enumerate(rows))
     ra, rb = METRICS[a]['r5'], METRICS[b]['r5']
     verdict = ''
     if ra is not None and rb is not None:
@@ -2983,7 +3008,7 @@ def vs_page(lang, a, b, ver):
     h1 = v['h1'].format(a=na, b=nb)
     d = v['d'].format(a=na, b=nb)
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / <a href="{url(lang, "compare")}">{esc(S["nav_cmp"])}</a> / {esc(na)} vs {esc(nb)}</nav>'
-            f'<h1>{esc(h1)}</h1><p class="muted">{esc(v["lead"].format(a=na, b=nb))}</p>{verdict}'
+            f'<h1>{esc(h1)}</h1><p class="muted">{esc(v["lead"].format(a=na, b=nb))}</p>{_vs_duel(lang, a, b)}{verdict}'
             f'<div class="tw"><table class="rt vst"><thead>{th}</thead><tbody>{tb}</tbody></table></div>'
             f'<p class="vsw"><span hidden><button class="star" data-s="{a}">☆</button><button class="star" data-s="{b}">☆</button></span>'
             f'<button type="button" class="btn ghost" onclick="this.parentNode.querySelectorAll(\'.star\').forEach(function(s){{if(!s.classList.contains(\'on\'))s.click()}});this.classList.add(\'on\');this.firstChild.textContent=\'★ \'"><span>☆ </span>{esc(v["both"])}</button></p>'

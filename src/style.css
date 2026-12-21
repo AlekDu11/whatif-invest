@@ -2155,3 +2155,22 @@ blockquote a[href^="https://t.me/Aleks1Du"] strong,blockquote a[href^="https://t
 #svg .cpulse{stroke:#fff}
 #svg .carea{pointer-events:none}#svg .cend{pointer-events:none}
 @media (prefers-reduced-motion:reduce){#svg .cpulse{animation:none}}
+/* VS page v2 (owner 2026-12-22 «кидається в очі») */
+.vsduel{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;margin:18px 0 12px}
+.vsc{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:18px 20px!important;text-decoration:none;color:var(--text);position:relative;overflow:hidden;transition:border-color .2s,transform .2s}
+.vsc:hover{transform:translateY(-2px);border-color:var(--accent,#2dd4a0)}
+.vsc .ic{width:44px!important;height:44px!important}.vsc>b{font-size:18px;margin-top:6px}
+.vsp{font:800 28px/1.1 var(--fn);letter-spacing:-.02em}.vsd{font-size:14px;font-weight:600}
+.vsr{display:flex;flex-direction:column;margin-top:10px;padding-top:10px;border-top:1px solid var(--line);width:100%}.vsr small{color:var(--muted);font-size:12px}.vsr em{font:800 22px var(--fn);font-style:normal}
+.vsc.win{border-color:color-mix(in srgb,var(--good,#22c55e) 60%,transparent);background:radial-gradient(120% 90% at 100% 0,color-mix(in srgb,var(--good,#22c55e) 14%,transparent),transparent 60%),var(--card)}
+.vsc.win::after{content:"🏆";position:absolute;top:14px;right:16px;font-size:22px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
+.vsx{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 17px var(--fn);color:#05241a;background:linear-gradient(135deg,var(--accent,#2dd4a0),#60a5fa);box-shadow:0 0 0 6px color-mix(in srgb,var(--accent,#2dd4a0) 15%,transparent),0 8px 24px rgba(0,0,0,.35)}
+.vsbars{display:grid;gap:8px;margin:4px 0 14px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.vsbar{display:grid;grid-template-columns:140px 1fr 80px;align-items:center;gap:12px;font-size:14px}.vsbar>span{color:var(--muted);font-weight:600}.vsbar.win>span{color:var(--text)}
+.vsbar i{height:12px;border-radius:6px;background:var(--line2,rgba(127,127,127,.15));overflow:hidden}.vsbar i b{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#60a5fa,#818cf8);animation:vsgrow 1s cubic-bezier(.4,0,.2,1) both}
+.vsbar.win i b{background:linear-gradient(90deg,var(--accent,#2dd4a0),#22c55e);box-shadow:0 0 12px color-mix(in srgb,var(--good,#22c55e) 50%,transparent)}.vsbar i b.neg{background:linear-gradient(90deg,#f87171,#ef4444)}
+.vsbar em{font:800 16px var(--fn);font-style:normal;text-align:right}
+@keyframes vsgrow{from{width:0}}
+.vst td.vwin{font-weight:800;position:relative}.vst td.vwin::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--good,#22c55e);margin-right:8px;vertical-align:middle;box-shadow:0 0 8px var(--good,#22c55e)}
+@media(max-width:640px){.vsduel{gap:6px}.vsc{padding:12px!important}.vsc .ic{width:34px!important;height:34px!important}.vsc>b{font-size:14px}.vsp{font-size:18px}.vsr em{font-size:17px}.vsx{width:36px;height:36px;font-size:12px;box-shadow:0 0 0 4px color-mix(in srgb,var(--accent,#2dd4a0) 15%,transparent)}.vsc.win::after{font-size:16px;top:10px;right:10px}.vsbar{grid-template-columns:80px 1fr 62px;gap:8px;font-size:12.5px}}
+@media (prefers-reduced-motion:reduce){.vsbar i b{animation:none}}
