@@ -3072,6 +3072,11 @@ def _mco_viz(lang, a, b, pa, pif):
             f'<div class="mcoends"><span><small>{esc(t[2])}</small><b data-p="{a}">{price(pa)}</b></span><span class="r"><small>{esc(t[3])}</small><b class="good" data-mcot>{price(pif)}</b></span></div></div></div>')
 
 
+def _thn(x, lang):
+    """«122,517,265» → «122 517 265» in languages that group thousands with a space."""
+    return x.replace(',', '\u00a0') if lang in ('uk', 'ru', 'pl', 'fr', 'cs', 'sv', 'fi') and '.' not in x else x
+
+
 def mco_box(lang, a, b):
     """result card; live: app.js recalculates price_if = live price of B × supply B ÷ supply A."""
     M = MCO[lang]
@@ -3081,7 +3086,7 @@ def mco_box(lang, a, b):
     rows = ''.join(f'<tr><td class="l">{esc(lab)}</td><td class="num">{x}</td><td class="num">{y}</td></tr>' for lab, x, y in (
         (M['price'], f'<b data-p="{a}">{price(pa)}</b>', f'<b data-p="{b}">{price(METRICS[b]["price"])}</b>'),
         (M['mc'], usd_h(_mc(a)), usd_h(_mc(b))),
-        (M['sup'], _num(sa, 0), _num(sb, 0))))
+        (M['sup'], _thn(_num(sa, 0), lang), _thn(_num(sb, 0), lang))))
     th = f'<tr><th></th><th><a href="{aurl(lang, a)}">{icon(A[a])} {esc(nm(A[a], lang))}</a></th><th><a href="{aurl(lang, b)}">{icon(A[b])} {esc(nm(A[b], lang))}</a></th></tr>'
     peak = (f'<div class="mcopk"><small class="muted">{esc(M["peak"].format(b=nm(A[b], lang)))}</small><b>{price(pk / sa)}</b>'
             f'<span class="good">×{_num(pk / sa / pa, 1)}</span></div>') if pk and pk > _mc(b) * 1.01 else ''

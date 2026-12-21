@@ -2194,3 +2194,10 @@ blockquote a[href^="https://t.me/Aleks1Du"] strong,blockquote a[href^="https://t
 .mcoends{display:flex;justify-content:space-between}.mcoends span{display:flex;flex-direction:column}.mcoends .r{text-align:right}.mcoends small{color:var(--muted);font-size:12px}.mcoends b{font:800 20px var(--fn)}
 @media(max-width:700px){.mcoviz{grid-template-columns:1fr}.mcobr{min-height:130px}.mcogrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px}.mcoc{padding:12px!important}.mcocv strong{font-size:16px}}
 @media (prefers-reduced-motion:reduce){.mcobc,.mcotrack i{animation:none}.mcotrack::after{animation:none}}
+/* table heads with asset names (mco box, vs table): icon + name in one line, readable, no underline (owner 2026-12-22) */
+.mcobox .rt thead th,.vst thead th{padding:14px 12px;vertical-align:middle}
+.mcobox .rt thead th a,.vst thead th a{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:700;color:var(--text);text-decoration:none!important;white-space:nowrap}
+.mcobox .rt thead th a:hover,.vst thead th a:hover{color:var(--accent,#2dd4a0)}
+.mcobox .rt thead th a .ic,.vst thead th a .ic{width:26px!important;height:26px!important;flex:none}
+.mcobox .rt td.num,.vst td.num{font-size:15px}
+@media(max-width:640px){.mcobox .rt thead th a,.vst thead th a{font-size:13px;gap:6px}.mcobox .rt thead th a .ic,.vst thead th a .ic{width:20px!important;height:20px!important}}
