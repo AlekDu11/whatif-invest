@@ -1128,7 +1128,7 @@ def _shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
     S = TR[lang]
     canon = SITE + url(lang, p)
     alts = ''.join(f'<link rel="alternate" hreflang="{TR[lg]["loc"]}" href="{SITE + url(lg, p)}">' for lg in ORDER if has_page(lg, p) and (p not in A or index_ok(p, lg)))
-    if p not in A or index_ok(p, 'en'):   # x-default only to an indexable English page
+    if has_page('en', p) and (p not in A or index_ok(p, 'en')):   # x-default only to an existing, indexable English page (Ahrefs 2026-12-21: uk-only news pointed x-default at a 302)
         alts += f'<link rel="alternate" hreflang="x-default" href="{SITE + url("en", p)}">'
     # SEO (2026-11-23): BreadcrumbList from the page's own visible crumbs (Google shows the path instead of the raw URL)
     _cm = _re.search(r'<nav class="crumbs">(.*?)</nav>', body, _re.S)
