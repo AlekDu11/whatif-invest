@@ -3263,6 +3263,29 @@ def fng_chart(lang):
             f'<text x="44" y="{y2 - 6}" font-size="11" fill="currentColor" fill-opacity=".55">0–100</text>{bars}</svg>')
 
 
+def _fng_after(lang, F, labs, cols, z0, st):
+    """Owner 2026-12-22: what Bitcoin did 30/90/365 days after days in each zone (fng_stats; strings after_* existed but the block
+    was not on the page). Today's zone is highlighted; history, not a forecast."""
+    z = fng_stats().get('z') or []
+    if not z or not st:
+        return ''
+    def c(r):
+        if not r:
+            return '<td class="num">—</td>'
+        avg, up, n = r
+        return f'<td class="num"><b class="{cls(avg)}">{pct(avg)}</b><small title="{esc(F["c_pos"])}">↑ {up * 100:.0f}%</small></td>'
+    rows = ''.join(f'<tr class="{"on" if k == z0 else ""}"><td class="l"><span class="fngzp" style="--c:{cols[k]}">{esc(labs[k])}</span></td>'
+                   f'<td class="num hide-sm">{_thn(_num(z[k]["n"], 0), lang)}</td>{c(z[k][30])}{c(z[k][90])}{c(z[k][365])}</tr>' for k in range(5))
+    r = z[z0][365]
+    today = ''
+    if r:
+        today = (f'<div class="fngnow" style="--c:{cols[z0]}"><div class="fngnb"><b>{r[1] * 100:.0f}%</b><small>{esc(F["c_pos"])}</small></div>'
+                 f'<p>{esc(F["today_line"].format(z=labs[z0], p=f"{r[1] * 100:.0f}%", r=pct(r[0])))}</p></div>')
+    th = f'<tr><th class="l">{esc(F["c_zone"])}</th><th class="hide-sm">{esc(F["c_days"])}</th><th>{esc(F["c_30"])}</th><th>{esc(F["c_90"])}</th><th>{esc(F["c_365"])}</th></tr>'
+    return (f'<section class="section fngaft"><h2>{esc(F["after_h"])}</h2><p class="muted">{esc(F["after_lead"].format(s=st[:4]))}</p>{today}'
+            f'<div class="tw card"><table class="rt fngt"><thead>{th}</thead><tbody>{rows}</tbody></table></div><p class="muted small">{esc(F["after_note"])}</p></section>')
+
+
 def fng_page(lang, ver):
     F, w = FNGP[lang], TR[lang]['w']
     labs = w['fng_l'].split('|')
@@ -3312,12 +3335,13 @@ def fng_page(lang, ver):
                  f'<p class="muted small">{esc(F["chart_note"])}</p></section>')
     txt = ''.join(f'<section class="section"><h2>{esc(F[h])}</h2><p>{esc(F[t])}</p></section>'
                   for h, t in (('what_h', 'what_p'), ('how_h', 'how_p'), ('read_h', 'read_p'), ('dca_h', 'dca_p')))
-    links = (f'<p class="fngl"><a class="btn" href="{aurl(lang, "btc")}">₿ Bitcoin →</a> <a class="btn" href="{url(lang, "ath")}">🏆 ATH →</a> '
-             f'<a class="btn" href="{url(lang, "compare")}">{esc(TR[lang]["nav_cmp"])} →</a></p>')
+    links = (f'<p class="fngl"><a class="btn ghost" href="{aurl(lang, "btc")}">{icon(A["btc"])} Bitcoin</a> <a class="btn ghost" href="{url(lang, "ath")}">ATH</a> '
+             f'<a class="btn ghost" href="{url(lang, "compare")}">{esc(TR[lang]["nav_cmp"])}</a></p>')
+    after = _fng_after(lang, F, labs, cols, z0, st) if F.get('after_h') else ''
     faq = ''.join(f'<details class="card faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in F['faq'])
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in F['faq']]}
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(F["h1"])}</nav><h1>{esc(F["h1"])}</h1><p class="lead">{esc(F["lead"])}</p>'
-            f'{hero}{chart}{links}{txt}<section class="section"><h2>{esc(F["faq_h"])}</h2>{faq}</section><p class="muted small">{esc(F["src"])}</p>')
+            f'{hero}{after}{chart}{links}{txt}<section class="section"><h2>{esc(F["faq_h"])}</h2>{faq}</section><p class="muted small">{esc(F["src"])}</p>')
     return shell(lang, 'fear-and-greed', F['title'], F['d'], body, {}, ver, [ld])
 
 
