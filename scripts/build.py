@@ -2220,7 +2220,7 @@ def home(lang, ver):
 def compare(lang, ver):
     S = TR[lang]
     sel = [i for i in ('btc', 'nvda', 'gold', 'spy', 'eth') if i in A]
-    pairs = ''.join(f'<a class="chip" href="{url(lang, vs_slug(x, y))}">{esc(nm(A[x], lang))} vs {esc(nm(A[y], lang))}</a>' for x, y in VS_OK)
+    pairs = ''.join(f'<a class="chip" href="{url(lang, vs_slug(x, y))}">{esc(_sn(x, lang))} vs {esc(_sn(y, lang))}</a>' for x, y in VS_OK)
     body = (f'<h1>{S["cmp_h1"]}</h1><p class="lead">{S["cmp_lead"]}</p>{calc_block(lang)}'
             f'<section class="section"><h2>{esc(VS[lang]["more"])}</h2><div class="chips">{pairs}</div></section>')
     return shell(lang, 'compare', S['cmp_title'], S['cmp_desc'], body, dict(sel=sel, since=i2ym(END_I - 60)), ver)
@@ -2946,6 +2946,14 @@ def _pchg(aid, months):
     return p[-1] / p[-1 - months] - 1 if len(p) > months and p[-1 - months] else None
 
 
+def _sn(i, lang):
+    """Short display name for chips (owner 2026-12-22 polish): «Coca-Cola Company (The)» → «Coca-Cola», «Alphabet Inc. (Class A)» → «Alphabet»."""
+    n = nm(A[i], lang)
+    n = _re.sub(r'\s*\((The|Class [A-C]|MicroStrategy)\)', '', n)
+    n = _re.sub(r',?\s+(Inc\.?|Corporation|Corp\.?|Company|Co\.|plc|N\.V\.|S\.A\.|AG)$', '', n.strip())
+    return n.strip() or nm(A[i], lang)
+
+
 def vs_slug(a, b):
     return f'compare/{a}-vs-{b}'
 
@@ -2968,7 +2976,7 @@ def vs_page(lang, a, b, ver):
     if ra is not None and rb is not None:
         w, l = (a, b) if ra >= rb else (b, a)
         verdict = '<p class="lead">' + esc(v['verdict'].format(w=nm(A[w], lang), l=nm(A[l], lang), wr=pct(METRICS[w]['r5']), lr=pct(METRICS[l]['r5']))) + '</p>'
-    chip = lambda x, y: f'<a class="chip" href="{url(lang, vs_slug(x, y))}">{esc(nm(A[x], lang))} vs {esc(nm(A[y], lang))}</a>'
+    chip = lambda x, y: f'<a class="chip" href="{url(lang, vs_slug(x, y))}">{esc(_sn(x, lang))} vs {esc(_sn(y, lang))}</a>'
     near = [p_ for p_ in VS_OK if p_ != (a, b) and ({p_[0], p_[1]} & {a, b})][:8]
     far = [p_ for p_ in VS_OK if not ({p_[0], p_[1]} & {a, b})][:6]
     more = ''.join(chip(x, y) for x, y in near + far)
@@ -2977,8 +2985,9 @@ def vs_page(lang, a, b, ver):
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / <a href="{url(lang, "compare")}">{esc(S["nav_cmp"])}</a> / {esc(na)} vs {esc(nb)}</nav>'
             f'<h1>{esc(h1)}</h1><p class="muted">{esc(v["lead"].format(a=na, b=nb))}</p>{verdict}'
             f'<div class="tw"><table class="rt vst"><thead>{th}</thead><tbody>{tb}</tbody></table></div>'
-            f'<p><button class="star big" data-s="{a}">☆</button> <button class="star big" data-s="{b}">☆</button> <span class="muted">{esc(v["both"])}</span></p>'
-            f'<section class="section"><h2>🧮 {esc(v["tool"])}</h2>{calc_block(lang)}</section>'
+            f'<p class="vsw"><span hidden><button class="star" data-s="{a}">☆</button><button class="star" data-s="{b}">☆</button></span>'
+            f'<button type="button" class="btn ghost" onclick="this.parentNode.querySelectorAll(\'.star\').forEach(function(s){{if(!s.classList.contains(\'on\'))s.click()}});this.classList.add(\'on\');this.firstChild.textContent=\'★ \'"><span>☆ </span>{esc(v["both"])}</button></p>'
+            f'<section class="section"><h2>{esc(v["tool"])}</h2>{calc_block(lang)}</section>'
             f'<section class="section"><h2>{esc(v["more"])}</h2><div class="chips">{more}</div></section>')
     since = i2ym(max(ym2i(A[a]['start']), ym2i(A[b]['start']), END_I - 60))
     return noidx(shell(lang, vs_slug(a, b), f'{h1} | {BRAND}', d, body, dict(sel=[a, b], since=since), ver))   # index slim-down 2026-12-08
