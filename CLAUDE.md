@@ -70,7 +70,7 @@ AI CONNECTOR (owner «так» 2026-12-19: «і на сайті, і заявки
 
 ## FOCUS FROM 2026-12-21 (owner: «зробити з сайту потужний, максимально зручний, якісний і зрозумілий, як у найсучасніших професійних сайтів»)
 1. SITE QUALITY FIRST: every page, button, text, window and heading polished; merge sections that belong together, hide or remove what is not needed (each hide/remove = owner's «так» per item — SEO foundation rule 4 still applies: URLs stay, removed sections keep working pages/redirects). Reference for tidiness: liquidhunt.com (calm, one accent per screen, no clutter). Process: audit (Lighthouse + phone/desktop screenshots + section list) → owner's list + Claude's list → decisions → page-by-page polish (home, asset page, article, news, tools).
-2. Content tasks keep running as they are (news, articles, analyses); stock analyses to be sped up ×3 once the owner's limit resets (owner 2026-12-21, «завтра ввечері»).
+2. Content tasks keep running as they are (news, articles, analyses); stock analyses sped up ×3 on 2026-12-21 16:07 Kyiv (owner: «роби прискорення в 3 рази») — stock task hourly at :13, 2 per run (~48/day) + crypto every 3 h (~16/day) ≈ 64 new pages/day, within rule 4.
 3. Google Ads = seed for the owner's Ukrainian Telegram channel (author channel): ad → hook article/fact/analysis → subscribe; target 1–3 UAH per subscriber that stays; the same materials also show the site's features (all world stocks, largest companies, top growth, DCA) and the newsletter.
 
 ## WAITING FOR THE NEXT DEPLOY (owner 2026-12-19: «запам'ятай, коли зберемось більше — так і зробимо»)
