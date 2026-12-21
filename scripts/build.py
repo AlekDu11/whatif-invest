@@ -852,7 +852,7 @@ _G = {
 def nl_block(lang, src=''):
     """Weekly e-mail report signup (api/subscribe.js)."""
     t = NL[lang]
-    return (f'<section class="card nlbox"><div><b>{esc(t["h"])}</b><p>{esc(t["d"])}</p></div>'
+    return (f'<section class="card nlbox"><div><b>{esc(_noemo(t["h"]))}</b><p>{esc(t["d"])}</p></div>'
             f'<form class="nlf" data-ok="{esc(t["ok"])}" data-err="{esc(t["err"])}" data-src="{esc(src)}"><input type="email" required maxlength="120" placeholder="{esc(t["ph"])}" aria-label="{esc(t["ph"])}">'
             f'<input type="text" name="hp" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true"><button class="btn" type="submit">{esc(t["btn"])}</button></form>'
             f'<p class="muted nln">{esc(t["note"])}</p></section>')
@@ -1601,7 +1601,7 @@ def taxes_hub(lang, ver):
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(t["h1"])}</nav><h1>{esc(t["h1"])}</h1><p class="lead">{esc(t["hub_lead"])}</p>'
             f'<section class="section"><div class="tw"><table class="mt taxhub"><thead><tr><th class="l">{esc(t["country"])}</th><th class="num">{esc(t["crypto"])}</th><th class="num">{esc(t["stock"])}</th>'
             f'<th class="num">{esc(t["free"])}</th><th></th></tr></thead><tbody>{rows}</tbody></table></div></section><p class="muted">{esc(t["note"])}</p>'
-            f'{calc_groups(lang, "taxes")}{track_cta(lang)}')
+            f'{nl_block(lang, "taxes")}{track_cta(lang)}{calc_groups(lang, "taxes")}')
     return shell(lang, 'taxes', t['hub_t'].format(y=UPDATED[:4]) + ' | ' + BRAND, t['hub_d'], body, {}, ver)
 
 
@@ -1630,8 +1630,8 @@ def taxes_page(lang, cc, ver):
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / <a href="{url(lang, "taxes")}">{esc(t["h1"])}</a> / {esc(nm)}</nav>'
             f'<h1>{c["flag"]} {esc(t["h"].format(c=nm))}</h1><p class="lead">{esc(t["lead"].format(c=nm))}</p>{st}{calc}<div class="taxgrid">{block("crypto")}{block("stock")}</div>'
             f'<section class="section card"><h2>{esc(t["deadline"])}</h2><p>{esc(L(c.get("deadline")))}</p></section>'
-            f'<section class="section card"><h2>{esc(t["src"])}</h2><ul>{src}</ul><p class="muted">{esc(t["checked"])}: {dmy}</p></section>'
-            + (f'<p>{esc(t["other"])}: {others}</p>' if others else '') + f'<p class="muted">{esc(t["note"])}</p>{calc_groups(lang, "taxes")}{track_cta(lang)}')
+            f'<details class="section srcs"><summary>{esc(t["src"])} <span class="muted">({len(c.get("src", []))})</span></summary><ul class="srcl">{src}</ul></details><p class="muted" style="font-size:13px">{esc(t["checked"])}: {dmy}</p>'
+            + (f'<p>{esc(t["other"])}: {others}</p>' if others else '') + f'<p class="muted">{esc(t["note"])}</p>{nl_block(lang, "taxes")}{track_cta(lang)}{calc_groups(lang, "taxes")}')
     css = ('<style>.taxst{border:1px solid #f5a52466;background:#f5a5240f;border-radius:12px;padding:10px 14px}.tcg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}'
            '.tcg label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted)}.tcg input,.tcg select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text)}'
            '.tco{margin-top:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}.tco div{border:1px solid var(--line);border-radius:12px;padding:10px 12px}.tco small{display:block;color:var(--muted)}'
@@ -4974,7 +4974,9 @@ TCTA = {'uk': ('Веди всі свої вкладення в одному мі
 
 def track_cta(lang):
     """Personal cabinet invite under the calculator (owner 2026-12-21: «мотивувати людей заводити лічні кабінети»)."""
-    t = TCTA.get(lang, TCTA['en'])
+    if lang not in TCTA:   # no English box on a Polish/German page (owner 2026-12-22): only where the text is written
+        return ''
+    t = TCTA[lang]
     chips = ''.join(f'<span>{esc(c)}</span>' for c in t[2])
     return (f'<section class="section tcta"><div class="tcta-t"><h2>{esc(t[0])}</h2><p>{esc(t[1])}</p><div class="tcta-c">{chips}</div></div>'
             f'<div class="tcta-b"><a class="btn" href="{url(lang, "me")}">{esc(t[3])}</a>'
@@ -4987,7 +4989,24 @@ CALC_GROUPS = [('save', ('compound-interest', 'millionaire', 'habits', 'dividend
                ('mkt', ('compare', 'average-price', 'ath', 'converter', 'widgets'))]
 CALC_GH = {'uk': {'save': 'Скільки я накопичу?', 'uah': 'Куди покласти гривні?', 'mkt': 'Акції та крипта', 'h': 'Усі калькулятори', 'here': 'ти тут'},
            'ru': {'save': 'Сколько я накоплю?', 'uah': 'Куда положить гривны?', 'mkt': 'Акции и крипта', 'h': 'Все калькуляторы', 'here': 'ты здесь'},
-           'en': {'save': 'How much will I save?', 'uah': 'Where to keep cash?', 'mkt': 'Stocks and crypto', 'h': 'All calculators', 'here': 'you are here'}}
+           'en': {'save': 'How much will I save?', 'uah': 'Where to keep cash?' if False else 'Bonds, deposits and taxes', 'mkt': 'Stocks and crypto', 'h': 'All calculators', 'here': 'you are here'},
+           'es': {'save': '¿Cuánto ahorraré?', 'uah': 'Impuestos y bonos', 'mkt': 'Acciones y cripto', 'h': 'Todas las calculadoras', 'here': ''},
+           'pt': {'save': 'Quanto vou juntar?', 'uah': 'Impostos e bónus', 'mkt': 'Ações e cripto', 'h': 'Todas as calculadoras', 'here': ''},
+           'de': {'save': 'Wie viel spare ich an?', 'uah': 'Steuern und Boni', 'mkt': 'Aktien und Krypto', 'h': 'Alle Rechner', 'here': ''},
+           'fr': {'save': 'Combien vais-je épargner ?', 'uah': 'Impôts et bonus', 'mkt': 'Actions et crypto', 'h': 'Tous les calculateurs', 'here': ''},
+           'it': {'save': 'Quanto metterò da parte?', 'uah': 'Tasse e bonus', 'mkt': 'Azioni e cripto', 'h': 'Tutti i calcolatori', 'here': ''},
+           'pl': {'save': 'Ile odłożę?', 'uah': 'Podatki i bonusy', 'mkt': 'Akcje i krypto', 'h': 'Wszystkie kalkulatory', 'here': ''},
+           'tr': {'save': 'Ne kadar biriktiririm?', 'uah': 'Vergiler ve bonuslar', 'mkt': 'Hisseler ve kripto', 'h': 'Tüm hesaplayıcılar', 'here': ''},
+           'nl': {'save': 'Hoeveel spaar ik?', 'uah': 'Belastingen en bonussen', 'mkt': 'Aandelen en crypto', 'h': 'Alle rekenhulpen', 'here': ''},
+           'id': {'save': 'Berapa yang akan saya kumpulkan?', 'uah': 'Pajak dan bonus', 'mkt': 'Saham dan kripto', 'h': 'Semua kalkulator', 'here': ''},
+           'vi': {'save': 'Tôi sẽ tích lũy được bao nhiêu?', 'uah': 'Thuế và tiền thưởng', 'mkt': 'Cổ phiếu và tiền mã hóa', 'h': 'Tất cả công cụ tính', 'here': ''},
+           'th': {'save': 'ฉันจะเก็บเงินได้เท่าไร', 'uah': 'ภาษีและโบนัส', 'mkt': 'หุ้นและคริปโต', 'h': 'เครื่องคำนวณทั้งหมด', 'here': ''},
+           'hi': {'save': 'मैं कितना बचाऊँगा?', 'uah': 'टैक्स और बोनस', 'mkt': 'शेयर और क्रिप्टो', 'h': 'सभी कैलकुलेटर', 'here': ''},
+           'ja': {'save': 'いくら貯まる?', 'uah': '税金とボーナス', 'mkt': '株と暗号資産', 'h': 'すべての計算ツール', 'here': ''},
+           'ko': {'save': '얼마나 모을 수 있을까?', 'uah': '세금과 보너스', 'mkt': '주식과 암호화폐', 'h': '모든 계산기', 'here': ''},
+           'zh': {'save': '我能攒多少?', 'uah': '税务与奖励', 'mkt': '股票与加密货币', 'h': '全部计算器', 'here': ''},
+           'ar': {'save': 'كم سأدّخر؟', 'uah': 'الضرائب والمكافآت', 'mkt': 'الأسهم والعملات المشفرة', 'h': 'كل الحاسبات', 'here': ''},
+           'fil': {'save': 'Magkano ang maiipon ko?', 'uah': 'Buwis at bonus', 'mkt': 'Stocks at crypto', 'h': 'Lahat ng calculator', 'here': ''}}
 
 
 def calc_groups(lang, cur=None, h2=True, extra=''):
