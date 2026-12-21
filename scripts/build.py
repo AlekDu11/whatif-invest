@@ -5260,6 +5260,10 @@ def _track_block(lang, ids):
             f'{gfav(lang)}</section>')
 
 
+NEWS_HERO = {'uk': ('Новини ринків: лише гарячі й корисні теми',
+                     'Крипта, акції й золото, розкладені по темах. Тільки те, що рухає ціни і що варто знати сьогодні, з цифрами та джерелами.')}
+
+
 def news_page(lang, ver):
     n = NW[lang]
     tl = news_tl(lang)
@@ -5267,7 +5271,8 @@ def news_page(lang, ver):
     # owner 2026-11-23: 10 news a page with a numbered pager (like the stock tables); other outlets' headlines removed
     own = news_items(lang)[:150]
     own_html = (f'<section class="section"><h2>{esc(n["own"])}</h2><div class="card nlist own" data-per="10">' + ''.join(news_row(lang, k, m, tl, True) for k, m in own) + '</div></section>') if own else ''
-    body = (f'<h1>{esc(n["n_h1"])}</h1><p class="lead">{esc(n["n_d"])}</p><div class="seg nchips" id="ntags">{chips}</div>{own_html}{track_block(lang, [])}'
+    h1, lead = NEWS_HERO.get(lang, (n['n_h1'], n['n_d']))   # owner 2026-12-21: own visible H1/lead; <title> and meta description stay as before
+    body = (f'<h1>{esc(h1)}</h1><p class="lead">{esc(lead)}</p><div class="seg nchips" id="ntags">{chips}</div>{own_html}{track_block(lang, [])}'
             f'{poly_block(lang)}')
     cfg = dict(news=dict(tags=tl))
     return shell(lang, 'news', f'{n["n_h1"]} | {BRAND}', n['n_d'], body, cfg, ver)

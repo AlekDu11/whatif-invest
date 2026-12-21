@@ -1758,3 +1758,4 @@ table.mt a.calc{color:var(--muted);font-size:13px;text-decoration:none}table.mt 
 .trk .trow>.ic,.trk .trow>.icon,.trk .trow>img,.trk .trow>span:first-child:not(.trbtn){display:none!important}
 .trk .trow>a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:640px){.trk .trow{padding:8px 10px;gap:8px}.trk .trbtn .btn{padding:0 10px;font-size:12.5px}.trk .trkb .btn{flex:1 1 auto;justify-content:center}}
+.nchips{flex-wrap:wrap;height:auto!important}@media(max-width:640px){.nchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}}
