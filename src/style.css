@@ -1947,3 +1947,11 @@ a.thm.acctb{position:relative}
 @media(max-width:900px){.cgcols{grid-template-columns:1fr}}
 .icpage:not(.icp2) .icard .ir{border:0!important;padding:0!important;margin:0!important}
 @media(max-width:900px){.cgrp .clrow span{display:none}.cgrp .clrow{padding:10px 12px}.cgrp .clrow i{width:24px;height:24px}.cgcols{gap:14px}}
+/* OVDP brokers v2 (owner 2026-12-21) */
+.obn2{display:flex!important;align-items:center;gap:12px}.obn2 .bkic{width:32px;height:32px;flex:none}.obn2>span{display:flex;flex-direction:column;gap:2px}
+.obt td{vertical-align:middle}.obfee{font-weight:600}
+.obsc{display:inline-block;min-width:40px;padding:4px 8px;border-radius:8px;font-weight:800;text-align:center}
+.obsc.hi{background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent)}.obsc.md{background:color-mix(in srgb,#f5b730 16%,transparent);color:#f5b730}.obsc.lo{background:color-mix(in srgb,var(--muted) 16%,transparent);color:var(--muted)}
+.obn.obn2{flex-direction:row!important}
+.inz h2{display:flex;align-items:center;gap:10px}.inz h2 .bkic{width:30px;height:30px;border-radius:8px}
+.inz h2 .bkic{border-radius:9px}

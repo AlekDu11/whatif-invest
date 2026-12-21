@@ -1382,6 +1382,15 @@ _EMO_HEAD = _re.compile(r'(<h[23][^>]*>|<span>)\s*(?:[\U0001F000-\U0001FAFF\u260
 _HCARD = _re.compile(r'<a class="card hcard" href="([^"]+)"><span>[^<]*</span><b>([^<]*)</b>(?:<small>[^<]*</small>)?</a>')
 
 
+def _hcards_to_list(lang, html):
+    """Emoji link cards → the tidy two-column list with one-line descriptions (owner 2026-12-21); links stay the same."""
+    d = CALC_DESC.get(lang, {})
+    key = lambda h: max((k for k in d if h.split('#')[0].rstrip('/').endswith('/' + k)), key=len, default=None)
+    rows = ''.join(f'<a class="clrow" href="{h}"><b>{lb}</b>{f"<span>{esc(d[key(h)])}</span>" if key(h) else (f"<span>{sm}</span>" if sm else "")}<i>→</i></a>'
+                   for h, lb, sm in _re.findall(r'<a class="card hcard" href="([^"]+)"><span>[^<]*</span><b>([^<]*)</b>(?:<small>([^<]*)</small>)?</a>', html))
+    return f'<section class="section"><div class="clist">{rows}</div></section>' if rows else html
+
+
 def _calc_shell(t, cards, left, right, links, lang=None, cur=None):
     """Calculator pages v2 (owner 2026-12-21): no emoji in panel headings, related tools as the same tidy list as the invest calculator."""
     left, right = _EMO_HEAD.sub(r'\1', left), _EMO_HEAD.sub(r'\1', right)
@@ -1529,7 +1538,7 @@ def _ob_rank():
 def inzhur_card(lang, src):
     h, d, b = INZ[lang][:3]
     how = INZ[lang][3] if len(INZ[lang]) > 3 else ''   # owner 2026-11-25: link to the step-by-step article about the gift certificates
-    return (f'<section class="section card inz"><h2>{esc(h)}</h2><p>{esc(d)}</p>'
+    return (f'<section class="section card inz"><h2><img class="bkic" src="/assets/banks/inzhur.png" alt="" width="28" height="28" loading="lazy">{esc(_noemo(h))}</h2><p>{esc(d)}</p>'
             f'<a class="btn ghost" href="/go/inzhur?from={src}&l={lang}" target="_blank" rel="sponsored noopener">{esc(b)} ↗</a>'
             + (f' <a class="btn ghost" href="{url(lang, "blog")}inzhur-gift-certificates/">{esc(how)} →</a>' if how else '') + '</section>')
 
@@ -1738,12 +1747,12 @@ def ovdp_brokers_page(lang, ver):
     rows = ''
     for k, b in enumerate(_ob_rank(), 1):
         L = b[lang]
-        rows += (f'<tr><td class="l n">{k}</td><td class="l"><a class="obn" href="{url(lang, "ovdp/brokers/" + b["id"])}"><b>{esc(b["name"])}</b><small>{esc(t["kinds"][b["kind"]])} · {esc(L["short"])}</small></a></td>'
-                 f'<td class="l">{esc(L["fee"])}</td><td>{_ccy_badges(b["ccy"])}</td><td class="num hide-sm">{"≈" + str(b["issues"]) if b["issues"] else "—"}</td>'
-                 f'<td class="num"><span class="obsc">{b["score"]:.1f}</span></td><td class="hide-sm"><a class="calc" href="{url(lang, "ovdp/brokers/" + b["id"])}">{esc(t["more"])} →</a></td></tr>')
+        rows += (f'<tr><td class="l n">{k}</td><td class="l"><a class="obn obn2" href="{url(lang, "ovdp/brokers/" + b["id"])}">{bank_ic(b["name"])}<span><b>{esc(b["name"])}</b><small>{esc(t["kinds"][b["kind"]])} · {esc(L["short"])}</small></span></a></td>'
+                 f'<td class="l obfee">{esc(L["fee"])}</td><td>{_ccy_badges(b["ccy"])}</td><td class="num hide-sm">{"≈" + str(b["issues"]) if b["issues"] else "—"}</td>'
+                 f'<td class="num"><span class="obsc {"hi" if b["score"] >= 8.5 else "md" if b["score"] >= 7.5 else "lo"}">{b["score"]:.1f}</span></td><td class="hide-sm"><a class="calc" href="{url(lang, "ovdp/brokers/" + b["id"])}">{esc(t["more"])} →</a></td></tr>')
     th = ''.join(f'<th class="{c}">{esc(h)}</th>' for h, c in zip(t['th'], ['l n', 'l', 'l', '', 'hide-sm', '', 'hide-sm']))
     kt = '<blockquote class="kt"><b>' + esc(t['kt']) + '</b><ul>' + ''.join(f'<li>{esc(x)}</li>' for x in t['kts']) + '</ul></blockquote>'
-    port = (f'<section class="section"><div class="hgrid"><a class="card hcard" href="{url(lang, "ovdp")}"><span>🧮</span><b>{esc(t["calc"])}</b></a>'
+    port = (f'<section class="section obport"><div class="hgrid"><a class="card hcard" href="{url(lang, "ovdp")}"><span>🧮</span><b>{esc(t["calc"])}</b></a>'
             f'<a class="card hcard" href="{url(lang, "deposits-ukraine")}"><span>💰</span><b>{esc(DEP[lang]["nav"])}</b></a>'
             f'<a class="card hcard" href="{url(lang, "me")}#bonds"><span>🏛️</span><b>{esc(t["port"])}</b><small>{esc(t["port_d"])}</small></a>'
             f'<a class="card hcard" href="{url(lang, "buy-stocks-ukraine")}"><span>🇺🇦</span><b>{esc(BUYG[lang]["nav"])}</b></a>'
@@ -1751,7 +1760,7 @@ def ovdp_brokers_page(lang, ver):
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / <a href="{url(lang, "ovdp")}">{esc(OV[lang]["nav"])}</a> / {esc(t["nav"])}</nav>'
             f'<h1>{esc(t["h1"].format(n=n))}</h1><p class="lead">{esc(t["lead"])}</p>{kt}'
             f'<section class="section"><div class="tw"><table class="mt obt"><thead><tr>{th}</tr></thead><tbody>{rows}</tbody></table></div></section>'
-            f'<section class="section card"><h2>{esc(t["how"])}</h2><p>{esc(t["howt"])}</p></section>{port}{inzhur_card(lang, "ovdp-brokers")}'
+            f'<section class="section card"><h2>{esc(t["how"])}</h2><p>{esc(t["howt"])}</p></section>{track_cta(lang)}{_hcards_to_list(lang, port)}{inzhur_card(lang, "ovdp-brokers")}'
             f'{_ua_faq_html(t["faq"])}{_ua_src(lang, t["src"], UA_SRC)}')
     il = {"@context": "https://schema.org", "@type": "ItemList", "name": t['h1'].format(n=n),
           "itemListElement": [{"@type": "ListItem", "position": k, "name": b['name'], "url": SITE + url(lang, 'ovdp/brokers/' + b['id'])} for k, b in enumerate(_ob_rank(), 1)]}
@@ -1772,7 +1781,7 @@ def ovdp_broker_page(lang, b, ver):
     vs = ''.join(f'<tr><td class="l"><a href="{url(lang, "ovdp/brokers/" + x["id"])}">{esc(x["name"])}</a></td><td class="l">{esc(x[lang]["fee"])}</td><td>{_ccy_badges(x["ccy"])}</td><td class="num"><span class="obsc">{x["score"]:.1f}</span></td></tr>' for x in others)
     faq = [(t['b_h1'].format(name=nm_) + '?', ' '.join(s.format(name=nm_) for s in steps)), (t['tiles'][0] + ' — ' + nm_ + '?', L['fee'] + '. ' + L['short'])]
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / <a href="{url(lang, "ovdp/brokers")}">{esc(t["nav"])}</a> / {esc(nm_)}</nav>'
-            f'<h1>{esc(t["b_h1"].format(name=nm_))}</h1><p class="lead">{esc(L["short"])} {esc(L["who"])}</p>{tl}'
+            f'<h1>{esc(t["b_h1"].format(name=nm_))}</h1><p class="lead">{esc(L["short"].rstrip(".") + ".")} {esc(L["who"])}</p>{tl}'
             f'<section class="section card"><h2>{esc(t["steps"])}</h2>{st}<div class="obcta"><a class="btn" href="{url(lang, "me")}?bb={b["id"]}#bonds">🏛️ {esc(t["port"])}</a>'
             + (f'<a class="btn ghost" href="/go/{OB_GO[b["id"]][0]}?from=ovdp-{b["id"]}&l={lang}" target="_blank" rel="sponsored noopener">{esc(OB_GO[b["id"]][1][lang])} ↗</a>' if b['id'] in OB_GO else f'<a class="btn ghost" href="{esc(b["site"])}" target="_blank" rel="nofollow noopener">{esc(t["site"].format(name=nm_))} ↗</a>') + '</div></section>'
             f'<section class="section"><div class="obpc"><div class="card"><h2>👍 {esc(t["pros"])}</h2>{li(L["pros"], "good")}</div><div class="card"><h2>⚠️ {esc(t["cons"])}</h2>{li(L["cons"], "")}</div></div>'
@@ -4893,7 +4902,8 @@ CALC_DESC = {'uk': {'compound-interest': 'Скільки виросте сума
                      'average-price': 'Середня ціна, якщо купував частинами', 'ath': 'Наскільки монета зараз нижче свого рекорду',
                      'converter': 'Перевести крипту, акції чи золото в гривні й долари', 'taxes': 'Скільки податку з крипти й акцій у твоїй країні',
                      'widgets': 'Живі ціни й калькулятор для свого сайту', 'bonuses': 'Чесні бонуси банків і бірж за реєстрацію',
-                     'ovdp/brokers': 'Порівняння банків і брокерів: комісії, валюти, випуски', 'me': 'Записуй свої ОВДП і депозити, бач дохід і дати виплат'},
+                     'ovdp/brokers': 'Порівняння банків і брокерів: комісії, валюти, випуски', 'me': 'Записуй свої ОВДП і депозити, бач дохід і дати виплат',
+                     'buy-stocks-ukraine': 'Як українцю купити акції США і світу: крок за кроком'},
              'ru': {'compound-interest': 'Сколько вырастет сумма с пополнениями, налогом и инфляцией', 'compare': 'Сколько бы у тебя было, если бы регулярно покупал акции, крипту или золото',
                     'deposits-ukraine': 'Лучшие ставки банков и чистый доход после налога', 'ovdp': 'Сколько заработаешь на ОВГЗ в гривне, долларах или евро',
                     'millionaire': 'Сколько откладывать в месяц, чтобы собрать миллион', 'habits': 'Сколько собрал бы без трат на кофе или сигареты',
