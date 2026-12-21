@@ -1597,10 +1597,11 @@ def taxes_hub(lang, ver):
     rows = ''.join(f'<tr><td class="l"><a href="{url(lang, "taxes/" + cc)}">{c["flag"]} {esc(L(c["name"]))}</a></td>'
                    f'<td class="num">{_tax_rate(c["crypto"], lang)}</td><td class="num">{_tax_rate(c["stock"], lang)}</td>'
                    f'<td class="num">{_tax_free(c["crypto"], t)}</td><td><a href="{url(lang, "taxes/" + cc)}">{esc(t["open"])} →</a></td></tr>'
-                   for cc, c in sorted(TAXD.items(), key=lambda kv: L(kv[1]['name'])) if lang in c['langs'])
-    body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(t["h1"])}</nav><h1>🧾 {esc(t["h1"])}</h1><p class="lead">{esc(t["hub_lead"])}</p>'
-            f'<section class="section"><div class="tw"><table class="mt"><thead><tr><th class="l">{esc(t["country"])}</th><th class="num">{esc(t["crypto"])}</th><th class="num">{esc(t["stock"])}</th>'
-            f'<th class="num">{esc(t["free"])}</th><th></th></tr></thead><tbody>{rows}</tbody></table></div></section><p class="muted">{esc(t["note"])}</p>')
+                   for cc, c in sorted(TAXD.items(), key=lambda kv: (kv[0] != {'uk': 'ua', 'ru': 'ua', 'pl': 'pl', 'de': 'de', 'es': 'es', 'en': 'us'}.get(lang), L(kv[1]['name']))) if lang in c['langs'])   # the visitor's country first
+    body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(t["h1"])}</nav><h1>{esc(t["h1"])}</h1><p class="lead">{esc(t["hub_lead"])}</p>'
+            f'<section class="section"><div class="tw"><table class="mt taxhub"><thead><tr><th class="l">{esc(t["country"])}</th><th class="num">{esc(t["crypto"])}</th><th class="num">{esc(t["stock"])}</th>'
+            f'<th class="num">{esc(t["free"])}</th><th></th></tr></thead><tbody>{rows}</tbody></table></div></section><p class="muted">{esc(t["note"])}</p>'
+            f'{calc_groups(lang, "taxes")}{track_cta(lang)}')
     return shell(lang, 'taxes', t['hub_t'].format(y=UPDATED[:4]) + ' | ' + BRAND, t['hub_d'], body, {}, ver)
 
 
@@ -1609,11 +1610,11 @@ def taxes_page(lang, cc, ver):
     t, c = TAX[lang], TAXD[cc]
     L = lambda d: (d or {}).get(lang) or (d or {}).get('en') or ''
     nm = L(c['name'])
-    st = f'<p class="taxst">⚠️ {esc(L(c["status"]))}</p>' if c.get('status') else ''
+    st = f'<p class="taxst"><b>{esc({"uk": "Важливо", "ru": "Важно"}.get(lang, "Important"))}.</b> {esc(L(c["status"]))}</p>' if c.get('status') else ''
     R = {k: {x: c[k].get(x) for x in ('rate', 'rate_user', 'hold_free_m', 'allow', 'allow_kind')} for k in ('crypto', 'stock')}
     S = {k: t[k] for k in ('profit', 'tax', 'net', 'loss', 'freeby', 'under', 'deduct')}
     calc = (f'<section class="section card taxcalc" id="taxcalc" data-r="{esc(json.dumps(R))}" data-s="{esc(json.dumps(S, ensure_ascii=False))}" data-cur="{esc(c["cur"])}">'
-            f'<h2>🧮 {esc(t["calc"])}</h2><div class="tcg"><label>{esc(t["kind"])}<select id="tck"><option value="crypto">{esc(t["crypto"])}</option><option value="stock">{esc(t["stock"])}</option></select></label>'
+            f'<h2>{esc(t["calc"])}</h2><div class="tcg"><label>{esc(t["kind"])}<select id="tck"><option value="crypto">{esc(t["crypto"])}</option><option value="stock">{esc(t["stock"])}</option></select></label>'
             f'<label>{esc(t["buy"])}, {esc(c["cur"])}<input id="tcb" type="number" min="0" step="any" value="1000" inputmode="decimal"></label>'
             f'<label>{esc(t["sell"])}, {esc(c["cur"])}<input id="tcs" type="number" min="0" step="any" value="1500" inputmode="decimal"></label>'
             f'<label>{esc(t["held"])}<input id="tcm" type="number" min="0" step="1" value="6" inputmode="numeric"></label>'
@@ -1621,16 +1622,16 @@ def taxes_page(lang, cc, ver):
             f'<div class="tco" id="tco" aria-live="polite"></div></section>')
     def block(k):
         r = c[k]
-        return (f'<section class="section card"><h2>{"🪙" if k == "crypto" else "📈"} {esc(t[k])}: {_tax_rate(r, lang)}</h2>'
+        return (f'<section class="section card"><h2>{esc(t[k])}: {_tax_rate(r, lang)}</h2>'
                 f'<ul>{"".join(f"<li>{esc(p)}</li>" for p in L(r.get("points")) or [])}</ul></section>')
     src = ''.join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(x)}</a></li>' for x, u in c.get('src', []))
     others = ' · '.join(f'<a href="{url(lang, "taxes/" + k)}">{v["flag"]} {esc(L(v["name"]))}</a>' for k, v in TAXD.items() if k != cc and lang in v['langs'])
     dmy = '.'.join(reversed(c['checked'].split('-')))
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / <a href="{url(lang, "taxes")}">{esc(t["h1"])}</a> / {esc(nm)}</nav>'
-            f'<h1>{c["flag"]} {esc(t["h"].format(c=nm))}</h1><p class="lead">{esc(t["lead"].format(c=nm))}</p>{st}{calc}{block("crypto")}{block("stock")}'
-            f'<section class="section card"><h2>📅 {esc(t["deadline"])}</h2><p>{esc(L(c.get("deadline")))}</p></section>'
+            f'<h1>{c["flag"]} {esc(t["h"].format(c=nm))}</h1><p class="lead">{esc(t["lead"].format(c=nm))}</p>{st}{calc}<div class="taxgrid">{block("crypto")}{block("stock")}</div>'
+            f'<section class="section card"><h2>{esc(t["deadline"])}</h2><p>{esc(L(c.get("deadline")))}</p></section>'
             f'<section class="section card"><h2>{esc(t["src"])}</h2><ul>{src}</ul><p class="muted">{esc(t["checked"])}: {dmy}</p></section>'
-            + (f'<p>{esc(t["other"])}: {others}</p>' if others else '') + f'<p class="muted">{esc(t["note"])}</p>')
+            + (f'<p>{esc(t["other"])}: {others}</p>' if others else '') + f'<p class="muted">{esc(t["note"])}</p>{calc_groups(lang, "taxes")}{track_cta(lang)}')
     css = ('<style>.taxst{border:1px solid #f5a52466;background:#f5a5240f;border-radius:12px;padding:10px 14px}.tcg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}'
            '.tcg label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted)}.tcg input,.tcg select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text)}'
            '.tco{margin-top:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}.tco div{border:1px solid var(--line);border-radius:12px;padding:10px 12px}.tco small{display:block;color:var(--muted)}'
@@ -5295,6 +5296,7 @@ def ath_page(lang, ver):
             f'<div class="tw"><table class="mt"><thead><tr><th style="text-align:left">{u["name"]}</th><th>{u["price"]}</th><th class="hide-sm">{t["a_ath"]}</th><th class="hide-sm">{t["a_date"]}</th><th>{t["a_from"]}</th></tr></thead>'
             f'<tbody>{nrows}</tbody></table></div></section>') if nrows else hist
     body = f'<h1>{esc(ah1)}</h1><p class="lead">{esc(ad)}</p>{lead}<section class="section" id="athx">{bar}{table}<div id="athp"></div></section>{hist}{poly_block(lang)}'
+    body += calc_groups(lang, 'ath') + track_cta(lang)   # owner 2026-12-21: same bottom as every calculator
     return shell(lang, 'ath', f'{ah1} | {BRAND}', ad[:158], body, {}, ver)
 
 

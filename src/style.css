@@ -2024,3 +2024,11 @@ body:has(#wl) .tcta{margin-top:22px}
 @media(max-width:760px){.invh1 .btn{width:100%}}
 .asset .ic img[src^="/assets/invlogos/tk-"]{object-fit:contain}
 .ic.inmono{color:#fff;font-weight:800;letter-spacing:.02em;box-shadow:inset 0 0 0 2px rgba(255,255,255,.18)}
+.taxst b{color:#f5a524}.taxcalc h2,.section.card h2{margin-top:0}
+/* taxes v2 (owner 2026-12-21) */
+.taxgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.taxgrid .section{margin:0!important}
+body:has(.taxcalc) main .section.card{margin-top:16px;padding:18px 20px}
+body:has(.taxcalc) main .section.card h2{font-size:18px;margin-bottom:8px}
+.taxcalc{border-color:color-mix(in srgb,var(--accent) 24%,var(--line))!important}
+.taxhub td.l a{text-decoration:none;font-weight:700;color:var(--text)}.taxhub td a{text-decoration:none}.taxhub tr:hover td.l a{color:var(--accent)}
+@media(max-width:760px){.taxgrid{grid-template-columns:1fr}}
