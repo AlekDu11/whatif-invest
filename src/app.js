@@ -238,11 +238,16 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
         return `<tr><td class="a" style="--c:${r.c}"><i></i><a href="${url(r.a.i)}" style="text-decoration:none">${esc(nm(r.a))}</a>${late}</td><td class="hide-sm">${fmtUsd(r.inv)}</td><td>${fmtUsd(r.val)}</td><td class="${cls(p)}">${fmtUsd(p)}<br><span style="font-size:11px">${fmtPct(r.val/r.inv-1)}</span></td><td class="hide-sm">${(+r.units.toPrecision(5)).toLocaleString(T.intl||'en-US')} ${esc(u)}</td><td>${buyBtn(r.a)}</td></tr>` }).join('');
     $('#shareText').textContent=fmt(T.share,{asset:nm(best.a),amt,per:mode==='lump'?'':T['per_'+freq],since:mlabel(i2ym(best.from)),val:fmtUsd(best.val),pct:fmtPct(best.val/best.inv-1)});
     chart(res);
+    // first view: the three result numbers count up once (owner 2026-12-22 «живіше»)
+    if(!render._cu&&!matchMedia('(prefers-reduced-motion: reduce)').matches){ render._cu=1;
+      const vals=[(full[0]||best).inv,best.val,res.length>1?worst.val:null];
+      $$('#hero .v').forEach((el,k)=>{ const to=vals[k]; if(to==null||!isFinite(to)) return; const t0=performance.now(), fin=el.textContent;
+        const st=t=>{ const q=Math.min(1,(t-t0)/900), e=1-Math.pow(1-q,3); el.textContent=q<1?fmtUsd(to*e):fin; if(q<1) requestAnimationFrame(st) }; requestAnimationFrame(st) }) }
   }
   function niceStep(x){const p=10**Math.floor(Math.log10(x)),n=x/p;return (n<1.5?1:n<3?2:n<7?5:10)*p}
   function shortUsd(v){return v>=1e6?'$'+(+(v/1e6).toFixed(1))+'M':v>=1e3?'$'+(+(v/1e3).toFixed(1))+'k':'$'+Math.round(v)}
   function chart(res){
-    const narrow=($('#chart').clientWidth||1000)<600, W=narrow?420:1000,H=narrow?320:400,L=narrow?46:60,R=10,Tp=12,B=28;
+    const narrow=($('#chart').clientWidth||1000)<600, W=narrow?420:1000,H=narrow?320:400,L=narrow?46:60,R=narrow?54:92,Tp=12,B=28;
     const x0=Math.min(...res.map(r=>r.from)), x1=ym2i(END);
     const all=res.flatMap(r=>r.pts.flatMap(p=>[p.val,p.inv]));
     const maxV=Math.max(...all)*1.05, minV=logScale?Math.max(1,Math.min(...all.filter(v=>v>0))):0;
@@ -256,13 +261,31 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
     for(let i=x0;i<=x1;i++) if(i%12===0&&Math.floor(i/12)%every===0) g+=`<text x="${fx(i)}" y="${H-8}" fill="#9aa1ad" font-size="11.5" text-anchor="middle">${Math.floor(i/12)}</text>`;
     const ref=res.reduce((a,b)=>a.pts.length>=b.pts.length?a:b);
     g+=`<path d="${ref.pts.map((p,k)=>(k?'L':'M')+fx(p.i).toFixed(1)+' '+fy(p.inv).toFixed(1)).join('')}" fill="none" stroke="#9aa1ad" stroke-width="1.4" stroke-dasharray="5 5"/>`;
-    res.slice().reverse().forEach(r=>{g+=`<path d="${r.pts.map((p,k)=>(k?'L':'M')+fx(p.i).toFixed(1)+' '+fy(p.val).toFixed(1)).join('')}" fill="none" stroke="${r.c}" stroke-width="2.2" stroke-linejoin="round"/>`});
-    g+=`<line id="hl" x1="0" x2="0" y1="${Tp}" y2="${H-B}" stroke="var(--muted,#c4c9d2)" style="display:none"/>`;
-    $('#chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" id="svg">${g}<rect x="${L}" y="${Tp}" width="${W-L-R}" height="${H-Tp-B}" fill="transparent" id="hit"/></svg>`;
-    const svg=$('#svg'),tip=$('#tip'),hl=$('#hl'),hit=$('#hit');
+    // owner 2026-12-22 «живіше»: soft gradient under each line, glow on the leader, lines draw in, live end labels, hover dots
+    const lead=res.reduce((a,b)=>((a.pts[a.pts.length-1]||{}).val||0)>=((b.pts[b.pts.length-1]||{}).val||0)?a:b);
+    let defs='<filter id="cglow" x="-5%" y="-20%" width="110%" height="140%"><feGaussianBlur stdDeviation="4"/></filter>';
+    const yb=fy(logScale?minV:0);
+    res.slice().reverse().forEach((r,k)=>{ const d=r.pts.map((p,j)=>(j?'L':'M')+fx(p.i).toFixed(1)+' '+fy(p.val).toFixed(1)).join(''), gid='cg'+k, top=r===lead?.24:0;
+      defs+=`<linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${r.c}" stop-opacity="${top}"/><stop offset="1" stop-color="${r.c}" stop-opacity="0"/></linearGradient>`;
+      if(top&&r.pts.length>1) g+=`<path class="carea" d="${d}L${fx(r.pts[r.pts.length-1].i).toFixed(1)} ${yb.toFixed(1)}L${fx(r.pts[0].i).toFixed(1)} ${yb.toFixed(1)}Z" fill="url(#${gid})"/>`;
+      if(r===lead) g+=`<path class="cline" d="${d}" fill="none" stroke="${r.c}" stroke-width="6" stroke-opacity=".35" filter="url(#cglow)"/>`;
+      g+=`<path class="cline" d="${d}" fill="none" stroke="${r.c}" stroke-width="${r===lead?2.8:2}" stroke-linejoin="round" stroke-linecap="round"/>` });
+    // end labels: dot + value pill at the right edge, nudged apart
+    const ends=res.map(r=>{ const p=r.pts[r.pts.length-1]; return p?{r,x:fx(p.i),y:fy(p.val),v:p.val}:null }).filter(Boolean).sort((a,b)=>a.y-b.y);
+    ends.forEach((e,k)=>{ e.ly=e.y; if(k){ const pv=ends[k-1].ly; const gp=narrow?22:19; if(e.ly<pv+gp) e.ly=pv+gp } });
+    const over=ends.length?ends[ends.length-1].ly-(H-B-6):0; if(over>0) ends.forEach(e=>e.ly-=over);
+    ends.forEach(e=>{ const ly=e.ly, lw=narrow?48:78;
+      g+=`<circle cx="${e.x}" cy="${e.y}" r="${e.r===lead?5:3.5}" fill="${e.r.c}" class="${e.r===lead?'cpulse':''}"/>`
+        +`<g class="cend"><rect x="${e.x+8}" y="${ly-9}" width="${lw}" height="18" rx="9" fill="${e.r.c}" fill-opacity=".16" stroke="${e.r.c}" stroke-opacity=".5"/>`
+        +`<text x="${e.x+8+lw/2}" y="${ly+4}" fill="${e.r.c}" font-size="${narrow?10.5:12}" font-weight="700" text-anchor="middle" font-family="Geologica, sans-serif">${shortUsd(e.v)}</text></g>` });
+    g+=`<line id="hl" x1="0" x2="0" y1="${Tp}" y2="${H-B}" stroke="var(--muted,#c4c9d2)" stroke-dasharray="3 3" style="display:none"/><g id="hdots"></g>`;
+    $('#chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" id="svg" class="cdraw"><defs>${defs}</defs>${g}<rect x="${L}" y="${Tp}" width="${W-L-R}" height="${H-Tp-B}" fill="transparent" id="hit"/></svg>`;
+    try{ if(!chart._drawn){ chart._drawn=1; $$('#svg .cline').forEach(p=>{ const n=p.getTotalLength(); p.style.strokeDasharray=n; p.style.strokeDashoffset=n; p.getBoundingClientRect(); p.style.transition='stroke-dashoffset 1.1s cubic-bezier(.4,0,.2,1)'; p.style.strokeDashoffset=0; setTimeout(()=>{p.style.strokeDasharray='';p.style.transition=''},1200) }) } }catch(e){}
+    const svg=$('#svg'),tip=$('#tip'),hl=$('#hl'),hit=$('#hit'),hd=$('#hdots');
     const move=ev=>{ const rect=svg.getBoundingClientRect(), px=(ev.touches?ev.touches[0].clientX:ev.clientX)-rect.left;
       let i=Math.round(x0+(px*W/rect.width-L)/(W-L-R)*(x1-x0)); i=Math.max(x0,Math.min(x1,i));
       hl.setAttribute('x1',fx(i));hl.setAttribute('x2',fx(i));hl.style.display='';
+      hd.innerHTML=res.map(r=>{const p=r.pts.find(q=>q.i===i);return p?`<circle cx="${fx(i)}" cy="${fy(p.val)}" r="4.5" fill="${r.c}" stroke="var(--card,#111)" stroke-width="2"/>`:''}).join('');
       const rows=res.map(r=>{const p=r.pts.find(q=>q.i===i);return p?{c:r.c,n:nm(r.a),v:p.val}:null}).filter(Boolean).sort((a,b)=>b.v-a.v);
       const ip=ref.pts.find(q=>q.i===i);
       tip.innerHTML=`<div class="d">${mlabel(i2ym(i))}</div>`+rows.map(r=>`<div class="row"><span><span style="color:${r.c}">●</span> ${esc(r.n)}</span><b>${fmtUsd(r.v)}</b></div>`).join('')+(ip?`<div class="row muted" style="margin-top:4px"><span>${T.investedLine}</span><span>${fmtUsd(ip.inv)}</span></div>`:'');
@@ -270,7 +293,7 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
       let left=rect.left-cw.left+px+14; if(left+200>cw.width) left=rect.left-cw.left+px-210;
       tip.style.left=left+'px'; tip.style.top=(rect.top-cw.top+16)+'px' };
     hit.addEventListener('mousemove',move); hit.addEventListener('touchmove',move,{passive:true});
-    hit.addEventListener('mouseleave',()=>{tip.style.display='none';hl.style.display='none'});
+    hit.addEventListener('mouseleave',()=>{tip.style.display='none';hl.style.display='none';hd.innerHTML=''});
   }
   assignColors(); chips(); render();
 })();
