@@ -2126,3 +2126,18 @@ details.mfilt>p{padding:0 14px 12px 44px;margin:0!important;-webkit-line-clamp:u
 .js-ltab .lrn:not(.on){display:none}
 @media(max-width:900px){.lfolds{display:flex;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding:2px 16px}.lfolds::-webkit-scrollbar{display:none}.lfold{flex:none;padding:10px 12px!important}.lfold .lfi{width:34px;height:34px}.lfold b{font-size:14px!important;white-space:nowrap}}
 @media(max-width:700px){.lsteps.lgrid{grid-template-columns:1fr}.lgrid .lcard{padding:14px}.lrn h2{font-size:19px}}
+/* LARGEST COMPANIES v2 (owner 2026-12-22 polish) */
+.lcx{font-size:15px;line-height:1.65;color:var(--muted);max-width:980px;margin:6px 0 4px}
+.lcctry{margin-top:4px!important}.lcctry .lcx2{display:none}.lcctry.all .lcx2{display:inline-flex}
+.lcmore{cursor:pointer;font-weight:700;color:var(--accent,#2dd4a0)!important;border-style:dashed!important}
+.lcchips+.section,.lcctry+.section{margin-top:18px}
+.lct td.n{white-space:nowrap}
+@media(max-width:640px){.lcctry{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.lcctry::-webkit-scrollbar{display:none}.lcctry .chip,.lcctry>b{flex:none}.lcctry .lcx2{display:inline-flex}.lcctry .lcmore{display:none}
+  .lct td,.lct th{padding-left:8px!important;padding-right:8px!important}.lct .asset .nm{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}}
+@media(max-width:640px){.lct{width:100%}.lct td.n,.lct th.n{width:40px;padding-right:0!important;font-size:12px}.lct .rk{display:block;font-size:10px;line-height:1}
+  .lct .asset{gap:8px}.lct .asset .nm{max-width:118px}.lct td:nth-child(3),.lct th:nth-child(3){font-size:13px}}
+@media(max-width:640px){.lct th{white-space:normal;font-size:11.5px}.lct td.n,.lct th.n{width:30px;max-width:30px;padding-left:10px!important}.lct .asset .nm{max-width:104px}.lct td{padding-top:10px!important;padding-bottom:10px!important}}
+@media(max-width:640px){.lct .asset .nm{max-width:92px}.lct .asset .ic,.lct .asset img{width:26px;height:26px}.lct th{font-size:11px;padding-left:6px!important;padding-right:6px!important}.lct td{padding-left:6px!important;padding-right:6px!important}.lct td.n,.lct th.n{padding-left:10px!important}}
+@media(max-width:640px){.lct{table-layout:fixed}.lct th{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lct th .ar{display:none}
+  .lct th:nth-child(3){width:86px}.lct th:nth-child(5){width:68px}.lct td:nth-child(2){overflow:hidden}.lct .asset .nm{max-width:none;text-overflow:ellipsis;overflow:hidden}}
+@media(max-width:640px){.lct td:nth-child(5),.lct th:nth-child(5){padding-right:12px!important}}

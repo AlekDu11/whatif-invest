@@ -3,8 +3,8 @@
 # Keys: n (companies), tot (total value), a1 v1 sh (leader, its value and share), a2 v2 a3 v3,
 # sec ns ssh (biggest sector, companies in it, its share), bu bc bd dc (best / weakest 12-month change in the top 20).
 LCX = {
-    'uk': ('Компаній у рейтингу: {n}, разом вони коштують {tot}.', 'Найбільша — {a1}: {v1}, це {sh} від загальної вартості. Далі йдуть {a2} ({v2}) і {a3} ({v3}).',
-           'Найбільший сектор — «{sec}»: {ssh} вартості, компаній у ньому — {ns}.', 'За 12 місяців серед топ-20 найбільше зросла {bu} ({bc}), найгірший результат у {bd} ({dc}).'),
+    'uk': ('Компаній у рейтингу: {n}, разом вони коштують {tot}.', 'Найбільша компанія {a1}: {v1}, це {sh} від загальної вартості. Далі йдуть {a2} ({v2}) і {a3} ({v3}).',
+           'Найбільший сектор «{sec}»: {ssh} вартості, у ньому {ns} компаній.', 'За 12 місяців серед топ-20 найбільше зросла {bu} ({bc}), найгірший результат у {bd} ({dc}).'),
     'en': ('Together, the {n} companies in this ranking are worth {tot}.', 'The largest is {a1} at {v1}, {sh} of the total, ahead of {a2} ({v2}) and {a3} ({v3}).',
            'The biggest sector is {sec}: {ns} companies and {ssh} of the value.', 'Over 12 months, the best performer in the top 20 was {bu} ({bc}) and the weakest was {bd} ({dc}).'),
     'es': ('En conjunto, las {n} empresas de este ranking valen {tot}.', 'La mayor es {a1}, con {v1} ({sh} del total), por delante de {a2} ({v2}) y {a3} ({v3}).',

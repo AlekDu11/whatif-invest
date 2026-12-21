@@ -3540,13 +3540,13 @@ def lc_page(lang, tab='mcap', mkt=None, ver=None, pg=1):
         extra = f'<td class="num hide-sm">{usd_h(v["mcap"])}</td>' if tab != 'mcap' else ''
         rows += (f'<tr><td class="l n">{arr}{k + 1}</td><td class="l"><a class="asset" href="{aurl(lang, i)}">{icon(a)}<span><span class="nm">{esc(nm(a, lang))}</span>'
                  f'<span class="tk">{esc(a["tk"])}</span></span></a></td><td class="num"><b>{val(v)}</b></td>{extra}'
-                 f'<td class="num" data-p="{i}">{price(m["price"])}</td><td class="num {cls(m["chg"])}" data-c="{i}">{pct(m["chg"])}</td>'
+                 f'<td class="num hide-sm" data-p="{i}">{price(m["price"])}</td><td class="num {cls(m["chg"])}" data-c="{i}">{pct(m["chg"])}</td>'
                  f'<td class="num hide-sm {cls(yc)}">{pct(yc)}</td><td class="hide-sm">{spark(m["spark"])}</td>'
                  f'<td class="l hide-sm">{flag(v["mkt"])}{esc(cname(v["mkt"]))}</td></tr>')
     lab = t['t_' + tab]
     th = (f'<tr><th class="l n">{esc(t["rank"])}</th><th class="l">{esc(t["name"])}</th><th>{esc(lab)}</th>'
           + (f'<th class="hide-sm">{esc(t["t_mcap"])}</th>' if tab != 'mcap' else '')
-          + f'<th>{esc(t["price"])}</th><th>{esc(t["day"])}</th><th class="hide-sm">{esc(t["year"])}</th><th class="hide-sm"></th><th class="l hide-sm">{esc(t["ctry"])}</th></tr>')
+          + f'<th class="hide-sm">{esc(t["price"])}</th><th>{esc(t["day"])}</th><th class="hide-sm">{esc(t["year"])}</th><th class="hide-sm"></th><th class="l hide-sm">{esc(t["ctry"])}</th></tr>')
     base = 'largest-companies'
     if mkt is None:
         h1 = t['h_' + tab]
@@ -3558,6 +3558,11 @@ def lc_page(lang, tab='mcap', mkt=None, ver=None, pg=1):
     tabs = ''.join(f'<a class="chip{" on" if k == tab and mkt is None else ""}" href="{url(lang, base + ("/" + s if s else ""))}">{esc(t["t_" + k])}</a>' for k, s in LC_TABS)
     mk = sorted({v['mkt'] for i, v in u.items() if i != '__meta__'}, key=lambda m: (MKT_LANG.get(m) != lang, -len(lc_ids('mcap', m))))
     ctry = ''.join(f'<a class="chip{" on" if m == mkt else ""}" href="{url(lang, base + "/" + lc_slug(m))}">{flag(m)}{esc(cname(m))}</a>' for m in mk if len(lc_ids('mcap', m)) >= 5)
+    _cc = [m for m in mk if len(lc_ids('mcap', m)) >= 5]
+    if len(_cc) > 12:   # owner 2026-12-22 polish: 49 country chips filled 5 rows — first 10, the rest behind «+N»
+        _ch = lambda m: f'<a class="chip{" on" if m == mkt else ""}" href="{url(lang, base + "/" + lc_slug(m))}">{flag(m)}{esc(cname(m))}</a>'
+        _vis = _cc[:10] + ([mkt] if mkt in _cc[10:] else [])
+        ctry = ''.join(_ch(m) for m in _vis) + f'<button type="button" class="chip lcmore" onclick="this.parentNode.classList.add(\'all\');this.remove()">+{len(_cc) - len(_vis)}</button>' + ''.join(_ch(m).replace('class="chip', 'class="chip lcx2', 1) for m in _cc[10:] if m not in _vis)
     top = ids[:3]
     desc = (t['lead'] + ' ' + ', '.join(f'{nm(A[i], lang)}' for i in top)).strip()[:300]
     ttl = f'{h1} ({UPDATED[:4]})'
@@ -3567,7 +3572,7 @@ def lc_page(lang, tab='mcap', mkt=None, ver=None, pg=1):
         ttl = LC_CT[lang][0].format(c=cn, y=UPDATED[:4])
         desc = LC_CT[lang][1].format(c=cn, n=total, top=('、' if lang in ('ja', 'zh') else ', ').join(nm(A[i], lang) for i in top))[:300]
     body = (f'<h1>{esc(h1)}</h1><p class="lead">{esc(t["lead"])}</p>{lc_summary(lang, ids) if pg == 1 and tab == "mcap" else ""}'
-            f'<div class="cchips lcchips"><b>{esc(t["by"])}:</b>{tabs}</div><div class="cchips lcchips"><b>{esc(t["ctry_h"])}:</b>{ctry}</div>'
+            f'<div class="cchips lcchips lctabs"><b>{esc(t["by"])}:</b>{tabs}</div><div class="cchips lcchips lcctry"><b>{esc(t["ctry_h"])}:</b>{ctry}</div>'
             f'<section class="section"><div class="tw"><table class="mt lct"><thead>{th}</thead><tbody>{rows}</tbody></table></div>{pager(lang, path, pg, np_, total)}</section>'
             f'<p class="note">{esc(t["note"])} {UPDATED[:10]}</p>')
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": h1,
@@ -3589,7 +3594,7 @@ def lc_summary(lang, ids):
         if sc:
             n_, v_ = sec.get(sc, (0, 0))
             sec[sc] = (n_ + 1, v_ + u[i]['mcap'])
-    out = [tpl[0].format(n=_num(len(ids), 0), tot=usd_h(tot)),
+    out = [tpl[0].format(n=(_num(len(ids), 0).replace(',', '\u00a0') if lang in ('uk', 'ru', 'pl', 'fr', 'de', 'es') else _num(len(ids), 0)), tot=usd_h(tot)),
            tpl[1].format(a1=esc(nm(A[ids[0]], lang)), v1=usd_h(u[ids[0]]['mcap']), sh=pctu(u[ids[0]]['mcap'] / tot),
                          a2=esc(nm(A[ids[1]], lang)), v2=usd_h(u[ids[1]]['mcap']), a3=esc(nm(A[ids[2]], lang)), v3=usd_h(u[ids[2]]['mcap']))]
     if sec:
