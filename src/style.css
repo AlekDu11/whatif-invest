@@ -1741,3 +1741,20 @@ table.mt a.calc{color:var(--muted);font-size:13px;text-decoration:none}table.mt 
 @media(max-width:1100px){.ahead2{grid-template-columns:1fr auto!important;grid-template-areas:"id id" "pr rg"!important}}
 @media(max-width:700px){.ahead2{grid-template-columns:1fr!important;grid-template-areas:"id" "pr" "rg"!important}.ahid>.ic{width:40px!important;height:40px!important;flex:0 0 40px}.ahead2 .price{grid-template-columns:1fr auto}.ahead2 #buyslot{grid-column:2;grid-row:1/3}}
 @media(max-width:700px){.ahead2 .price{grid-template-columns:1fr!important}.ahead2 #buyslot{grid-column:1!important;grid-row:3!important;margin-top:10px}}
+/* article / news bottom (owner 2026-12-21) */
+.art .readt{font-size:13px;margin:4px 0 14px}
+.art .edline{font-size:12.5px;margin:28px 0 0;padding-top:14px;border-top:1px solid var(--line2)}.art .edline a{color:var(--muted)}
+.xoffer{max-width:760px;margin-left:auto!important;margin-right:auto!important;padding:10px 14px;gap:8px;border-radius:14px;background:var(--card)!important;border:1px solid var(--line)!important}
+.xoffer .xt{font-size:14px}.xoffer a.xi{padding:5px 10px;border-radius:10px}.xoffer a.xi small{font-size:12px}.xoffer button,.xoffer .btn{height:34px;font-size:13px;padding:0 14px}
+.fsoc .fsig{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;margin-bottom:6px}
+.fcols .fsi{display:flex;align-items:center;gap:8px;color:var(--text)!important;font-size:13.5px}.fcols .fsi svg{flex:none}
+.fcols .fml{color:var(--muted)!important;font-size:13px}
+.art .trk,.art .xoffer,.art .nlbox,.art .edline{max-width:760px;margin-left:0!important;margin-right:0!important}
+.xoffer{flex-wrap:nowrap}.xoffer a.xi .bav{width:22px;height:22px}.xoffer button{flex:none}
+@media(max-width:760px){.xoffer{flex-wrap:wrap}}
+.art .nlbox{padding:16px 20px}.art .nlbox b{font-size:15px}.art .nlbox p{font-size:13px}
+.xoffer a.xi small,.xoffer .xt{white-space:nowrap}.art .xoffer a.xi:nth-of-type(3){display:none}
+/* track rows: no emblems (owner 2026-12-21: «емблеми погані»), tidy on phones */
+.trk .trow>.ic,.trk .trow>.icon,.trk .trow>img,.trk .trow>span:first-child:not(.trbtn){display:none!important}
+.trk .trow>a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:640px){.trk .trow{padding:8px 10px;gap:8px}.trk .trbtn .btn{padding:0 10px;font-size:12.5px}.trk .trkb .btn{flex:1 1 auto;justify-content:center}}

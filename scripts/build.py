@@ -199,6 +199,17 @@ def fold_sources(h, lang):
     return _re.sub(r'<h2>([^<]{2,40})</h2>\s*(<ul>.*?</ul>)', lambda m: rep(m) if m.group(1).strip().lower() in _SRC_WORDS else m.group(0), h, flags=_re.S)
 
 
+def ed_line(lang):
+    """Small editor line at the very end of an article / news brief (owner 2026-12-21: no author card, only «responsible editor» + our e-mail)."""
+    l = lang if lang in AUTHOR_L else 'en'
+    return (f'<p class="edline muted">{esc(AUTHOR_L[l][1])}: {AUTHOR["nick"]} · <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>'
+            f' · <a href="{pol_url(lang)}">{esc(ACT[lang]["pol"])}</a></p>')
+
+
+def read_time(lang, text):
+    return f'<div class="readt muted">⏱ {read_min(text)} {esc(ARTX.get(lang, ARTX["en"])[3])}</div>'
+
+
 def read_min(text):
     return max(1, round(len(_re.findall(r'\w+', text)) / 200))
 
@@ -849,9 +860,13 @@ def footer_cols(lang):
            (url(lang, 'activities'), ACT[lang]['nav']), (url(lang, 'exchanges'), EX[lang]['nav']), (url(lang if lang in ABOUT else 'en', 'about'), n['about']), (pol_url(lang), ACT[lang]['pol']), (legal_url(lang, 'privacy'), LEGAL['privacy'].get(lang, LEGAL['privacy']['en'])['nav']), (legal_url(lang, 'terms'), LEGAL['terms'].get(lang, LEGAL['terms']['en'])['nav']),
            (url(lang if lang in PARTNER_TXT else 'en', 'partners'), PARTNER_NAV[lang])]
     cols = [(f[0], pop), (f[1], mk), (TR[lang]['x']['nav_tools'], tools), (n['i_nav'], ins)]
-    if SOCIAL:
-        cols.insert(0, (f[2], [(u, l) for l, u in SOCIAL] + ([('mailto:' + CONTACT_EMAIL, '✉ ' + CONTACT_EMAIL)] if CONTACT_EMAIL else []) + [('mailto:' + PARTNER_EMAIL, '🤝 ' + PARTNER_EMAIL)]))
-    return ('<div class="fcols">' + ''.join(f'<details open><summary><b>{esc(t)}</b></summary><div>' + ''.join(f'<a href="{h}"{" rel=\"me noopener\" target=\"_blank\"" if h.startswith("https://") and "whatifstack.com" not in h else ""}>{esc(l)}</a>' for h, l in items) + '</div></details>' for t, items in cols) + '</div>')
+    soc = ''
+    if SOCIAL:   # owner 2026-12-21: «Ми в соцмережах» as a tidy icon grid + e-mails (same links as before)
+        ico = ''.join(f'<a class="fsi" href="{u}" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="{_G[l][0]}"/>{_G[l][1]}</svg>{esc(l)}</a>'
+                      if l in _G else f'<a class="fsi" href="{u}" target="_blank" rel="me noopener">{esc(l)}</a>' for l, u in SOCIAL)
+        mails = ''.join(f'<a class="fml" href="mailto:{e}">{e}</a>' for e in (CONTACT_EMAIL, PARTNER_EMAIL) if e)
+        soc = f'<details open class="fsoc"><summary><b>{esc(f[2])}</b></summary><div><div class="fsig">{ico}</div>{mails}</div></details>'
+    return ('<div class="fcols">' + soc + ''.join(f'<details open><summary><b>{esc(t)}</b></summary><div>' + ''.join(f'<a href="{h}"{" rel=\"me noopener\" target=\"_blank\"" if h.startswith("https://") and "whatifstack.com" not in h else ""}>{esc(l)}</a>' for h, l in items) + '</div></details>' for t, items in cols) + '</div>')
 
 
 def cover(kind, lang, slug):
@@ -5271,10 +5286,11 @@ def news_article(lang, slug, ver):
     about = url(lang if lang in ABOUT else 'en', 'about')
     cv = cover('news', lang, slug)
     body = (f'<nav class="crumbs"><a href="{url(lang, "news")}">{n["n_nav"]}</a></nav><article class="art"><h1>{esc(title)}</h1>'
-            f'<div class="muted byline">{author_byline(lang)} · <time data-t="{esc(m.get("date", ""))}">{esc(m.get("date", ""))}</time> · {tags}</div>'
+            f'<div class="muted byline"><time data-t="{esc(m.get("date", ""))}">{esc(m.get("date", ""))}</time> · {tags}</div>'
+            + read_time(lang, m['body'])
             + (f'<img class="cover" src="{cv}" alt="" width="1200" height="630">' if cv else '') +
-            f'<p class="lead">{esc(desc)}</p><div class="postcards">{cards}</div><div class="artbody">{md(m["body"], lang)}</div>{track_block(lang, m["assets"])}{nl_block(lang, 'news')}{follow_block(lang)}</article>'
-            f'{poll_block(lang)}<section class="banner section"><div><b>{w["cta"]}</b><p>{w["cta_text"]}</p></div><a class="btn" id="ctaBuy2" href="{url(lang, "exchanges")}">{EX[lang]["nav"]} →</a></section>'
+            f'<p class="lead">{esc(desc)}</p><div class="postcards">{cards}</div><div class="artbody">{fold_sources(md(m["body"], lang), lang)}</div>{track_block(lang, m["assets"])}{nl_block(lang, 'news')}{ed_line(lang)}</article>'
+            f'{poll_block(lang)}'
             + (f'<section class="section"><h2>{esc(n["own"])}</h2><div class="card nlist own">{rel_html}</div></section>' if rel else ''))
     d = m.get('date', '').replace(' ', 'T')
     jsonld = [{"@context": "https://schema.org", "@type": "NewsArticle", "headline": title, "description": desc, "inLanguage": S['loc'],
@@ -6694,12 +6710,11 @@ def blog_post(lang, slug, ver):
             nxt = f'<a class="card lnext" href="{url(lang, "blog/" + seq[k + 1])}"><span class="muted">{esc(LRN[lang]["next"])} →</span><b>{esc(nm_)}</b></a>'
         nxt += f'<p><a class="chip" href="{url(lang, "learn")}">🎓 {esc(LRN[lang]["back"])}</a></p>'
     body = (f'<nav class="crumbs"><a href="{crumb[0]}">{crumb[1]}</a></nav><article class="art"><h1>{esc(title)}</h1>'
-            + (author_card(lang, True, read_min(m['body'])) if by_me else '')
+            + read_time(lang, m['body'])   # owner 2026-12-21: no author card on top, only the reading time
             + (f'<img class="cover" src="{cv}" alt="" width="1200" height="630">' if cv else '') +
-            f'<div class="muted byline">{"" if by_me else author_byline(lang) + " · "}{esc(m.get("date", "")[:10])} · {S["updated"]} {UPDATED} · <a href="{pol_url(lang)}">{esc(ACT[lang]["pol"])}</a></div>'
-            + (act_facts(lang, m) + f'<div class="card awarn">⚠️ {esc(ACT[lang]["warn"])}</div>' if m.get('category') == 'activities' else '') + f'<details class="atoc" hidden><summary>{esc(ARTX.get(lang, ARTX["en"])[1])}</summary></details><div class="artw"><div class="artbody">{html_body}</div><aside class="anltoc" data-h="{esc(ARTX.get(lang, ARTX["en"])[1])}" hidden></aside></div>{author_card(lang, False) if by_me else ""}{nxt}{track_block(lang, m["assets"])}{nl_block(lang, 'blog')}{follow_block(lang)}</article>'
-            f'<div class="postcards">{cards}</div>{poll_block(lang)}'
-            f'<section class="banner section"><div><b>{w["cta"]}</b><p>{w["cta_text"]}</p></div><a class="btn" id="ctaBuy2" href="{url(lang, "exchanges")}">{w["cta"]} →</a></section>'
+            f'<div class="muted byline">{esc(m.get("date", "")[:10])} · {S["updated"]} {UPDATED}</div>'
+            + (act_facts(lang, m) + f'<div class="card awarn">⚠️ {esc(ACT[lang]["warn"])}</div>' if m.get('category') == 'activities' else '') + f'<details class="atoc" hidden><summary>{esc(ARTX.get(lang, ARTX["en"])[1])}</summary></details><div class="artw"><div class="artbody">{html_body}</div><aside class="anltoc" data-h="{esc(ARTX.get(lang, ARTX["en"])[1])}" hidden></aside></div>{nxt}{track_block(lang, m["assets"])}{nl_block(lang, 'blog')}{ed_line(lang)}</article>'
+            f'{poll_block(lang)}'   # owner 2026-12-21: repeated asset cards, «Start DCA» banner and «Follow us» card removed under articles
             + (f'<section class="section"><h2>{X["related"]}</h2><div class="posts">{rel_html}</div></section>' if rel else ''))
     jsonld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "inLanguage": S['loc'],
                "datePublished": m.get('date'), "dateModified": UPDATED, "mainEntityOfPage": SITE + url(lang, 'blog/' + slug),
