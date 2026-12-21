@@ -3052,6 +3052,26 @@ def _mco_pairs():
 MCO_PAIRS = _mco_pairs()
 
 
+MCOV = dict(uk=('Капіталізація зараз', 'Шлях ціни', 'зараз', 'ціль'), ru=('Капитализация сейчас', 'Путь цены', 'сейчас', 'цель'),
+            en=('Market cap now', 'Price path', 'now', 'target'))
+
+
+def _mco_viz(lang, a, b, pa, pif):
+    """Owner 2026-12-22 «щоб кидалось в очі»: two bubbles sized by market cap (area ∝ value) and a price path bar now → target."""
+    t = MCOV.get(lang, MCOV['en'])
+    ma, mb = _mc(a) or 0, _mc(b) or 0
+    if not ma or not mb:
+        return ''
+    big = max(ma, mb)
+    da, db = max(14, 150 * (ma / big) ** .5), max(14, 150 * (mb / big) ** .5)
+    fr = max(2, min(100, pa / pif * 100)) if pif else 0
+    bub = lambda i, d, m, cl: (f'<div class="mcob2 {cl}"><span class="mcobc" style="--d:{d:.0f}px">{icon(A[i])}</span>'
+                               f'<b>{esc(nm(A[i], lang))}</b><small>{usd_h(m)}</small></div>')
+    return (f'<div class="mcoviz"><div class="mcobub"><small class="muted">{esc(t[0])}</small><div class="mcobr">{bub(a, da, ma, "ca")}{bub(b, db, mb, "cb")}</div></div>'
+            f'<div class="mcopath"><small class="muted">{esc(t[1])}</small><div class="mcotrack"><i style="width:{fr:.1f}%"></i><span class="mcodot" style="left:{fr:.1f}%"></span></div>'
+            f'<div class="mcoends"><span><small>{esc(t[2])}</small><b data-p="{a}">{price(pa)}</b></span><span class="r"><small>{esc(t[3])}</small><b class="good" data-mcot>{price(pif)}</b></span></div></div></div>')
+
+
 def mco_box(lang, a, b):
     """result card; live: app.js recalculates price_if = live price of B × supply B ÷ supply A."""
     M = MCO[lang]
@@ -3068,7 +3088,7 @@ def mco_box(lang, a, b):
     return (f'<div class="card mcobox" data-mco="{a}" data-b="{b}" data-sa="{sa:.6g}" data-sb="{sb:.6g}">'
             f'<div class="mcoh"><div><small class="muted">{esc(M["h1"].format(a=nm(A[a], lang), b=nm(A[b], lang)))}</small>'
             f'<div class="mcov good" data-mcov>{price(pif)}</div></div><div class="mcox"><small class="muted">{esc(M["x"])}</small><b data-mcox>×{_num(pif / pa, 2)}</b></div></div>'
-            f'{peak}<div class="tw"><table class="rt"><thead>{th}</thead><tbody>{rows}</tbody></table></div>'
+            f'{_mco_viz(lang, a, b, pa, pif)}{peak}<div class="tw"><table class="rt"><thead>{th}</thead><tbody>{rows}</tbody></table></div>'
             f'<p class="muted mcon" data-nt="{esc(M["note"])}">{esc(M["note"].format(a=nm(A[a], lang)))}</p></div>')
 
 
