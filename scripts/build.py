@@ -3992,11 +3992,14 @@ def inv_icon(fid, name, big=False):
     ini = ''.join(w[0] for w in name.split()[:2]).upper()
     if key in A:
         return icon(A[key], big)
+    if os.path.exists(os.path.join(ROOT, 'src', 'invlogos', fid + '.png')):
+        return icon({'tk': ini, 'logo': f'/assets/invlogos/{fid}.png'}, big)
     if fid == 'satoshi':
         return icon(A['btc'], big)
     if '.' in key:
         return icon({'tk': ini, 'logo': f'https://www.google.com/s2/favicons?domain={key}&sz=64'}, big)
-    return f'<span class="ic{" lg" if big else ""}" style="background:hsl({hue(fid)} 50% 42%)">{esc(ini)}</span>'
+    h_ = hue(fid)   # no logo anywhere: a styled monogram (gradient + ring) instead of a flat letter circle
+    return f'<span class="ic inmono{" lg" if big else ""}" style="background:linear-gradient(135deg,hsl({h_} 55% 48%),hsl({(h_ + 40) % 360} 60% 30%))">{esc(ini)}</span>'
 
 
 def inv_analysis(lang, fid):
@@ -4028,6 +4031,8 @@ def _inv_name(row, lang):
     aid = tk2aid(tk)
     if aid:
         return f'<a class="asset" href="{aurl(lang, aid)}">{icon(A[aid])}<span><span class="nm">{esc(nm(A[aid], lang))}</span><span class="tk">{esc(tk)}</span></span></a>'
+    if tk and os.path.exists(os.path.join(ROOT, 'src', 'invlogos', f'tk-{tk}.png')):   # owner 2026-12-21: real logos instead of initials
+        return f'<span class="asset">{icon({"tk": tk, "logo": f"/assets/invlogos/tk-{tk}.png"})}<span><span class="nm">{esc(issuer.title())}</span><span class="tk">{esc(tk)}</span></span></span>'
     return f'<span class="asset"><span class="ic" style="background:hsl({hue(tk or issuer)} 45% 45%)">{esc((tk or issuer)[:2])}</span><span><span class="nm">{esc(issuer.title())}</span><span class="tk">{esc(tk)}</span></span></span>'
 
 
@@ -4061,6 +4066,7 @@ def investors_page(lang, ver):
             f'<tbody>{rows}</tbody></table></div><p class="note">{esc(t["note"])}</p></section>' + holders_block(lang))
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": t['h1'],
           "itemListElement": [{"@type": "ListItem", "position": k + 1, "name": INVD[f]['name'], "url": SITE + url(lang, 'investors/' + f)} for k, f in enumerate(inv_order())]}
+    body = _tidy_body(lang, body) + track_cta(lang)
     return shell(lang, 'investors', t['h1'] + ' | ' + BRAND, t['lead'], body, {}, ver, [ld])
 
 
@@ -4081,25 +4087,35 @@ def investor_page(lang, fid, ver):
     bio = (INV_BIO.get(fid) or (None, None, None))[{'en': 0, 'uk': 1, 'ru': 2}[lang]] if lang in ('en', 'uk', 'ru') else None
     fids = [a for a in dict.fromkeys(tk2aid(r[0]) for r in d['top'][:20]) if a]
     others = ''.join(f'<a class="chip" href="{url(lang, "investors/" + o)}">{esc(INVD[o]["name"])}</a>' for o in inv_order() if o != fid)
-    body = (f'<nav class="crumbs"><a href="{url(lang, "investors")}">{esc(t["nav"])}</a> / {esc(d["name"])}</nav><div class="ahead">{inv_icon(fid, d["fund"], True)}<div><h1>{esc(t["p_h1"].format(**f))}</h1></div></div>'
-            f'<p class="lead">{esc(t["p_lead"].format(**f))}</p>'
-            f'<div class="ktiles obtiles smtiles"><div class="ks"><span>{esc(t["c_val"])}</span><b>{usd_h(d["value"])}</b></div><div class="ks"><span>{esc(t["c_n"])}</span><b>{d["n"]}</b></div>'
-            f'<div class="ks"><span>{esc(t["c_per"])}</span><b>{esc(q)}</b></div><div class="ks"><span>Top 10</span><b>{pctu(w10)}</b></div>'
-            + (f'<div class="ks" title="{esc(INV2[lang]["y1n"])}"><span>{esc(INV2[lang]["y1"])}</span><b class="{cls(y1)}">{pct(y1)}</b></div>' if y1 is not None else '') + '</div>'
-            + (inv_analysis(lang, fid) or (f'<section class="card invbio"><h2>👤 {esc(INV2[lang]["about"])}</h2><p>{esc(bio)}</p></section>' if bio else ''))
-            + f'<p><button type="button" class="btn" id="invfollow" data-n="{esc(d["name"])}" data-ids="{esc(",".join(fids))}" data-cfg="{esc(json.dumps(dict(done=INV2[lang]["done"], open=INV2[lang]["open"], u=url(lang, "watchlist")), ensure_ascii=False))}">{esc(INV2[lang]["follow"])}</button></p>'
+    follow = (f'<button type="button" class="btn" id="invfollow" data-n="{esc(d["name"])}" data-ids="{esc(",".join(fids))}" data-cfg="{esc(json.dumps(dict(done=INV2[lang]["done"], open=INV2[lang]["open"], u=url(lang, "watchlist")), ensure_ascii=False))}">{esc(INV2[lang]["follow"])}</button>')
+    tiles = (f'<div class="ktiles obtiles smtiles"><div class="ks"><span>{esc(t["c_val"])}</span><b>{usd_h(d["value"])}</b></div><div class="ks"><span>{esc(t["c_n"])}</span><b>{d["n"]}</b></div>'
+             f'<div class="ks"><span>{esc(t["c_per"])}</span><b>{esc(q)}</b></div><div class="ks"><span>Top 10</span><b>{pctu(w10)}</b></div>'
+             + (f'<div class="ks" title="{esc(INV2[lang]["y1n"])}"><span>{esc(INV2[lang]["y1"])}</span><b class="{cls(y1)}">{pct(y1)}</b></div>' if y1 is not None else '') + '</div>')
+    top_logos = ''.join(icon(A[a]) for a in fids[:5] if a in A)
+    # owner 2026-12-21 («тухло і не в стилі»): one hero card (logo, name, lead, follow, tiles, top holdings logos), then the holdings, then «who is it»
+    body = (f'<nav class="crumbs"><a href="{url(lang, "investors")}">{esc(t["nav"])}</a> / {esc(d["name"])}</nav>'
+            f'<section class="invhero"><div class="invh1"><div class="ahead">{inv_icon(fid, d["fund"], True)}<div><h1>{esc(t["p_h1"].format(**f))}</h1>'
+            f'<span class="invfund">{esc(d["fund"])}<span class="invtop">{top_logos}</span></span></div></div>{follow}</div>'
+            f'<p class="lead">{esc(t["p_lead"].format(**f))}</p>{tiles}</section>'
             f'<section class="section"><h2>{esc(t["top10"].format(w=pctu(w10)))}</h2><div class="tw"><table class="mt"><thead><tr><th class="l n">#</th><th class="l">{esc(t["c_stock"])}</th>'
             f'<th>{esc(t["c_w"])}</th><th>{esc(t["c_val"])}</th><th class="hide-sm">{esc(t["c_sh"])}</th><th>{esc(t["c_chg"])}</th></tr></thead><tbody>{rows}</tbody></table></div>'
             + (f'<button type="button" class="seasmore" onclick="this.previousElementSibling.querySelectorAll(\'.inv-more\').forEach(r=>r.hidden=false);this.remove()">▾ {len(d["top"])}</button>' if len(d['top']) > 10 else '') + '</section>'
+            + (inv_analysis(lang, fid) or (f'<section class="card invbio"><h2>{esc(INV2[lang]["about"])}</h2><p>{esc(bio)}</p></section>' if bio else ''))
             + (f'<section class="section"><h2>{esc(t["sold"])}</h2><div class="tw"><table class="mt"><tbody>{sold}</tbody></table></div></section>' if sold else '')
             + f'<p class="note">{esc(t["note"])} {esc(t["src"].format(d=d.get("filed", "")))} <a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={d["cik"]}&type=13F-HR" target="_blank" rel="nofollow noopener">SEC ↗</a></p>'
-            f'<section class="section"><h2>{esc(t["nav"])}</h2><div class="chips">{others}</div></section>')
+            f'{track_cta(lang)}<section class="section"><h2>{esc(t["nav"])}</h2><div class="chips">{others}</div></section>')
     ld = {"@context": "https://schema.org", "@type": "Person", "name": d['name'], "worksFor": {"@type": "Organization", "name": d['fund']}}
+    body = _re.sub(r'(<h2[^>]*>)\s*(?:[\U0001F000-\U0001FAFF\u2600-\u27BF][\uFE0F\u200D]?)+\s*', r'\1', body)
     return shell(lang, 'investors/' + fid, t['p_title'].format(**f) + ' | ' + BRAND, t['p_lead'].format(**f), body, {}, ver, [ld])
 
 
 def _hdate(h, lang):
-    return HOLD[lang]['est'] if h['d'] == 'est' else f'{HOLD[lang]["asof"]} {h["d"]}'
+    if h['d'] == 'est':
+        return HOLD[lang]['est']
+    d_ = h['d']
+    if _re.fullmatch(r'\d{4}-\d{2}-\d{2}', d_):   # owner 2026-12-21: «29.11.2026», not «2026-11-29»
+        d_ = '.'.join(reversed(d_.split('-')))
+    return f'{HOLD[lang]["asof"]} {d_}'
 
 
 def _hsup(h):
@@ -4141,7 +4157,7 @@ def holders_block(lang):
                  f'<td class="num hide-sm">{price(h["avg"]) + (" <small class=muted>(" + esc(HOLD2[lang]["est"]) + ")</small>" if h.get("avg_est") else "") if h.get("avg") else "—"}</td>'
                  f'<td class="num">{_hpnl(h, lang)}</td><td class="num hide-sm">{_hsup(h)}</td>'
                  f'<td class="hide-sm muted">{esc(_hdate(h, lang))}</td></tr>')
-    return (f'<section class="section"><h2>🏦 {esc(t["h"])}</h2><p class="muted">{esc(t["lead"])}</p><div class="tw"><table class="mt"><thead><tr><th class="l n">#</th>'
+    return (f'<section class="section"><h2>{esc(t["h"])}</h2><p class="muted">{esc(t["lead"])}</p><div class="tw"><table class="mt holdt"><thead><tr><th class="l n">#</th>'
             f'<th class="l">{esc(INV[lang]["c_inv"])}</th><th>{esc(t["c_amt"])}</th><th>{esc(t["c_val"])}</th><th class="hide-sm">{esc(HOLD2[lang]["avg"])}</th><th>{esc(HOLD2[lang]["pnl"])}</th><th class="hide-sm">{esc(t["c_sup"])}</th><th class="hide-sm"></th></tr></thead>'
             f'<tbody>{rows}</tbody></table></div></section>')
 
@@ -7107,6 +7123,8 @@ def main():
     json.dump(ORDERED[:160], open(os.path.join(ROOT, 'data/sprite_ids.json'), 'w'))   # next data run packs these logos into one sprite
     if SPRITE['ids']:
         shutil.copy(os.path.join(ROOT, 'data/logo-sprite.webp'), os.path.join(OUT, 'assets', 'logo-sprite.webp'))
+    if os.path.isdir(os.path.join(ROOT, 'src/invlogos')):   # fund / company logos for /investors/ (owner 2026-12-21: no empty initials)
+        shutil.copytree(os.path.join(ROOT, 'src/invlogos'), os.path.join(OUT, 'assets', 'invlogos'), dirs_exist_ok=True)
     if os.path.isdir(os.path.join(ROOT, 'src/banks')):   # bank logos for /deposits-ukraine/ (owner 2026-12-21)
         shutil.copytree(os.path.join(ROOT, 'src/banks'), os.path.join(OUT, 'assets', 'banks'), dirs_exist_ok=True)
     if os.path.isdir(os.path.join(ROOT, 'src/author')):   # author photo(s)
