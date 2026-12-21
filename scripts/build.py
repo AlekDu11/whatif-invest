@@ -1334,38 +1334,44 @@ def ic_page(lang, ver):
     num = lambda i, lab, v, extra='', unit=True: (f'<label class="f">{esc(lab)}<div class="inp"><input id="{i}" type="number" min="0" step="any" value="{iv(v)}"{extra}>'
                                                  + (f'<span class=muted>{esc(sym)}</span>' if unit else '') + '</div></label>')
     seg = lambda i, opts, v: f'<div class="seg full" id="{i}">' + ''.join(f'<button type="button" data-v="{k}"{" class=on" if k == v else ""}>{esc(l)}</button>' for k, l in opts) + '</div>'
-    cards = ''.join(f'<button type="button" class="icard{" on" if k == sel else ""}" data-v="{k}" data-r="{r}" data-tf="{tf}" style="--c:{col}"><span class="ii">{ic}</span>'
+    cards = ''.join(f'<button type="button" class="icard{" on" if k == sel else ""}" data-v="{k}" data-r="{r}" data-tf="{tf}" style="--c:{col}"><span class="ii idot"></span>'
                     f'<b>{esc(l)}</b><span class="ir">{r:g}%</span>{f"<small>{esc(nt)}</small>" if nt else ""}</button>' for k, l, r, tf, ic, col, nt in insts)
     opts = ''.join(f'<option value="{k}" data-r="{r}" data-tf="{tf}" data-c="{col}"{" selected" if k == sel else ""}>{esc(l)}</option>' for k, l, r, tf, ic, col, nt in insts)
     rows = lambda ks: ''.join(f'<div class="kv"><span>{esc(lab)}</span><b id="{i}">—</b></div>' for i, lab in ks)
-    left = (f'<section class="card icl"><h2>⚙️ {esc(t["inst"])}</h2><select id="ici" hidden>{opts}</select>'
-            f'{num("icp", t["init"], p0)}{num("icm", t["month"], pm)}'
+    # owner 2026-12-21: same calculator and functions, clearer layout — basics first, extras folded, result on top of the right column, yearly table folded
+    _ex = {'uk': ('Скільки і на скільки років', 'Дохідність', 'Додатково: відсотки, інфляція, податок', 'Ще розрахунки', 'Таблиця по роках', 'Обери, куди вкладаєш'),
+           'ru': ('Сколько и на сколько лет', 'Доходность', 'Дополнительно: проценты, инфляция, налог', 'Ещё расчёты', 'Таблица по годам', 'Выбери, куда вкладываешь')}
+    _ex2 = {'uk': 'Що ще можна порахувати', 'ru': 'Что ещё можно посчитать'}
+    ex = _ex.get(lang, ('Amount and years', 'Return', 'More: compounding, inflation, tax', 'More calculations', 'Year-by-year table', 'Choose where you invest'))
+    left = (f'<section class="card icl icl2"><select id="ici" hidden>{opts}</select>'
+            f'<h3 class="icg">{esc(ex[0])}</h3>{num("icp", t["init"], p0)}{num("icm", t["month"], pm)}'
             f'<label class="f">{esc(t["years"])}: <b id="icyl">{yrs}</b><div class="icy2"><input type="range" id="icys" min="1" max="40" value="{yrs}"><div class="inp"><input id="icy" type="number" min="1" max="60" step="1" value="{yrs}"></div></div></label>'
-            f'{num("icr", t["rate"], dict((x[0], x[2]) for x in insts)[sel], " step=0.1", False)}'
-            f'<div class="f">{esc(t["scen"])}{seg("ics", [("o", "😊 " + t["opt"]), ("r", "😐 " + t["real"]), ("p", "😟 " + t["pes"])], "r")}</div>'
+            f'<h3 class="icg">{esc(ex[1])}</h3>{num("icr", t["rate"], dict((x[0], x[2]) for x in insts)[sel], " step=0.1", False)}'
+            f'<div class="f">{esc(t["scen"])}{seg("ics", [("o", t["opt"]), ("r", t["real"]), ("p", t["pes"])], "r")}</div>'
+            f'<details class="icmore"><summary>{esc(ex[2])}</summary>'
             f'<div class="f">{esc(t["comp"])}{seg("icc", [("m", t["cm"]), ("q", t["cq"]), ("h", t["ch"]), ("y", t["cy"])], "m" if lang != "uk" else "y")}</div>'
             f'<div class="icchk"><label class="chk"><input type="checkbox" id="icre" checked> {esc(t["reinv"])}</label>'
             f'<label class="chk"><input type="checkbox" id="icin" checked> {esc(t["infl"])}</label><div class="sub">{num("icir", t["infl_r"], infl, " step=0.1", False)}</div>'
-            f'<label class="chk"><input type="checkbox" id="ictx"{" checked" if tax else ""}> {esc(t["tax"])}</label><div class="sub">{num("ictr", t["tax_r"], tax or 15, " step=0.5", False)}</div></div>'
-            f'<div class="icsum">{rows([("ic_p0", t["init"]), ("ic_contrib", t["contrib"]), ("ic_interest", t["interest"]), ("ic_taxes", t["taxes"])])}'
-            f'<div class="kv big"><span>💰 {esc(t["final"])}</span><b id="icv">—</b></div>'
-            f'{rows([("ic_realv", t["realv"]), ("ic_cash", t["cash"])])}<p class="muted icnote2" id="ic_cashs"></p></div>'
-            f'<div class="icbox fire"><h3>🔥 {esc(t["fire_h"])}</h3>{num("icx", t["fire_exp"], nice(800 * rate))}'
-            f'<div class="tri"><div><b id="icfn">—</b><span>{esc(t["fire_need"])}</span></div><div><b id="icfy">—</b><span>{esc(t["fire_yrs"])}</span></div></div></div>'
-            f'<div class="icbox inc"><h3>📈 {esc(t["fire_inc"])}</h3><div class="tri3"><div><b id="icid">—</b><span>{esc(U["per_d"])}</span></div>'
-            f'<div><b id="iciw">—</b><span>{esc(U["per_w"])}</span></div><div><b id="icfi">—</b><span>{esc(U["per_m"])}</span></div></div></div>'
-            f'<div class="icbox"><h3>🔄 {esc(t["rev_h"])}</h3>{num("icg", t["rev_goal"], nice(1e5 * rate))}<div class="kv"><span>{esc(t["rev_need"])}</span><b class="good" id="icgv">—</b></div></div>'
-            f'<button type="button" class="btn ghost full" id="icsh">🔗 {esc(t["share"])}</button></section>')
-    right = (f'<section class="card icr2"><h2>📊 <span id="iccmph"></span></h2><div id="iccmp" class="iccmp"></div><hr>'
+            f'<label class="chk"><input type="checkbox" id="ictx"{" checked" if tax else ""}> {esc(t["tax"])}</label><div class="sub">{num("ictr", t["tax_r"], tax or 15, " step=0.5", False)}</div></div></details>'
+            f'<button type="button" class="btn ghost full" id="icsh">{esc(t["share"])}</button></section>')
+    right = (f'<section class="card icr2"><div class="icres"><div class="kv big"><span>{esc(t["final"])}</span><b id="icv">—</b></div>'
+             f'<div class="icsum icsum2">{rows([("ic_p0", t["init"]), ("ic_contrib", t["contrib"]), ("ic_interest", t["interest"]), ("ic_taxes", t["taxes"]), ("ic_realv", t["realv"]), ("ic_cash", t["cash"])])}</div>'
+             f'<p class="muted icnote2" id="ic_cashs"></p></div><hr>'
+             f'<h3><span id="iccmph"></span></h3><div id="iccmp" class="iccmp"></div><hr>'
              f'<h3>{esc(t["tbl_h"])}</h3><div id="icchart" class="icchart"></div>'
              f'<div class="glg"><span><i class="tl"></i>{esc(t["total"])}</span><span><i class="cl"></i>{esc(t["contrib"])}</span></div><hr>'
-             f'<div class="icdon"><div id="icdonut"></div><div class="glg col"><span><i class="b"></i>{esc(t["interest"])} <b id="icdi"></b></span><span><i class="a"></i>{esc(t["contrib"])} <b id="icdc"></b></span></div></div><hr>'
-             f'<div class="tw"><table class="tbl ictab" id="ictable"></table></div></section>')
-    body = (f'<div class="icpage"><div class="ichero"><h1>{esc(t["h1"])}</h1><p class="lead">{esc(t["d"])}</p></div>'
-            f'<div class="icards">{cards}</div><div class="icgrid2">{left}{right}</div>'
+             f'<div class="icdon"><div id="icdonut"></div><div class="glg col"><span><i class="b"></i>{esc(t["interest"])} <b id="icdi"></b></span><span><i class="a"></i>{esc(t["contrib"])} <b id="icdc"></b></span></div></div>'
+             f'<details class="icmore"><summary>{esc(ex[4])}</summary><div class="tw"><table class="tbl ictab" id="ictable"></table></div></details></section>')
+    extra3 = (f'<h2 class="icx3h">{esc(ex[3])}</h2><div class="icx3">'
+              f'<div class="card icbox fire"><h3>{esc(t["fire_h"])}</h3>{num("icx", t["fire_exp"], nice(800 * rate))}'
+              f'<div class="tri"><div><b id="icfn">—</b><span>{esc(t["fire_need"])}</span></div><div><b id="icfy">—</b><span>{esc(t["fire_yrs"])}</span></div></div></div>'
+              f'<div class="card icbox inc"><h3>{esc(t["fire_inc"])}</h3><div class="tri3"><div><b id="icid">—</b><span>{esc(U["per_d"])}</span></div>'
+              f'<div><b id="iciw">—</b><span>{esc(U["per_w"])}</span></div><div><b id="icfi">—</b><span>{esc(U["per_m"])}</span></div></div></div>'
+              f'<div class="card icbox"><h3>{esc(t["rev_h"])}</h3>{num("icg", t["rev_goal"], nice(1e5 * rate))}<div class="kv"><span>{esc(t["rev_need"])}</span><b class="good" id="icgv">—</b></div></div></div>')
+    body = (f'<div class="icpage icp2"><div class="ichero"><h1>{esc(t["h1"])}</h1><p class="lead">{esc(t["d"])}</p></div>'
+            f'<p class="icpick">{esc(ex[5])}</p><div class="icards">{cards}</div><div class="icgrid2">{left}{right}</div>{extra3}'
             f'<p class="note">{esc(t["note"])}</p>'
-            f'<section class="section"><div class="hgrid"><a class="card hcard" href="{url(lang, "millionaire")}"><span>🎯</span><b>{esc(TTl["g_h1"])}</b></a>'
-            f'<a class="card hcard" href="{url(lang, "inflation")}"><span>📉</span><b>{esc(TTl["i_nav"])}</b></a><a class="card hcard" href="{url(lang, "compare")}"><span>⇅</span><b>{esc(S["cmp_h1"])}</b></a></div></section></div>')
+            f'<section class="section"><h2 class="icx3h">{esc(_ex2.get(lang, "Other calculators"))}</h2>{calc_list(lang, ("compound-interest", "widgets"))}</section></div>')
     cfg = dict(ic=dict(code=code, yr=TTl['yr'], t={k: t[k] for k in ('cmp_h', 'cash_t', 'fire_never', 'year', 'contrib', 'interest', 'total', 'taxes')}))
     faq = {"@context": "https://schema.org", "@type": "WebApplication", "name": t['h1'], "applicationCategory": "FinanceApplication", "operatingSystem": "Any",
            "offers": {"@type": "Offer", "price": "0"}, "description": t['d']}
@@ -4835,10 +4841,35 @@ def calc_hub_items(lang):
     return [x for x in it if has_page(lang, x[0])]
 
 
+CALC_DESC = {'uk': {'compound-interest': 'Скільки виросте сума з поповненнями, податком та інфляцією', 'compare': 'Скільки б ти мав, якби регулярно купував акції, крипту чи золото',
+                     'deposits-ukraine': 'Найкращі ставки банків і чистий дохід після податку', 'ovdp': 'Скільки заробиш на ОВДП у гривні, доларах чи євро',
+                     'millionaire': 'Скільки відкладати щомісяця, щоб зібрати мільйон', 'habits': 'Скільки зібрав би, якби не витрачав на каву чи сигарети',
+                     'inflation': 'Скільки втрачають гроші, що лежать без діла', 'dividends': 'Скільки принесуть дивіденди і як вони ростуть з роками',
+                     'average-price': 'Середня ціна, якщо купував частинами', 'ath': 'Наскільки монета зараз нижче свого рекорду',
+                     'converter': 'Перевести крипту, акції чи золото в гривні й долари', 'taxes': 'Скільки податку з крипти й акцій у твоїй країні',
+                     'widgets': 'Живі ціни й калькулятор для свого сайту'},
+             'ru': {'compound-interest': 'Сколько вырастет сумма с пополнениями, налогом и инфляцией', 'compare': 'Сколько бы у тебя было, если бы регулярно покупал акции, крипту или золото',
+                    'deposits-ukraine': 'Лучшие ставки банков и чистый доход после налога', 'ovdp': 'Сколько заработаешь на ОВГЗ в гривне, долларах или евро',
+                    'millionaire': 'Сколько откладывать в месяц, чтобы собрать миллион', 'habits': 'Сколько собрал бы без трат на кофе или сигареты',
+                    'inflation': 'Сколько теряют деньги без дела', 'dividends': 'Сколько принесут дивиденды и как они растут',
+                    'average-price': 'Средняя цена при покупке частями', 'ath': 'Насколько монета сейчас ниже своего рекорда',
+                    'converter': 'Перевести крипту, акции или золото в гривны и доллары', 'taxes': 'Сколько налога с крипты и акций в твоей стране',
+                    'widgets': 'Живые цены и калькулятор для своего сайта'}}
+
+
+def calc_list(lang, skip=()):
+    """Tidy list «what else it calculates» (owner 2026-12-21): title + one line, two columns, no emoji."""
+    d = CALC_DESC.get(lang, {})
+    items = [(k, lb) for k, _ic, lb in calc_hub_items(lang) if k not in skip]
+    if lang in ('uk', 'ru') and has_page(lang, 'deposits-ukraine') and 'deposits-ukraine' not in skip:
+        items.insert(2, ('deposits-ukraine', DEP[lang]['nav']))
+    return '<div class="clist">' + ''.join(f'<a class="clrow" href="{url(lang, k)}"><b>{esc(_noemo(lb))}</b>{f"<span>{esc(d[k])}</span>" if k in d else ""}<i>→</i></a>' for k, lb in items) + '</div>'
+
+
 def calc_hub_page(lang, ver):
     nav, h1, lead = CH[lang]
     cards = ''.join(f'<a class="card hcard" href="{url(lang, k)}"><span>{ic}</span><b>{esc(lb)}</b></a>' for k, ic, lb in calc_hub_items(lang))
-    body = f'<h1>{esc(h1)}</h1><p class="lead">{esc(lead)}</p><section class="section"><div class="hgrid chub">{cards}</div></section>'
+    body = f'<h1>{esc(h1)}</h1><p class="lead">{esc(lead)}</p><section class="section">{calc_list(lang)}</section>'   # owner 2026-12-21: list with what each one calculates
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": h1,
           "itemListElement": [{"@type": "ListItem", "position": k + 1, "name": lb, "url": SITE + url(lang, key)} for k, (key, _, lb) in enumerate(calc_hub_items(lang))]}
     return shell(lang, 'calculators', f'{h1} | {BRAND}', lead, body, {}, ver, [ld])

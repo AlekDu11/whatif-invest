@@ -1793,3 +1793,42 @@ table.mt a.calc{color:var(--muted);font-size:13px;text-decoration:none}table.mt 
 .dpd>summary{cursor:pointer;list-style:none}.dpd>summary::-webkit-details-marker{display:none}.dpd>summary h2{display:inline;font-size:17px}.dpd>summary::after{content:'+';float:right;color:var(--muted);font-size:20px}.dpd[open]>summary::after{content:'−'}
 @media(max-width:900px){.depstats{grid-template-columns:1fr 1fr}.dps b{font-size:24px}}
 .deptab2{min-width:0!important;width:100%;table-layout:auto}.deptab2 th{white-space:normal}@media(max-width:640px){.deptab2 td.n,.deptab2 th.n{display:none}.deptab2 td,.deptab2 th{padding:12px 10px!important}.deptab2 .bkn{gap:8px}.deptab2 .bkic{width:24px;height:24px}.deptab2 td.r{font-size:15px}}
+/* invest calculator v2 layout (owner 2026-12-21: «ця сторінка основа, оптимізувати вигляд», all functions stay) */
+.icp2 .ichero{text-align:left;margin:24px 0 8px}.icp2 .ichero h1{font-size:clamp(24px,3vw,32px);letter-spacing:-.025em}.icp2 .ichero .lead{margin:6px 0 0;max-width:760px}
+.icpick{margin:20px 0 8px;font-size:13px;color:var(--muted);font-weight:600}
+.icp2 .icards{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.icp2 .icard{display:flex;flex-direction:row;align-items:center;gap:8px;min-height:0;padding:10px 14px;border-radius:12px;width:auto;flex:none}
+.icp2 .icard b{font-size:14px}.icp2 .icard .ir{font:700 15px var(--fn);color:var(--c)}.icp2 .icard small{display:none}
+.icp2 .icard .idot{width:10px;height:10px;border-radius:50%;background:var(--c);display:inline-block}
+.icp2 .icard.on{border-color:var(--c)!important;box-shadow:0 0 0 1px var(--c) inset;background:color-mix(in srgb,var(--c) 10%,var(--card))}
+.icl2 .icg{font-size:13px;color:var(--muted);text-transform:none;letter-spacing:0;margin:18px 0 8px;padding-top:14px;border-top:1px solid var(--line2)}.icl2 .icg:first-of-type{margin-top:0;padding-top:0;border:0}
+.icmore{margin:14px 0 4px;border:1px solid var(--line2);border-radius:12px;padding:10px 14px}
+.icmore>summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--accent);list-style:none}.icmore>summary::-webkit-details-marker{display:none}.icmore>summary::after{content:' ▾'}.icmore[open]>summary::after{content:' ▴'}
+.icmore[open]>summary{margin-bottom:10px}
+.icres{padding:4px 0 2px}.icres .kv.big{display:flex;flex-direction:column;align-items:flex-start;gap:4px;border:0;padding:0 0 12px}
+.icres .kv.big span{color:var(--muted);font-size:14px}.icres .kv.big b{font:800 clamp(30px,4vw,42px)/1.1 var(--fn);letter-spacing:-.02em;color:var(--good)}
+.icsum2{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.icsum2 .kv{font-size:14px}
+.icx3h{font-size:18px;margin:32px 0 12px}.icx3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.icx3 .icbox{padding:18px!important;margin:0}
+@media(max-width:900px){.icx3{grid-template-columns:1fr}.icsum2{grid-template-columns:1fr}}
+.icp2 .icres{display:block!important}.icp2 .icres>*{grid-column:auto!important}
+.icp2 .icsum2{display:grid!important;grid-template-columns:1fr 1fr;gap:0 28px;margin:0}
+.icp2 .icsum2 .kv{display:flex!important;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid var(--line2)}
+.icp2 .icsum2 .kv span{color:var(--muted);font-size:13.5px}.icp2 .icsum2 .kv b{white-space:nowrap;font-size:14.5px}
+.icp2 #ic_cashs{position:static!important;margin:10px 0 0;font-size:13px}
+.icp2 .icard .ir,.icp2 .icard b{border:0!important;padding:0!important;margin:0!important;box-shadow:none!important}
+.icp2 .icards{gap:6px}.icp2 .icard{padding:9px 12px}
+@media(max-width:700px){.icp2 .icsum2{grid-template-columns:1fr}}
+.icx3 .tri b,.icx3 .tri3 b{white-space:nowrap;font-size:clamp(14px,1.4vw,18px)}
+/* calculators list (owner 2026-12-21) */
+.clist{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
+.clrow{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;column-gap:12px;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none;color:var(--text);transition:border-color .15s,background .15s}
+.clrow b{font-size:15px}.clrow span{grid-column:1;font-size:13.5px;color:var(--muted);margin-top:2px}.clrow i{grid-column:2;grid-row:1/3;align-self:center;font-style:normal;color:var(--muted)}
+.clrow:hover{border-color:color-mix(in srgb,var(--accent) 50%,var(--line));background:color-mix(in srgb,var(--accent) 5%,var(--card))}.clrow:hover i{color:var(--accent)}
+@media(max-width:760px){.clist{grid-template-columns:1fr}}
+/* calculator cards: soft glow frames (owner 2026-12-21) */
+.clrow,.icx3>div,.icx3 .card,.icp2 .icres{position:relative;border:1px solid color-mix(in srgb,var(--accent) 18%,var(--line));background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 4%,var(--card)),var(--card));box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 5%,transparent)}
+.clrow:hover,.icx3>div:hover,.icx3 .card:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--line));box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 25%,transparent),0 6px 24px -8px color-mix(in srgb,var(--accent) 45%,transparent),inset 0 1px 0 color-mix(in srgb,#fff 6%,transparent)}
+.icp2 .icres{border-color:color-mix(in srgb,var(--accent) 35%,var(--line));box-shadow:0 8px 32px -14px color-mix(in srgb,var(--accent) 50%,transparent),inset 0 1px 0 color-mix(in srgb,#fff 6%,transparent)}
+.clrow{transition:border-color .2s,box-shadow .2s,transform .2s}.clrow:hover{transform:translateY(-1px)}
+.clrow i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);transition:all .2s}.clrow:hover i{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,transparent)}
+@media(prefers-reduced-motion:reduce){.clrow,.clrow:hover{transition:none;transform:none}}
