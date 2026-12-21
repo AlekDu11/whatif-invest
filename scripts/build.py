@@ -1371,17 +1371,33 @@ def ic_page(lang, ver):
     body = (f'<div class="icpage icp2"><div class="ichero"><h1>{esc(t["h1"])}</h1><p class="lead">{esc(t["d"])}</p></div>'
             f'<p class="icpick">{esc(ex[5])}</p><div class="icards">{cards}</div><div class="icgrid2">{left}{right}</div>{track_cta(lang)}{extra3}'
             f'<p class="note">{esc(t["note"])}</p>'
-            f'<section class="section"><h2 class="icx3h">{esc(_ex2.get(lang, "Other calculators"))}</h2>{calc_list(lang, ("compound-interest", "widgets"))}</section></div>')
+            f'{calc_groups(lang, "compound-interest")}</div>')
     cfg = dict(ic=dict(code=code, yr=TTl['yr'], t={k: t[k] for k in ('cmp_h', 'cash_t', 'fire_never', 'year', 'contrib', 'interest', 'total', 'taxes')}))
     faq = {"@context": "https://schema.org", "@type": "WebApplication", "name": t['h1'], "applicationCategory": "FinanceApplication", "operatingSystem": "Any",
            "offers": {"@type": "Offer", "price": "0"}, "description": t['d']}
     return shell(lang, 'compound-interest', t['title'] + ' | ' + BRAND, t['d'], body, cfg, ver, [faq])
 
 
-def _calc_shell(t, cards, left, right, links):
+_EMO_HEAD = _re.compile(r'(<h[23][^>]*>|<span>)\s*(?:[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF][\uFE0F\u200D]?)+\s*')
+_HCARD = _re.compile(r'<a class="card hcard" href="([^"]+)"><span>[^<]*</span><b>([^<]*)</b>(?:<small>[^<]*</small>)?</a>')
+
+
+def _calc_shell(t, cards, left, right, links, lang=None, cur=None):
+    """Calculator pages v2 (owner 2026-12-21): no emoji in panel headings, related tools as the same tidy list as the invest calculator."""
+    left, right = _EMO_HEAD.sub(r'\1', left), _EMO_HEAD.sub(r'\1', right)
+    rows = ''
+    if lang:
+        d = CALC_DESC.get(lang, {})
+        key = lambda h: max((k for k in d if h.split('#')[0].rstrip('/').endswith('/' + k)), key=len, default=None)
+        rows = ''.join(f'<a class="clrow" href="{h}"><b>{lb}</b>{f"<span>{esc(d[key(h)])}</span>" if key(h) else ""}<i>→</i></a>' for h, lb in _HCARD.findall(links))
+    # every old link stays reachable: the 3 groups + any extra link of this page that the groups don't have (e.g. «my OVDP» in the cabinet)
+    grp0 = calc_groups(lang, cur) if lang else ''
+    extra = ''.join(r for r in _re.findall(r'<a class="clrow" href="[^"]+">.*?</a>', rows) if _re.search(r'href="([^"]+)"', r).group(1) not in grp0) if lang else ''
+    grp = calc_groups(lang, cur, extra=extra) if extra else grp0
+    tail = (f'{track_cta(lang)}{grp}'
+            if rows else f'<section class="section"><div class="hgrid">{links}</div></section>')
     return (f'<div class="icpage"><div class="ichero"><h1>{esc(t["h1"])}</h1><p class="lead">{esc(t["d"])}</p></div>'
-            f'{cards}<div class="icgrid2">{left}{right}</div><p class="note">{esc(t["note"])}</p>'
-            f'<section class="section"><div class="hgrid">{links}</div></section></div>')
+            f'{cards}<div class="icgrid2">{left}{right}</div><p class="note">{esc(t["note"])}</p>{tail}</div>')
 
 
 def _calc_links(lang, keys):
@@ -1414,7 +1430,7 @@ def dividends_page(lang, ver):
             sets.append((aid, nm(A[aid], lang), y, dg, round(max(0.0, r * 100 - y), 1), col))
     sel = sets[0] if sets else ('custom', '', 3.0, 5.0, 5.0, '#16a34a')
     cards = '<div class="icards">' + ''.join(
-        f'<button type="button" class="icard{" on" if s is sel else ""}" data-y="{s[2]}" data-dg="{s[3]}" data-pg="{s[4]}" style="--c:{s[5]}"><span class="ii">💸</span>'
+        f'<button type="button" class="icard{" on" if s is sel else ""}" data-y="{s[2]}" data-dg="{s[3]}" data-pg="{s[4]}" style="--c:{s[5]}"><span class="ii">{icon(A[s[0]])}</span>'
         f'<b>{esc(s[1])}</b><span class="ir">{s[2]:g}%</span><small>+{s[3]:g}%/{esc(TT[lang]["yr"])} · {esc(A[s[0]]["tk"])}</small></button>' for s in sets) + '</div>'
     cards += f'<p class="muted icnote2" style="margin:-10px 0 16px">{esc(t["pre"])}: {esc(t["pre_note"])}</p>'
     left = (f'<section class="card icl"><h2>⚙️ {esc(t["nav"])}</h2>'
@@ -1428,7 +1444,7 @@ def dividends_page(lang, ver):
             f'<div><b id="dv_y">—</b><span>{esc(t["inc_y"])}</span></div><div><b id="dv_o">—</b><span>{esc(t["yoc"])}</span></div></div></div></section>')
     right = (f'<section class="card icr2"><h3>{esc(t["chart"])}</h3><div id="dvchart" class="icchart"></div><hr>'
              f'<div class="tw"><table class="tbl ictab" id="dvtable"></table></div></section>')
-    body = _calc_shell(t, cards, left, right, _calc_links(lang, ['compound-interest', 'average-price', 'ovdp', 'millionaire']))
+    body = _calc_shell(t, cards, left, right, _calc_links(lang, ['compound-interest', 'average-price', 'ovdp', 'millionaire']), lang, 'dividends')
     cfg = dict(dv=dict(code=code, t={k: t[k] for k in ('year', 'val', 'contrib', 'divy')}))
     return shell(lang, 'dividends', t['title'] + ' | ' + BRAND, t['d'], body, cfg, ver, [_app_ld(t)])
 
@@ -1449,7 +1465,7 @@ def avgprice_page(lang, ver):
              f'<div class="kv"><span>{esc(t["pl"])}</span><b id="av_p">—</b></div></div>'
              f'<div class="icbox"><h3>🔻 {esc(t["tgt_h"])}</h3>{_cnum("avtg", t["tgt"], 0)}{_cnum("avbp", t["buy_at"], 0)}'
              f'<div class="kv"><span>{esc(t["need"])}</span><b class="good" id="av_n">—</b></div><p class="muted icnote2" id="av_nq"></p></div></section>')
-    body = _calc_shell(t, '', left, right, _calc_links(lang, ['compound-interest', 'dividends', 'compare', 'millionaire']))
+    body = _calc_shell(t, '', left, right, _calc_links(lang, ['compound-interest', 'dividends', 'compare', 'millionaire']), lang, 'average-price')
     cfg = dict(av=dict(t={k: t[k] for k in ('del', 'need_qty', 'imp', 'price', 'sum', 'qty')}))
     return shell(lang, 'average-price', t['title'] + ' | ' + BRAND, t['d'], body, cfg, ver, [_app_ld(t)])
 
@@ -1482,7 +1498,7 @@ def ovdp_page(lang, ver):
               f'<a class="card hcard" href="{url(lang, "me")}#bonds"><span>🏛️</span><b>{esc(OBT[lang]["port"])}</b></a>' + lk)
     elif lang in OVP:
         lk = f'<a class="card hcard" href="{url(lang, "me")}#bonds"><span>🏛️</span><b>{esc(OVP[lang]["h"])}</b></a>' + lk
-    body = _calc_shell(t, cards, left, right, lk)
+    body = _calc_shell(t, cards, left, right, lk, lang, 'ovdp')
     cfg = dict(ov=dict(b=t['b'], dp=t['dp']))
     return shell(lang, 'ovdp', t['title'] + ' | ' + BRAND, t['d'], body, cfg, ver, [_app_ld(t)])
 
@@ -4870,20 +4886,22 @@ DEPK = {'uk': dict(h='Мої ОВДП і депозити', d='Додай обл
                    ovdp='Bonds', dep='Deposit', dname='Deposit', dname_ph='e.g. 1-year deposit', bank='Bank', dend='End date', dadd='Add deposit', total='Total invested', net='after tax')}
 
 
-CALC_DESC = {'uk': {'compound-interest': 'Скільки виросте сума з поповненнями, податком та інфляцією', 'compare': 'Скільки б ти мав, якби регулярно купував акції, крипту чи золото',
+CALC_DESC = {'uk': {'compound-interest': 'Скільки виросте сума з поповненнями, податком та інфляцією', 'compare': 'Скільки зібрав би, якби регулярно купував акції, крипту чи золото',
                      'deposits-ukraine': 'Найкращі ставки банків і чистий дохід після податку', 'ovdp': 'Скільки заробиш на ОВДП у гривні, доларах чи євро',
                      'millionaire': 'Скільки відкладати щомісяця, щоб зібрати мільйон', 'habits': 'Скільки зібрав би, якби не витрачав на каву чи сигарети',
                      'inflation': 'Скільки втрачають гроші, що лежать без діла', 'dividends': 'Скільки принесуть дивіденди і як вони ростуть з роками',
                      'average-price': 'Середня ціна, якщо купував частинами', 'ath': 'Наскільки монета зараз нижче свого рекорду',
                      'converter': 'Перевести крипту, акції чи золото в гривні й долари', 'taxes': 'Скільки податку з крипти й акцій у твоїй країні',
-                     'widgets': 'Живі ціни й калькулятор для свого сайту'},
+                     'widgets': 'Живі ціни й калькулятор для свого сайту', 'bonuses': 'Чесні бонуси банків і бірж за реєстрацію',
+                     'ovdp/brokers': 'Порівняння банків і брокерів: комісії, валюти, випуски', 'me': 'Записуй свої ОВДП і депозити, бач дохід і дати виплат'},
              'ru': {'compound-interest': 'Сколько вырастет сумма с пополнениями, налогом и инфляцией', 'compare': 'Сколько бы у тебя было, если бы регулярно покупал акции, крипту или золото',
                     'deposits-ukraine': 'Лучшие ставки банков и чистый доход после налога', 'ovdp': 'Сколько заработаешь на ОВГЗ в гривне, долларах или евро',
                     'millionaire': 'Сколько откладывать в месяц, чтобы собрать миллион', 'habits': 'Сколько собрал бы без трат на кофе или сигареты',
                     'inflation': 'Сколько теряют деньги без дела', 'dividends': 'Сколько принесут дивиденды и как они растут',
                     'average-price': 'Средняя цена при покупке частями', 'ath': 'Насколько монета сейчас ниже своего рекорда',
                     'converter': 'Перевести крипту, акции или золото в гривны и доллары', 'taxes': 'Сколько налога с крипты и акций в твоей стране',
-                    'widgets': 'Живые цены и калькулятор для своего сайта'}}
+                    'widgets': 'Живые цены и калькулятор для своего сайта', 'bonuses': 'Честные бонусы банков и бирж за регистрацию',
+                    'ovdp/brokers': 'Сравнение банков и брокеров: комиссии, валюты, выпуски', 'me': 'Записывай свои ОВГЗ и депозиты, смотри доход и даты выплат'}}
 
 
 TCTA = {'uk': ('Веди всі свої вкладення в одному місці', 'Додай свої ОВДП, депозити, акції, ETF, золото і крипту один раз, і щодня бачиш, скільки вже заробив і коли прийдуть гроші. Безкоштовно.',
@@ -4904,6 +4922,42 @@ def track_cta(lang):
             f'<small>{esc(t[5])}</small></div></section>')
 
 
+CALC_GROUPS = [('save', ('compound-interest', 'millionaire', 'habits', 'dividends', 'inflation')),
+               ('uah', ('deposits-ukraine', 'ovdp', 'ovdp/brokers', 'bonuses', 'taxes')),
+               ('mkt', ('compare', 'average-price', 'ath', 'converter', 'widgets'))]
+CALC_GH = {'uk': {'save': 'Скільки я накопичу?', 'uah': 'Куди покласти гривні?', 'mkt': 'Акції та крипта', 'h': 'Усі калькулятори', 'here': 'ти тут'},
+           'ru': {'save': 'Сколько я накоплю?', 'uah': 'Куда положить гривны?', 'mkt': 'Акции и крипта', 'h': 'Все калькуляторы', 'here': 'ты здесь'},
+           'en': {'save': 'How much will I save?', 'uah': 'Where to keep cash?', 'mkt': 'Stocks and crypto', 'h': 'All calculators', 'here': 'you are here'}}
+
+
+def calc_groups(lang, cur=None, h2=True, extra=''):
+    """All calculators in 3 groups by the visitor's question (owner 2026-12-21: «щоб було зрозуміліше»); the current page is highlighted.
+    Same block on the hub and under every calculator."""
+    g = CALC_GH.get(lang, CALC_GH['en'])
+    d = CALC_DESC.get(lang, {})
+    lab = {k: lb for k, _ic, lb in calc_hub_items(lang)}
+    if lang in DEP:
+        lab['deposits-ukraine'] = DEP[lang]['nav']
+    if lang in OBT:
+        lab['ovdp/brokers'] = OBT[lang]['nav']
+    if lang in BON:
+        lab['bonuses'] = BON[lang]['nav']
+    cols = ''
+    for gid, keys in CALC_GROUPS:
+        rows = ''
+        for k in keys:
+            if k not in lab or not has_page(lang, k):
+                continue
+            on = k == cur
+            rows += (f'<a class="clrow{" on" if on else ""}" href="{url(lang, k)}"{" aria-current=page" if on else ""}><b>{esc(_noemo(lab[k]))}</b>'
+                     f'{f"<span>{esc(d[k])}</span>" if k in d else ""}<i>{"•" if on else "→"}</i></a>')
+        if gid == 'uah':
+            rows += extra
+        if rows:
+            cols += f'<div class="cgrp"><h3>{esc(g[gid])}</h3>{rows}</div>'
+    return f'<section class="section cgroups">{f"<h2>{esc(g[chr(104)])}</h2>" if h2 else ""}<div class="cgcols">{cols}</div></section>'
+
+
 def calc_list(lang, skip=()):
     """Tidy list «what else it calculates» (owner 2026-12-21): title + one line, two columns, no emoji."""
     d = CALC_DESC.get(lang, {})
@@ -4916,7 +4970,7 @@ def calc_list(lang, skip=()):
 def calc_hub_page(lang, ver):
     nav, h1, lead = CH[lang]
     cards = ''.join(f'<a class="card hcard" href="{url(lang, k)}"><span>{ic}</span><b>{esc(lb)}</b></a>' for k, ic, lb in calc_hub_items(lang))
-    body = f'<h1>{esc(h1)}</h1><p class="lead">{esc(lead)}</p><section class="section">{calc_list(lang)}</section>'   # owner 2026-12-21: list with what each one calculates
+    body = f'<h1>{esc(h1)}</h1><p class="lead">{esc(lead)}</p>{calc_groups(lang, h2=False)}'   # owner 2026-12-21: 3 groups by question
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": h1,
           "itemListElement": [{"@type": "ListItem", "position": k + 1, "name": lb, "url": SITE + url(lang, key)} for k, (key, _, lb) in enumerate(calc_hub_items(lang))]}
     return shell(lang, 'calculators', f'{h1} | {BRAND}', lead, body, {}, ver, [ld])
