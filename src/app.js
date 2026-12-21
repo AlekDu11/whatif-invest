@@ -2712,3 +2712,12 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     $('#bform').scrollIntoView({behavior:'smooth',block:'center'}); setTimeout(()=>{ const i=$('#ba'); if(i) i.focus({preventScroll:true}) },500) });
   document.querySelectorAll('.pfmore button').forEach(b=>b.addEventListener('click',()=>{ const d=b.closest('details'); if(d) d.open=false }));
 })();
+/* learn v2 (owner 2026-12-22): folder cards switch the folder below; every lesson stays in the HTML, #<folder> opens it */
+(function(){ const f=document.getElementById('lfolds'), w=document.getElementById('lsecs'); if(!f||!w) return;
+  const cards=[...f.querySelectorAll('.lfold')], secs=[...w.querySelectorAll('.lrn')];
+  const pick=(t,scroll)=>{ if(!secs.some(s=>s.id===t)) t=cards[0]&&cards[0].dataset.t; cards.forEach(c=>c.classList.toggle('on',c.dataset.t===t)); secs.forEach(s=>s.classList.toggle('on',s.id===t));
+    if(scroll){ const s=document.getElementById(t); if(s) s.scrollIntoView({behavior:'smooth',block:'start'}) } };
+  w.classList.add('js-ltab'); pick((location.hash||'').slice(1),false);
+  cards.forEach(c=>c.addEventListener('click',e=>{ e.preventDefault(); pick(c.dataset.t,false); try{ history.replaceState(null,'','#'+c.dataset.t) }catch(x){} c.scrollIntoView({block:'nearest',inline:'center'}) }));
+  window.addEventListener('hashchange',()=>pick(location.hash.slice(1),true));
+})();

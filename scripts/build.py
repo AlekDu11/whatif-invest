@@ -2657,21 +2657,34 @@ def lessons(lang):
     return {t: [x[2:] for x in sorted(v)] for t, v in by.items()}
 
 
+_LS = 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
+LRN_SVG = dict(
+    start=f'<svg viewBox="0 0 24 24" width="22" height="22" {_LS}><path d="M12 21v-9"/><path d="M12 12C12 7 8.5 4 4 4c0 4.5 3.5 8 8 8z"/><path d="M12 14c0-4 3-7 8-7 0 4-3 7-8 7z"/></svg>',
+    stocks=f'<svg viewBox="0 0 24 24" width="22" height="22" {_LS}><path d="M4 20h16"/><path d="M4 16l5-5 4 3 7-7"/><path d="M15 7h5v5"/></svg>',
+    crypto=f'<svg viewBox="0 0 24 24" width="22" height="22" {_LS}><circle cx="12" cy="12" r="9"/><path d="M9.5 7.5h4a2 2 0 0 1 0 4h-4zm0 4h4.5a2 2 0 0 1 0 4H9.5zM9.5 7.5v8M11 6v1.5M11 15.5V17"/></svg>',
+    trading=f'<svg viewBox="0 0 24 24" width="22" height="22" {_LS}><path d="M7 4v3M7 15v5M17 4v5M17 17v3"/><rect x="5" y="7" width="4" height="8" rx="1"/><rect x="15" y="9" width="4" height="8" rx="1"/></svg>',
+    memes=f'<svg viewBox="0 0 24 24" width="22" height="22" {_LS}><path d="M5 19c1-6 4-11 9-14l5 5c-3 5-8 8-14 9z"/><path d="M14 5l5 5"/><circle cx="13" cy="11" r="1.5"/><path d="M5 19l3-1-2-2z"/></svg>',
+    safety=f'<svg viewBox="0 0 24 24" width="22" height="22" {_LS}><path d="M12 3 4 6v6c0 4.4 3.4 8.4 8 9 4.6-.6 8-4.6 8-9V6z"/></svg>')
+
+
 def learn_page(lang, ver):
     """/learn/ (owner 2026-11-22/23): plain step-by-step lessons for complete beginners, in folders — investing basics, stocks, crypto,
     trading, memecoins (folder cards on top, then each folder's lessons in order), 20 languages."""
     L = LRN[lang]
     ls = lessons(lang)
-    # owner 2026-11-28: bigger blocks, a goal of 20 lessons per folder (progress bar), lessons as numbered cards
-    folders = ''.join(f'<a class="card lfold" href="#{t}"><span class="lfi">{TRACK_ICON[t]}</span><b>{esc(L[t])}</b>'
-                      f'<small class="muted">{(str(len(ls[t])) + " " + esc(L.get("nles", ""))) if ls[t] else esc(L.get("csoon", ""))}</small>'
-                      f'<span class="lprog"><i style="width:{min(100, len(ls[t]) * 5)}%"></i></span></a>' for t in TRACKS)
+    # owner 2026-12-22 (polish): folder cards = tabs (line icons, no progress bars), one folder shown at a time in the browser
+    # (every lesson link stays in the HTML), phones: one lesson per row
+    def fic(t):
+        return f'<span class="lfi lfi-{t}">{LRN_SVG.get(t, "")}</span>'
+    folders = ''.join(f'<a class="card lfold{" on" if k == 0 else ""}" href="#{t}" data-t="{t}">{fic(t)}<span class="lft"><b>{esc(L[t])}</b>'
+                      f'<small class="muted">{(str(len(ls[t])) + " " + esc(L.get("nles", ""))) if ls[t] else esc(L.get("csoon", ""))}</small></span></a>'
+                      for k, t in enumerate(TRACKS))
     secs = ''
     for t, rows in ls.items():
         inner = ('<ol class="lsteps lgrid">' + ''.join(f'<li><a class="lcard" href="{url(lang, "blog/" + slug)}"><span class="lnum">{k}</span><span class="ltx"><b>{esc(post_meta_title(m, lang))}</b><span class="muted">{esc(post_meta_title(dict(title=m.get("description", "")), lang))}</span></span></a></li>' for k, (slug, m) in enumerate(rows, 1))
-                 + '</ol>') if rows else f'<p class="muted">🎓 {esc(L.get("csoon", ""))}</p>'
-        secs += f'<section class="section lrn" id="{t}"><h2><span class="lfi">{TRACK_ICON[t]}</span> {esc(L[t])} <small class="muted">{len(rows)}/20</small></h2>{inner}</section>'
-    body = (f'<h1>{esc(L["h1"])}</h1><p class="lead">{esc(L["lead"])}</p><div class="lfolds">{folders}</div>{secs}<p class="muted">🎓 {esc(L["soon"])}</p>')
+                 + '</ol>') if rows else f'<p class="muted">{esc(L.get("csoon", ""))}</p>'
+        secs += f'<section class="section lrn" id="{t}"><h2>{fic(t)} {esc(L[t])} <small class="muted">{len(rows)} {esc(L.get("nles", ""))}</small></h2>{inner}</section>'
+    body = (f'<h1>{esc(L["h1"])}</h1><p class="lead">{esc(L["lead"])}</p><div class="lfolds" id="lfolds">{folders}</div><div id="lsecs">{secs}</div><p class="muted lsoon">{esc(L["soon"])}</p>')
     return shell(lang, 'learn', f'{L["h1"]} | {BRAND}', L['lead'][:160], body, {}, ver)
 
 

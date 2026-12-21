@@ -2114,3 +2114,15 @@ details.mfilt>p{padding:0 14px 12px 44px;margin:0!important;-webkit-line-clamp:u
 }
 .msearch input,.msearch input:focus{border:0!important;box-shadow:none!important;background:none!important;outline:0!important}
 .mchk3{font-size:16px;margin:18px 0 8px}.mchk{margin:0;padding-left:20px;display:grid;gap:7px;font-size:14px;line-height:1.45}.mchk li::marker{color:var(--accent,#2dd4a0);font-weight:700}
+/* LEARN v2 (owner 2026-12-22 polish): folder tabs with line icons, one folder at a time, 1 lesson per row on phones */
+.lfolds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:8px 0 6px}
+.lfold{flex-direction:row!important;align-items:center;gap:12px!important;min-height:0!important;padding:14px 14px!important;cursor:pointer}
+.lfold .lft{display:flex;flex-direction:column;gap:2px;min-width:0}.lfold b{font-size:15px!important;margin:0!important;line-height:1.25}
+.lfold.on{border-color:var(--accent,#2dd4a0);box-shadow:inset 0 0 0 1px var(--accent,#2dd4a0);background:color-mix(in srgb,var(--accent,#2dd4a0) 7%,var(--card))}
+.lfi{flex:none;width:40px;height:40px;border-radius:12px;display:inline-flex!important;align-items:center;justify-content:center;font-size:0!important;color:var(--accent,#2dd4a0);background:color-mix(in srgb,currentColor 13%,transparent)}
+.lfi-stocks{color:#60a5fa}.lfi-crypto{color:#f7931a}.lfi-trading{color:#a78bfa}.lfi-memes{color:#f472b6}.lfi-safety{color:#34d399}
+.lrn h2 .lfi{width:34px;height:34px;border-radius:10px}.lrn h2 small{font-weight:500}
+.lrn{margin-top:26px}.lsoon{margin-top:18px;font-size:13px}
+.js-ltab .lrn:not(.on){display:none}
+@media(max-width:900px){.lfolds{display:flex;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding:2px 16px}.lfolds::-webkit-scrollbar{display:none}.lfold{flex:none;padding:10px 12px!important}.lfold .lfi{width:34px;height:34px}.lfold b{font-size:14px!important;white-space:nowrap}}
+@media(max-width:700px){.lsteps.lgrid{grid-template-columns:1fr}.lgrid .lcard{padding:14px}.lrn h2{font-size:19px}}
