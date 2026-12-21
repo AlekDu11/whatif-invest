@@ -4666,8 +4666,8 @@ def asset(aid, lang, ver):
     else:
         lead_top = dca_lead
     # owner 2026-12-21 (quality pass): removed here — markets/pairs table, DCA bars (dviz), 2nd DCA lead, offer card (Inzhur), Telegram card, embed;
-    # whales moved to the end
-    body = (f'{head}{lead_top}{hot_block(lang, aid)}<div class="chartside section">{tv}{side_block(lang, aid)}</div>{qconv(lang, aid)}{mco_asset_block(lang, aid)}{hot_more(lang, aid)}{stock_block(lang, aid)}{analysis_block(lang, aid)}{'' if cr or analysis_block(lang, aid) else xoffer_ph(lang)}{long_block(lang, aid)}{seas_block(lang, aid)}{calc_block(lang)}{tech_news}{(whale_box(lang, hl_coin(aid)) if hl_coin(aid) else '') if cr else ''}'
+    # whales moved to the end; 2026-12-21 later: the market/DCA lead sentence and the top «What's happening» news box removed (news list stays lower)
+    body = (f'{head}<div class="chartside section">{tv}{side_block(lang, aid)}</div>{qconv(lang, aid)}{mco_asset_block(lang, aid)}{hot_more(lang, aid)}{stock_block(lang, aid)}{analysis_block(lang, aid)}{'' if cr or analysis_block(lang, aid) else xoffer_ph(lang)}{long_block(lang, aid)}{seas_block(lang, aid)}{calc_block(lang)}{tech_news}{(whale_box(lang, hl_coin(aid)) if hl_coin(aid) else '') if cr else ''}'
             f'<div class="cols2 section"><section class="card"><h2>{S["a_periods"].format(**fe)}</h2>{ptable}</section>'
             f'<section class="card faq"><h2>{S["faq"]}</h2>' + ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(x)}</p></details>' for q, x in faq) + '</section></div>'
             + (f'<section class="section">{table_block(lang, peers, esc(KS[lang]["peers"]), interactive=False)}</section>' if (peers := stock_peers(aid)) else '') +
@@ -5238,9 +5238,9 @@ def _track_block(lang, ids):
     rows = ''.join(f'<div class="trow">{icon(A[i])}<a href="{aurl(lang, i)}"><b>{esc(nm(A[i], lang))}</b> <span class="muted">{esc(A[i]["tk"])}</span></a>'
                    f'<span class="trbtn"><button class="star" type="button" data-s="{i}" title="{esc(k["wl"])}" aria-label="{esc(k["wl"])}">☆</button>'
                    f'<a class="btn ghost sm" href="{url(lang, "me")}?add={i}">＋ {esc(k["pf"])}</a></span></div>' for i in ids)
-    return (f'<section class="card trk"><h2>👀 {esc(k["h"])}</h2><p class="muted">{esc(k["d"])}</p>{rows}'
-            f'<div class="trkb"><a class="btn" href="{url(lang, "watchlist")}">★ {esc(q["wl"])}</a><a class="btn ghost" href="{url(lang, "me")}">💼 {esc(q["nav_pf"])}</a>'
-            f'<a class="btn ghost" href="https://t.me/WhatIfStack" target="_blank" rel="noopener">✈️ {esc(k["tg"])}</a></div>'
+    return (f'<section class="card trk"><h2>{esc(k["h"])}</h2><p class="muted">{esc(k["d"])}</p>{rows}'
+            f'<div class="trkb"><a class="btn" href="{url(lang, "watchlist")}">★ {esc(q["wl"])}</a><a class="btn ghost" href="{url(lang, "me")}">{esc(q["nav_pf"])}</a>'
+            f'<a class="btn ghost" href="https://t.me/WhatIfStack" target="_blank" rel="noopener">{esc(k["tg"])}</a></div>'
             # owner 2026-12-13: Google «Add to favorites» (Preferred Sources) button, Google translates it itself; script loaded lazily by app.js
             f'{gfav(lang)}</section>')
 

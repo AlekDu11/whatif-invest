@@ -1667,3 +1667,77 @@ table.mt a.calc{color:var(--muted);font-size:13px;text-decoration:none}table.mt 
 @media(max-width:700px){.anl{padding:24px 18px!important}.anl .artbody{font-size:16px;line-height:1.7}}
 .anl .clamp.clamped{max-height:760px}.anl .artbody blockquote p{margin:0}
 .ilink .ilic{background:none!important;width:auto!important;height:auto!important;border:0!important}
+/* asset header v3 + track block v2 (owner 2026-12-21: «охайно, все на своїх місцях») */
+.ahead2{grid-template-columns:minmax(0,1fr) minmax(280px,380px);grid-template-areas:"id rg" "pr rg";gap:20px 48px;padding:24px 28px;border-radius:var(--radius)}
+.ahead2>.ahid{grid-area:id}.ahead2>.ahp2{grid-area:pr}.ahead2>.ahr{grid-area:rg;align-self:center;padding:18px 20px;border:1px solid var(--line2);border-radius:14px;background:var(--bg)}
+.ahid{gap:14px;align-items:center}.ahid>.ic{width:48px!important;height:48px!important;flex:0 0 48px;font-size:22px}.ahid>.ic img{width:48px;height:48px}
+.ahead2 h1{font-size:22px;line-height:1.25;margin:0 0 6px;letter-spacing:-.02em}
+.ahb{display:flex;flex-wrap:wrap;gap:6px}.ahb .badge{font-size:11.5px;padding:2px 8px;border-radius:6px;border:1px solid var(--line);background:transparent}.ahb .badge:nth-child(n+4){display:none}
+.aha{margin-top:10px;display:flex;gap:8px;align-items:center}
+.ahead2 .price{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:8px 14px}.ahead2 .price>small{flex-basis:100%;font-size:12.5px}
+.ahead2 .price .v{font-size:40px}
+.ahead2 .price .ahc{display:flex;gap:8px;align-items:center;font-size:14px}
+.ahead2 .price .btn,.ahead2 #buyslot{flex-basis:100%}.ahead2 #buyslot .btn{height:40px}
+.ahrh{font-size:12.5px;margin-bottom:12px}.ahrv{font-size:14px}
+@media(max-width:1000px){.ahead2{grid-template-columns:1fr;grid-template-areas:"id" "pr" "rg"}}
+@media(max-width:640px){.ahead2{padding:18px;gap:16px}.ahid>.ic{width:40px!important;height:40px!important;flex-basis:40px}.ahid>.ic img{width:40px;height:40px}.ahead2 h1{font-size:19px}.ahead2 .price .v{font-size:34px}.ahead2>.ahr{padding:14px 16px}}
+.trk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;align-items:center;padding:22px 24px!important}
+.trk h2{grid-column:1;margin:0;font-size:17px;letter-spacing:-.015em}.trk>p{grid-column:1;margin:0 0 8px;font-size:14px;line-height:1.5}
+.trk .trow{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:10px 14px;border:1px solid var(--line2);border-radius:12px;background:var(--bg);margin:4px 0}
+.trk .trow>a{flex:1;min-width:0;text-decoration:none}.trk .trow .ic{width:28px;height:28px}
+.trk .trbtn{display:flex;align-items:center;gap:8px;margin-left:auto}.trk .trbtn .star{width:32px;height:32px;border:1px solid var(--line);border-radius:8px;background:transparent}
+.trk .trbtn .btn,.trk .trkb .btn{height:36px;display:inline-flex;align-items:center;padding:0 14px;font-size:13.5px}
+.trk .trkb{grid-column:1/-1;margin-top:10px;gap:8px}
+.trk .gfav:empty{display:none}
+@media(max-width:640px){.trk{grid-template-columns:1fr;padding:18px!important}}
+.ahead2{grid-template-areas:"id id" "pr rg";gap:18px 40px}
+.ahead2>.ahr{align-self:end}
+.ahid>div{display:grid;grid-template-columns:auto auto;align-items:center;column-gap:16px}.ahid h1{grid-column:1/-1}.ahb{grid-column:1}.aha{grid-column:2;margin-top:0}
+.ahead2 .price .btn,.ahead2 #buyslot{flex-basis:auto;margin-left:6px}
+@media(max-width:1000px){.ahead2{grid-template-areas:"id" "pr" "rg"}.ahid>div{display:block}.aha{margin-top:10px}}
+.ahid>div{grid-template-columns:auto 1fr}.aha{justify-self:start}.atabs+.chartside,.atabs+*{margin-top:20px}
+@media(max-width:1000px){.ahid{align-items:flex-start}.ahead2 .price .btn,.ahead2 #buyslot{margin-left:0;flex-basis:100%}}
+/* header + track compact (owner 2026-12-21: «дуже широко, звузити і зменшити») */
+.ahead2{grid-template-columns:auto minmax(240px,300px) 1fr;grid-template-areas:"id id id" "pr rg .";gap:14px 40px;padding:18px 22px}
+.ahead2 h1{font-size:19px;margin-bottom:4px}
+.ahid>.ic{width:40px!important;height:40px!important;flex-basis:40px}.ahid>.ic img{width:40px;height:40px}
+.ahead2 .price .v{font-size:32px}.ahead2 .price>small{font-size:12px}.ahead2 .price .ahc{font-size:13px}
+.ahead2 #buyslot .btn,.ahead2 .price .btn{height:36px;font-size:13.5px;padding:0 14px}
+.ahead2>.ahr{padding:12px 16px;border-radius:12px}.ahrh{margin-bottom:8px;font-size:12px}.ahrv{font-size:13px;margin-top:8px}.ahr .srng{height:6px}
+.trk{max-width:760px;padding:16px 20px!important;gap:4px 16px}
+.trk h2{font-size:15px}.trk>p{font-size:13px;margin-bottom:6px}
+.trk .trow{padding:8px 12px}.trk .trow .ic{width:24px;height:24px}
+.trk .trbtn .star{width:30px;height:30px}.trk .trbtn .btn,.trk .trkb .btn{height:32px;font-size:13px;padding:0 12px}
+.trk .trkb{margin-top:6px}
+@media(max-width:1000px){.ahead2{grid-template-columns:1fr;grid-template-areas:"id" "pr" "rg"}}
+/* header one row (owner 2026-12-21: «досі широка») + track block centered */
+.ahead2{grid-template-columns:minmax(0,1.1fr) auto minmax(220px,280px);grid-template-areas:"id pr rg";gap:28px;padding:16px 22px;align-items:center}
+.ahead2>.ahr{align-self:center}
+.ahead2 .price{flex-wrap:nowrap;gap:6px 12px}.ahead2 .price>small{display:none}
+.ahead2 .price .ahc{flex-direction:column;align-items:flex-start;gap:2px}
+.ahead2 #buyslot,.ahead2 .price .btn{margin-left:4px}
+@media(max-width:1100px){.ahead2{grid-template-columns:1fr auto;grid-template-areas:"id id" "pr rg"}}
+@media(max-width:700px){.ahead2{grid-template-columns:1fr;grid-template-areas:"id" "pr" "rg"}.ahead2 .price{flex-wrap:wrap}.ahead2 .price .ahc{flex-direction:row}}
+.trk{margin-left:auto!important;margin-right:auto!important}
+.ahead2{grid-template-columns:minmax(380px,1.3fr) auto minmax(220px,270px)}
+.ahid>div{display:flex!important;flex-wrap:wrap;align-items:center;gap:6px 12px}.ahid h1{flex-basis:100%;margin:0}
+.ahb{flex-wrap:nowrap}.aha{margin:0!important}.addpf{white-space:nowrap}
+@media(max-width:1100px){.ahead2{grid-template-columns:1fr auto}}
+@media(max-width:700px){.ahead2{grid-template-columns:1fr}.ahb{flex-wrap:wrap}}
+.ahead2{grid-template-columns:minmax(0,1fr) auto 260px;gap:24px}
+@media(min-width:1101px){.ahid h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:18px}}
+.ahead2 .price .v{font-size:30px}
+@media(max-width:1100px){.ahead2{grid-template-columns:1fr auto}}
+@media(max-width:700px){.ahead2{grid-template-columns:1fr}}
+.ahid,.ahid>div{min-width:0}.ahid h1{max-width:100%}
+@media(min-width:1101px){.ahid h1{white-space:normal;overflow:visible;font-size:18px}}
+.ahead2{grid-template-columns:minmax(0,1fr) auto 250px}
+.ahead2 .price{display:grid!important;grid-template-columns:auto auto;column-gap:16px;row-gap:2px;align-items:center}
+.ahead2 .price>small{display:none}.ahead2 .price .v{grid-column:1;grid-row:1}
+.ahead2 .price .ahc{grid-column:1;grid-row:2;flex-direction:row!important;gap:8px}
+.ahead2 .price>*:not(.v):not(.ahc):not(#buyslot):not(small){grid-column:1}
+.ahead2 #buyslot{grid-column:2;grid-row:1/3;margin:0}
+@media(max-width:700px){.ahead2 .price{grid-template-columns:1fr}.ahead2 #buyslot{grid-column:1;grid-row:auto}}
+@media(max-width:1100px){.ahead2{grid-template-columns:1fr auto!important;grid-template-areas:"id id" "pr rg"!important}}
+@media(max-width:700px){.ahead2{grid-template-columns:1fr!important;grid-template-areas:"id" "pr" "rg"!important}.ahid>.ic{width:40px!important;height:40px!important;flex:0 0 40px}.ahead2 .price{grid-template-columns:1fr auto}.ahead2 #buyslot{grid-column:2;grid-row:1/3}}
+@media(max-width:700px){.ahead2 .price{grid-template-columns:1fr!important}.ahead2 #buyslot{grid-column:1!important;grid-row:3!important;margin-top:10px}}
