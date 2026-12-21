@@ -1171,7 +1171,7 @@ def _shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
     mnav += f'<button type="button" id="mmore"><span>{ic('grid', 20)}</span>{esc(X["nav_tools"])}</button>'
     msheet = ('<div class="msheet" id="msheet" hidden>' + f'<a href="#tour" data-tour>{esc(TOUR[lang]["nav"])}</a>' + ''.join(f'<a href="{url(lang, k)}">{esc(v)}</a>' for k, v in
               [('me', PF[lang]['h1']), ('portfolios', BP[lang]['nav']), ('compound-interest', IC[lang]['nav']), ('activities', ACT[lang]['nav']), ('ai', AIS[lang]['h1'].split(':')[0])] + xc_menu(lang)[1:2] + [x for x in tools_menu(lang) if x]) + '</div>')
-    cfg = dict(cfg, lang=lang, base=BASE, prefix=url(lang).rstrip('/'), full=lang in FULL, topn=10**6, nudge=acct_nudge_cfg(lang),
+    cfg = dict(cfg, lang=lang, base=BASE, prefix=url(lang).rstrip('/'), full=lang in FULL, topn=10**6, nudge=acct_nudge_cfg(lang), stk=dict(t=CAB[lang]['st_toast'], me=url(lang, 'me') + '#streak', v=STREAK) if lang in CAB else None,
                names={'gold': S['gold'], 'silver': S['silver'], **{k: v[lang] for k, v in CMD_NAMES.items()}})
     return f"""<!DOCTYPE html>
 <html lang="{S['loc']}" dir="{S['dir']}">
@@ -4841,6 +4841,27 @@ def calc_hub_items(lang):
     return [x for x in it if has_page(lang, x[0])]
 
 
+CAB = {'uk': dict(h1='Мій кабінет', lead='Усі твої гроші в одному місці: акції, ETF, золото, крипта, ОВДП і депозити. Додай один раз, і щодня бачиш, скільки вони коштують і скільки ти заробив.',
+                 all='Усі мої гроші', earned='Заробив за весь час', empty='Тут буде вся сума твоїх вкладень. Почни з одного запису, це займе хвилину.',
+                 add='Додати', a_pf='Акцію, крипту чи золото', a_pf_d='Купівля, кількість і ціна', a_ov='ОВДП', a_ov_d='Сума, дохідність і дата погашення', a_dep='Депозит', a_dep_d='Банк, ставка і строк',
+                 k=dict(stock='Акції', etf='ETF', gold='Золото', crypto='Крипта', ovdp='ОВДП', dep='Депозити'),
+                 st_h='Щоденні бали', st_dn='{n} д.', st_d='Заходь щодня і збирай бали. Пропустив день, і відлік почнеться з першого дня.', st_day='День {n} з 7', st_pts='балів', st_best='Найдовша серія: {n} дн.', st_today='Сьогодні +{v}', st_toast='+{v} балів · день {n} з 7',
+                 more='Ще', nav_pf='Портфель', nav_wl='Обране', nav_pl='Регулярні покупки', nav_ob='ОВДП і депозити', plans='Мої регулярні покупки'),
+       'ru': dict(h1='Мой кабинет', lead='Все твои деньги в одном месте: акции, ETF, золото, крипта, ОВГЗ и депозиты. Добавь один раз и каждый день видишь, сколько они стоят и сколько ты заработал.',
+                  all='Все мои деньги', earned='Заработал за всё время', empty='Здесь будет вся сумма твоих вложений. Начни с одной записи, это займёт минуту.',
+                  add='Добавить', a_pf='Акцию, крипту или золото', a_pf_d='Покупка, количество и цена', a_ov='ОВГЗ', a_ov_d='Сумма, доходность и дата погашения', a_dep='Депозит', a_dep_d='Банк, ставка и срок',
+                  k=dict(stock='Акции', etf='ETF', gold='Золото', crypto='Крипта', ovdp='ОВГЗ', dep='Депозиты'),
+                  st_h='Ежедневные баллы', st_dn='{n} д.', st_d='Заходи каждый день и собирай баллы. Пропустил день, и отсчёт начнётся с первого дня.', st_day='День {n} из 7', st_pts='баллов', st_best='Самая длинная серия: {n} дн.', st_today='Сегодня +{v}', st_toast='+{v} баллов · день {n} из 7',
+                  more='Ещё', nav_pf='Портфель', nav_wl='Избранное', nav_pl='Регулярные покупки', nav_ob='ОВГЗ и депозиты', plans='Мои регулярные покупки'),
+       'en': dict(h1='My account', lead='All your money in one place: stocks, ETFs, gold, crypto, bonds and deposits. Add it once and see every day what it is worth and what you have earned.',
+                  all='All my money', earned='Earned so far', empty='Your total will show here. Start with one entry, it takes a minute.',
+                  add='Add', a_pf='Stock, crypto or gold', a_pf_d='Purchase, amount and price', a_ov='Bond', a_ov_d='Amount, yield and maturity', a_dep='Deposit', a_dep_d='Bank, rate and term',
+                  k=dict(stock='Stocks', etf='ETF', gold='Gold', crypto='Crypto', ovdp='Bonds', dep='Deposits'),
+                  st_h='Daily points', st_dn='Day {n}', st_d='Come back every day to collect points. Miss a day and you start again from day one.', st_day='Day {n} of 7', st_pts='points', st_best='Longest streak: {n} days', st_today='Today +{v}', st_toast='+{v} points · day {n} of 7',
+                  more='More', nav_pf='Portfolio', nav_wl='Watchlist', nav_pl='Regular buys', nav_ob='Bonds and deposits', plans='My regular buys')}
+STREAK = [10, 15, 20, 25, 30, 40, 50]   # owner 2026-12-21: day 1 = 10 … day 7 = 50, then again; a missed day resets
+
+
 DEPK = {'uk': dict(h='Мої ОВДП і депозити', d='Додай облігації та депозити: банк, сума, ставка і дати. Побачиш, скільки вже нараховано, скільки буде в кінці і коли прийдуть гроші. Для депозитів дохід рахуємо після податку 23%.',
                   ovdp='ОВДП', dep='Депозит', dname='Депозит', dname_ph='напр. Депозит на рік', bank='Банк', dend='Дата закінчення', dadd='Додати депозит', total='Усього вкладено', net='після податку'),
         'ru': dict(h='Мои ОВГЗ и депозиты', d='Добавь облигации и депозиты: банк, сумма, ставка и даты. Увидишь, сколько уже начислено, сколько будет в конце и когда придут деньги. Для депозитов доход считаем после налога 23%.',
@@ -5632,8 +5653,8 @@ def me_page(lang, ver):
     per = HB[lang]['per'].split('|')
     q = PF2[lang]
     hold = (f'<section class="section pf2" id="pf"><div class="pfbar"><select id="pfsel" aria-label="{esc(q["nav_pf"])}"></select>'
-            f'<button class="btn ghost sm" id="pfnew" type="button">＋ {esc(q["new"])}</button><button class="btn ghost sm" id="pfren" type="button">✎ {esc(q["rename"])}</button>'
-            f'<button class="btn ghost sm" id="pfdel" type="button">🗑 {esc(q["delete"])}</button><label class="pfccy"><span class="muted">{esc(TRK[lang]["ccy"])}</span><select id="pfccy"></select></label><button class="btn pfaddb" id="pfadd" type="button">＋ {esc(q["addtx"])}</button></div>'
+            f'<details class="pfmore"><summary class="btn ghost sm" aria-label="{esc(CAB.get(lang, CAB["en"])["more"])}">⋯</summary><div class="pfmenu card"><button id="pfnew" type="button">{esc(q["new"])}</button><button id="pfren" type="button">{esc(q["rename"])}</button>'
+            f'<button id="pfdel" type="button">{esc(q["delete"])}</button></div></details><label class="pfccy"><span class="muted">{esc(TRK[lang]["ccy"])}</span><select id="pfccy"></select></label><button class="btn pfaddb" id="pfadd" type="button">＋ {esc(q["addtx"])}</button></div>'
             f'<div class="pfgrid"><div class="card pfsum" id="pfsum"></div><div class="card pfmain"><div class="pftabs" role="tablist">'
             f'<button class="on" data-tab="bal" type="button">{esc(q["t_bal"])}</button><button data-tab="alloc" type="button">{esc(q["t_alloc"])}</button><button data-tab="tx" type="button">{esc(q["t_tx"])}</button></div>'
             f'<div class="pfpane" data-pane="bal"><div class="pfrng">' + ''.join(f'<button type="button" data-r="{r}"{" class=on" if r == "30" else ""}>{lbl}</button>' for r, lbl in (("7", "7D"), ("30", "30D"), ("90", "90D"), ("365", "1Y"), ("all", q["all"]))) +
@@ -5675,11 +5696,21 @@ def me_page(lang, ver):
                  f'<button class="btn ghost" id="btpl" type="button">⬇ {esc(o["tmpl"])}</button></div>'
                  f'<details class="bpaste"><summary>{esc(o["paste"])}</summary><textarea id="bpt" rows="4" placeholder="UA4000227045;privatbank;UAH;50000;15.5;2026-03-01;2027-03-01"></textarea>'
                  f'<button class="btn ghost" id="bpgo" type="button">{esc(o["paste_go"])}</button></details><p class="muted" id="bmsg" style="font-size:13px"></p></div></section>')
-    body = (f'<h1>{esc(pf["h1"])}</h1><p class="lead">{esc(pf["d"])}</p>'
-            f'<nav class="pfnav"><a href="#pf">💼 {esc(q["nav_pf"])}</a><a href="{url(lang, "watchlist")}">★ {esc(q["nav_wl"])}</a><a href="#dca">📈 {esc(q["nav_plans"])}</a>'
-            + (f'<a href="#bonds">🇺🇦 {esc(DEPK.get(lang, DEPK["en"])["h"])}</a>' if lang in UA_LANGS and lang in OVP else '') + f'</nav>{acct_block(lang)}{hold}'
+    cb = CAB.get(lang, CAB['en'])
+    _ob = lang in OVP and lang in UA_LANGS
+    acts = ''.join(f'<button type="button" class="meact" data-act="{k}"><i>＋</i><b>{esc(cb["a_" + k])}</b><span>{esc(cb["a_" + k + "_d"])}</span></button>'
+                   for k in (('pf', 'ov', 'dep') if _ob else ('pf',)))
+    streak = (f'<div class="card mestreak" id="streak"><div class="msh"><b>{esc(cb["st_h"])}</b><span class="stpts"><span class="coin sm"></span><span id="stpts"></span></span></div><div class="stdots">'
+              + ''.join(f'<i data-d="{k + 1}"><span class="coin{" big" if k == 6 else ""}"><em>{v}</em></span><small>{esc(cb["st_dn"].format(n=k + 1))}</small></i>' for k, v in enumerate(STREAK))
+              + f'</div><p id="stnote"></p><p class="muted stdesc">{esc(cb["st_d"])}</p></div>')
+    summary = (f'<section class="section mesum"><div class="card metot2"><div class="msh"><b>{esc(cb["all"])}</b></div><div class="mtv" id="mtv">—</div><div class="mtu" id="mtu"></div>'
+               f'<div class="mte" id="mte"></div><div class="mbar" id="mbar"></div><div class="mleg" id="mleg"></div><p class="muted mempty" id="mempty">{esc(cb["empty"])}</p></div>{streak}</section>'
+               f'<section class="section meacts"><h2>{esc(cb["add"])}</h2><div class="meactg">{acts}</div></section>')
+    body = (f'<h1>{esc(cb["h1"])}</h1><p class="lead">{esc(cb["lead"])}</p>'
+            f'<nav class="pfnav"><a href="#pf">{esc(cb["nav_pf"])}</a>' + (f'<a href="#bonds">{esc(cb["nav_ob"])}</a>' if _ob else '')
+            + f'<a href="#dca">{esc(cb["nav_pl"])}</a><a href="{url(lang, "watchlist")}">{esc(cb["nav_wl"])}</a></nav>{acct_block(lang)}{summary}{hold}'
             f'{bonds}'
-            f'<section class="section" id="dca"><h2>📈 {esc(t["plans"])}</h2><div class="hl" id="metot"></div><div id="plans"></div>'
+            f'<section class="section" id="dca"><h2>{esc(cb["plans"])}</h2><div class="hl" id="metot"></div><div id="plans"></div>'
             f'<div class="card hcalc" id="planform"><div class="hrow">'
             f'<label class="f">{S["w"]["q_asset"]}<div class="inp"><input id="pa" list="palist" autocomplete="off" placeholder="Bitcoin"><datalist id="palist"></datalist></div></label>'
             f'<label class="f">{esc(t["amount"])}<div class="inp"><input id="pm" type="number" min="0" step="any" value="{nice(10 * rate):.0f}"><span class="muted">{CCY_SYM.get(code, code)}</span></div></label>'
@@ -5689,12 +5720,12 @@ def me_page(lang, ver):
             f'<p class="muted" style="font-size:13px">{esc(q["local"])} {esc(t["note"])}</p>'
             f'<div class="pfbk"><button class="btn ghost" id="pfexp" type="button">⬇ {esc(pf["backup"])}</button>'
             f'<label class="btn ghost">⬆ {esc(pf["restore"])}<input type="file" id="pfimp" accept="application/json" hidden></label></div>')
-    cfg = dict(me=dict(code=code, rate=rate, t=dict(t, **pf), q=q, per=dict(zip('dwm', per))))
+    cfg = dict(me=dict(code=code, rate=rate, t=dict(t, **pf), q=q, per=dict(zip('dwm', per)), cab=CAB.get(lang, CAB['en'])))
     if lang in OVP:
         _dua = DEPO.get('ua', {})
         cfg['me']['ob'] = dict(t=OVP[lang], b={b['id']: b['name'] for b in OB}, k=DEPK.get(lang, DEPK['en']),   # owner 2026-12-21: deposits next to OVDP
                                bk=sorted({x['n'] for x in _dua.get('banks', [])}), tax=_dua.get('tax', 23))
-    return shell(lang, 'me', f'{pf["h1"]} | {BRAND}', pf['d'], body, cfg, ver).replace('<link rel="canonical"', '<meta name="robots" content="noindex, follow"><link rel="canonical"', 1)   # personal page: keep out of search
+    return shell(lang, 'me', f'{cb["h1"]} | {BRAND}', cb['lead'], body, cfg, ver).replace('<link rel="canonical"', '<meta name="robots" content="noindex, follow"><link rel="canonical"', 1)   # personal page: keep out of search
 
 
 MEME_IDS = [i for i in ('doge', 'shib', 'pepe', 'bonk', 'wif', 'floki', 'trump', 'pengu', 'neiro', 'bome', 'pnut') if i in A]

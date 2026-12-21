@@ -781,7 +781,11 @@ new MutationObserver(()=>{ clearTimeout(window._wiStar); window._wiStar=setTimeo
     SER.applyOptions({lineColor:col,topColor:col+'40',bottomColor:col+'05',priceFormat:{type:'custom',formatter:v=>hide?'•••':nfc(v)}});
     const seen=new Set(); SER.setData(pts.filter(x=>{ if(seen.has(x.time)) return false; seen.add(x.time); return true })); CH.timeScale().fitContent() }
   function paneDraw(){ if(tab==='bal') chart(); else if(tab==='alloc') drawAlloc(); else drawTx() }
-  function drawHold(){ bar(); R=model(); drawSum(); drawTable(); paneDraw() }
+  function drawHold(){ bar(); R=model(); drawSum(); drawTable(); paneDraw(); allTot(); const sec=$('#pf'); if(sec) sec.classList.toggle('pfnone',!PFS.S.list.some(p=>(p.tx||[]).length)) }
+  // totals across ALL portfolios by asset type for the cabinet summary (owner 2026-12-21)
+  function allTot(){ const by={}; let pnl=0; PFS.S.list.forEach(p=>{ const r=PFS.calc(p); pnl+=r.realized||0;
+      r.pos.forEach(g=>{ const a=BYID[g.id]; if(!a||!(g.qty>1e-12)) return; const v=g.qty*a.pr, k=a.c==='metal'||a.c==='cmd'?'gold':a.c==='etf'?'etf':a.c==='crypto'||a.st?'crypto':'stock'; by[k]=(by[k]||0)+v; pnl+=v-g.cost }) });
+    window.WI_PFT={by,pnl}; document.dispatchEvent(new Event('wi:tot')) }
   /* add / edit transaction (modal) */
   const M=$('#txm'); let side=1, editK=null;
   const setSide=s=>{ side=s; $$('.txside button').forEach(b=>b.classList.toggle('on',+b.dataset.s===s)); $('#txtl').textContent=s>0?q.spent:q.recv; $('#txok').textContent=editK!=null?q.save:(s>0?q.buy:q.sell); recalc('q') };
@@ -909,11 +913,13 @@ $$('section.mkt').forEach(sec=>{ const rows=[...sec.querySelectorAll('tbody tr')
   let edit=-1;
   function draw(){
     const L=BS.get(), box=$('#blist'), tot=$('#btot');
-    if(!L.length){ box.innerHTML=`<p class="muted">${esc(t.empty)}</p>`; tot.innerHTML=''; return }
+    if(!L.length){ box.innerHTML=`<p class="muted">${esc(t.empty)}</p>`; tot.innerHTML=''; window.WI_BT={ovdp:0,dep:0,acc:0}; document.dispatchEvent(new Event('wi:tot')); return }
     const rows=L.map((b,k)=>Object.assign({k,b},calc(b))).sort((x,y)=>(x.done-y.done)||((pd(x.b.e)||0)-(pd(y.b.e)||0)));
     const by={}; let loc_=0, locAcc=0, ok=true;
     rows.forEach(r=>{ const c=r.b.c||'UAH', g=by[c]||(by[c]={a:0,acc:0,inc:0}); if(!r.done){ g.a+=r.b.a; g.acc+=r.acc; g.inc+=r.inc }
       if(!r.done){ const v=toLocal(r.b.a+r.acc,c), w=toLocal(r.acc,c); if(v==null) ok=false; else { loc_+=v; locAcc+=w } } });
+    { const T2={ovdp:0,dep:0,acc:0}; rows.forEach(r=>{ if(r.done) return; const c=r.b.c||'UAH', v=toLocal(r.b.a+r.acc,c), w=toLocal(r.acc,c); if(v==null) return; T2[r.b.k==='dep'?'dep':'ovdp']+=v; T2.acc+=w });
+      window.WI_BT=T2; document.dispatchEvent(new Event('wi:tot')) }
     const nx=rows.find(r=>!r.done&&r.left!=null);
     tot.innerHTML=`<div class="card"><div class="k">${esc(L.some(b=>b.k==='dep')?K.total:t.total)}</div><div class="v">${Object.entries(by).filter(([c,g])=>g.a).map(([c,g])=>esc(nf(g.a+g.acc,c))).join('<br>')||'—'}</div>`
       +(ok&&Object.values(by).filter(g=>g.a).length>1?`<div class="s">≈ ${esc(nf(loc_,M.code))} ${esc(t.in_ccy.replace('{c}',M.code))}</div>`:'')+`</div>`
@@ -1753,7 +1759,7 @@ if(innerWidth<640) $$('.fcols details').forEach(d=>d.open=false);
 
 /* ---------- accounts: sign in by e-mail link / Telegram and sync portfolios, watchlists and bonds (api/_auth.js via /api/forms) ---------- */
 (function(){
-  const KEYS=['wi_pfs','wi_wls','wi_bonds','wi_pfccy','wi_hold','wi_watch'];
+  const KEYS=['wi_pfs','wi_wls','wi_bonds','wi_pfccy','wi_hold','wi_watch','wi_streak'];
   const ls={ get:k=>{ try{ return localStorage.getItem(k) }catch(e){ return null } }, set:(k,v)=>{ try{ v==null?localStorage.removeItem(k):_set.call(localStorage,k,v) }catch(e){} } };
   let _set; try{ _set=Storage.prototype.setItem }catch(e){ return }
   const sid=()=>ls.get('wi_sid');
@@ -1770,6 +1776,7 @@ if(innerWidth<640) $$('.fcols details').forEach(d=>d.open=false);
     if(wl&&ws&&wl.list&&ws.list){ const by={}; [...ws.list,...wl.list].forEach(w=>{ const g=by[w.n]||(by[w.n]={n:w.n,ids:[]}); (w.ids||[]).forEach(i=>{ if(!g.ids.includes(i)) g.ids.push(i) }) }); out.wi_wls=JSON.stringify({cur:wl.cur||0,list:Object.values(by)}) }
     const bl=J(loc.wi_bonds), bs=J(srv.wi_bonds);
     if(Array.isArray(bl)&&Array.isArray(bs)){ const seen=new Set(bl.map(x=>JSON.stringify(x))); out.wi_bonds=JSON.stringify([...bl,...bs.filter(x=>!seen.has(JSON.stringify(x)))]) }
+    const sl=J(loc.wi_streak), ss=J(srv.wi_streak); if(sl&&ss&&(ss.p||0)>(sl.p||0)) out.wi_streak=srv.wi_streak;   // daily points: keep the bigger total
     return out }
   let t, busy=false;
   const push=()=>{ if(!sid()) return; clearTimeout(t); t=setTimeout(()=>{ if(busy) return push(); busy=true;
@@ -2599,4 +2606,46 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   box.querySelectorAll('#drt button').forEach(b=>b.onclick=()=>{ t=+b.dataset.t; box.querySelectorAll('#drt button').forEach(x=>x.classList.toggle('on',x===b)); draw() });
   if(more) more.onclick=()=>{ all=!all; draw() };
   draw();
+})();
+/* ---------- daily points streak (owner 2026-12-21): day 1 = 10 … day 7 = 50, then again; a missed day starts over ---------- */
+(function(){
+  const P=window.PAGE||{}, K=P.stk; if(!K||/bot|crawl|spider|lighthouse/i.test(navigator.userAgent)) return;
+  const V=K.v||[10,15,20,25,30,40,50], day=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  const now=new Date(), td=day(now), yd=day(new Date(now.getFullYear(),now.getMonth(),now.getDate()-1));
+  let S=null; try{ S=JSON.parse(localStorage.getItem('wi_streak')||'null') }catch(e){}
+  const first=!S; S=S||{d:'',n:0,p:0,b:0,s:0}; let got=0;
+  if(S.d!==td){ S.n=S.d===yd?(S.n%7)+1:1; S.s=S.d===yd?(S.s||0)+1:1; S.b=Math.max(S.b||0,S.s); got=V[S.n-1]; S.p=(S.p||0)+got; S.t=got; S.d=td;
+    try{ localStorage.setItem('wi_streak',JSON.stringify(S)) }catch(e){} }
+  window.WI_STREAK=S; document.dispatchEvent(new CustomEvent('wi:streak',{detail:S}));
+  { const me=document.getElementById('acctb'); if(me&&!me.querySelector('.stbadge')){ const b=document.createElement('span'); b.className='stbadge coin'; b.setAttribute('aria-hidden','true'); me.appendChild(b) } }   // owner 2026-12-21: a plain coin on the profile icon for everyone, no number
+  // small toast once a day for returning visitors (not on the first ever visit, not for ad visitors, not on /me/ where the card shows it)
+  if(got&&!first&&!document.documentElement.classList.contains('ads')&&!document.getElementById('streak')){
+    const t=document.createElement('a'); t.className='sttoast'; t.href=K.me; t.innerHTML=`<b>${K.t.replace('{v}',got).replace('{n}',S.n)}</b>`;
+    setTimeout(()=>{ document.body.appendChild(t); requestAnimationFrame(()=>t.classList.add('on')); setTimeout(()=>{ t.classList.remove('on'); setTimeout(()=>t.remove(),400) },4500) },1200) }
+})();
+/* ---------- cabinet summary «All my money» (owner 2026-12-21) ---------- */
+(function(){
+  const M=(window.PAGE||{}).me; if(!M||!M.cab||!document.getElementById('mtv')) return; const C=M.cab, $=s=>document.querySelector(s);
+  const COL={stock:'#1a6dff',etf:'#8b5cf6',gold:'#f59e0b',crypto:'#14a44d',ovdp:'#0ea5e9',dep:'#ec4899'};
+  const nf=v=>{ try{ return new Intl.NumberFormat(document.documentElement.lang||'uk',{style:'currency',currency:M.code,maximumFractionDigits:0}).format(v) }catch(e){ return Math.round(v)+' '+M.code } };
+  const esc=x=>String(x||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  function draw(){ const pf=window.WI_PFT||{by:{},pnl:0}, bt=window.WI_BT||{ovdp:0,dep:0,acc:0};
+    const by={}; Object.entries(pf.by||{}).forEach(([k,v])=>{ by[k]=(by[k]||0)+v*M.rate }); by.ovdp=bt.ovdp||0; by.dep=bt.dep||0;
+    const tot=Object.values(by).reduce((a,b)=>a+b,0), earn=(pf.pnl||0)*M.rate+(bt.acc||0);
+    $('#mtv').textContent=tot>0?nf(tot):nf(0); $('#mempty').hidden=tot>0; { const u=$('#mtu'); if(u){ let x=''; if(M.code!=='USD'&&M.rate){ try{ x='≈ '+new Intl.NumberFormat(document.documentElement.lang||'uk',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(tot/M.rate) }catch(e){} } u.textContent=x } }
+    $('#mte').innerHTML=tot>0?`<span class="muted">${esc(C.earned)}</span> <b class="${earn<0?'bad':'good'}">${earn<0?'−':'+'}${esc(nf(Math.abs(earn)))}</b>`:'';
+    const parts=Object.keys(COL).filter(k=>by[k]>0);
+    $('#mbar').innerHTML=tot>0?parts.map(k=>`<i style="width:${(by[k]/tot*100).toFixed(2)}%;background:${COL[k]}"></i>`).join(''):'';
+    $('#mleg').innerHTML=parts.map(k=>`<span><i style="background:${COL[k]}"></i>${esc(C.k[k])} <b>${esc(nf(by[k]))}</b> <small class="muted">${Math.round(by[k]/tot*100)}%</small></span>`).join('') }
+  function streak(){ const S=window.WI_STREAK; if(!S||!$('#streak')) return;
+    $('#stpts').innerHTML=`<b>${(S.p||0).toLocaleString(document.documentElement.lang||'uk')}</b> ${esc(C.st_pts)}`;
+    document.querySelectorAll('#streak .stdots i').forEach(i=>{ const d=+i.dataset.d; i.classList.toggle('done',d<S.n); i.classList.toggle('now',d===S.n) });
+    $('#stnote').textContent=`${C.st_day.replace('{n}',S.n)} · ${C.st_today.replace('{v}',S.t||0)} · ${C.st_best.replace('{n}',S.b||1)}` }
+  document.addEventListener('wi:tot',draw); document.addEventListener('wi:streak',streak); draw(); streak();
+  // quick add buttons
+  document.querySelectorAll('.meact').forEach(b=>b.onclick=()=>{ const a=b.dataset.act;
+    if(a==='pf'){ const x=$('#pfadd'); if(x) x.click(); return }
+    const sec=$('#bonds'); if(!sec) return; sec.hidden=false; const k=document.querySelector(`.seg[data-for="bk"] button[data-v="${a==='dep'?'dep':'ovdp'}"]`); if(k) k.click();
+    $('#bform').scrollIntoView({behavior:'smooth',block:'center'}); setTimeout(()=>{ const i=$('#ba'); if(i) i.focus({preventScroll:true}) },500) });
+  document.querySelectorAll('.pfmore button').forEach(b=>b.addEventListener('click',()=>{ const d=b.closest('details'); if(d) d.open=false }));
 })();
