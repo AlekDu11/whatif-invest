@@ -35,6 +35,7 @@ def feed_index():
             with urllib.request.urlopen(RAW + 'data/feed/index.json', timeout=4) as r:
                 _FEED['i'] = json.loads(r.read())
             _FEED['t'] = time.time()
+            build.DRIP_EXTRA = dict(((_FEED['i'].get('an') or {}).get('uk') or {}))   # drip_ok ranks analyses written after the deploy too
         except Exception as e:
             print('feed index failed', repr(e))
             return _FEED.get('i') or {}
@@ -134,7 +135,7 @@ def uk_new_sitemap():
     an = (feed_index().get('an') or {}).get('uk') or {}
     out = []
     for aid, d in sorted(an.items(), key=lambda x: x[1], reverse=True):
-        if aid not in build.A or build.has_analysis(aid, 'uk') or build.google_thin(aid) or not build.page_ok(aid, 'uk'):
+        if aid not in build.A or build.has_analysis(aid, 'uk') or build.google_thin(aid) or not build.page_ok(aid, 'uk') or not build.drip_ok(aid):
             continue
         lm = f'<lastmod>{d}</lastmod>' if len(d) == 10 else ''
         out.append(f'<url><loc>{build.SITE}{build.url("uk", aid)}</loc>{lm}</url>')

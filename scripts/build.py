@@ -533,8 +533,8 @@ def static_asset(lang, aid):
     # 2026-11-22 (going to 10k stocks): uk/en static only for complete pages (page_ok) — incomplete ones are noindex anyway and render on demand
     # 2026-12-15 «точкове оновлення» (owner): in the Google language a page is static only once it has its written analysis; until then
     # api/page.py renders it on demand and picks up a new analysis from GitHub within ~1 h, so analyses go live without a deploy
-    if lang in GOOGLE_LANGS:
-        return has_analysis(aid, lang)
+    if lang in GOOGLE_LANGS:   # 2026-12-22: a held (drip) analysis renders live, so it opens to Google on its day without a deploy
+        return has_analysis(aid, lang) and drip_ok(aid)
     return aid in TOP or (lang in FULL and page_ok(aid, lang)) or (aid in A and MKT_LANG.get(A[aid].get('mkt')) == lang)
 
 
@@ -4594,6 +4594,37 @@ def page_ok(aid, lang):
 INDEX_TOP = None
 
 
+_DRIP = None
+DRIP_EXTRA = {}
+
+
+def drip_ok(aid):
+    """Owner 2026-12-22: analyses are written 3× faster, but Google gets new Ukrainian analysis pages at an even pace —
+    every analysis that existed on 2026-12-22 (data/drip.json «base») stays indexable; newer ones open per_day a day,
+    oldest first (by their front-matter date). Pages stay live for people; a held page is noindex,follow and out of the
+    sitemap until its day comes, then joins by itself (static build or the live api/page.py render)."""
+    global _DRIP
+    if _DRIP is None:
+        try:
+            _DRIP = json.load(open(os.path.join(ROOT, 'data', 'drip.json')))
+            _DRIP['base'] = set(_DRIP['base'])
+        except (OSError, ValueError):
+            _DRIP = {}
+    if not _DRIP or aid in _DRIP['base']:
+        return True
+    cand = {i: str(m.get('date', ''))[:10] for i, m in PROFILES.get('uk', {}).items() if m.get('kind') == 'analysis' and i not in _DRIP['base']}
+    for i, d in (DRIP_EXTRA or {}).items():   # analyses written after the deploy (api/page.py feed index: id → date)
+        if i not in _DRIP['base']:
+            cand.setdefault(i, str(d)[:10])
+    new = sorted((d, i) for i, d in cand.items())
+    k = next((n for n, (_, i) in enumerate(new) if i == aid), None)
+    if k is None:
+        return True
+    import datetime as _dt
+    day = _dt.date.fromisoformat(_DRIP['start']) + _dt.timedelta(days=k // max(1, int(_DRIP.get('per_day', 60))))
+    return _dt.date.today() >= day
+
+
 def index_ok(aid, lang):
     """Index slim-down (owner «так» 2026-12-08: Google demoted the whole domain, even «whatifstack crypto», after we showed it 114k
     mostly templated pages). Google sees an asset page only when it is complete (page_ok) AND it either has a full written analysis in
@@ -4603,7 +4634,7 @@ def index_ok(aid, lang):
     if not page_ok(aid, lang):
         return False
     if (PROFILES.get(lang, {}).get(aid) or {}).get('kind') == 'analysis':
-        return True
+        return lang != 'uk' or drip_ok(aid)
     if lang != 'en':   # 2026-12-14: uk asset pages need a written analysis (Google = uk only); en keeps the top-1000 rule for Bing
         return False
     if INDEX_TOP is None:
