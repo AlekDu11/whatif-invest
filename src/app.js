@@ -1145,13 +1145,26 @@ const DEXW={ key:'wi_dexw',
     <span class="mc-m">${U.big(r.mc)}</span><span class="mc-v">${U.big(r.vol)}</span><span class="mc-l">${U.big(r.liq)}</span>
     <span class="mc-h">${num(r.h)}</span><span class="mc-a">${esc(U.age(r.at))}</span></a>`;
   const isAddr=s=>/^(0x[0-9a-fA-F]{40}|[1-9A-HJ-NP-Za-km-z]{32,44})$/.test(s);
+  // «The big picture» for memes (owner 2026-12-22): rocket of the day, where the money goes, how many fell
+  function mIns(l){ const box=$('#mins'); if(!box||!l.length) return; const t=JSON.parse(box.dataset.t||'{}'); const f=(s,o)=>String(s).replace(/\{(\w+)\}/g,(m,k)=>o[k]!=null?o[k]:m);
+    const pc=v=>Math.round(U.pc(v)*100), cards=[];
+    const r=l.filter(x=>x.c24!=null&&x.liq>=50000).sort((a,b)=>b.c24-a.c24)[0];
+    if(r) cards.push(`<a class="card hli up" href="${P.tok}?n=${encodeURIComponent(r.n)}&a=${encodeURIComponent(r.a)}"><div class="hlit"><small>${esc(t.rk)}</small></div><b class="hlib">${U.ic(r)} ${esc(r.s)} +${new Intl.NumberFormat(document.documentElement.lang||'uk').format(pc(r.c24))}%</b><p>${esc(f(t.rk_t,{tk:r.s,p:new Intl.NumberFormat(document.documentElement.lang||'uk').format(pc(r.c24)),net:U.NETN[r.n]||r.n,mc:U.big(r.mc||r.liq)}))}</p></a>`);
+    const by={}; l.forEach(x=>{ by[x.n]=(by[x.n]||0)+(x.vol||0) }); const tot=Object.values(by).reduce((a,b)=>a+b,0)||1, nets=Object.entries(by).sort((a,b)=>b[1]-a[1]);
+    const NC={solana:'#9945ff',bsc:'#f0b90b',base:'#3773f5',eth:'#8a92b2'};
+    if(nets.length) cards.push(`<div class="card hli"><div class="hlit"><small>${esc(t.mn)}</small></div><b class="hlib">${esc(U.NETN[nets[0][0]]||nets[0][0])} ${Math.round(nets[0][1]/tot*100)}%</b><div class="hlsplit">${nets.map(([n,v])=>`<i style="width:${(v/tot*100).toFixed(1)}%;background:${NC[n]||'#64748b'}" title="${esc(U.NETN[n]||n)}"></i>`).join('')}</div><p>${esc(f(t.mn_t,{net:U.NETN[nets[0][0]]||nets[0][0],p:Math.round(nets[0][1]/tot*100)}))}</p></div>`);
+    const N=Math.min(l.length,30), fell=l.slice(0,30).filter(x=>x.c24!=null&&U.pc(x.c24)<-0.3).length;
+    cards.push(`<div class="card hli warn"><div class="hlit"><small>${esc(t.wr)}</small></div><b class="hlib">${esc(f(t.wr_h,{n:fell,N}))}</b><div class="hlrisk"><i style="width:${(fell/(N||1)*100).toFixed(1)}%"></i></div><p>${esc(f(t.wr_t,{n:fell,N}))}</p></div>`);
+    $('#minsg').innerHTML=cards.join('') }
   function draw(){ let l=rows.slice(); const seen=new Set(); l=l.filter(r=>r.a&&!seen.has(r.n+r.a)&&seen.add(r.n+r.a));
     if(view==='fav'){} else if(RUSH[view]) l=l.filter(okRush); else l=l.filter(okTop);
     if(view==='gain') l.sort((a,b)=>(b.c24||0)-(a.c24||0)); else if(view==='most') l.sort((a,b)=>(b.h||0)-(a.h||0));
     else if(view==='soon') l.sort((a,b)=>(b.prog||0)-(a.prog||0)); else if(RUSH[view]) l.sort((a,b)=>Date.parse(b.at)-Date.parse(a.at));
     if(q){ const s=q.toLowerCase(); l=l.filter(r=>(r.s||'').toLowerCase().includes(s)||(r.nm||'').toLowerCase().includes(s)||(r.a||'').toLowerCase()===s) }
     if(sk){ const f=SK[sk]; l.sort((a,b)=>{ const x=f(a), y=f(b); if(x==null&&y==null) return 0; if(x==null) return 1; if(y==null) return -1; return sd*(x-y) }) }
-    if(l.length){ box.innerHTML=head()+l.slice(0,view==='fav'?50:30).map(row).join(''); return }
+    if(l.length){ const lim=view==='fav'?50:(box.dataset.all?30:15); const more=view!=='fav'&&!box.dataset.all&&l.length>15;
+      box.innerHTML=head()+l.slice(0,lim).map(row).join('')+(more?`<button type="button" class="btn ghost mmore">${esc((JSON.parse(($('#mins')||{dataset:{}}).dataset.t||'{}').more)||'+')} · ${Math.min(30,l.length)}</button>`:'');
+      const mb=box.querySelector('.mmore'); if(mb) mb.onclick=()=>{ box.dataset.all=1; draw() }; return }
     if(q&&isAddr(q)){ const nets=q.startsWith('0x')?['bsc','base','eth']:['solana'];
       box.innerHTML=`<div class="empty">${esc(M6.nf||'')}<div class="mnf">${nets.map(n=>`<a class="btn ghost" href="${P.tok}?n=${n}&a=${encodeURIComponent(q)}">${esc(U.NETN[n]||n)}</a>`).join('')}</div></div>`; return }
     box.innerHTML=`<div class="empty">${view==='fav'&&!q?esc(M6.fav0||'—'):'—'}</div>` }
@@ -1159,7 +1172,7 @@ const DEXW={ key:'wi_dexw',
     if(view==='fav'){ rows=DEXW.all().filter(r=>net==='all'||r.n===net); draw();
       for(const r of rows.slice(0,20)){ U.api(`dex=pool&n=${encodeURIComponent(r.n)}&a=${encodeURIComponent(r.a)}`).then(x=>{ if(t!==tok||!x) return; Object.assign(r,{pr:x.pr??r.pr,mc:x.mc??r.mc,c24:x.c24??r.c24,liq:x.liq??r.liq,vol:x.vol??r.vol,h:x.h??r.h}); draw() }).catch(()=>{}) }
       return }
-    try{ const j=await U.api(`dex=${RUSH[view]||'trend'}&n=${net}`); if(t!==tok) return; rows=j.d||[]; draw() }catch(e){ if(t===tok&&!rows.length) box.innerHTML='<div class="empty">—</div>' } }
+    try{ const j=await U.api(`dex=${RUSH[view]||'trend'}&n=${net}`); if(t!==tok) return; rows=j.d||[]; draw(); if(!RUSH[view]&&net==='all') try{ mIns(rows.filter(okTop)) }catch(e){} }catch(e){ if(t===tok&&!rows.length) box.innerHTML='<div class="empty">—</div>' } }
   // owner 2026-12-02: tab «🏦 On exchanges» = server-rendered list of CEX-listed memecoins (#mcex) with live exchange prices
   const cx=$('#mcex'), cxf=()=>{ if(!cx) return; const s=q.toLowerCase(); $$('#mcex .mcx').forEach(r=>{ r.hidden=!!s&&!r.dataset.q.includes(s) }) };
   const cxShow=on=>{ if(!cx) return; cx.hidden=!on; box.hidden=on; const nb=$('#mnet'), sb=$('.msort'), fb=$('.mfilt'); [nb,sb,fb].forEach(e=>{ if(e) e.style.display=on?'none':'' }); if(on) cxf() };
