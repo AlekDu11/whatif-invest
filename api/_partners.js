@@ -8,6 +8,7 @@ module.exports = {
   okx: 'https://www.okx.com/join/2066720',   // owner 2026-11-25: OKX exchange referral
   'okx-wallet': 'https://web3.okx.com/join/ALEKSDU',
   hyperliquid: 'https://app.hyperliquid.xyz/join/ALEKSDU',
+  claude: 'https://claude.ai/referral/TIjrOjRl2Q',   // owner 2026-12-21: Claude referral — first «Claude» in articles/news links here (claude_ref in build.py)
   gmgn: 'https://gmgn.ai/r/YEIKWyEq?chain=eth',
   'binance-web3': 'https://web3.binance.com/m/referral?ref=ZKSEL5CR',   // owner 2026-11-22: Binance Wallet (Web3 / Meme Rush) referral
   polymarket: 'https://polymarket.com/?via=alek-du',

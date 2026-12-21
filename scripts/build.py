@@ -191,8 +191,32 @@ _SRC_WORDS = {'джерела', 'источники', 'sources', 'fuentes', 'fon
               'स्रोत', '出典', '출처', '来源', 'المصادر', 'mga pinagmulan', 'джерела даних', 'источники данных', 'data sources'}
 
 
+_CL_RE = _re.compile(r'\bClaude\b(?!\s+(?:Shannon|Monet|Debussy|Lévi|Levi|Chabrol|Lelouch|Makélélé|Puel))')
+
+
+def claude_ref(h):
+    """Owner 2026-12-21: the first mention of Claude in an article/news text links to our referral (/go/claude, rel=sponsored).
+    Only plain text outside links, headings and code; one link per post."""
+    out, depth, done = [], 0, False
+    for part in _re.split(r'(<[^>]+>)', h):
+        if part.startswith('<'):
+            tg = _re.match(r'</?\s*([a-zA-Z0-9]+)', part)
+            nm_ = tg.group(1).lower() if tg else ''
+            if nm_ in ('a', 'h1', 'h2', 'h3', 'h4', 'code', 'pre', 'summary', 'figcaption'):
+                depth += -1 if part.startswith('</') else (0 if part.endswith('/>') else 1)
+            out.append(part)
+        elif not done and depth <= 0 and _CL_RE.search(part):
+            part = _CL_RE.sub('<a href="/go/claude?from=article" target="_blank" rel="sponsored noopener">Claude</a>', part, count=1)
+            done = True
+            out.append(part)
+        else:
+            out.append(part)
+    return ''.join(out)
+
+
 def fold_sources(h, lang):
     """«## Sources» + its list → a closed <details> (long source lists were hard to read; links stay in the HTML for search engines)."""
+    h = claude_ref(h)
     def rep(m):
         n = m.group(2).count('<li>')
         return f'<details class="srcs"><summary>{m.group(1)} <span class="muted">({n})</span></summary>{m.group(2)}</details>'
