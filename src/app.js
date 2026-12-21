@@ -842,7 +842,11 @@ new MutationObserver(()=>{ clearTimeout(window._wiStar); window._wiStar=setTimeo
   $('#wldel').onclick=()=>{ const S=WLS.rd(); if(S.list.length<2) return; ask(`${q.delete} «${wname(S.list[S.cur],S.cur)}»? ${q.confirm}`,null,()=>{ const S2=WLS.rd(); S2.list.splice(S2.cur,1); S2.cur=0; WLS.wr(S2) },true) };
   const wadd=()=>{ const id=findAsset($('#wla').value); if(!id){ $('#wla').classList.add('bad'); $('#wla').focus(); return } const w=WL.get(); if(!w.includes(id)) w.unshift(id); WL.set(w); $('#wla').value=''; $('#wla').classList.remove('bad') };
   $('#wlgo').onclick=wadd; $('#wla').onkeydown=e=>{ if(e.key==='Enter'){ e.preventDefault(); wadd() } };
-  function drawWatch(){ wlbar(); const w=WL.get().filter(i=>BYID[i]), box=$('#watch'), sum=$('#wlsum');
+  // quick add (owner 2026-12-21): one tap adds a popular asset; chips of assets already in the list hide
+  const qdraw=()=>{ const w=WL.get(); document.querySelectorAll('.wlq').forEach(b=>b.hidden=w.includes(b.dataset.id)); const box=document.querySelector('.wlquick'); if(box) box.hidden=![...document.querySelectorAll('.wlq')].some(b=>!b.hidden) };
+  document.querySelectorAll('.wlq').forEach(b=>b.onclick=()=>{ const w=WL.get(); if(!w.includes(b.dataset.id)) w.unshift(b.dataset.id); WL.set(w) });
+  document.querySelectorAll('#wl .pfmore button').forEach(b=>b.addEventListener('click',()=>{ const d=b.closest('details'); if(d) d.open=false }));
+  function drawWatch(){ wlbar(); qdraw(); const w=WL.get().filter(i=>BYID[i]), box=$('#watch'), sum=$('#wlsum');
     if(!w.length){ box.innerHTML=`<p class="muted">${esc(t.empty)}</p>`; sum.innerHTML=''; return }
     const m=i=>{ const a=BYID[i]; return a&&a.st?[a.mc,a.vo,a.w7,a.k7]:(MK&&MK[i])||[] }; let mc=0, up=0, dn=0, avg=0;
     w.forEach(i=>{ const a=BYID[i]; mc+=m(i)[0]||0; if((a.ch||0)>0) up++; else if((a.ch||0)<0) dn++; avg+=(a.ch||0) }); avg/=w.length;

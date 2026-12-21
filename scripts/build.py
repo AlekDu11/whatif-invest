@@ -5643,12 +5643,18 @@ def connect_page(lang, ver):
 def watch_page(lang, ver):
     """/watchlist/: several watchlists on their own page (owner 2026-11-20: watchlist and portfolio separately, ★ in the header)."""
     t, q, k = ME[lang], PF2[lang], TRK[lang]
-    body = (f'<h1>★ {esc(q["wl"])}</h1><p class="lead">{esc(k["wl_d"])}</p><nav class="pfnav"><a href="{url(lang, "me")}">💼 {esc(q["nav_pf"])}</a><a href="{url(lang, "me")}#dca">📈 {esc(q["nav_plans"])}</a></nav>'
-            f'<section class="section" id="wl"><div class="charthead"><h2>★ {esc(q["wl"])}</h2></div><div class="pfbar"><select id="wlsel" aria-label="{esc(q["wl"])}"></select>'
-            f'<button class="btn ghost sm" id="wlnew" type="button">＋ {esc(q["new"])}</button><button class="btn ghost sm" id="wlren" type="button">✎ {esc(q["rename"])}</button>'
-            f'<button class="btn ghost sm" id="wldel" type="button">🗑 {esc(q["delete"])}</button></div><div class="hl" id="wlsum"></div>'
-            f'<div class="wladd"><div class="inp"><input id="wla" list="palist" autocomplete="off" placeholder="{esc(q["wl_add"])}…"></div><button class="btn ghost" id="wlgo" type="button">＋ {esc(q["wl_add"])}</button></div>'
+    cb = CAB.get(lang, CAB['en'])
+    qk = [i for i in ('btc', 'eth', 'gold', 'spy', 'nvda', 'aapl', 'sol', 'tsla') if i in A]
+    quick = ''.join(f'<button type="button" class="wlq" data-id="{i}">{icon(A[i])}<span>{esc(nm(A[i], lang))}</span><i>＋</i></button>' for i in qk)
+    qh = {'uk': 'Швидко додати', 'ru': 'Быстро добавить'}.get(lang, 'Quick add')
+    body = (f'<h1>{esc(q["wl"])}</h1><p class="lead">{esc(k["wl_d"])}</p><nav class="pfnav"><a href="{url(lang, "me")}">{esc(cb["h1"])}</a><a href="{url(lang, "me")}#dca">{esc(cb["nav_pl"])}</a></nav>'
+            f'<section class="section" id="wl"><div class="pfbar wlbar2"><select id="wlsel" aria-label="{esc(q["wl"])}"></select>'
+            f'<details class="pfmore"><summary class="btn ghost sm" aria-label="{esc(cb["more"])}">⋯</summary><div class="pfmenu card"><button id="wlnew" type="button">{esc(q["new"])}</button><button id="wlren" type="button">{esc(q["rename"])}</button>'
+            f'<button id="wldel" type="button">{esc(q["delete"])}</button></div></details>'
+            f'<div class="wladd"><div class="inp"><input id="wla" list="palist" autocomplete="off" placeholder="{esc(q["wl_add"])}…"></div><button class="btn" id="wlgo" type="button">＋ {esc(q["wl_add"])}</button></div></div>'
+            f'<div class="wlquick"><span class="muted">{esc(qh)}</span>{quick}</div><div class="hl" id="wlsum"></div>'
             f'<div id="watch"><p class="muted">{esc(t["empty"])}</p></div></section>'
+            f'{track_cta(lang)}'
             f'<datalist id="palist"></datalist><p class="muted" style="font-size:13px">{esc(q["local"])}</p>')
     cfg = dict(wl=dict(q=q, empty=t['empty'], me=url(lang, 'me')))
     return shell(lang, 'watchlist', f'{q["wl"]} | {BRAND}', k['wl_d'], body, cfg, ver).replace('<link rel="canonical"', '<meta name="robots" content="noindex, follow"><link rel="canonical"', 1)
