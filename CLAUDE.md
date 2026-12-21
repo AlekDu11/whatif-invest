@@ -82,6 +82,10 @@ Committed, not live yet — goes out with the next deploy the owner approves (co
 - No auto onboarding tour for ad visitors (html.ads, app.js) — owner 2026-12-20, after the first Google Ads traffic showed 16 tour pop-ups over the landing article.
 - Vercel Web Analytics script removed from pages (owner 2026-12-21: Web Analytics disabled in Vercel, GA4 + Clarity cover it; Observability Plus add-on turned off team-wide; deployment retention already 1 day).
 - Fixes after the 18.12 deploy: chart back to the old layout, sticky bar no longer covers menus, text no longer jumps on price ticks, analysis layout.
+- POLISH 21–22.12 (all committed, waiting): invest calculator v2, cabinet v2 + daily points, calculators groups, converter v2, OVDP brokers, watchlist v2, investors, ATH, taxes, trading insights, memes v7, Learn v2 (folder tabs), largest companies v2, logo sprite 88 px, cover v3, Claude referral links, Ahrefs fixes (x-default, fil→tl), ad article «1000 грн у 2022» with 2 author-channel CTAs (t.me/Aleks1Du buttons).
+- Google drip (drip_ok, data/drip.json) works live in api/page.py only after the deploy.
+- BUG LIST: docs/bugs.md (owner 2026-12-22: «запам'ятовуй») — every bug the owner reports goes there with its status; check it before each deploy.
+OWNER 2026-12-22: finish polishing ALL remaining pages first (compare, market-cap-of, fear-and-greed, exchanges, bonuses, OVDP hub, earnings calendar, gainers-losers, categories, halving, guide/widgets/ai-connect), THEN one deploy with his «так».
 Idea under the owner's consideration (not built): «Ask AI» buttons → our own assistant first, partner card under the answer, ChatGPT/Claude as a small secondary link.
 
 ## Principles (check every decision against them)
