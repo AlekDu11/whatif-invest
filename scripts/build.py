@@ -1186,7 +1186,7 @@ def _shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
   <a class="thm me" href="{url(lang, 'me')}" title="{esc(PF[lang]['h1'])}" aria-label="{esc(PF[lang]['h1'])}">{ic('case')}</a>
   {acct_btn(lang)}<button class="thm" id="thm" type="button" aria-label="theme"><span class="m">{ic('moon')}</span><span class="s">{ic('sun')}</span></button>
   {lang_menu(lang, p)}
-</div></div>{bon_strip(lang) if p is not None else ''}
+</div></div>
 <nav class="mnav">{mnav}</nav>{msheet}
 <main class="wrap">
 {body}
@@ -2283,7 +2283,7 @@ def side_block(lang, aid):
         body = tvw('symbol-profile', dict(width='100%', height='100%', isTransparent=True, colorTheme='light', symbol=tv_symbol(a), locale=TV_LOC.get(lang, 'en')), 400)
     else:
         body = f'<p class="swhat">{esc(what)}</p>'
-    LK_IC = {'web': '🌐', 'wp': '📄', 'exp': '🔎', 'x': '𝕏', 'tg': '✈️', 'gh': '⌨️'}
+    LK_IC = {'web': '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>', 'wp': '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>', 'exp': '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>', 'x': '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.3l-4.9-6.4L5.2 21H2.1l7.3-8.4L1.8 3h6.4l4.4 5.9zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg>', 'tg': '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4 3 11l6 2.5M21 4l-3 16-9-6.5M21 4 9 13.5V19l3-3.2"/></svg>', 'rd': '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="6.5"/><circle cx="18.5" cy="5.5" r="1.5"/><path d="M12 7l1.2-4 5.3 2.5M9.5 15.5c1.4 1 3.6 1 5 0"/></svg>', 'gh': '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>'}   # owner 2026-12-21: clean line icons instead of emoji
     lk = ''.join(f'<a class="ilink" href="{esc(u)}" target="_blank" rel="nofollow noopener"><span class="ilic">{LK_IC.get(k, "↗")}</span>{esc(l)}</a>' for u, l, k in links)
     # scales (owner 2026-11-28: «make it alive»): 1-year range with the live price, share of max supply issued, distance to the record
     X, viz = SIDE[lang], ''
@@ -2632,7 +2632,7 @@ def whale_box(lang, coin):
            f'<span class="dn">{esc(t["shorts"])} <i class="hv">{usd_h(cs["s"]) if cs else "…"}</i> · <i class="hn">{cs["ns"] if cs else "…"}</i></span></div>')
     return (f'<aside class="card hlbox" data-hlc="{esc(coin)}"><div class="hlbh"><a href="{url(lang, "trading/hyperliquid")}"><b>🐋 {esc(t["w_h"].format(c=coin))}</b></a></div>{bar}'
             f'<p class="hlbcta"><a class="btn sm" href="/go/hyperliquid?from=whales-{esc(coin.lower())}&l={lang}" target="_blank" rel="sponsored noopener">{esc(t["cta"])} ↗</a>'
-            f' <small class="muted">{esc(t["aff"])}</small></p></aside>')   # owner 2026-11-28: only the long/short ratio + the Hyperliquid button
+            f' <span class="affi" title="{esc(t["aff"])}" aria-label="{esc(t["aff"])}">i</span></p></aside>')   # owner 2026-12-21: no visible «Partner link» text; the mark stays as a small ⓘ with a tooltip   # owner 2026-11-28: only the long/short ratio + the Hyperliquid button
 
 
 def whale_for(lang, ids):
@@ -4532,8 +4532,6 @@ def asset_head(lang, aid, a, m, n, tk, badges):
         bar = ''
     pf = esc(json.dumps(dict(code=hccy(lang)[0], rate=hccy(lang)[1], me=url(lang, 'me'), t={k: PF[lang][k] for k in ('addpf', 'added', 'open', 'cancel', 'qty_or_sum')}, d=ME[lang]['date']), ensure_ascii=False))
     tabs = [('#top', t[6]), ('#chart-live', t[7])]
-    if a['cat'] == 'crypto':
-        tabs.append(('#markets', t[8]))
     if has_analysis(aid, lang):
         tabs.append(('#analysis', t[9]))
     tabs.append(('#calc', t[10]))
@@ -4648,12 +4646,7 @@ def asset(aid, lang, ver):
         tv = (f'<section class="card tvcard" id="chart-live"><div class="charthead"><h2>{w["live_chart"]} · {esc(tk)}</h2><span class="livebadge"><i></i>{w["live"]}</span><a class="tvref" href="https://www.tradingview.com/chart/?symbol={_up.quote(tvs)}&share_your_love=AleksDu" target="_blank" rel="sponsored noopener" title="TradingView">TradingView ↗</a></div>'
               + tvw('advanced-chart', dict(autosize=True, symbol=tv_symbol(a), interval='D', range='12M', timezone='Etc/UTC', theme='light', style='1', locale=loc,
                                            allow_symbol_change=False, hide_side_toolbar=False, withdateranges=True, save_image=False), 480) + '</section>')
-        tech_news = (f'<div class="cols2 section"><section class="card"><h2>{X["tech"]} · {esc(tk)}</h2>'
-                     + tvw('technical-analysis', dict(interval='1D', width='100%', height='100%', isTransparent=True, symbol=tv_symbol(a), showIntervalTabs=True,
-                                                      displayMode='single', locale=loc, colorTheme='light'), 430)
-                     + f'</section><section class="card"><h2>{X["news"]} · {esc(tk)}</h2>' + own_news_rows(lang, aid)
-                     + tvw('timeline', dict(feedMode='symbol', symbol=tv_symbol(a), isTransparent=True, displayMode='regular', width='100%', height='100%',
-                                            colorTheme='light', locale=loc), 430) + '</section></div>')
+        tech_news = ''   # owner 2026-12-21: TradingView technical analysis + news timeline removed (heavy, confusing); our news stay at the top
         if a['cat'] in ('stock', 'etf'):
             tech_news += (f'<section class="card section"><h2>{X["fund"]} · {esc(tk)}</h2>'
                           + tvw('financials', dict(isTransparent=True, displayMode='regular', width='100%', height='100%', colorTheme='light', symbol=tv_symbol(a), locale=loc), 520)
@@ -4672,12 +4665,14 @@ def asset(aid, lang, ver):
         lead_top = f'<p class="lead" style="margin-top:10px">{ml}{"" if lang in ("ja", "zh") else "."}</p>'
     else:
         lead_top = dca_lead
-    body = (f'{head}{lead_top}{hot_block(lang, aid)}<div class="chartside section">{tv}{side_block(lang, aid)}</div>{qconv(lang, aid)}{mco_asset_block(lang, aid)}{(whale_box(lang, hl_coin(aid)) if hl_coin(aid) else '') if cr else ''}{coin_markets_block(lang, aid) if cr else ""}{'' if 'timeline' in tech_news else hot_more(lang, aid)}{stock_block(lang, aid)}{analysis_block(lang, aid)}{offer_card(lang, 'asset-' + aid) if cr else ''}{'' if cr or analysis_block(lang, aid) else xoffer_ph(lang)}{tg_card(lang, 'asset-' + a['cat'])}{dca_lead if cr else ""}{dviz}{long_block(lang, aid)}{seas_block(lang, aid)}{calc_block(lang)}{tech_news}{"" if cr else coin_markets_block(lang, aid)}'
+    # owner 2026-12-21 (quality pass): removed here — markets/pairs table, DCA bars (dviz), 2nd DCA lead, offer card (Inzhur), Telegram card, embed;
+    # whales moved to the end
+    body = (f'{head}{lead_top}{hot_block(lang, aid)}<div class="chartside section">{tv}{side_block(lang, aid)}</div>{qconv(lang, aid)}{mco_asset_block(lang, aid)}{hot_more(lang, aid)}{stock_block(lang, aid)}{analysis_block(lang, aid)}{'' if cr or analysis_block(lang, aid) else xoffer_ph(lang)}{long_block(lang, aid)}{seas_block(lang, aid)}{calc_block(lang)}{tech_news}{(whale_box(lang, hl_coin(aid)) if hl_coin(aid) else '') if cr else ''}'
             f'<div class="cols2 section"><section class="card"><h2>{S["a_periods"].format(**fe)}</h2>{ptable}</section>'
             f'<section class="card faq"><h2>{S["faq"]}</h2>' + ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(x)}</p></details>' for q, x in faq) + '</section></div>'
             + (f'<section class="section">{table_block(lang, peers, esc(KS[lang]["peers"]), interactive=False)}</section>' if (peers := stock_peers(aid)) else '') +
             f'<section class="section">{table_block(lang, sim, S["a_similar"] + ": " + esc(cat), interactive=False)}</section>'
-            f'{emb_block(lang, aid)}<p class="note">{esc(S["about"].format(**f))}</p>')
+            f'<p class="note">{esc(S["about"].format(**f))}</p>')
     jsonld = [{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": S['loc'],
                "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": x}} for q, x in faq]},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
