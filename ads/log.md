@@ -236,3 +236,9 @@
 - Підсумок тесту бота: t1 users tier-1 — 19 117 показів, бюджет вичерпано; t5 users укр. мова в EU — 4 924 покази; t2/t4 (канали за темами) і t3 (пошук) при CPM 0.1 — 0 показів за 2 доби.
 - Виведено: #31 −0.50, #28/#29/#30 −2.00 кожне (0 показів → повністю). Баланс 9.88 Gram.
 - Лишилось у оголошеннях (мінімум 1 Gram після показів): #31, #25, #24, #21, #20, #19, #5, #3 ≈ 8 Gram.
+
+## 2026-12-21 — реклама каналу автора t.me/Aleks1Du (власник: «похожі канали, мінімальний бюджет, якісні канали з живими людьми»)
+- getSimilarChannels для Aleks1Du порожній (малий канал) → зерно: epravda, mindua, finstop, ligabusiness, nbu_ua → 196 схожих. Перевірка t.me/s: активні (пост ≥ 10.12) і ER ≥ 10 % (медіана переглядів / підписники); відкинуті мертві й з низьким ER (incrypted 5 %, Forbes 9 %, bankerua 4 %, mctoday 5 % …) і воєнні/новинні.
+- «ADU A invest-channels UA 28»: tarasguk, ua_invest, invest_kava, UkrInvestClub, ICUkraine, BondsStocksUA, FinClub_ua, dengirabotayut, CapitalistInvest, minvestua, ErikNaymanHUGS, iplanua, Familybudgetcomua, gasunited, kupipai, walletproua, NashiGroshiUA, cardclub_ua, Finance_ukr, Minfin_com_ua, finstop, economist_blog, OstanniyCapitalist, bolshegold, UAtaxesYou, intaxnews, taxincognito, KIK_X_files. Текст: «Інвестиції простою мовою від автора WhatIfStack: реальні цифри по золоту, ОВДП, акціях і крипті. Без сигналів і обіцянок прибутку.» CPM 0.1, 1 Gram.
+- «ADU B econ-media UA 15»: epravda, mindua, ligabusiness, thinktankces, vistieconomiky, economyNowUkraine, ftinsider, payspacemagazine, uafic, Konkretyka, spekamedia, businessua, nbu_ua, inventure, operden. Текст: «Куди було вкласти 1000 грн у 2022? Золото дало 3 353 грн, а долар програв цінам…» CPM 0.1, 1 Gram.
+- Обмеження Telegram: реклама не показується користувачам в Україні → покази лише читачам цих каналів за кордоном, їх може бути мало. Баланс 7.88.
