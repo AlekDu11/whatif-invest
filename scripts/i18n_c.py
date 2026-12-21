@@ -202,7 +202,7 @@ L['ar'] = dict(
  disclaimer='ليست نصيحة استثمارية. الأداء السابق لا يضمن النتائج المستقبلية. الحساب بأسعار الإغلاق الشهرية؛ أسعار الأسهم وصناديق ETF تشمل إعادة استثمار التوزيعات؛ دون رسوم أو ضرائب.')
 
 L['fil'] = dict(
- name='Filipino', loc='fil', intl='fil-PH', dir='ltr',
+ name='Filipino', loc='tl', intl='fil-PH', dir='ltr',
  months='Ene Peb Mar Abr May Hun Hul Ago Set Okt Nob Dis', since_months='Enero Pebrero Marso Abril Mayo Hunyo Hulyo Agosto Setyembre Oktubre Nobyembre Disyembre', date='{m} {y}',
  ui=dict(all='Lahat', crypto='Crypto', stock='Stocks', etf='ETF', metal='Metal', lead='Nangunguna sa DCA', lag='Pinakamahina sa DCA',
   filter='I-filter ayon sa pangalan o ticker…', search='Maghanap ng asset: Bitcoin, Apple, ginto…', nothing='Walang nahanap',
