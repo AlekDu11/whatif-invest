@@ -2174,13 +2174,17 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     const cic=tk=>{ const a=(X.IDX||[]).find(x=>x.c==='crypto'&&x.t===tk); return a&&X.icon?X.icon(a):'' };
     const cards=[];
     const w=(d.tiers||[])[0]; if(w&&(w.l+w.s)>0){ const ps=w.s/(w.l+w.s)*100, bear=ps>=60, bull=ps<=40;
-      cards.push(`<div class="card hli ${bear?'dn':bull?'up':''}"><small>${esc_(bear?t.bear:bull?t.bull:t.mix)}</small><b class="hlib">${Math.round(bear||!bull?ps:100-ps)}% ${esc_(bear||!bull?t.shorts:t.longs)}</b><p>${esc_(f(bear||!bull?t.t_mood:t.t_mood_l,{p:Math.round(bear||!bull?ps:100-ps),s:UU(w.s),l:UU(w.l)}))}</p></div>`) }
+      const gp=ps/100, ga=Math.PI*(1-gp), gx=28+22*Math.cos(ga), gy=28-22*Math.sin(ga);
+      const gauge=`<svg class="hlg" viewBox="0 0 56 32" aria-hidden="true"><path d="M6 28 A22 22 0 0 1 50 28" fill="none" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" opacity=".35"/><path d="M6 28 A22 22 0 0 1 ${gx.toFixed(1)} ${gy.toFixed(1)}" fill="none" stroke="#ff6b6b" stroke-width="5" stroke-linecap="round"/><circle cx="${gx.toFixed(1)}" cy="${gy.toFixed(1)}" r="3.4" fill="#fff"/></svg>`;
+      cards.push(`<div class="card hli ${bear?'dn':bull?'up':''}"><div class="hlit"><small>${esc_(bear?t.bear:bull?t.bull:t.mix)}</small>${gauge}</div><b class="hlib">${Math.round(bear||!bull?ps:100-ps)}% ${esc_(bear||!bull?t.shorts:t.longs)}</b><p>${esc_(f(bear||!bull?t.t_mood:t.t_mood_l,{p:Math.round(bear||!bull?ps:100-ps),s:UU(w.s),l:UU(w.l)}))}</p></div>`) }
     const cs=(d.coins||[]).slice().sort((a,b)=>Math.abs(b.l-b.s)-Math.abs(a.l-a.s))[0];
     if(cs){ const sh=cs.s>cs.l, v=sh?cs.s:cs.l, p=v/((cs.l+cs.s)||1)*100;
-      cards.push(`<div class="card hli ${sh?'dn':'up'}"><small>${esc_(t.coin_h)}</small><b class="hlib">${cic(cs.c)} ${esc_(cs.c)}: ${esc_(sh?t.shorts:t.longs)}</b><p>${esc_(f(t.t_coin,{c:cs.c,side:sh?t.shorts:t.longs,v:UU(v),p:Math.round(p)}))}</p></div>`) }
+      const lp=cs.l/((cs.l+cs.s)||1)*100;
+      cards.push(`<div class="card hli ${sh?'dn':'up'}"><div class="hlit"><small>${esc_(t.coin_h)}</small></div><b class="hlib">${cic(cs.c)} ${esc_(cs.c)}: ${esc_(sh?t.shorts:t.longs)}</b><div class="hlsplit"><i class="l" style="width:${lp.toFixed(1)}%"></i><i class="s" style="width:${(100-lp).toFixed(1)}%"></i></div><p>${esc_(f(t.t_coin,{c:cs.c,side:sh?t.shorts:t.longs,v:UU(v),p:Math.round(p)}))}</p></div>`) }
     const r=(d.near||[]).slice().sort((a,b)=>b.ntl-a.ntl)[0]||(d.pos||[]).slice().sort((a,b)=>a.dist-b.dist)[0];
-    if(r){ const sh=r.s==='S'; cards.push(`<div class="card hli warn"><small>${esc_(t.risk_h)}</small><b class="hlib">${cic(r.c)} ${esc_(sh?t.short1:t.long1)} ${esc_(r.c)} · ${(r.dist*100).toFixed(1).replace('.',',')}%</b><p>${esc_(f(t.t_risk,{side:sh?t.short1:t.long1,c:r.c,v:UU(r.ntl),lev:r.lev,dir:sh?t.up:t.down,d:(r.dist*100).toFixed(1).replace('.',','),liq:P(r.liq)}))}</p></div>`) }
+    if(r){ const sh=r.s==='S', dp=Math.max(4,Math.min(100,(1-r.dist/0.3)*100)); cards.push(`<div class="card hli warn"><div class="hlit"><small>${esc_(t.risk_h)}</small></div><b class="hlib">${cic(r.c)} ${esc_(sh?t.short1:t.long1)} ${esc_(r.c)} · ${(r.dist*100).toFixed(1).replace('.',',')}%</b><div class="hlrisk"><i style="width:${dp.toFixed(1)}%"></i></div><p>${esc_(f(t.t_risk,{side:sh?t.short1:t.long1,c:r.c,v:UU(r.ntl),lev:r.lev,dir:sh?t.up:t.down,d:(r.dist*100).toFixed(1).replace('.',','),liq:P(r.liq)}))}</p></div>`) }
     $('#hlinsg').innerHTML=cards.join('');
+    { const lv=box.querySelector('.hllive time'); if(lv&&d.at) lv.textContent=new Date(d.at).toLocaleTimeString(document.documentElement.lang||'uk',{hour:'2-digit',minute:'2-digit'}) }
     // liquidation map: positions grouped by liquidation price, ±30 % around the price
     const coins=[...new Set((d.pos||[]).map(p=>p.c))].filter(c=>(d.pos||[]).filter(p=>p.c===c&&p.liq).length>=5).slice(0,4);
     const seg=$('#hlmapc'); let cur=box.dataset.c||coins[0]; if(!coins.includes(cur)) cur=coins[0];
@@ -2195,6 +2199,7 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     const mx=Math.max(1,...rows.filter(x=>!x.now).map(x=>x.v));
     $('#hlmapb').innerHTML=rows.map(x=>x.now?`<div class="hlmr now"><span>${P(px)}</span><i></i><em>${esc_(t.now)}</em></div>`:
       `<div class="hlmr ${x.side==='S'?'dn':'up'}"><span>${P((x.lo+x.hi)/2)}</span><i><b style="width:${(x.v/mx*100).toFixed(1)}%"></b></i><em>${x.v?UU(x.v):''}</em></div>`).join('');
+    if(!box.dataset.anim){ box.dataset.anim=1; const bb=[...box.querySelectorAll('.hlmr i b,.hlsplit i,.hlrisk i')]; const ws=bb.map(b=>b.style.width); bb.forEach(b=>b.style.width='0'); requestAnimationFrame(()=>requestAnimationFrame(()=>bb.forEach((b,i)=>b.style.width=ws[i]))) }
     const bs=rows.filter(x=>x.side==='S').sort((a,b)=>b.v-a.v)[0], bl=rows.filter(x=>x.side==='L').sort((a,b)=>b.v-a.v)[0];
     $('#hlmapt').innerHTML=[bs&&bs.v?`<p class="dn">↑ ${esc_(f(t.map_up,{c:cur,p:P((bs.lo+bs.hi)/2),v:UU(bs.v)}))}</p>`:'',bl&&bl.v?`<p class="up">↓ ${esc_(f(t.map_dn,{c:cur,p:P((bl.lo+bl.hi)/2),v:UU(bl.v)}))}</p>`:''].join('') }
   const box=$('#hl');

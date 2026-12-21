@@ -2803,7 +2803,7 @@ def hl_ins(lang):
     if lang not in HLI:
         return ''
     t = HLI[lang]
-    return (f'<section class="section hlins" id="hlins" data-t="{esc(json.dumps(t, ensure_ascii=False))}"><h2>{esc(t["h"])}</h2><p class="muted hlsub">{esc(t["sub"])}</p>'
+    return (f'<section class="section hlins" id="hlins" data-t="{esc(json.dumps(t, ensure_ascii=False))}"><div class="hlinsh"><h2>{esc(t["h"])}</h2><span class="hllive"><i></i>LIVE <time></time></span></div><p class="muted hlsub">{esc(t["sub"])}</p>'
             f'<div class="hlinsg" id="hlinsg"></div>'
             f'<div class="card hlmap"><div class="hlmaph"><div><h3>{esc(t["map_h"])}</h3><p class="muted">{esc(t["map_d"])}</p></div><div class="seg" id="hlmapc"></div></div><div id="hlmapb"></div><div class="hlmapt" id="hlmapt"></div></div>'
             f'<details class="hlwhat"><summary>{esc(t["what"])}</summary><p>{esc(t["what_t"])}</p></details></section>')
