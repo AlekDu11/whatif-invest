@@ -97,3 +97,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-20 15:23 | 💵 $10 a day | auto: 5 years of $10/day: Meta +122%, Alphabet Inc. (Class A) +80.9%, Amazon +62.9% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-20 21:21 | 📰 Best of the day | auto: article "Why most retail traders lose money: the numbers and what they mean for you" (backup bot) | whatifstack.com/en/blog/why-most-retail-traders-lose-money/ | |
 | 2026-12-21 14:58 | 💵 $10 a day | auto: 5 years of $10/day: Meta +122%, Alphabet Inc. (Class A) +80.8%, Amazon +62.9% (backup bot) | whatifstack.com/en/compare/ | |
+| 2026-12-21 20:20 | 📰 Best of the day | auto: article "Why is Meituan stock falling? −85% from its HK$460 peak, back at the HK$69 IPO price" (backup bot) | whatifstack.com/en/blog/meituan-stock-why-falling/ | |
