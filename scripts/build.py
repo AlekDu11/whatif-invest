@@ -2795,6 +2795,20 @@ def hl_tables(lang, d):
     return dict(coins=coins, ph=ph, pos=pos, near=near, best=best, accts=accts)
 
 
+HLI = {"uk": {"h": "Головне зараз", "sub": "Що роблять великі трейдери, простими словами. Оновлюється кожні 2 хвилини.", "bear": "Кити ставлять на падіння", "bull": "Кити ставлять на зростання", "mix": "Кити розділились", "t_mood": "{p}% грошей найбільших трейдерів (рахунки понад $10 млн) у шортах: {s} проти {l} у лонгах.", "t_mood_l": "{p}% грошей найбільших трейдерів (рахунки понад $10 млн) у лонгах: {l} проти {s} у шортах.", "coin_h": "Де найбільша ставка", "t_coin": "На {c} кити тримають {side} на {v}. Це {p}% усіх їхніх грошей у цій монеті.", "risk_h": "Найризикованіша позиція", "t_risk": "{side} {c} на {v} з плечем {lev}×. Якщо {c} {dir} на {d}% (до {liq}), біржа її закриє.", "up": "виросте", "down": "впаде", "shorts": "шорти", "longs": "лонги", "short1": "Шорт", "long1": "Лонг", "map_h": "Карта ліквідацій", "map_d": "На яких цінах біржа примусово закриє позиції великих трейдерів. Великі смуги показують зони, де ціна може різко смикнутись.", "map_up": "Якщо {c} виросте до {p}, закриють шорти на {v}", "map_dn": "Якщо {c} впаде до {p}, закриють лонги на {v}", "now": "зараз", "what": "Що таке лонг, шорт і ліквідація?", "what_t": "Лонг це ставка на зростання, шорт це ставка на падіння. Плече множить і прибуток, і збиток. Ліквідація: коли збиток з’їдає заставу, біржа сама закриває позицію."}, "ru": {"h": "Главное сейчас", "sub": "Что делают крупные трейдеры, простыми словами. Обновляется каждые 2 минуты.", "bear": "Киты ставят на падение", "bull": "Киты ставят на рост", "mix": "Киты разделились", "t_mood": "{p}% денег крупнейших трейдеров (счета больше $10 млн) в шортах: {s} против {l} в лонгах.", "t_mood_l": "{p}% денег крупнейших трейдеров (счета больше $10 млн) в лонгах: {l} против {s} в шортах.", "coin_h": "Где самая большая ставка", "t_coin": "На {c} киты держат {side} на {v}. Это {p}% всех их денег в этой монете.", "risk_h": "Самая рискованная позиция", "t_risk": "{side} {c} на {v} с плечом {lev}×. Если {c} {dir} на {d}% (до {liq}), биржа её закроет.", "up": "вырастет", "down": "упадёт", "shorts": "шорты", "longs": "лонги", "short1": "Шорт", "long1": "Лонг", "map_h": "Карта ликвидаций", "map_d": "На каких ценах биржа принудительно закроет позиции крупных трейдеров. Большие полосы показывают зоны, где цена может резко дёрнуться.", "map_up": "Если {c} вырастет до {p}, закроют шорты на {v}", "map_dn": "Если {c} упадёт до {p}, закроют лонги на {v}", "now": "сейчас", "what": "Что такое лонг, шорт и ликвидация?", "what_t": "Лонг это ставка на рост, шорт это ставка на падение. Плечо умножает и прибыль, и убыток. Ликвидация: когда убыток съедает залог, биржа сама закрывает позицию."}, "en": {"h": "The big picture", "sub": "What the biggest traders are doing, in plain words. Updates every 2 minutes.", "bear": "Whales are betting on a drop", "bull": "Whales are betting on a rise", "mix": "Whales are split", "t_mood": "{p}% of the money of the biggest traders (accounts over $10M) is in shorts: {s} vs {l} in longs.", "t_mood_l": "{p}% of the money of the biggest traders (accounts over $10M) is in longs: {l} vs {s} in shorts.", "coin_h": "The biggest bet", "t_coin": "On {c} whales hold {side} worth {v}. That is {p}% of all their money in this coin.", "risk_h": "The riskiest position", "t_risk": "{side} {c} worth {v} at {lev}× leverage. If {c} {dir} {d}% (to {liq}), the exchange closes it.", "up": "rises", "down": "falls", "shorts": "shorts", "longs": "longs", "short1": "Short", "long1": "Long", "map_h": "Liquidation map", "map_d": "Prices at which the exchange force-closes big traders’ positions. Big bars are zones where the price can jerk sharply.", "map_up": "If {c} rises to {p}, shorts worth {v} get closed", "map_dn": "If {c} falls to {p}, longs worth {v} get closed", "now": "now", "what": "What are long, short and liquidation?", "what_t": "A long bets on a rise, a short on a drop. Leverage multiplies both profit and loss. Liquidation: when the loss eats the collateral, the exchange closes the position itself."}}
+
+
+def hl_ins(lang):
+    """«The big picture» + liquidation map (owner 2026-12-22: «не шаблонна інфа з API, а корисно і гарно подано»); filled by app.js from the live data."""
+    if lang not in HLI:
+        return ''
+    t = HLI[lang]
+    return (f'<section class="section hlins" id="hlins" data-t="{esc(json.dumps(t, ensure_ascii=False))}"><h2>{esc(t["h"])}</h2><p class="muted hlsub">{esc(t["sub"])}</p>'
+            f'<div class="hlinsg" id="hlinsg"></div>'
+            f'<div class="card hlmap"><div class="hlmaph"><div><h3>{esc(t["map_h"])}</h3><p class="muted">{esc(t["map_d"])}</p></div><div class="seg" id="hlmapc"></div></div><div id="hlmapb"></div><div class="hlmapt" id="hlmapt"></div></div>'
+            f'<details class="hlwhat"><summary>{esc(t["what"])}</summary><p>{esc(t["what_t"])}</p></details></section>')
+
+
 def hl_sum(lang, d):
     """Big visual summary (owner 2026-12-02: «nice diagrams»): donut of all whale longs vs shorts + per-coin share bars."""
     t = TRD[lang]
@@ -2826,6 +2840,7 @@ def hl_page(lang, ver):
             f'<h1>🐋 {esc(t["h1"])}</h1><p class="lead">{esc(t["lead"])}</p>'
             f'<p class="hlmeta"><span id="hlmeta">{meta}</span> · {esc(t["upd"])} <span id="hlupd">{upd}</span></p>'
             f'<p class="hlcta">{cta.replace("{p}", "top")}</p>'
+            f'{hl_ins(lang)}'
             f'<section class="section"><h2>{esc(t["s_coins"])}</h2>{hl_sum(lang, d)}<div class="hlcoins" id="hlcoins">{T["coins"]}</div></section>'
             + sec('hlpos', esc(t['s_pos']), T['ph'], T['pos'])
             + f'<section class="section card hlsec"><div class="hlhd"><h2>{esc(t["s_moves"])}</h2></div><ul class="hlev" id="hlev"><li class="muted">{esc(t["m_none"])}</li></ul></section>'
@@ -2870,7 +2885,7 @@ def trading_hub(lang, ver):
             f'<a class="btn" href="{url(lang, "trading/hyperliquid")}">🐋 {esc(t["hl_nav"])} →</a></section>')
     ph = T['ph']
     body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(t["nav"])}</nav>'
-            f'<h1>{esc(t["hub_h1"])}</h1><p class="lead">{esc(t["hub_lead"])}</p>{grid}'
+            f'<h1>{esc(t["hub_h1"])}</h1><p class="lead">{esc(t["hub_lead"])}</p>{hl_ins(lang)}{grid}'
             f'<div id="hl" data-hub="1" data-cfg="{esc(json.dumps({k: t[k] for k in ("long", "short", "longs", "shorts", "tracked", "m_open", "m_add", "m_close", "m_liq", "m_none")}, ensure_ascii=False))}" data-tr="{url(lang, "trading/hyperliquid/trader")}">'
             f'<section class="section"><h2><a href="{hl_url}">🐋 {esc(t["s_coins"])}</a></h2>{hl_sum(lang, d)}<div class="hlcoins" id="hlcoins">{T["coins"]}</div></section>'
             f'<section class="section card hlsec" id="hlpos"><div class="hlhd"><h2>{esc(t["s_pos"])}</h2><a href="{hl_url}">{esc(t["all"])} →</a></div><div class="tw"><table class="mt hlt"><thead>{ph}</thead><tbody>{T["pos"]}</tbody></table></div></section>'

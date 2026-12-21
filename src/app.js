@@ -2162,6 +2162,41 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     const bb=b.querySelector('.hlbb'); if(bb&&big){ const T=JSON.parse(b.dataset.t||'{}');
       bb.innerHTML=`${esc(T.w_big)}: <span class="hls ${big.s==='L'?'up':'dn'}">${esc(big.s==='L'?T.long:T.short)}</span> <b>${U(big.ntl)}</b> · ${esc(T.pnl)} ${PN(big.u)}` } });
   if(wb.length&&!$('#hl')) fetch('/api/quote?hl=1').then(r=>r.ok?r.json():null).then(d=>{ if(d&&d.coins) wfill(d) }).catch(()=>{});
+  /* «The big picture» + liquidation map (owner 2026-12-22): conclusions in plain words from the live whale data */
+  function hlIns(d){ const box=$('#hlins'); if(!box) return; const t=JSON.parse(box.dataset.t||'{}'), X=window.WIX||{}, esc_=X.esc||(x=>x);
+    const nf=new Intl.NumberFormat(document.documentElement.lang||'uk',{maximumFractionDigits:0});
+    const ru=(document.documentElement.lang||'').startsWith('ru');
+    const U=v=>{ const a=Math.abs(v); return '$'+(a>=1e9?(v/1e9).toFixed(2).replace('.',',')+(ru?' млрд':' млрд'):a>=1e6?(v/1e6).toFixed(1).replace('.',',')+' млн':a>=1e3?Math.round(v/1e3)+(ru?' тыс.':' тис.'):nf.format(v)) };
+    const Uen=v=>{ const a=Math.abs(v); return '$'+(a>=1e9?(v/1e9).toFixed(2)+'B':a>=1e6?(v/1e6).toFixed(1)+'M':a>=1e3?Math.round(v/1e3)+'K':nf.format(v)) };
+    const UU=(document.documentElement.lang||'uk').startsWith('en')?Uen:U;
+    const P=v=>'$'+nf.format(v>=100?Math.round(v):+v.toPrecision(4));
+    const f=(s,o)=>String(s).replace(/\{(\w+)\}/g,(m,k)=>o[k]!=null?o[k]:m);
+    const cic=tk=>{ const a=(X.IDX||[]).find(x=>x.c==='crypto'&&x.t===tk); return a&&X.icon?X.icon(a):'' };
+    const cards=[];
+    const w=(d.tiers||[])[0]; if(w&&(w.l+w.s)>0){ const ps=w.s/(w.l+w.s)*100, bear=ps>=60, bull=ps<=40;
+      cards.push(`<div class="card hli ${bear?'dn':bull?'up':''}"><small>${esc_(bear?t.bear:bull?t.bull:t.mix)}</small><b class="hlib">${Math.round(bear||!bull?ps:100-ps)}% ${esc_(bear||!bull?t.shorts:t.longs)}</b><p>${esc_(f(bear||!bull?t.t_mood:t.t_mood_l,{p:Math.round(bear||!bull?ps:100-ps),s:UU(w.s),l:UU(w.l)}))}</p></div>`) }
+    const cs=(d.coins||[]).slice().sort((a,b)=>Math.abs(b.l-b.s)-Math.abs(a.l-a.s))[0];
+    if(cs){ const sh=cs.s>cs.l, v=sh?cs.s:cs.l, p=v/((cs.l+cs.s)||1)*100;
+      cards.push(`<div class="card hli ${sh?'dn':'up'}"><small>${esc_(t.coin_h)}</small><b class="hlib">${cic(cs.c)} ${esc_(cs.c)}: ${esc_(sh?t.shorts:t.longs)}</b><p>${esc_(f(t.t_coin,{c:cs.c,side:sh?t.shorts:t.longs,v:UU(v),p:Math.round(p)}))}</p></div>`) }
+    const r=(d.near||[]).slice().sort((a,b)=>b.ntl-a.ntl)[0]||(d.pos||[]).slice().sort((a,b)=>a.dist-b.dist)[0];
+    if(r){ const sh=r.s==='S'; cards.push(`<div class="card hli warn"><small>${esc_(t.risk_h)}</small><b class="hlib">${cic(r.c)} ${esc_(sh?t.short1:t.long1)} ${esc_(r.c)} · ${(r.dist*100).toFixed(1).replace('.',',')}%</b><p>${esc_(f(t.t_risk,{side:sh?t.short1:t.long1,c:r.c,v:UU(r.ntl),lev:r.lev,dir:sh?t.up:t.down,d:(r.dist*100).toFixed(1).replace('.',','),liq:P(r.liq)}))}</p></div>`) }
+    $('#hlinsg').innerHTML=cards.join('');
+    // liquidation map: positions grouped by liquidation price, ±30 % around the price
+    const coins=[...new Set((d.pos||[]).map(p=>p.c))].filter(c=>(d.pos||[]).filter(p=>p.c===c&&p.liq).length>=5).slice(0,4);
+    const seg=$('#hlmapc'); let cur=box.dataset.c||coins[0]; if(!coins.includes(cur)) cur=coins[0];
+    seg.innerHTML=coins.map(c=>`<button type="button" data-c="${esc_(c)}"${c===cur?' class="on"':''}>${esc_(c)}</button>`).join('');
+    seg.querySelectorAll('button').forEach(b=>b.onclick=()=>{ box.dataset.c=b.dataset.c; hlIns(d) });
+    const coin=(d.coins||[]).find(c=>c.c===cur), px=coin?coin.p:((d.pos||[]).find(p=>p.c===cur)||{}).mk;
+    if(!px){ $('#hlmapb').innerHTML=''; return }
+    const N=8, step=0.3/N, rows=[];
+    for(let k=N;k>=1;k--){ const lo=px*(1+(k-1)*step), hi=px*(1+k*step); rows.push({side:'S',lo,hi,v:(d.pos||[]).filter(p=>p.c===cur&&p.s==='S'&&p.liq>lo&&p.liq<=hi).reduce((a,p)=>a+p.ntl,0)}) }
+    rows.push({now:1});
+    for(let k=1;k<=N;k++){ const hi=px*(1-(k-1)*step), lo=px*(1-k*step); rows.push({side:'L',lo,hi,v:(d.pos||[]).filter(p=>p.c===cur&&p.s==='L'&&p.liq<hi&&p.liq>=lo).reduce((a,p)=>a+p.ntl,0)}) }
+    const mx=Math.max(1,...rows.filter(x=>!x.now).map(x=>x.v));
+    $('#hlmapb').innerHTML=rows.map(x=>x.now?`<div class="hlmr now"><span>${P(px)}</span><i></i><em>${esc_(t.now)}</em></div>`:
+      `<div class="hlmr ${x.side==='S'?'dn':'up'}"><span>${P((x.lo+x.hi)/2)}</span><i><b style="width:${(x.v/mx*100).toFixed(1)}%"></b></i><em>${x.v?UU(x.v):''}</em></div>`).join('');
+    const bs=rows.filter(x=>x.side==='S').sort((a,b)=>b.v-a.v)[0], bl=rows.filter(x=>x.side==='L').sort((a,b)=>b.v-a.v)[0];
+    $('#hlmapt').innerHTML=[bs&&bs.v?`<p class="dn">↑ ${esc_(f(t.map_up,{c:cur,p:P((bs.lo+bs.hi)/2),v:UU(bs.v)}))}</p>`:'',bl&&bl.v?`<p class="up">↓ ${esc_(f(t.map_dn,{c:cur,p:P((bl.lo+bl.hi)/2),v:UU(bl.v)}))}</p>`:''].join('') }
   const box=$('#hl');
   if(box){
     const C=JSON.parse(box.dataset.cfg||'{}'), TRU=box.dataset.tr, hub=!!box.dataset.hub;
@@ -2174,7 +2209,7 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     const best=()=>{ const tb=$('#hlbest tbody'); if(!tb||!D) return; const list=bw==='b'?(D.best||{})[per]:((D.worst||{})[per]||[...((D.best||{})[per]||[])].reverse());
       tb.innerHTML=(list||[]).map((r,i)=>`<tr><td class="l n">${i+1}</td><td class="l">${who(r.a,r.nm)}</td><td class="num">${PN(r[per])}</td><td class="num hide-sm">${U(r.av)}</td></tr>`).join('') };
     const ago=t=>{ const m=Math.round((Date.now()-t)/60000); return m<1?'<1m':m<60?m+'m':Math.round(m/60)+'h' };
-    const render=d=>{ D=d; wfill(d);
+    const render=d=>{ D=d; wfill(d); try{ hlIns(d) }catch(e){}
       const m=$('#hlmeta'); if(m) m.innerHTML=C.tracked.replace('{n}',d.n).replace('{v}',U(d.tot));
       const up=$('#hlupd'); if(up) up.textContent=new Date(d.at).toLocaleTimeString(X.T&&X.T.intl||undefined,{hour:'2-digit',minute:'2-digit'});
       const cs=$('#hlcoins'); if(cs) cs.innerHTML=(d.coins||[]).slice(0,8).map(c=>{ const t=(c.l+c.s)||1;

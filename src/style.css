@@ -2034,3 +2034,21 @@ body:has(.taxcalc) main .section.card h2{font-size:18px;margin-bottom:8px}
 @media(max-width:760px){.taxgrid{grid-template-columns:1fr}}
 .hlcn{display:inline-flex;align-items:center;gap:8px}.hlcn .ic{width:22px;height:22px}
 .hlcn{vertical-align:middle}.hlcn b{line-height:1}
+/* trading «big picture» + liquidation map (owner 2026-12-22) */
+.hlins h2{margin-bottom:4px}.hlsub{margin:0 0 14px;font-size:14px}
+.hlinsg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.hli{padding:16px 18px;border-radius:16px;border:1px solid var(--line)}
+.hli small{color:var(--muted);font-size:13px;font-weight:600}.hli .hlib{display:flex;align-items:center;gap:8px;font-size:22px;margin:6px 0 6px}.hli .hlib .ic{width:26px;height:26px}
+.hli p{margin:0;font-size:14px;line-height:1.5;color:var(--text)}
+.hli.dn{border-color:color-mix(in srgb,#ff6b6b 35%,var(--line));background:linear-gradient(180deg,color-mix(in srgb,#ff6b6b 8%,var(--card)),var(--card))}.hli.dn .hlib{color:#ff6b6b}
+.hli.up{border-color:color-mix(in srgb,var(--accent) 35%,var(--line));background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 8%,var(--card)),var(--card))}.hli.up .hlib{color:var(--accent)}
+.hli.warn{border-color:color-mix(in srgb,#f5b730 35%,var(--line));background:linear-gradient(180deg,color-mix(in srgb,#f5b730 7%,var(--card)),var(--card))}.hli.warn .hlib{color:#f5b730}
+.hlmap{margin-top:12px;padding:18px 20px;border-radius:16px}
+.hlmaph{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap;margin-bottom:10px}.hlmaph h3{margin:0 0 4px}.hlmaph p{margin:0;font-size:13.5px;max-width:620px}
+.hlmr{display:grid;grid-template-columns:96px 1fr 110px;gap:10px;align-items:center;height:22px;font-size:12.5px;font-variant-numeric:tabular-nums}
+.hlmr span{color:var(--muted);text-align:right}.hlmr i{height:12px;border-radius:6px;background:color-mix(in srgb,var(--text) 4%,transparent);overflow:hidden}.hlmr i b{display:block;height:100%;border-radius:6px}
+.hlmr.dn i b{background:#ff6b6b}.hlmr.up i b{background:var(--accent)}.hlmr em{font-style:normal;color:var(--muted)}
+.hlmr.now{height:30px}.hlmr.now span{color:var(--text);font-weight:800}.hlmr.now i{height:2px;background:var(--text);border-radius:0}.hlmr.now em{color:var(--text);font-weight:700}
+.hlmapt{margin-top:12px;display:grid;gap:4px}.hlmapt p{margin:0;font-size:14px;font-weight:600}.hlmapt .dn{color:#ff6b6b}.hlmapt .up{color:var(--accent)}
+.hlwhat{margin-top:10px}.hlwhat summary{cursor:pointer;color:var(--accent);font-weight:600}.hlwhat p{font-size:14px;max-width:760px}
+@media(max-width:860px){.hlinsg{grid-template-columns:1fr}.hlmr{grid-template-columns:72px 1fr 80px}}
