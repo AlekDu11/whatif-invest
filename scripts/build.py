@@ -5954,6 +5954,10 @@ def meme_lessons(lang):
 MINS = {"uk": {"h": "Головне зараз", "rk": "Ракета дня", "rk_t": "{tk} злетів на {p}% за добу на {net}. Капіталізація {mc}. Після таких злетів ціна часто різко падає.", "mn": "Куди йдуть гроші", "mn_t": "{net}: {p}% обсягу торгів серед трендових токенів.", "wr": "Обережно", "wr_t": "{n} з {N} трендових токенів упали більш як на 30% за добу.", "wr_h": "{n} з {N} упали", "more": "Показати всі"}, "ru": {"h": "Главное сейчас", "rk": "Ракета дня", "rk_t": "{tk} взлетел на {p}% за сутки на {net}. Капитализация {mc}. После таких взлётов цена часто резко падает.", "mn": "Куда идут деньги", "mn_t": "{net}: {p}% объёма торгов среди трендовых токенов.", "wr": "Осторожно", "wr_t": "{n} из {N} трендовых токенов упали больше чем на 30% за сутки.", "wr_h": "{n} из {N} упали", "more": "Показать все"}, "en": {"h": "The big picture", "rk": "Rocket of the day", "rk_t": "{tk} jumped {p}% in 24 hours on {net}. Market cap {mc}. After jumps like this the price often drops hard.", "mn": "Where the money goes", "mn_t": "{net}: {p}% of the trading volume of trending tokens.", "wr": "Careful", "wr_t": "{n} of {N} trending tokens fell more than 30% in 24 hours.", "wr_h": "{n} of {N} fell", "more": "Show all"}}
 
 
+C24 = dict(uk='24 год', ru='24 ч')
+MCS = dict(uk='кап.', ru='кап.')
+
+
 def memes_page(lang, ver):
     """DEX memecoin hub (Fomo-style): movers + tabs Trending / Top gainers / Top volume / New pairs by network.
     Data comes from /api/chart?dex=… (our function, one cached GeckoTerminal fetch for everyone). Rows open /memes/token/;
@@ -5974,14 +5978,15 @@ def memes_page(lang, ver):
     M3 = MEM3[lang]
     dec = ',' if lang in ('uk', 'ru', 'es', 'de', 'pt', 'pl', 'tr', 'fr', 'it', 'nl', 'id', 'vi') else '.'
     th = '\u202f' if lang in ('uk', 'ru', 'fr', 'pl') else ('.' if dec == ',' else ',')
-    stats = [('💀', f'68{dec}67%', M3['s1']), ('🌱', f'4{dec}55%', M3['s2']), ('🏭', f'~68{th}000', M3['s3'])]
-    stat_html = ''.join(f'<div class="card mstat"><span>{ic}</span><b>{v}</b><small>{esc(lb)}</small></div>' for ic, v, lb in stats)
+    stats = [('', f'68{dec}67%', M3['s1']), ('', f'4{dec}55%', M3['s2']), ('', f'~68{th}000', M3['s3'])]   # owner 2026-12-22: no emoji
+    stat_html = ''.join(f'<div class="card mstat"><b>{v}</b><small>{esc(lb)}</small></div>' for ic, v, lb in stats)
     steps = ''.join(f'<li><a href="{h}">{esc(ti)}</a></li>' for h, ti in meme_lessons(lang)[:6])
-    learn_blk = (f'<section class="section"><div class="mgrid"><div class="card mstart"><h2>🎓 {esc(M3["start_h"])}</h2><p class="muted">{esc(M3["start_d"])}</p>'
-                 f'<ol class="lsteps">{steps}</ol><a class="chip" href="{url(lang, "learn")}">{esc(M3["all"])} →</a></div>'
-                 f'<div class="card mhonest"><h2>{esc(M3["stats_h"])}</h2><div class="mstats">{stat_html}</div><p class="muted" style="font-size:12px">{esc(M3["src"])}</p></div></div></section>')
     checks = ''.join(f'<li>{esc(M3[k])}</li>' for k in ('c1', 'c2', 'c3', 'c4', 'c5'))
-    check_blk = f'<section class="section card mcheck"><h2>✅ {esc(M3["chk_h"])}</h2><ol>{checks}</ol></section>'
+    learn_blk = (f'<section class="section"><div class="mgrid"><div class="card mstart"><h2>🎓 {esc(M3["start_h"])}</h2><p class="muted">{esc(M3["start_d"])}</p>'
+                 f'<ol class="lsteps">{steps}</ol><a class="chip" href="{url(lang, "learn")}">{esc(M3["all"])}</a></div>'
+                 f'<div class="card mhonest"><h2>{esc(M3["stats_h"])}</h2><div class="mstats">{stat_html}</div><p class="muted" style="font-size:12px">{esc(M3["src"])}</p>'
+                 f'<h3 class="mchk3">{esc(M3["chk_h"])}</h3><ol class="mchk">{checks}</ol></div></div></section>')
+    check_blk = ''   # owner 2026-12-22: the 5 checks sit under the honest numbers (filled the empty column)
     # v5 (owner 2026-11-22: «chaos, nothing is clear, too many warnings») — one simple Fomo-style list: tabs + rows, one line of fine print
     M6 = MEM6[lang]
     # owner 2026-11-23: no fresh-launch tabs — only tokens older than 24 h that pass the quality filter (most scams die on day one)
@@ -5995,16 +6000,16 @@ def memes_page(lang, ver):
             f'<div class="mbar"><div class="seg mnets" id="mnet">{nets5}</div>'
             f'<label class="msearch"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2"/></svg>'
             f'<input id="mq" type="search" autocomplete="off" placeholder="{esc(M6["q"])}" aria-label="{esc(M6["q"])}"></label>'
-            f'<label class="msort"><span>{esc(M6["sort"])}</span><select id="msort"><option value="">—</option>'
-            + ''.join(f'<option value="{k}">{esc(v)}</option>' for k, v in (('v', t['vol']), ('c', '24h'), ('m', t['mc']), ('l', t['liq']), ('h', M4['hold']), ('a', t['age'])))
+            f'<label class="msort"><span>{esc(M6["sort"])}</span><select id="msort" aria-label="{esc(M6["sort"])}"><option value="">{esc(M6["sort"])}</option>'
+            + ''.join(f'<option value="{k}">{esc(v)}</option>' for k, v in (('v', t['vol']), ('c', C24.get(lang, '24h')), ('m', t['mc']), ('l', t['liq']), ('h', M4['hold']), ('a', t['age'])))
             + f'</select></label></div>'
-            f'<div class="mfilt"><span class="mfi"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3 4 6v6c0 4.4 3.4 8.4 8 9 4.6-.6 8-4.6 8-9V6z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><div><b>{esc(M7.get("filt_h", ""))}</b><p>{esc(M7["filt"].lstrip("🛡 ").strip())}</p></div></div>'
+            f'<details class="mfilt"><summary><span class="mfi"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3 4 6v6c0 4.4 3.4 8.4 8 9 4.6-.6 8-4.6 8-9V6z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><b>{esc(M7.get("filt_h", ""))}</b><span class="mfq" aria-hidden="true">i</span></summary><p>{esc(M7["filt"].lstrip("🛡 ").strip())}</p></details>'
             f'<div class="mrows card" id="mrows"><div class="empty">…</div></div>{meme_cex_block(lang)}'
             f'<p class="muted mfine">{esc(t["disc"])} · Binance Web3</p></section>'
             f'{learn_blk}'
-            f'<a class="card mgl" href="{url(lang if lang in GLOSS else "en", "memes/glossary")}"><span>📚</span><div><b>{esc(M7["gloss_h"])}</b><small class="muted">{esc(M7["gloss_d"])}</small></div><span class="calc">→</span></a>'
+            f'<a class="card mgl" href="{url(lang if lang in GLOSS else "en", "memes/glossary")}"><div><b>{esc(M7["gloss_h"])}</b><small class="muted">{esc(M7["gloss_d"])}</small></div><svg class="mglc" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>'
             f'{check_blk}')
-    cfg = dict(memes5=1, memes=dict(m6=M6, m7=M7, nm=NOMEME, tok=url(lang, 'memes/token'), h=dict(name=u['name'], price=u['price'], mc=t['mc'], vol=t['vol'], liq=t['liq'], hold=M4['hold'], age=t['age']), t=dict(trade=t['trade'], new=t['new'], lowliq=t['lowliq'], hot=t['hot'], net=t['net'], hold=M4['hold'], top10=M4['top10'], curve=M4['curve'], mcs=t['mc'], vols=t['vol']), l5=MEM5[lang]))
+    cfg = dict(memes5=1, memes=dict(m6=M6, m7=M7, nm=NOMEME, tok=url(lang, 'memes/token'), h=dict(name=u['name'], price=u['price'], c24=C24.get(lang, '24h'), mcs=MCS.get(lang, 'MC'), mc=t['mc'], vol=t['vol'], liq=t['liq'], hold=M4['hold'], age=t['age']), t=dict(trade=t['trade'], new=t['new'], lowliq=t['lowliq'], hot=t['hot'], net=t['net'], hold=M4['hold'], top10=M4['top10'], curve=M4['curve'], mcs=t['mc'], vols=t['vol']), l5=MEM5[lang]))
     body = _tidy_body(lang, body)
     return shell(lang, 'memes', f'{t["h1"]} | {BRAND}', t['d'], body, cfg, ver)
 

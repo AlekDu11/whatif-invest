@@ -979,7 +979,10 @@ $$('section.mkt').forEach(sec=>{ const rows=[...sec.querySelectorAll('tbody tr')
 /* ---------- memecoins: DEX hub (/memes/) and token page (/memes/token/) — data from /api/chart?dex=… (cached server fetch of GeckoTerminal) ---------- */
 const DEXU=(()=>{
   const NETN={solana:'Solana',base:'Base',bsc:'BNB',eth:'Ethereum',ton:'TON',tron:'TRON',arbitrum:'Arbitrum',polygon_pos:'Polygon',avax:'Avalanche',sui:'Sui','sui-network':'Sui',hyperevm:'HyperEVM',robinhood:'Robinhood',abstract:'Abstract',unichain:'Unichain',monad:'Monad'};
-  const big=v=>{ v=+v||0; return v>=1e9?'$'+(v/1e9).toFixed(2)+'B':v>=1e6?'$'+(v/1e6).toFixed(2)+'M':v>=1e3?'$'+(v/1e3).toFixed(1)+'K':'$'+v.toFixed(0) };
+  const big0=v=>{ v=+v||0; return v>=1e9?'$'+(v/1e9).toFixed(2)+'B':v>=1e6?'$'+(v/1e6).toFixed(2)+'M':v>=1e3?'$'+(v/1e3).toFixed(1)+'K':'$'+v.toFixed(0) };
+  // owner 2026-12-22 (memes «чітко»): uk/ru amounts in local words like the rest of the page — «6,05 млн $», not «$6.05M»
+  let CF=null, CF0=null; try{ if(lang==='uk'||lang==='ru'){ CF=new Intl.NumberFormat(lang,{notation:'compact',maximumFractionDigits:2}); CF0=new Intl.NumberFormat(lang,{notation:'compact',maximumFractionDigits:0}) } }catch(e){}
+  const big=v=>{ if(!CF) return big0(v); v=+v||0; return (v<1e6?CF0:CF).format(v).replace(/\s+/g,'\u00a0')+'\u00a0$' };
   let RT; try{ RT=new Intl.RelativeTimeFormat(T.intl||'en',{numeric:'auto',style:'short'}) }catch(e){}
   const age=d=>{ const h=(Date.now()-Date.parse(d))/36e5; if(!isFinite(h)||!RT) return ''; return h<1?RT.format(-Math.round(h*60),'minute'):h<48?RT.format(-Math.round(h),'hour'):RT.format(-Math.round(h/24),'day') };
   const pc=v=>v==null?null:v/100;
@@ -1135,12 +1138,12 @@ const DEXW={ key:'wi_dexw',
   let sk=null, sd=-1;   // sort by any column (click the header; click again = reverse); phones: the «Sort by» select
   const SK={p:r=>r.pr,c:r=>U.pc(r.c24),m:r=>r.mc,v:r=>r.vol,l:r=>r.liq,h:r=>r.h,a:r=>r.at?-Date.parse(r.at):null};
   const hc=(k,cl,t)=>`<span class="${cl} dxs${sk===k?' on':''}" data-k="${k}" role="button" tabindex="0">${esc(t)}${sk===k?(sd<0?' ↓':' ↑'):''}</span>`;
-  const head=()=>`<div class="dxr dxh"><span class="mrk">#</span><span class="mrn">${esc(H.name||'')}</span>${hc('p','mc-p',H.price||'')}${hc('c','mc-c','24h')}${hc('m','mc-m',H.mc||'')}${hc('v','mc-v',H.vol||'')}${hc('l','mc-l',H.liq||'')}${hc('h','mc-h',H.hold||'')}${hc('a','mc-a',H.age||'')}</div>`;
+  const head=()=>`<div class="dxr dxh"><span class="mrk">#</span><span class="mrn">${esc(H.name||'')}</span>${hc('p','mc-p',H.price||'')}${hc('c','mc-c',H.c24||'24h')}${hc('m','mc-m',H.mc||'')}${hc('v','mc-v',H.vol||'')}${hc('l','mc-l',H.liq||'')}${hc('h','mc-h',H.hold||'')}${hc('a','mc-a',H.age||'')}</div>`;
   const dot=r=>{ if(!F.g) return ''; const l=U.light(r,F); return `<i class="rd rd-${l.c}" title="${esc(l.t+(l.why.length?' — '+l.why.join('; '):''))}"></i>` };
   const star=r=>{ const on=DEXW.has(r); return `<button type="button" class="dxw${on?' on':''}" data-w="${esc(r.n)}|${esc(r.a)}" aria-pressed="${on}" title="${esc(on?M6.watching:M6.watch)}">${on?'★':'☆'}</button>` };
   const row=(r,i)=>`<a class="dxr" href="${link(r)}" data-a="${esc(r.a)}"><span class="mrk">${star(r)}<em>${i+1}</em></span>
     <span class="mrn">${U.ic(r,36)}<span class="mrt"><b>${esc(r.s)} ${dot(r)}</b><small class="muted">${esc((r.nm&&r.nm!==r.s?r.nm+' · ':'')+(U.NETN[r.n]||r.n))}</small></span></span>
-    <span class="mc-p"><b>${fmtPrice(r.pr)}</b><small class="mob muted">${U.big(r.mc)} MC</small></span>
+    <span class="mc-p"><b>${fmtPrice(r.pr)}</b><small class="mob muted">${esc(H.mcs||'MC')} ${U.big(r.mc)}</small></span>
     <span class="mc-c ${cls(U.pc(r.c24))}">${fmtPct(U.pc(r.c24))}</span>
     <span class="mc-m">${U.big(r.mc)}</span><span class="mc-v">${U.big(r.vol)}</span><span class="mc-l">${U.big(r.liq)}</span>
     <span class="mc-h">${num(r.h)}</span><span class="mc-a">${esc(U.age(r.at))}</span></a>`;
