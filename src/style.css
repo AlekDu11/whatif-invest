@@ -2032,3 +2032,5 @@ body:has(.taxcalc) main .section.card h2{font-size:18px;margin-bottom:8px}
 .taxcalc{border-color:color-mix(in srgb,var(--accent) 24%,var(--line))!important}
 .taxhub td.l a{text-decoration:none;font-weight:700;color:var(--text)}.taxhub td a{text-decoration:none}.taxhub tr:hover td.l a{color:var(--accent)}
 @media(max-width:760px){.taxgrid{grid-template-columns:1fr}}
+.hlcn{display:inline-flex;align-items:center;gap:8px}.hlcn .ic{width:22px;height:22px}
+.hlcn{vertical-align:middle}.hlcn b{line-height:1}

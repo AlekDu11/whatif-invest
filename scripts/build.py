@@ -1419,7 +1419,7 @@ def _tidy_body(lang, body):
     """Page polish (owner 2026-12-21): emoji-card grids → tidy link list, no emoji in section headings. Links stay."""
     body = _re.sub(r'<section class="section">(<h2>[^<]*</h2>)?<div class="hgrid">.*?</div></section>',
                    lambda m: _hcards_to_list(lang, m.group(0)).replace('<section class="section">', '<section class="section">' + (m.group(1) or ''), 1), body, flags=_re.S)
-    return _re.sub(r'(<h2[^>]*>)\s*(?:[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF][\uFE0F\u200D]?)+\s*', r'\1', body)
+    return _re.sub(r'(<h2[^>]*>(?:<a[^>]*>)?)\s*(?:[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF][\uFE0F\u200D]?)+\s*', r'\1', body)
 
 
 def _calc_shell(t, cards, left, right, links, lang=None, cur=None):
@@ -2812,7 +2812,7 @@ def hl_page(lang, ver):
     T = hl_tables(lang, d)
     upd = time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime(d['at'] / 1000)) if d.get('at') else ''
     meta = t['tracked'].format(n=d.get('n') or '—', v=usd_h(d.get('tot'))) if d.get('tot') else esc(t['loading'])
-    cta = f'<a class="btn" href="/go/hyperliquid?from=hl-{{p}}&l={lang}" target="_blank" rel="sponsored noopener">{esc(t["cta"])} ↗</a> <small class="muted">{esc(t["aff"])}</small>'
+    cta = f'<a class="btn" href="/go/hyperliquid?from=hl-{{p}}&l={lang}" target="_blank" rel="sponsored noopener">{esc(t["cta"])} ↗</a> <span class="affi" title="{esc(t["aff"])}" aria-label="{esc(t["aff"])}">i</span>'
     seg = lambda i, opts: f'<div class="seg" id="{i}">' + ''.join(f'<button type="button" data-k="{k}"{" class=on" if j == 0 else ""}>{esc(lb)}</button>' for j, (k, lb) in enumerate(opts)) + '</div>'
     sec = lambda i, h, head, rows, extra='': (f'<section class="section card hlsec" id="{i}"><div class="hlhd"><h2>{h}</h2>{extra}</div>'
                                             f'<div class="tw"><table class="mt hlt"><thead>{head}</thead><tbody>{rows}</tbody></table></div></section>')
@@ -2828,7 +2828,7 @@ def hl_page(lang, ver):
             f'<p class="hlcta">{cta.replace("{p}", "top")}</p>'
             f'<section class="section"><h2>{esc(t["s_coins"])}</h2>{hl_sum(lang, d)}<div class="hlcoins" id="hlcoins">{T["coins"]}</div></section>'
             + sec('hlpos', esc(t['s_pos']), T['ph'], T['pos'])
-            + f'<section class="section card hlsec"><div class="hlhd"><h2>⚡ {esc(t["s_moves"])}</h2></div><ul class="hlev" id="hlev"><li class="muted">{esc(t["m_none"])}</li></ul></section>'
+            + f'<section class="section card hlsec"><div class="hlhd"><h2>{esc(t["s_moves"])}</h2></div><ul class="hlev" id="hlev"><li class="muted">{esc(t["m_none"])}</li></ul></section>'
             + sec('hlbest', '🏆 ' + esc(t['s_best']), f'<tr><th class="l n">#</th><th class="l">{esc(t["trader"])}</th><th id="hlbk">{esc(t["pnl"])}</th><th class="hide-sm">{esc(t["acct"])}</th></tr>', T['best'],
                   seg('hlper', [('d', t['p_d']), ('w', t['p_w']), ('m', t['p_m']), ('t', t['p_t'])]) + seg('hlbw', [('b', t['best']), ('w', t['worst'])]))
             + sec('hlacc', '💼 ' + esc(t['s_top']), f'<tr><th class="l n hide-sm">#</th><th class="l">{esc(t["trader"])}</th><th>{esc(t["acct"])}</th><th>{esc(t["size"])}</th><th class="hide-sm">{esc(t["lev"])}</th><th>{esc(t["pnl"])} · {esc(t["p_m"])}</th><th class="hide-sm">#</th></tr>', T['accts'])
@@ -2837,6 +2837,7 @@ def hl_page(lang, ver):
             f'<section class="section"><h2>{esc(t["tools"])}</h2><div class="chips">{tools}</div></section>'
             f'<p class="note">{esc(t["src"])}</p></div>')
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": t['q' + k], "acceptedAnswer": {"@type": "Answer", "text": t['a' + k]}} for k in '123']}
+    body = _tidy_body(lang, body)
     return shell(lang, 'trading/hyperliquid', f'{t["title"]} | {BRAND}', t['d'], body, {'_sec': 'trading'}, ver, [ld])
 
 
@@ -2849,7 +2850,7 @@ def hl_trader_page(lang, ver):
             f'<section class="section card"><h2>{esc(t["tr_pos"])}</h2><div class="tw"><table class="mt hlt"><tbody id="hlup"></tbody></table></div></section>'
             f'<section class="section card"><h2>{esc(t["tr_fills"])}</h2><div class="tw"><table class="mt hlt"><tbody id="hluf"></tbody></table></div></section>'
             f'<p class="hlcta"><a class="btn ghost" id="hlux" href="https://app.hyperliquid.xyz/" target="_blank" rel="nofollow noopener">{esc(t["ex"])} ↗</a> '
-            f'<a class="btn" href="/go/hyperliquid?from=hl-trader&l={lang}" target="_blank" rel="sponsored noopener">{esc(t["cta"])} ↗</a> <small class="muted">{esc(t["aff"])}</small></p>'
+            f'<a class="btn" href="/go/hyperliquid?from=hl-trader&l={lang}" target="_blank" rel="sponsored noopener">{esc(t["cta"])} ↗</a> <span class="affi" title="{esc(t["aff"])}" aria-label="{esc(t["aff"])}">i</span></p>'
             f'<p class="note">{esc(t["src"])}</p></div>')
     return shell(lang, 'trading/hyperliquid/trader', f'{t["tr_h1"]} | {BRAND}', t['d'], body, {'_sec': 'trading'}, ver).replace(
         '<link rel="canonical"', '<meta name="robots" content="noindex, follow"><link rel="canonical"', 1)
@@ -2874,6 +2875,7 @@ def trading_hub(lang, ver):
             f'<section class="section"><h2><a href="{hl_url}">🐋 {esc(t["s_coins"])}</a></h2>{hl_sum(lang, d)}<div class="hlcoins" id="hlcoins">{T["coins"]}</div></section>'
             f'<section class="section card hlsec" id="hlpos"><div class="hlhd"><h2>{esc(t["s_pos"])}</h2><a href="{hl_url}">{esc(t["all"])} →</a></div><div class="tw"><table class="mt hlt"><thead>{ph}</thead><tbody>{T["pos"]}</tbody></table></div></section>'
             f'</div>')
+    body = _tidy_body(lang, body)
     return shell(lang, 'trading', f'{t["hub_h1"]} | {BRAND}', t['hub_lead'][:160], body, {'_sec': 'trading'}, ver)
 
 
@@ -3744,7 +3746,7 @@ def xc_detail_page(lang, xid, ver):
         qs.add(g)
         pr += (f'<tr data-q="{g}"{" class=xh" if k >= 30 else ""}><td class="l">{lab}</td><td class="num">{_num(p["last"], 6 if (p.get("last") or 0) < 1 else 2) if p.get("last") is not None else "—"}</td>'
                f'<td class="num"><b>{usd_h(p.get("usd"))}</b></td><td class="num hide-sm">{pctu((p.get("usd") or 0) / pv)}</td><td class="num hide-sm">{pctu((p.get("spread") or 0) / 100) if p.get("spread") is not None else "—"}</td></tr>')
-    cta = (f'<a class="btn" href="/go/{go}?from=xc-{xid}&l={lang}" target="_blank" rel="sponsored noopener">{esc(t["go"].format(x=name))}</a> <small class="muted">{esc(t["aff"])}</small>' if go
+    cta = (f'<a class="btn" href="/go/{go}?from=xc-{xid}&l={lang}" target="_blank" rel="sponsored noopener">{esc(t["go"].format(x=name))}</a> <span class="affi" title="{esc(t["aff"])}" aria-label="{esc(t["aff"])}">i</span>' if go
            else (f'<a class="btn ghost" href="{esc(e["url"])}" target="_blank" rel="nofollow noopener">{esc(t["site"])} ↗</a>' if e.get('url') else ''))
     h1 = t['x_h1'].format(x=name)
     body = (f'<nav class="crumbs"><a href="{url(lang, "crypto-exchanges")}">{esc(t["nav"])}</a> / {esc(name)}</nav>'

@@ -2167,7 +2167,8 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     const C=JSON.parse(box.dataset.cfg||'{}'), TRU=box.dataset.tr, hub=!!box.dataset.hub;
     const who=(a,n)=>`<a class="hlw" href="${TRU}?a=${a}" rel="nofollow">${esc(n||a.slice(0,6)+'…'+a.slice(-4))}</a>`;
     const side=s=>`<span class="hls ${s==='L'?'up':'dn'}">${esc(s==='L'?C.long:C.short)}</span>`;
-    const prow=(p,k)=>`<tr><td class="l n hide-sm">${k}</td><td class="l">${who(p.a,p.nm)}</td><td class="l"><b>${esc(p.c)}</b></td><td>${side(p.s)}</td><td class="num"><b>${U(p.ntl)}</b></td>`+
+    const CI={}; const cic=tk=>{ if(!(tk in CI)){ const X=window.WIX||{}, a=(X.IDX||[]).find(x=>x.c==='crypto'&&x.t===tk); CI[tk]=a&&X.icon?X.icon(a):'' } return CI[tk] };   // owner 2026-12-21: coin logos in whale tables
+    const prow=(p,k)=>`<tr><td class="l n hide-sm">${k}</td><td class="l">${who(p.a,p.nm)}</td><td class="l"><span class="hlcn">${cic(p.c)}<b>${esc(p.c)}</b></span></td><td>${side(p.s)}</td><td class="num"><b>${U(p.ntl)}</b></td>`+
       `<td class="num hide-sm">${P(p.e)}</td><td class="num">${PN(p.u)}</td><td class="num hide-sm">${p.lev?p.lev+'×':'—'}</td><td class="num hide-sm">${P(p.liq)}</td><td class="num">${p.dist!=null?F.fmtPct(p.dist).replace('+',''):'—'}</td></tr>`;
     let D=null, per='d', bw='b';
     const best=()=>{ const tb=$('#hlbest tbody'); if(!tb||!D) return; const list=bw==='b'?(D.best||{})[per]:((D.worst||{})[per]||[...((D.best||{})[per]||[])].reverse());
