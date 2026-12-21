@@ -1957,3 +1957,22 @@ a.thm.acctb{position:relative}
 .inz h2 .bkic{border-radius:9px}
 .obh1{display:flex;align-items:center;gap:12px}.obh1 .bkic{width:40px;height:40px;border-radius:10px}
 .obtiles .ks b{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.3}
+/* converter v2 (owner 2026-12-21) */
+.conv{padding:22px 24px!important;border-radius:18px!important;border:1px solid color-mix(in srgb,var(--accent) 22%,var(--line))!important;background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--accent) 8%,transparent),transparent 60%),var(--card)!important}
+.conv .cvrow{display:grid!important;grid-template-columns:160px 1fr auto 1fr;gap:12px;align-items:end}
+.conv .inp input,.conv .inp select{font-size:17px;height:52px}
+.conv #cvsw{width:48px;height:48px;border-radius:50%;margin-bottom:2px;font-size:18px;border:1px solid var(--line);background:var(--card2,var(--card));cursor:pointer}
+.conv #cvsw:hover{border-color:var(--accent);color:var(--accent)}
+.conv .cvres{margin-top:18px;font-size:18px}.conv .cvres .big{display:block;font-size:clamp(30px,4vw,44px);color:var(--accent);letter-spacing:-.02em;margin-top:2px}
+.conv #cvrate{margin-top:6px;font-size:13.5px}
+.cvtiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cvtile{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--text);transition:border-color .2s,transform .2s}
+.cvtile:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--line));transform:translateY(-1px)}
+.cvtile .ic.lg{width:36px;height:36px}.cvtile span{display:flex;flex-direction:column;min-width:0}.cvtile b{font-size:15px}.cvtile small{color:var(--muted);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cvall{margin-top:14px}.cvall>summary{cursor:pointer;color:var(--accent);font-weight:600;padding:8px 0}
+@media(max-width:760px){.conv .cvrow{grid-template-columns:1fr auto 1fr!important}.conv .cvrow>label:first-child{grid-column:1/-1}.cvtiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.conv .cvrow{grid-template-columns:1fr!important;gap:10px}.conv #cvsw{justify-self:center;margin:0}.conv .cvrow>label{grid-column:auto!important}}
+.icpage:not(.icp2) .icard small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.icpage:not(.icp2) .icard b{font-size:16px}
+.icpage:not(.icp2) .icard{grid-template-columns:auto minmax(0,1fr) auto}
+.icpage:not(.icp2) .icards{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}

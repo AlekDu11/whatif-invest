@@ -440,7 +440,9 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
   const run=()=>{ const a=+$('#cva').value||0, f=$('#cvf').value, to=$('#cvt').value, pf=px(f), pt=px(to); if(!pf||!pt) return;
     const v=a*pf/pt, r=pf/pt;
     $('#cvres').innerHTML=`<b>${fmtN(a,false)} ${esc(lab(f))}</b> = <b class="big">${fmtN(v,isFiat(to))} ${esc(lab(to))}</b>`;
-    $('#cvrate').textContent=`1 ${lab(f)} = ${fmtN(r,isFiat(to))} ${lab(to)} · 1 ${lab(to)} = ${fmtN(1/r,isFiat(f))} ${lab(f)}${(isFiat(f)&&f!=='usd')||(isFiat(to)&&to!=='usd')?' · FX '+(WI.fxu||''):''}` };
+    // owner 2026-12-21: no «0.000000493772» reverse rate unless it reads well; the FX date in plain form
+    const rv=1/r, fxd=(WI.fxu||'').slice(0,10).split('-').reverse().join('.');
+    $('#cvrate').textContent=`1 ${lab(f)} = ${fmtN(r,isFiat(to))} ${lab(to)}${rv>=0.001?` · 1 ${lab(to)} = ${fmtN(rv,isFiat(f))} ${lab(f)}`:''}${((isFiat(f)&&f!=='usd')||(isFiat(to)&&to!=='usd'))&&fxd?' · '+fxd:''}` };
   ['#cva','#cvf','#cvt'].forEach(s=>$(s).addEventListener('input',run));
   $('#cvsw').onclick=()=>{ const f=$('#cvf').value; $('#cvf').value=$('#cvt').value; $('#cvt').value=f; run() };
   run(); document.addEventListener('wi:tick',run);

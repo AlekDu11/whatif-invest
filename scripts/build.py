@@ -1447,7 +1447,7 @@ def dividends_page(lang, ver):
     sel = sets[0] if sets else ('custom', '', 3.0, 5.0, 5.0, '#16a34a')
     cards = '<div class="icards">' + ''.join(
         f'<button type="button" class="icard{" on" if s is sel else ""}" data-y="{s[2]}" data-dg="{s[3]}" data-pg="{s[4]}" style="--c:{s[5]}"><span class="ii">{icon(A[s[0]])}</span>'
-        f'<b>{esc(s[1])}</b><span class="ir">{s[2]:g}%</span><small>+{s[3]:g}%/{esc(TT[lang]["yr"])} · {esc(A[s[0]]["tk"])}</small></button>' for s in sets) + '</div>'
+        f'<b>{esc(A[s[0]]["tk"])}</b><span class="ir">{s[2]:g}%</span><small title="{esc(s[1])}">{esc(s[1])}</small></button>' for s in sets) + '</div>'   # owner 2026-12-21: ticker first, name one line
     cards += f'<p class="muted icnote2" style="margin:-10px 0 16px">{esc(t["pre"])}: {esc(t["pre_note"])}</p>'
     left = (f'<section class="card icl"><h2>⚙️ {esc(t["nav"])}</h2>'
             f'{_cnum("dvp", t["init"], nice(1000 * rate), sym)}{_cnum("dvm", t["month"], nice(100 * rate), sym)}'
@@ -6338,7 +6338,15 @@ def cv_popular(lang):
         ch = ''.join(f'<a class="chip" href="{url(lang, cv_slug(i, x))}">{icon(cva(i))}{esc(cva(i)["tk"])} → {c}</a>' for i, x in prs if x == c)
         if ch:
             out += f'<h3 class="cvh">→ {c}</h3><div class="chips">{ch}</div>'
-    return f'<section class="section"><h2>{esc(t["all"])}</h2>{out}</section>' if out else ''
+    # owner 2026-12-21: a wall of ~100 chips scared people — 8 popular pairs as tiles, the full list folded (links stay)
+    c0 = cv_ccys(lang)[0]
+    pref = ['btc', 'eth', 'gold', 'usdt', 'sol', 'nvda', 'aapl', 'xrp', 'ton', 'doge']
+    cand = [(i, x) for i, x in prs if x == c0]
+    top = (sorted([p_ for p_ in cand if p_[0] in pref], key=lambda p_: pref.index(p_[0])) + [p_ for p_ in cand if p_[0] not in pref])[:8]
+    tiles = ''.join(f'<a class="cvtile" href="{url(lang, cv_slug(i, x))}">{icon(cva(i), True)}<span><b>{esc(cva(i)["tk"])} → {x}</b><small>{esc(nm(cva(i), lang))}</small></span></a>' for i, x in top)
+    pop = {'uk': 'Популярні пари', 'ru': 'Популярные пары'}.get(lang, 'Popular pairs')
+    return (f'<section class="section"><h2>{esc(pop)}</h2><div class="cvtiles">{tiles}</div>'
+            f'<details class="cvall"><summary>{esc(t["all"])}</summary>{out}</details></section>') if out else ''
 
 
 def tool(lang, slug, ver):
@@ -6364,7 +6372,7 @@ def tool(lang, slug, ver):
         inner = '<div class="card">' + tvw('timeline', dict(feedMode='all_symbols', isTransparent=True, displayMode='regular', width='100%', height='100%',
                                                              colorTheme='light', locale=loc), 900) + '</div>'
     else:
-        inner = (conv_box(lang) + cv_popular(lang) +
+        inner = (conv_box(lang) + cv_popular(lang) + calc_groups(lang, 'converter') +
                  f'<section class="card section"><h2>{X["xrates"]}</h2>'
                  + tvw('forex-cross-rates', dict(width='100%', height='100%', currencies=['EUR', 'USD', 'GBP', 'JPY', 'CHF', 'CNY', 'PLN', 'UAH', 'TRY'],
                                                  isTransparent=True, colorTheme='light', locale=loc), 420) + '</section>')
