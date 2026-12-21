@@ -1780,3 +1780,16 @@ table.mt a.calc{color:var(--muted);font-size:13px;text-decoration:none}table.mt 
 .lctabs .chip.on{background:var(--accent)!important;color:#05241a!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 4px 12px color-mix(in srgb,var(--accent) 25%,transparent)}
 @media(max-width:640px){.lctabs{display:flex!important;flex-wrap:nowrap}.lctabs .chip{height:34px!important;padding:0 12px!important;font-size:13px}}
 @media(max-width:640px){.lctabs{overflow-x:auto;max-width:100%;scrollbar-width:none}.lctabs::-webkit-scrollbar{display:none}.lctabs .chip,.lctabs>b{flex:none}}
+/* deposits v2 (owner 2026-12-21) */
+.depstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 8px}
+.dps{padding:16px 18px!important;display:flex;flex-direction:column;gap:4px}.dps small{color:var(--muted);font-size:12.5px}.dps b{font:800 30px/1.1 var(--fn);letter-spacing:-.02em;color:var(--good)}
+.dps span{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}.dps .bkic{width:20px;height:20px}
+.dptool{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 12px}.dptool .seg{height:40px;display:inline-flex}.dptool .seg button{padding:0 16px}
+.bkic{width:28px;height:28px;border-radius:8px;object-fit:contain;background:#fff;flex:none}
+.bki{display:inline-grid;place-items:center;color:#fff;font:700 13px var(--fb);background-color:#456}
+.bkn{display:flex;align-items:center;gap:12px}.bkn sup{color:var(--muted)}
+.deptab2 td.r{font:700 16px var(--fn)}.deptab2 td.r.best{color:var(--good)}.deptab2 td.nt{color:var(--muted)}.deptab2 td.n{color:var(--muted);width:36px}
+.dpmore{display:flex;margin:12px auto 4px;height:40px;padding:0 20px;border-radius:999px}
+.dpd>summary{cursor:pointer;list-style:none}.dpd>summary::-webkit-details-marker{display:none}.dpd>summary h2{display:inline;font-size:17px}.dpd>summary::after{content:'+';float:right;color:var(--muted);font-size:20px}.dpd[open]>summary::after{content:'−'}
+@media(max-width:900px){.depstats{grid-template-columns:1fr 1fr}.dps b{font-size:24px}}
+.deptab2{min-width:0!important;width:100%;table-layout:auto}.deptab2 th{white-space:normal}@media(max-width:640px){.deptab2 td.n,.deptab2 th.n{display:none}.deptab2 td,.deptab2 th{padding:12px 10px!important}.deptab2 .bkn{gap:8px}.deptab2 .bkic{width:24px;height:24px}.deptab2 td.r{font-size:15px}}

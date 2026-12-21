@@ -2577,3 +2577,21 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   addEventListener('load', ()=>{ lock(); setTimeout(lock, 4000) });
   document.addEventListener('wi:tick', ()=>{ if(lock.t) return; lock.t=setTimeout(()=>{ lock.t=0; lock() }, 1500) });   // throttle (ticks stream every second)
 })();
+
+// ===== deposits v2 (owner 2026-12-21): one rates table, currency + term switch, top 10 + «show all» =====
+(function(){
+  const box=document.getElementById('deprates'); if(!box) return;
+  const tb=box.querySelector('tbody'), rows=[...tb.rows], tax=+box.dataset.tax||23, more=document.getElementById('dpmore');
+  let c='uah', t=0, all=false;
+  const f=v=>(Math.round(v*100)/100).toString().replace('.',',');
+  const draw=()=>{ const val=r=>+(r.dataset[c].split(',')[t]);
+    const ok=rows.filter(r=>val(r)>0).sort((a,b)=>val(b)-val(a)), no=rows.filter(r=>!(val(r)>0));
+    const mx=ok.length?val(ok[0]):0;
+    ok.forEach((r,i)=>{ const v=val(r); r.cells[0].textContent=i+1; r.cells[2].textContent=f(v)+'%'; r.cells[2].className='num r'+(v>=mx?' best':''); r.cells[3].textContent=f(v*(1-tax/100))+'%'; r.hidden=!all&&i>=10; tb.appendChild(r) });
+    no.forEach(r=>{ r.hidden=true; tb.appendChild(r) });
+    if(more){ more.hidden=ok.length<=10; more.textContent=all?box.dataset.less:box.dataset.all+' ('+ok.length+')' } };
+  box.querySelectorAll('#drc button').forEach(b=>b.onclick=()=>{ c=b.dataset.c; box.querySelectorAll('#drc button').forEach(x=>x.classList.toggle('on',x===b)); draw() });
+  box.querySelectorAll('#drt button').forEach(b=>b.onclick=()=>{ t=+b.dataset.t; box.querySelectorAll('#drt button').forEach(x=>x.classList.toggle('on',x===b)); draw() });
+  if(more) more.onclick=()=>{ all=!all; draw() };
+  draw();
+})();

@@ -1629,6 +1629,21 @@ for _c in ('ua',):
         DEPO[_c] = json.load(open(_f, encoding='utf-8'))
 
 
+BANK_LOGO = json.load(open(os.path.join(ROOT, 'data', 'bank_logos.json'), encoding='utf-8')) if os.path.exists(os.path.join(ROOT, 'data', 'bank_logos.json')) else {}
+DEP2 = {'uk': dict(best_uah='Найвища ставка в гривні', best_usd='Найвища ставка в доларі', nbu='Облікова ставка НБУ', since='з', all='Показати всі банки', less='Згорнути',
+                   rate='Ставка, % річних', net='Чистими після податку', bank='Банк', ovdp='ОВДП у гривні', ovdp_n='без податку'),
+        'ru': dict(best_uah='Максимальная ставка в гривне', best_usd='Максимальная ставка в долларе', nbu='Учётная ставка НБУ', since='с', all='Показать все банки', less='Свернуть',
+                   rate='Ставка, % годовых', net='Чистыми после налога', bank='Банк', ovdp='ОВДП в гривне', ovdp_n='без налога')}
+
+
+def bank_ic(name):
+    f = BANK_LOGO.get(name)
+    if f:
+        return f'<img class="bkic" src="/assets/banks/{f}" alt="" width="28" height="28" loading="lazy">'
+    h = int(hashlib.md5(name.encode()).hexdigest()[:6], 16)
+    return f'<span class="bkic bki" style="background:hsl({h % 360} 45% 38%)">{esc(name.strip()[:1].upper())}</span>'
+
+
 def deposits_page(lang, ver):
     """/deposits-ukraine/ (uk, ru): bank deposit rates table + after-tax calculator + deposit vs OVDP (owner 2026-11-20; template for other countries)."""
     D, t = DEPO['ua'], DEP[lang]
@@ -1648,6 +1663,27 @@ def deposits_page(lang, ver):
         th = ''.join(f'<th class="{"l" if i == 0 else ""}">{esc(h)}</th>' for i, h in enumerate(t['th']))
         tb = ''.join(f'<tr><td class="l"><b>{esc(b["n"])}</b>{"*" if b["cond"] else ""}</td>' + ''.join(f'<td class="num{" best" if j == 0 and v is not None and v >= (mx if key == "uah" else mu) else ""}" data-u="{v if v is not None else -1}">{fmt(v)}</td>' for j, v in enumerate(b[key])) + '</tr>' for b in rows)
         return f'<section class="section"><h2>{esc(cap)}</h2><div class="tw"><table class="mt deptab"><thead><tr>{th}</tr></thead><tbody>{tb}</tbody></table></div><p class="muted" style="font-size:13px">{esc(t["cond"])}</p></section>'
+    t2 = DEP2.get(lang, DEP2['uk'])
+    def best(key):
+        bb = max(D['banks'], key=lambda b: b[key][0] or 0)
+        return bb, bb[key][0]
+    bu, vu = best('uah'); bd, vd = best('usd')
+    stats = ('<div class="depstats">'
+             f'<div class="card dps"><small>{esc(t2["best_uah"])}</small><b>{fmt(vu)}%</b><span>{bank_ic(bu["n"])}{esc(bu["n"])} · 12 {esc(t["m"])}</span></div>'
+             f'<div class="card dps"><small>{esc(t2["best_usd"])}</small><b>{fmt(vd)}%</b><span>{bank_ic(bd["n"])}{esc(bd["n"])} · 12 {esc(t["m"])}</span></div>'
+             f'<div class="card dps"><small>{esc(t2["ovdp"])}</small><b>{fmt(D["ovdp"]["uah"])}%</b><span>{esc(t2["ovdp_n"])}</span></div>'
+             f'<div class="card dps"><small>{esc(t2["nbu"])}</small><b>{fmt(D["nbu"])}%</b><span>{esc(t2["since"])} {esc(".".join(reversed(str(D.get("nbu_from", "")).split("-"))))}</span></div></div>')
+    rows_ = []
+    for b in D['banks']:
+        u_, d_ = [x if x is not None else -1 for x in b['uah']], [x if x is not None else -1 for x in b['usd']]
+        rows_.append(f'<tr data-uah="{",".join(map(str, u_))}" data-usd="{",".join(map(str, d_))}"><td class="n"></td><td class="l"><span class="bkn">{bank_ic(b["n"])}<b>{esc(b["n"])}</b>{"<sup>*</sup>" if b["cond"] else ""}</span></td>'
+                     f'<td class="num r"></td><td class="num nt hide-sm"></td></tr>')
+    terms_t = ''.join(f'<button type="button" data-t="{i}"{" class=on" if k == 12 else ""}>{k} {esc(t["m"])}</button>' for i, k in ((3, 3), (2, 6), (0, 12)))
+    rates = (f'<section class="section deprates" id="deprates" data-tax="{D["tax"]}" data-all="{esc(t2["all"])}" data-less="{esc(t2["less"])}">'
+             f'<div class="dptool"><div class="seg" id="drc"><button type="button" class="on" data-c="uah">₴ UAH</button><button type="button" data-c="usd">$ USD</button></div>'
+             f'<div class="seg" id="drt">{terms_t}</div></div>'
+             f'<div class="tw"><table class="mt deptab2"><thead><tr><th class="n">#</th><th class="l">{esc(t2["bank"])}</th><th>{esc(t2["rate"])}</th><th class="hide-sm">{esc(t2["net"])}</th></tr></thead><tbody>{"".join(rows_)}</tbody></table></div>'
+             f'<button type="button" class="btn ghost dpmore" id="dpmore">{esc(t2["all"])}</button><p class="muted" style="font-size:13px">{esc(t["cond"])}</p></section>')
     opts = ''.join(f'<option value="{b["n"]}">{esc(b["n"])}</option>' for b in sorted(B, key=lambda b: -b['uah'][0]))
     terms = ''.join(f'<button type="button" data-v="{k}"{" class=on" if k == 12 else ""}>{k} {esc(t["m"])}</button>' for k in (3, 6, 9, 12))
     left = (f'<section class="card icl"><h2>🧮 {esc(t["calc"])}</h2>{_cnum("dpa", t["amt"], 100000, "")}'
@@ -1662,13 +1698,13 @@ def deposits_page(lang, ver):
              f'<div class="icbox" style="margin-top:14px"><h3>📊 {esc(t["hist_h"])}</h3><div id="dp_h"></div><p class="muted icnote2">{esc(t["hist_n"])}</p></div></section>')
     lk = [(url(lang, 'ovdp'), '🧮', t['links'][0]), (url(lang, 'ovdp/brokers'), '🏦', t['links'][1]), (url(lang, 'me') + '#bonds', '🏛️', t['links'][2]), (url(lang, 'compare'), '⚖️', t['links'][3])]
     links = '<section class="section"><div class="hgrid">' + ''.join(f'<a class="card hcard" href="{u_}"><span>{ic}</span><b>{esc(x)}</b></a>' for u_, ic, x in lk) + '</div></section>'
-    vs = f'<section class="section card"><h2>{esc(t["vs_h"])}</h2>' + ''.join(f'<p>{esc(x)}</p>' for x in t['vs']) + '</section>'
-    g = f'<section class="section card"><h2>🛡️ {esc(t["g_h"])}</h2><p>{esc(t["g"])}</p></section>'
+    vs = f'<details class="section card dpd"><summary><h2>{esc(t["vs_h"])}</h2></summary>' + ''.join(f'<p>{esc(x)}</p>' for x in t['vs']) + '</details>'
+    g = f'<details class="section card dpd"><summary><h2>{esc(t["g_h"])}</h2></summary><p>{esc(t["g"])}</p></details>'
     faq = [(tf(q_), tf(a_)) for q_, a_ in t['faq']]
-    src = (f'<section class="section"><h2>{esc(t["src"])}</h2><ul class="srcl">' + ''.join(f'<li><a href="{esc(u_)}" target="_blank" rel="nofollow noopener">{esc(n_)}</a></li>' for n_, u_ in D['src'])
-           + f'</ul><p class="muted" style="font-size:13px">{esc(tf(t["asof"]))}</p></section>')
-    body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(t["nav"])}</nav><h1>{esc(tf(t["h1"]))}</h1><p class="lead">{esc(tf(t["lead"]))}</p>{kt}'
-            f'<div class="icgrid2 depcalc">{left}{right}</div>' + table('uah', t['t_uah']) + table('usd', t['t_usd']) + vs + g + inzhur_card(lang, 'deposits') + links + _ua_faq_html(faq) + src)
+    src = (f'<details class="section srcs"><summary>{esc(t["src"])} <span class="muted">({len(D["src"])})</span></summary><ul class="srcl">' + ''.join(f'<li><a href="{esc(u_)}" target="_blank" rel="nofollow noopener">{esc(n_)}</a></li>' for n_, u_ in D['src'])
+           + f'</ul></details><p class="muted" style="font-size:13px">{esc(tf(t["asof"]))}</p>')
+    body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(t["nav"])}</nav><h1>{esc(tf(t["h1"]))}</h1><p class="lead">{esc(tf(t["lead"]))}</p>{stats}'
+            + rates + f'{kt}<div class="icgrid2 depcalc">{left}{right}</div>' + vs + g + inzhur_card(lang, 'deposits') + links + _ua_faq_html(faq) + src)
     cfg = dict(dep=dict(banks={b['n']: [b['uah'], b['usd']] for b in D['banks']}, tax=D['tax'], ovdp=D['ovdp'], code='UAH'))
     ti = tf(t['title']).replace(F['m'], f'{DEP_MT[lang][mo - 1]} {y}')
     return shell(lang, 'deposits-ukraine', ti + ' | ' + BRAND, tf(t['d']), body, cfg, ver, [_ua_faq(lang, faq)])
@@ -6870,6 +6906,8 @@ def main():
     json.dump(ORDERED[:160], open(os.path.join(ROOT, 'data/sprite_ids.json'), 'w'))   # next data run packs these logos into one sprite
     if SPRITE['ids']:
         shutil.copy(os.path.join(ROOT, 'data/logo-sprite.webp'), os.path.join(OUT, 'assets', 'logo-sprite.webp'))
+    if os.path.isdir(os.path.join(ROOT, 'src/banks')):   # bank logos for /deposits-ukraine/ (owner 2026-12-21)
+        shutil.copytree(os.path.join(ROOT, 'src/banks'), os.path.join(OUT, 'assets', 'banks'), dirs_exist_ok=True)
     if os.path.isdir(os.path.join(ROOT, 'src/author')):   # author photo(s)
         shutil.copytree(os.path.join(ROOT, 'src/author'), os.path.join(OUT, 'assets', 'author'), dirs_exist_ok=True)
     index_js = 'window.WI=' + json.dumps({'sp': SPRITE['ids'], 'spc': [SPRITE.get('cols'), SPRITE.get('rows')], 'u': UPDATED, 'v': dv, 'a': idx, 'fx': FX.get('rates', {}), 'fxu': FX.get('updated')}, ensure_ascii=False, separators=(',', ':')) + ';'
