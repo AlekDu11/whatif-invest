@@ -2245,3 +2245,10 @@ svg.spk path.a.lvd{animation:lvfade 1.2s ease both}
 /* live price change flash: a soft pill behind the number */
 .flash-up,.flash-dn{border-radius:6px}
 @media (prefers-reduced-motion:reduce){.fnghb s,.lprog i,.mebar i,.hlsplit i,.hlrisk i,.depbar i,.bar i,.prog i,.mbar2 i,.share i,.dbar i,.rng i,svg.spk path.lvd{animation:none!important}a.card:hover,.lcard:hover{transform:none}}
+/* EXCHANGES v2 (owner 2026-12-22) */
+details.xnotice{margin:0 0 12px;padding:10px 14px;border:1px solid rgba(234,179,8,.45);border-radius:12px;background:rgba(234,179,8,.08)}
+details.xnotice summary{cursor:pointer;font-weight:600;font-size:14px;color:#eab308;list-style:none}details.xnotice summary::before{content:"⚠ "}
+details.xnotice p{margin:8px 0 0;font-size:13.5px;color:var(--muted)}
+.xfacts .mt td{white-space:normal}.xfacts .mt td a{white-space:nowrap}
+.rsv .mt .asset,.rsv td.l a,.rsv td .ic{vertical-align:middle}.rsv td.l{display:flex;align-items:center;gap:8px}.rsv td.l a{text-decoration:none;color:var(--text);font-weight:600}
+@media(max-width:640px){.xfacts .mt td:first-child{width:34%}.xfacts{overflow:hidden}}

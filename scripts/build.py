@@ -3871,7 +3871,7 @@ def xc_detail_page(lang, xid, ver):
             
             + (f'<section class="section card"><h2>{esc(t["chart"])}</h2>{_xvsvg([(ts, v * btc) for ts, v in d["chart"]])}</section>' if d.get('chart') else '')
             + xc_reserves_block(lang, xid, name)
-            + f'<p class="note">{esc(t["src"].format(d=XCH.get("updated", "")))}{f" · {esc(t["pairs_h"].format(name=name) if "{name}" in t["pairs_h"] else t["pairs_h"])}: {esc(name)} API, {esc(d["tp"])} UTC" if d.get("src") == "api" and d.get("tp") else ""}</p>')
+            + f'<p class="note">{esc(t["src"].format(d=XCH.get("updated", "")))}{f" · {esc(t["pairs_h"].replace("{x}", name).replace("{name}", name))}: {esc(name)} API, {esc(d["tp"])} UTC" if d.get("src") == "api" and d.get("tp") else ""}</p>')
     path = 'crypto-exchanges/' + xid
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": name, "url": e.get('url') or '', "foundingDate": str(e.get('year') or '')}
     return path, shell(lang, path, f'{h1} | {BRAND}', lead, body, {}, ver, [ld])
@@ -3901,7 +3901,7 @@ def xc_reserves_block(lang, xid, name):
         lab = f'<a href="{aurl(lang, aid)}">{icon(A[aid])}{esc(tk)}</a>' if aid else stable_icon(tk) + esc(tk)
         toks += f'<tr><td class="l n">{k + 1}</td><td class="l">{lab}</td><td class="num"><b>{usd_h(v)}</b></td><td class="num">{pctu(sh)}</td></tr>'
     hist = f'<div class="card"><h3>{esc(t["rs_hist"])}</h3>{_xvsvg([(ts, v) for ts, v in r["hist"]])}</div>' if len(r.get('hist') or []) > 4 else ''
-    return (f'<section class="section rsv"><h2>🛡️ {esc(t["rs_h"].format(x=name))}</h2><div class="ktiles">{tiles}</div>'
+    return (f'<section class="section rsv"><h2>{esc(t["rs_h"].format(x=name))}</h2><div class="ktiles">{tiles}</div>'
             f'<div class="rsgrid">' + (f'<div class="card"><h3>{esc(t["rs_ch"])}</h3>{chains}</div>' if chains else '')
             + (f'<div class="card"><h3>{esc(t["rs_tk"])}</h3><table class="mt"><tbody>{toks}</tbody></table></div>' if toks else '') + '</div>' + hist
             + f'<p class="note">{esc(t["rs_src"])} <a href="https://defillama.com/protocol/{esc(r.get("slug") or "")}" target="_blank" rel="nofollow noopener">DefiLlama ↗</a></p></section>')
@@ -3952,10 +3952,16 @@ def xc_facts_block(lang, xid, e):
     nt = _re.sub(r'<[^>]+>', '', pf.get('notice') or '').strip()
     if nt and not nt.endswith('.'):   # CoinGecko notices are cut at 300 chars: end at the last full sentence
         nt = nt[:nt.rfind('. ') + 1] if '. ' in nt else nt
-    note = f'<p class="xnotice">⚠️ {esc(nt)}</p>' if nt else ''
+    # owner 2026-12-22: no English boxes on other-language pages — a short local line, the original text folded under it
+    note = ((f'<p class="xnotice">{esc(nt)}</p>' if lang == 'en' else
+             f'<details class="xnotice"><summary>{esc(XNOT.get(lang, XNOT["en"]))}</summary><p lang="en">{esc(nt)}</p></details>') if nt else '')
     return (f'<section class="section card xfacts"><h2>{esc(t["f_h"])}</h2>{note}<p>{para}</p>'
             + (('<table class="mt"><tbody>' + ''.join(f'<tr><td class="l muted">{esc(k)}</td><td class="l"><b>{v}</b></td></tr>' for k, v in rows) + '</tbody></table>') if rows else '')
             + '</section>')   # owner 2026-11-20: no coin / pair lists on exchange pages for now (data + description only)
+
+
+XNOT = dict(uk='CoinGecko показує попередження щодо цієї біржі (оригінал англійською)', ru='CoinGecko показывает предупреждение об этой бирже (оригинал на английском)',
+            en='CoinGecko shows a notice for this exchange')
 
 
 def xc_topcoins_block(lang, xid, e):

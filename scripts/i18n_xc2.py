@@ -4,8 +4,8 @@ _K = ('a', 'yr', 'cty', 'b', 'c', 'top', 'coin', 'shr', 'cen', 'dex')
 _V = {
     'en': ('{x} is a {t} crypto exchange', ' founded in {y}', ', registered in {c}', '. In the last 24 hours it traded {v} — {s} of the spot volume of the 100 largest exchanges — and it is #{r} by CoinGecko trust score',
            '. It lists {coins} coins in {pairs} trading pairs; the most traded pair is {p} ({pv})', 'Top coins on {x}', 'Coin', 'Share of volume', 'centralized', 'decentralized'),
-    'uk': ('{x} — {t} криптобіржа', ', заснована {y} року', ', зареєстрована в {c}', '. За останні 24 години на ній проторгували {v} — {s} спотового обсягу 100 найбільших бірж; у рейтингу довіри CoinGecko вона №{r}',
-           '. На біржі {coins} монет і {pairs} торгових пар; найпопулярніша пара — {p} ({pv})', 'Топ монет на {x}', 'Монета', 'Частка обсягу', 'централізована', 'децентралізована'),
+    'uk': ('{x}: {t} криптобіржа', ', заснована {y} року', ', зареєстрована в {c}', '. За останні 24 години на ній проторгували {v}, це {s} спотового обсягу 100 найбільших бірж; у рейтингу довіри CoinGecko вона №{r}',
+           '. На біржі {coins} монет і {pairs} торгових пар; найпопулярніша пара {p} ({pv})', 'Топ монет на {x}', 'Монета', 'Частка обсягу', 'централізована', 'децентралізована'),
     'ru': ('{x} — {t} криптобиржа', ', основана в {y} году', ', зарегистрирована в {c}', '. За последние 24 часа на ней проторговали {v} — {s} спотового объёма 100 крупнейших бирж; в рейтинге доверия CoinGecko она №{r}',
            '. На бирже {coins} монет и {pairs} торговых пар; самая популярная пара — {p} ({pv})', 'Топ монет на {x}', 'Монета', 'Доля объёма', 'централизованная', 'децентрализованная'),
     'es': ('{x} es un exchange de criptomonedas {t}', ' fundado en {y}', ', registrado en {c}', '. En las últimas 24 horas negoció {v}, el {s} del volumen spot de los 100 mayores exchanges, y es el n.º {r} por la puntuación de confianza de CoinGecko',
