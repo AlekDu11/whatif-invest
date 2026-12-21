@@ -889,7 +889,7 @@ $$('section.mkt').forEach(sec=>{ const rows=[...sec.querySelectorAll('tbody tr')
   if(more) more.onclick=()=>{ open=true; apply() }; apply() });
 /* ---------- my OVDP (Ukrainian government bonds) in the portfolio ---------- */
 (function(){
-  const M=PAGE.me; if(!M||!M.ob||!$('#bonds')) return; const t=M.ob.t, BR=M.ob.b;
+  const M=PAGE.me; if(!M||!M.ob||!$('#bonds')) return; const t=M.ob.t, BR=M.ob.b, K=M.ob.k||{}, BK=M.ob.bk||[], TXF=1-(M.ob.tax||23)/100;
   const BS={ get(){ try{ return JSON.parse(localStorage.getItem('wi_bonds')||'[]') }catch(e){ return [] } }, set(v){ try{ localStorage.setItem('wi_bonds',JSON.stringify(v)) }catch(e){} } };
   { const sec=$('#bonds'), show=()=>{ sec.hidden=false };
     if(sec.hasAttribute('data-opt')){ if(BS.get().length||location.hash==='#bonds'||new URLSearchParams(location.search).get('bb')) show();
@@ -903,8 +903,8 @@ $$('section.mkt').forEach(sec=>{ const rows=[...sec.querySelectorAll('tbody tr')
   const iso=d=>d?`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`:'';
   const loc=s=>{ const d=pd(s); return d?d.toLocaleDateString(T.intl||'uk',{day:'numeric',month:'short',year:'numeric'}):'' };
   const calc=b=>{ const s=pd(b.s), e=pd(b.e), now=today(); const term=s&&e?Math.max(1,(e-s)/DAY):365;
-    const el=s?Math.min(term,Math.max(0,(now-s)/DAY)):0, inc=b.a*b.r/100*term/365;
-    return {term,el,acc:b.a*b.r/100*el/365,inc,fin:b.a+inc,left:e?Math.ceil((e-now)/DAY):null,done:e?now>=e:false,p:el/term} };
+    const f=b.k==='dep'?TXF:1, el=s?Math.min(term,Math.max(0,(now-s)/DAY)):0, inc=b.a*b.r/100*term/365*f;
+    return {term,el,acc:b.a*b.r/100*el/365*f,inc,fin:b.a+inc,left:e?Math.ceil((e-now)/DAY):null,done:e?now>=e:false,p:el/term} };
   const bname=b=>b.b&&BR[b.b]?BR[b.b]:(b.bt||'');
   let edit=-1;
   function draw(){
@@ -915,29 +915,34 @@ $$('section.mkt').forEach(sec=>{ const rows=[...sec.querySelectorAll('tbody tr')
     rows.forEach(r=>{ const c=r.b.c||'UAH', g=by[c]||(by[c]={a:0,acc:0,inc:0}); if(!r.done){ g.a+=r.b.a; g.acc+=r.acc; g.inc+=r.inc }
       if(!r.done){ const v=toLocal(r.b.a+r.acc,c), w=toLocal(r.acc,c); if(v==null) ok=false; else { loc_+=v; locAcc+=w } } });
     const nx=rows.find(r=>!r.done&&r.left!=null);
-    tot.innerHTML=`<div class="card"><div class="k">${esc(t.total)}</div><div class="v">${Object.entries(by).filter(([c,g])=>g.a).map(([c,g])=>esc(nf(g.a+g.acc,c))).join('<br>')||'—'}</div>`
+    tot.innerHTML=`<div class="card"><div class="k">${esc(L.some(b=>b.k==='dep')?K.total:t.total)}</div><div class="v">${Object.entries(by).filter(([c,g])=>g.a).map(([c,g])=>esc(nf(g.a+g.acc,c))).join('<br>')||'—'}</div>`
       +(ok&&Object.values(by).filter(g=>g.a).length>1?`<div class="s">≈ ${esc(nf(loc_,M.code))} ${esc(t.in_ccy.replace('{c}',M.code))}</div>`:'')+`</div>`
       +`<div class="card"><div class="k">${esc(t.earned)}</div><div class="v good">${Object.entries(by).filter(([c,g])=>g.a).map(([c,g])=>'+'+esc(nf(g.acc,c))).join('<br>')||'—'}</div><div class="s">${esc(t.income)}: ${Object.entries(by).filter(([c,g])=>g.a).map(([c,g])=>'+'+esc(nf(g.inc,c))).join(' · ')}</div></div>`
       +(nx?`<div class="card"><div class="k">${esc(t.next)}</div><div class="v">${esc(loc(nx.b.e))}</div><div class="s">${esc(nx.b.n||bname(nx.b))} · ${esc(nf(nx.fin,nx.b.c))} · ${nx.left} ${esc(t.days)}</div></div>`:'');
     box.innerHTML=`<div class="tw"><table class="mt bdt"><thead><tr><th class="l">${esc(t.name)}</th><th>${esc(t.amt)}</th><th>%</th><th class="hide-sm">${esc(t.start)} → ${esc(t.end)}</th><th>${esc(t.earned)}</th><th class="hide-sm">${esc(t.at_end)}</th><th></th></tr></thead><tbody>`+
       rows.map(r=>{ const b=r.b, c=b.c||'UAH';
-        return `<tr class="${r.done?'bdone':''}"><td class="l"><b>${esc(b.n||'ОВДП')}</b><br><small class="muted">${esc(bname(b))}${b.q?' · '+esc(t.qty)+' '+b.q:''}</small></td>
+        return `<tr class="${r.done?'bdone':''}"><td class="l"><b>${esc(b.n||(b.k==='dep'?K.dname:'ОВДП'))}</b><br><small class="muted">${esc(bname(b))}${b.k==='dep'?' · '+esc(K.net):''}${b.q?' · '+esc(t.qty)+' '+b.q:''}</small></td>
         <td class="num">${esc(nf(b.a,c))}</td><td class="num">${(+b.r).toFixed(2).replace(/\.?0+$/,'')}%</td>
         <td class="hide-sm"><div class="bper"><span>${esc(loc(b.s))}</span><span>${esc(loc(b.e))}</span></div><div class="bbar"><i style="width:${(r.p*100).toFixed(1)}%"></i></div><small class="muted">${r.done?esc(t.matured):r.left!=null?esc(t.left)+' '+r.left+' '+esc(t.days):''}</small></td>
         <td class="num good">+${esc(nf(r.acc,c))}</td><td class="num hide-sm"><b>${esc(nf(r.fin,c))}</b><br><small class="good">+${esc(nf(r.inc,c))}</small></td>
         <td class="pfact"><button class="pb" data-be="${r.k}" title="${esc(t.edit)}">✎</button><button class="pb" data-bd="${r.k}" title="${esc(t.del)}">✕</button></td></tr>` }).join('')+'</tbody></table></div>';
     $$('#blist [data-bd]').forEach(x=>x.onclick=()=>{ const v=BS.get(); v.splice(+x.dataset.bd,1); BS.set(v); if(edit===+x.dataset.bd) reset(); draw() });
     $$('#blist [data-be]').forEach(x=>x.onclick=()=>{ const k=+x.dataset.be, b=BS.get()[k]; if(!b) return; edit=k;
-      $('#bn').value=b.n||''; $('#bb').value=b.b&&BR[b.b]?b.b:''; $('#bc').value=b.c||'UAH'; $('#ba').value=b.a; $('#br').value=b.r; $('#bs').value=b.s||''; $('#be').value=b.e||''; sym();
+      kind(b.k==='dep'?'dep':'ovdp'); $('#bn').value=b.n||''; $('#bb').value=b.k==='dep'?(b.bt?'@'+b.bt:''):(b.b&&BR[b.b]?b.b:''); $('#bc').value=b.c||'UAH'; $('#ba').value=b.a; $('#br').value=b.r; $('#bs').value=b.s||''; $('#be').value=b.e||''; sym();
       $('#bsave').textContent=t.save; $('#bform').scrollIntoView({behavior:'smooth',block:'center'}) });
   }
   const sym=()=>{ $('#bcs').textContent=SYM[$('#bc').value]||''; document.querySelectorAll('.seg[data-for="bc"] button').forEach(b=>{ const on=b.dataset.v===$('#bc').value; b.classList.toggle('on',on); b.setAttribute('aria-checked',on) }) };
   document.querySelectorAll('.seg[data-for="bc"] button').forEach(b=>b.onclick=()=>{ $('#bc').value=b.dataset.v; sym() });
-  const reset=()=>{ edit=-1; $('#bsave').textContent=t.add; $('#bn').value=''; $('#be').value='' };
+  const bopts=$('#bb').innerHTML, bkopts=BK.map(n=>`<option value="@${esc(n)}">${esc(n)}</option>`).join('')+`<option value="">${esc(t.other)}</option>`;
+  const kind=v=>{ $('#bk').value=v; const d=v==='dep'; document.querySelectorAll('.seg[data-for="bk"] button').forEach(b=>{ const on=b.dataset.v===v; b.classList.toggle('on',on); b.setAttribute('aria-checked',on) });
+    $('#bb').innerHTML=d?bkopts:bopts; const lb=(id,x)=>{ const l=$(id)&&$(id).closest('label'); if(l&&l.firstChild&&l.firstChild.nodeType===3) l.firstChild.textContent=x };
+    lb('#bn',d?K.dname:t.name); lb('#bb',d?K.bank:t.broker); lb('#be',d?K.dend:t.end); $('#bn').placeholder=d?K.dname_ph:(t.name_ph||''); if(edit<0) $('#bsave').textContent=d?K.dadd:t.add };
+  document.querySelectorAll('.seg[data-for="bk"] button').forEach(b=>b.onclick=()=>kind(b.dataset.v));
+  const reset=()=>{ edit=-1; $('#bsave').textContent=$('#bk').value==='dep'?K.dadd:t.add; $('#bn').value=''; $('#be').value='' };
   $('#bc').onchange=sym;
   $('#bsave').onclick=()=>{ const a=+$('#ba').value, r=+$('#br').value, s_=$('#bs').value, e_=$('#be').value;
     if(!(a>0)){ $('#ba').focus(); return } if(!(r>=0)){ $('#br').focus(); return } if(!e_||(s_&&e_<=s_)){ $('#be').focus(); $('#be').classList.add('bad'); return } $('#be').classList.remove('bad');
-    const b={n:$('#bn').value.trim(),b:$('#bb').value,c:$('#bc').value,a,r,s:s_,e:e_}; const v=BS.get(); if(edit>=0&&v[edit]) v[edit]=Object.assign(v[edit],b); else v.push(b); BS.set(v); reset(); draw() };
+    const bv=$('#bb').value, dep=$('#bk').value==='dep'; const b={n:$('#bn').value.trim(),b:dep?'':bv,bt:dep&&bv.startsWith('@')?bv.slice(1):'',k:dep?'dep':'',c:$('#bc').value,a,r,s:s_,e:e_}; const v=BS.get(); if(edit>=0&&v[edit]) v[edit]=Object.assign(v[edit],b); else v.push(b); BS.set(v); reset(); draw() };
   // CSV import: name; broker; currency; amount; rate; bought; matures
   const num=x=>{ x=String(x||'').replace(/[\s %₴$€]/g,''); if(/,\d{1,2}$/.test(x)&&!/\.\d/.test(x)) x=x.replace(/\./g,'').replace(',','.'); else x=x.replace(/,/g,''); return parseFloat(x) };
   const brk=x=>{ x=String(x||'').toLowerCase().trim(); if(!x) return ''; if(BR[x]) return x; const hit=Object.entries(BR).find(([id,n])=>n.toLowerCase().includes(x)||x.includes(id)||x.includes(n.toLowerCase().split(' ')[0])); return hit?hit[0]:'' };

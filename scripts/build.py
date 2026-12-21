@@ -1369,7 +1369,7 @@ def ic_page(lang, ver):
               f'<div><b id="iciw">—</b><span>{esc(U["per_w"])}</span></div><div><b id="icfi">—</b><span>{esc(U["per_m"])}</span></div></div></div>'
               f'<div class="card icbox"><h3>{esc(t["rev_h"])}</h3>{num("icg", t["rev_goal"], nice(1e5 * rate))}<div class="kv"><span>{esc(t["rev_need"])}</span><b class="good" id="icgv">—</b></div></div></div>')
     body = (f'<div class="icpage icp2"><div class="ichero"><h1>{esc(t["h1"])}</h1><p class="lead">{esc(t["d"])}</p></div>'
-            f'<p class="icpick">{esc(ex[5])}</p><div class="icards">{cards}</div><div class="icgrid2">{left}{right}</div>{extra3}'
+            f'<p class="icpick">{esc(ex[5])}</p><div class="icards">{cards}</div><div class="icgrid2">{left}{right}</div>{track_cta(lang)}{extra3}'
             f'<p class="note">{esc(t["note"])}</p>'
             f'<section class="section"><h2 class="icx3h">{esc(_ex2.get(lang, "Other calculators"))}</h2>{calc_list(lang, ("compound-interest", "widgets"))}</section></div>')
     cfg = dict(ic=dict(code=code, yr=TTl['yr'], t={k: t[k] for k in ('cmp_h', 'cash_t', 'fire_never', 'year', 'contrib', 'interest', 'total', 'taxes')}))
@@ -4841,6 +4841,14 @@ def calc_hub_items(lang):
     return [x for x in it if has_page(lang, x[0])]
 
 
+DEPK = {'uk': dict(h='Мої ОВДП і депозити', d='Додай облігації та депозити: банк, сума, ставка і дати. Побачиш, скільки вже нараховано, скільки буде в кінці і коли прийдуть гроші. Для депозитів дохід рахуємо після податку 23%.',
+                  ovdp='ОВДП', dep='Депозит', dname='Депозит', dname_ph='напр. Депозит на рік', bank='Банк', dend='Дата закінчення', dadd='Додати депозит', total='Усього вкладено', net='після податку'),
+        'ru': dict(h='Мои ОВГЗ и депозиты', d='Добавь облигации и депозиты: банк, сумма, ставка и даты. Увидишь, сколько уже начислено, сколько будет в конце и когда придут деньги. Для депозитов доход считаем после налога 23%.',
+                   ovdp='ОВГЗ', dep='Депозит', dname='Депозит', dname_ph='напр. Депозит на год', bank='Банк', dend='Дата окончания', dadd='Добавить депозит', total='Всего вложено', net='после налога'),
+        'en': dict(h='My bonds and deposits', d='Add bonds and bank deposits: bank, amount, rate and dates. See what has accrued, what you get at the end and when the money arrives. Deposit income is shown after the 23% Ukrainian tax.',
+                   ovdp='Bonds', dep='Deposit', dname='Deposit', dname_ph='e.g. 1-year deposit', bank='Bank', dend='End date', dadd='Add deposit', total='Total invested', net='after tax')}
+
+
 CALC_DESC = {'uk': {'compound-interest': 'Скільки виросте сума з поповненнями, податком та інфляцією', 'compare': 'Скільки б ти мав, якби регулярно купував акції, крипту чи золото',
                      'deposits-ukraine': 'Найкращі ставки банків і чистий дохід після податку', 'ovdp': 'Скільки заробиш на ОВДП у гривні, доларах чи євро',
                      'millionaire': 'Скільки відкладати щомісяця, щоб зібрати мільйон', 'habits': 'Скільки зібрав би, якби не витрачав на каву чи сигарети',
@@ -4855,6 +4863,24 @@ CALC_DESC = {'uk': {'compound-interest': 'Скільки виросте сума
                     'average-price': 'Средняя цена при покупке частями', 'ath': 'Насколько монета сейчас ниже своего рекорда',
                     'converter': 'Перевести крипту, акции или золото в гривны и доллары', 'taxes': 'Сколько налога с крипты и акций в твоей стране',
                     'widgets': 'Живые цены и калькулятор для своего сайта'}}
+
+
+TCTA = {'uk': ('Веди всі свої вкладення в одному місці', 'Додай свої ОВДП, депозити, акції, ETF, золото і крипту один раз, і щодня бачиш, скільки вже заробив і коли прийдуть гроші. Безкоштовно.',
+                ('ОВДП', 'Депозити', 'Акції', 'ETF', 'Золото', 'Крипта'), 'Відкрити мій кабінет', 'Увійти через Google', 'щоб дані були на телефоні й комп’ютері'),
+        'ru': ('Веди все свои вложения в одном месте', 'Добавь свои ОВГЗ, депозиты, акции, ETF, золото и крипту один раз, и каждый день видишь, сколько уже заработал и когда придут деньги. Бесплатно.',
+               ('ОВГЗ', 'Депозиты', 'Акции', 'ETF', 'Золото', 'Крипта'), 'Открыть мой кабинет', 'Войти через Google', 'чтобы данные были на телефоне и компьютере'),
+        'en': ('Track all your investments in one place', 'Add your stocks, ETFs, gold, crypto, bonds and deposits once and see every day how much you have earned. Free.',
+               ('Stocks', 'ETF', 'Gold', 'Crypto', 'Bonds', 'Deposits'), 'Open my portfolio', 'Sign in with Google', 'to keep it on your phone and computer')}
+
+
+def track_cta(lang):
+    """Personal cabinet invite under the calculator (owner 2026-12-21: «мотивувати людей заводити лічні кабінети»)."""
+    t = TCTA.get(lang, TCTA['en'])
+    chips = ''.join(f'<span>{esc(c)}</span>' for c in t[2])
+    return (f'<section class="section tcta"><div class="tcta-t"><h2>{esc(t[0])}</h2><p>{esc(t[1])}</p><div class="tcta-c">{chips}</div></div>'
+            f'<div class="tcta-b"><a class="btn" href="{url(lang, "me")}">{esc(t[3])}</a>'
+            f'<button type="button" class="btn ghost" onclick="var b=document.getElementById(\'acctb\');if(b){{scrollTo({{top:0,behavior:\'smooth\'}});setTimeout(function(){{b.click()}},350)}}else location.href=\'{url(lang, "me")}\'">{esc(t[4])}</button>'
+            f'<small>{esc(t[5])}</small></div></section>')
 
 
 def calc_list(lang, skip=()):
@@ -5634,9 +5660,9 @@ def me_page(lang, ver):
         bl = url(lang, 'ovdp/brokers') if lang in UA_LANGS else url('uk', 'ovdp/brokers')
         # Ukrainian bonds are for uk/ru readers; on other languages the block stays hidden unless the visitor already
         # keeps bonds here or came via a #bonds / ?bb= link (app.js unhides it)
-        bonds = (f'<section class="section" id="bonds"{"" if lang in UA_LANGS else " hidden data-opt"}><div class="charthead"><h2>{esc(o["h"])}</h2><a class="calc" href="{bl}">{esc(o["brokers"])} →</a></div>'
-                 f'<p class="muted" style="margin-top:-4px">{esc(o["d"])}</p><div class="hl" id="btot"></div><div id="blist"><p class="muted">{esc(o["empty"])}</p></div>'
-                 f'<div class="card hcalc" id="bform"><div class="hrow brow">'
+        bonds = (f'<section class="section" id="bonds"{"" if lang in UA_LANGS else " hidden data-opt"}><div class="charthead"><h2>{esc(DEPK.get(lang, DEPK["en"])["h"])}</h2><a class="calc" href="{bl}">{esc(o["brokers"])} →</a></div>'
+                 f'<p class="muted" style="margin-top:-4px">{esc(DEPK.get(lang, DEPK["en"])["d"])}</p><div class="hl" id="btot"></div><div id="blist"><p class="muted">{esc(o["empty"])}</p></div>'
+                 f'<div class="card hcalc" id="bform"><div class="seg bkind" role="radiogroup" data-for="bk"><button type="button" role="radio" data-v="ovdp" class="on" aria-checked="true">{esc(DEPK.get(lang, DEPK["en"])["ovdp"])}</button><button type="button" role="radio" data-v="dep">{esc(DEPK.get(lang, DEPK["en"])["dep"])}</button></div><input type="hidden" id="bk" value="ovdp"><div class="hrow brow">'
                  f'<label class="f">{esc(o["name"])}<div class="inp"><input id="bn" autocomplete="off" placeholder="{esc(o["name_ph"])}"></div></label>'
                  f'<label class="f">{esc(o["broker"])}<div class="inp"><select id="bb">{bopt}</select></div></label>'
                  f'<div class="f"><span>{esc(o["ccy"])}</span><div class="seg" role="radiogroup" data-for="bc">' + ''.join(f'<button type="button" role="radio" data-v="{c}"{" class=on aria-checked=true" if c == "UAH" else ""}>{sy} {c}</button>' for c, sy in (('UAH', '₴'), ('USD', '$'), ('EUR', '€'))) + '</div><select id="bc" hidden><option>UAH</option><option>USD</option><option>EUR</option></select></div>'
@@ -5651,7 +5677,7 @@ def me_page(lang, ver):
                  f'<button class="btn ghost" id="bpgo" type="button">{esc(o["paste_go"])}</button></details><p class="muted" id="bmsg" style="font-size:13px"></p></div></section>')
     body = (f'<h1>{esc(pf["h1"])}</h1><p class="lead">{esc(pf["d"])}</p>'
             f'<nav class="pfnav"><a href="#pf">💼 {esc(q["nav_pf"])}</a><a href="{url(lang, "watchlist")}">★ {esc(q["nav_wl"])}</a><a href="#dca">📈 {esc(q["nav_plans"])}</a>'
-            + (f'<a href="#bonds">🇺🇦 {esc(OVP[lang]["h"])}</a>' if lang in UA_LANGS and lang in OVP else '') + f'</nav>{acct_block(lang)}{hold}'
+            + (f'<a href="#bonds">🇺🇦 {esc(DEPK.get(lang, DEPK["en"])["h"])}</a>' if lang in UA_LANGS and lang in OVP else '') + f'</nav>{acct_block(lang)}{hold}'
             f'{bonds}'
             f'<section class="section" id="dca"><h2>📈 {esc(t["plans"])}</h2><div class="hl" id="metot"></div><div id="plans"></div>'
             f'<div class="card hcalc" id="planform"><div class="hrow">'
@@ -5665,7 +5691,9 @@ def me_page(lang, ver):
             f'<label class="btn ghost">⬆ {esc(pf["restore"])}<input type="file" id="pfimp" accept="application/json" hidden></label></div>')
     cfg = dict(me=dict(code=code, rate=rate, t=dict(t, **pf), q=q, per=dict(zip('dwm', per))))
     if lang in OVP:
-        cfg['me']['ob'] = dict(t=OVP[lang], b={b['id']: b['name'] for b in OB})
+        _dua = DEPO.get('ua', {})
+        cfg['me']['ob'] = dict(t=OVP[lang], b={b['id']: b['name'] for b in OB}, k=DEPK.get(lang, DEPK['en']),   # owner 2026-12-21: deposits next to OVDP
+                               bk=sorted({x['n'] for x in _dua.get('banks', [])}), tax=_dua.get('tax', 23))
     return shell(lang, 'me', f'{pf["h1"]} | {BRAND}', pf['d'], body, cfg, ver).replace('<link rel="canonical"', '<meta name="robots" content="noindex, follow"><link rel="canonical"', 1)   # personal page: keep out of search
 
 
