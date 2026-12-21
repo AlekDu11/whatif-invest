@@ -13048,5 +13048,11 @@
 "yahoo": "NVO",
 "name": "Novo Nordisk A/S",
 "cat": "stock"
+},
+{
+"tk": "TM",
+"yahoo": "TM",
+"name": "Toyota Motor",
+"cat": "stock"
 }
 ]
