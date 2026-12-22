@@ -2669,12 +2669,12 @@ def earnings_page(lang, ver):
     by = {}
     for t, i in earnings_list(21):
         by.setdefault(time.strftime('%Y-%m-%d', time.gmtime(t)), []).append((t, i))
-    head = (f'<tr><th class="l">{esc(u["name"])}</th><th class="l">{esc(E["when"])}</th><th>{esc(u["price"])}</th><th>{esc(TR[lang]["ui"]["chg"])}</th>'
+    head = (f'<tr><th class="l">{esc(u["name"])}</th><th class="l hide-sm">{esc(E["when"])}</th><th>{esc(u["price"])}</th><th>{esc(TR[lang]["ui"]["chg"])}</th>'
             f'<th class="hide-sm">{esc(E["mc"])}</th></tr>')
     secs = ''
     for d, rows in sorted(by.items()):
-        tr = ''.join(f'<tr><td class="l"><a class="asset" href="{aurl(lang, i)}">{icon(A[i])}<span><span class="nm">{flag(A[i].get("mkt") or "us")}{esc(nm(A[i], lang))}</span>'
-                     f'<span class="tk">{esc(A[i]["tk"])}</span></span></a></td><td class="l muted">{esc(earn_when(lang, i, t))}</td>'
+        tr = ''.join(f'<tr><td class="l"><a class="asset" href="{aurl(lang, i)}">{icon(A[i])}<span><span class="nm">{flag(A[i].get("mkt") or "us")} {esc(nm(A[i], lang))}</span>'
+                     f'<span class="tk">{esc(A[i]["tk"])}<em class="ewhen"> · {esc(earn_when(lang, i, t))}</em></span></span></a></td><td class="l muted hide-sm">{esc(earn_when(lang, i, t))}</td>'
                      f'<td data-p="{i}">{price(METRICS[i]["price"])}</td><td class="{cls(METRICS[i]["chg"] or 0)}" data-c="{i}">{pct(METRICS[i]["chg"])}</td>'
                      f'<td class="hide-sm">{usd_h(_mcap(i) or None)}</td></tr>' for t, i in rows)
         secs += (f'<section class="section card" id="d{d}" data-ed="{d}"><h2>📅 {esc(earn_day(lang, rows[0][0]))} <span class="cn">{len(rows)}</span></h2>'
@@ -5639,6 +5639,11 @@ HALVINGS = [(210000, '2012-11-28', 50, 25), (420000, '2016-07-09', 25, 12.5), (6
 NEXT_H = 1050000
 
 
+def _dc(v, lang):
+    """12.5 → 12,5 for languages with a decimal comma."""
+    return f'{v:g}'.replace('.', NUMFMT.get(lang, NUMFMT['en'])[1])
+
+
 def halving_page(lang, ver):
     import datetime as _dt
     t = TT[lang]
@@ -5658,15 +5663,15 @@ def halving_page(lang, ver):
                 p0 = b['p'][k]
                 if k + 12 < len(b['p']):
                     p1 = b['p'][k + 12]
-        rows += (f'<tr><td>{dt}</td><td class="mono">{blk:,}</td><td class="mono">{r0:g} → {r1:g}</td><td class="mono">{price(p0) if p0 else "—"}</td>'
+        rows += (f'<tr><td>{dt}</td><td class="mono">{_thn(f'{blk:,}', lang)}</td><td class="mono">{_dc(r0, lang)} → {_dc(r1, lang)}</td><td class="mono">{price(p0) if p0 else "—"}</td>'
                  f'<td class="mono">{price(p1) if p1 else "—"}</td><td class="mono {cls(p1 / p0 - 1) if p0 and p1 else ""}">{pct(p1 / p0 - 1) if p0 and p1 else "—"}</td></tr>')
     dhm = t['v_dhm'].split('|')
     body = (f'<h1>{esc(t["v_h1"])}</h1><p class="lead">{esc(t["v_d"])}</p>'
-            f'<div class="card hv" id="hv" data-next="{NEXT_H}" data-h="{h_now}" data-u="{upd.isoformat()}"><div class="muted">{t["v_next"]} · #{NEXT_H:,}</div>'
+            f'<div class="card hv" id="hv" data-next="{NEXT_H}" data-h="{h_now}" data-u="{upd.isoformat()}"><div class="muted">{t["v_next"]} · #{_thn(f'{NEXT_H:,}', lang)}</div>'
             f'<div class="cd"><div><b id="hd">—</b><span>{dhm[0]}</span></div><div><b id="hh">—</b><span>{dhm[1]}</span></div><div><b id="hm">—</b><span>{dhm[2]}</span></div></div>'
-            f'<div class="hvs"><span>{t["v_left"]}: <b id="hleft">{NEXT_H - h_now:,}</b></span><span>{t["v_est"]}: <b id="hest">{mlabel(est.strftime("%Y-%m"), lang, long=True)}</b></span>'
-            f'<span>{t["v_reward"].format(a="3.125", b="1.5625")}</span></div><div class="gbar"><i class="a" id="hprog" style="width:{(h_now - 840000) / 2100:.1f}%"></i></div></div>'
-            f'<section class="card section"><h2>{t["v_past"]}</h2><div class="tw"><table class="mt"><thead><tr><th style="text-align:left"></th><th>#</th><th>BTC</th>'
+            f'<div class="hvs"><span>{t["v_left"]}: <b id="hleft">{_thn(f'{NEXT_H - h_now:,}', lang)}</b></span><span>{t["v_est"]}: <b id="hest">{mlabel(est.strftime("%Y-%m"), lang, long=True)}</b></span>'
+            f'<span>{t["v_reward"].format(a=_dc(3.125, lang), b=_dc(1.5625, lang))}</span></div><div class="gbar"><i class="a" id="hprog" style="width:{(h_now - 840000) / 2100:.1f}%"></i></div></div>'
+            f'<section class="card section"><h2>{t["v_past"]}</h2><div class="tw"><table class="mt"><thead><tr><th style="text-align:left">{ {"uk": "Дата", "ru": "Дата"}.get(lang, "Date")}</th><th>#</th><th>BTC</th>'
             f'<th>{t["v_price"]}</th><th>{t["v_after"]}</th><th>%</th></tr></thead><tbody>{rows}</tbody></table></div><p class="muted" style="font-size:13px">{t["h_note"]}</p></section>'
             f'{poly_block(lang)}<section class="card section faq"><h2>{t["v_what"]}</h2><p>{esc(t["v_text"])}</p></section>'
             f'<section class="section"><div class="hgrid"><a class="card hcard" href="{url(lang, "ath")}"><span>📉</span><b>{esc(t["a_h1"])}</b></a>'
@@ -7283,6 +7288,16 @@ def post_meta_title(meta, lang):
     return _re.sub(r'\{\{(\w+)(?::([^}]*))?\}\}', lambda m: sc_value(m.group(1), (m.group(2) or '').split(':') if m.group(2) else [], lang), meta['title'])
 
 
+def _hdate(v, lang):
+    """2026-11-22T12:00:00Z → 22.11.2026 (en: Nov 22, 2026) for visible dates (owner 2026-12-22 audit: raw ISO dates on blog cards)."""
+    v = str(v or '')[:10]
+    try:
+        d_ = __import__('datetime').date.fromisoformat(v)
+    except ValueError:
+        return v
+    return d_.strftime('%b %d, %Y').replace(' 0', ' ') if lang == 'en' else d_.strftime('%d.%m.%Y')
+
+
 def blog_index(lang, ver):
     X = TR[lang]['x']
     items = sorted(POSTS.get(lang, {}).items(), key=lambda kv: kv[1].get('date', ''), reverse=True)
@@ -7292,7 +7307,7 @@ def blog_index(lang, ver):
     tabs = (f'<div class="seg nchips" id="bcats"><button class="on" data-c="">{esc(cl[0])}</button>' + ''.join(f'<button data-c="{c}">{esc(cmap[c])}</button>' for c in cats) + '</div>') if len(cats) > 1 else ''
     cards = ''.join(
         f'<a class="card post" data-c="{m.get("category", "analytics")}" href="{url(lang, "blog/" + slug)}">'
-        + (f'<img class="thumb" src="{cover("blog", lang, slug)}" alt="" width="600" height="315" loading="lazy">' if cover('blog', lang, slug) else '') + f'<div class="muted"><span class="badge">{esc(cmap.get(m.get("category", "analytics"), ""))}</span> {esc(m.get("date", ""))}</div><h2>{esc(post_meta_title(m, lang))}</h2>'
+        + (f'<img class="thumb" src="{cover("blog", lang, slug)}" alt="" width="600" height="315" loading="lazy">' if cover('blog', lang, slug) else '') + f'<div class="muted"><span class="badge">{esc(cmap.get(m.get("category", "analytics"), ""))}</span> {esc(_hdate(m.get("date", ""), lang))}</div><h2>{esc(post_meta_title(m, lang))}</h2>'
         f'<p>{esc(post_meta_title(dict(title=m.get("description", "")), lang))}</p>'
         + ''.join(f'<span class="badge">{esc(A[i]["tk"])}</span> ' for i in m['assets']) + '</a>' for slug, m in items)
     body = f'<h1>{esc(NW[lang]["i_nav"])}</h1><p class="lead">{esc(X["blog_d"])}</p>{tabs}<div class="posts" data-per="20">{cards}</div>'
@@ -7325,7 +7340,7 @@ def blog_post(lang, slug, ver):
     body = (f'<nav class="crumbs"><a href="{crumb[0]}">{crumb[1]}</a></nav><article class="art"><h1>{esc(title)}</h1>'
             + read_time(lang, m['body'])   # owner 2026-12-21: no author card on top, only the reading time
             + (f'<img class="cover" src="{cv}" alt="" width="1200" height="630">' if cv else '') +
-            f'<div class="muted byline">{esc(m.get("date", "")[:10])} · {S["updated"]} {UPDATED}</div>'
+            f'<div class="muted byline">{esc(_hdate(m.get("date", ""), lang))}' + (f' · {S["updated"]} {esc(_hdate(m.get("updated") or UPDATED, lang))}' if str(m.get("updated") or UPDATED)[:10] != str(m.get("date", ""))[:10] else '') + '</div>'
             + (act_facts(lang, m) + f'<div class="card awarn">⚠️ {esc(ACT[lang]["warn"])}</div>' if m.get('category') == 'activities' else '') + f'<details class="atoc" hidden><summary>{esc(ARTX.get(lang, ARTX["en"])[1])}</summary></details><div class="artw"><div class="artbody">{html_body}</div><aside class="anltoc" data-h="{esc(ARTX.get(lang, ARTX["en"])[1])}" hidden></aside></div>{nxt}{track_block(lang, m["assets"])}{nl_block(lang, 'blog')}{ed_line(lang)}</article>'
             f'{poll_block(lang)}'   # owner 2026-12-21: repeated asset cards, «Start DCA» banner and «Follow us» card removed under articles
             + (f'<section class="section"><h2>{X["related"]}</h2><div class="posts">{rel_html}</div></section>' if rel else ''))
