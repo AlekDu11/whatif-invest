@@ -1139,8 +1139,23 @@ ADS_JS = ('<script>try{var q=location.search;if(/[?&](gclid|gbraid|wbraid)=|[?&]
           'if(sessionStorage.getItem("wi_ads"))document.documentElement.classList.add("ads")}catch(e){}</script>')
 
 
+import re as _re
+_DD_RE = _re.compile(r'(<script(?![^>]*json)[^>]*>[\s\S]*?</script>|<style[^>]*>[\s\S]*?</style>)')
+
+
+def dedash_html(h):
+    """Owner 2026-12-23 («взагалі без тире… теж в гугл»): Ukrainian pages carry no long dashes in visible text, titles,
+    meta descriptions, FAQ and JSON-LD. Rules = scripts/dedash.py; JS code and CSS are left as they are."""
+    import dedash
+    return ''.join(x if i % 2 or ('—' not in x and ' – ' not in x) else
+                   ''.join(y if ('—' not in y and ' – ' not in y) else dedash.fix(y) for y in _re.split(r'(<[^>]+>)', x))
+                   for i, x in enumerate(_DD_RE.split(h)))
+
+
 def shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
     h = fix_labels(_shell(lang, p, title, desc, body, cfg, ver, jsonld))
+    if lang == 'uk':
+        h = dedash_html(h)
     if 'max-image-preview' not in h:   # 2026-12-15: large images in Google Discover / Top Stories (only widens snippets, restricts nothing)
         h = h.replace('<link rel="canonical"', '<meta name="robots" content="max-image-preview:large"><link rel="canonical"', 1)
     if (lang not in GOOGLE_LANGS or google_thin(p)) and 'name="googlebot"' not in h:
