@@ -2814,3 +2814,16 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const load=()=>{ if(document.hidden) return; fetch('/api/quote?xc='+id).then(r=>r.ok?r.json():Promise.reject()).then(set).catch(()=>{}) };
   load(); setInterval(load,60000); setInterval(tick,5000); document.addEventListener('visibilitychange',()=>{ if(!document.hidden&&Date.now()-last>55000) load() });
 })();
+/* bonuses v2 (owner 2026-12-22): one country at a time (segmented country | exchanges + picker); #bc-<cc> links open that country */
+(function(){
+  const tl=document.querySelector('.bntools'); if(!tl) return;
+  const secs=[...document.querySelectorAll('.bns')], sel=document.getElementById('bnsel'), seg=[...tl.querySelectorAll('#bnseg button')];
+  tl.hidden=false;
+  const show=(k,c)=>{ seg.forEach(b=>b.classList.toggle('on',b.dataset.k===k)); tl.classList.toggle('x',k==='x');
+    if(c&&k==='c') sel.value=c; const cc=k==='x'?'x':sel.value; secs.forEach(s=>s.hidden=s.dataset.c!==cc) };
+  seg.forEach(b=>b.addEventListener('click',()=>show(b.dataset.k)));
+  sel.addEventListener('change',()=>show('c'));
+  const fromHash=()=>{ const m=/^#bc-([a-z]+)/.exec(location.hash)||/^#([a-z]+)-/.exec(location.hash); if(!m) return false;
+    const c=m[1]; if(c==='x'){ show('x'); return true } if([...sel.options].some(o=>o.value===c)){ show('c',c); const el=document.getElementById(location.hash.slice(1)); if(el) setTimeout(()=>el.scrollIntoView({block:'start'}),50); return true } return false };
+  if(!fromHash()) show('c'); window.addEventListener('hashchange',fromHash);
+})();

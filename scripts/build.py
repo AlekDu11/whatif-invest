@@ -1640,52 +1640,69 @@ def taxes_page(lang, cc, ver):
     return shell(lang, 'taxes/' + cc, title, t['d'].format(c=nm, cr=_tax_rate(c['crypto'], lang), st=_tax_rate(c['stock'], lang)), css + body, {}, ver)
 
 
+BON3 = {'uk': ('Країна', 'Біржі', 'Умови й виведення', 'Обрати країну', 'Як отримати бонус', 'На що зважати'),
+        'ru': ('Страна', 'Биржи', 'Условия и вывод', 'Выбрать страну', 'Как получить бонус', 'На что обратить внимание'),
+        'en': ('Country', 'Exchanges', 'Terms and withdrawal', 'Choose a country', 'How to get a bonus', 'Watch out for')}
+LANG_CC = {'uk': 'ua', 'ru': 'ua', 'en': 'us'}
+
+
 def bonuses_page(lang, ver):
-    """/bonuses/ — honest sign-up / invite-a-friend bonuses grouped by country (owner 2026-11-25). Data: data/bonuses.json."""
+    """/bonuses/ v2 (owner 2026-12-22 polish): one country at a time (segmented «country | exchanges» + country picker),
+    offers as compact cards in a grid (logo, what you get, friend line, folded terms, one button). Data: data/bonuses.json."""
     t, C = BON[lang], BONUS['countries']
-    order = sorted(C, key=lambda c: (c == 'world', -(len(C[c]['items']))))   # countries first, «worldwide» last
+    T3 = BON3.get(lang, BON3['en'])
+    home = LANG_CC.get(lang, 'world')
+    order = sorted(C, key=lambda c: (c != home, c == 'world', -(len(C[c]['items']))))   # the visitor's country first, «worldwide» last
     n = sum(len(C[c]['items']) for c in order)
     asof = BONUS.get('asof', UPDATED)
     dmy = '.'.join(reversed(asof.split('-')))
     def L(d):
         return d.get(lang) or d.get('en') or next(iter(d.values()))
+    def logo(it):
+        if it.get('id') == 'inzhur':
+            return '<img class="bkic bnl" src="/assets/banks/inzhur.png" alt="" width="40" height="40" loading="lazy">'
+        f = BANK_LOGO.get(it['name'])
+        if f:
+            return f'<img class="bkic bnl" src="/assets/banks/{f}" alt="" width="40" height="40" loading="lazy">'
+        return f'<span class="bav bnl" style="background:{esc(it.get("c") or "#3a4150")}">{esc(it.get("a") or it["name"][0])}</span>'
     def item(c, it):
-        go = (f'<a class="btn" href="/go/{it["go"]}?from=bonuses-{c}&l={lang}" target="_blank" rel="sponsored noopener">{esc(t["go"])} ↗</a>' if it.get('go')
-              else f'<a class="btn ghost" href="{esc(it["url"])}" target="_blank" rel="noopener">{esc(t["go"])} ↗</a>')
-        more = f' <a class="btn ghost" href="{url(lang, "blog")}{it["more"]}/">{esc(t["more"])} →</a>' if it.get('more') and lang in UA_LANGS else ''
+        go = (f'<a class="btn" href="/go/{it["go"]}?from=bonuses-{c}&l={lang}" target="_blank" rel="sponsored noopener">{esc(t["go"])}</a>' if it.get('go')
+              else f'<a class="btn" href="{esc(it["url"])}" target="_blank" rel="noopener">{esc(t["go"])}</a>')
+        more = f'<a class="bnmore" href="{url(lang, "blog")}{it["more"]}/">{esc(t["more"])}</a>' if it.get('more') and lang in UA_LANGS else ''
         till = '.'.join(reversed(it['until'].split('-'))) if it.get('until') else t['nolimit']
         src = ' · '.join(f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(ti)}</a>' for ti, u in it.get('src', []))
-        rows = ''.join(f'<tr><th>{esc(t[k])}</th><td>{esc(L(it[k]))}</td></tr>' for k in ('you', 'friend', 'need', 'cash'))
-        av = f'<span class="bav" style="background:{esc(it.get("c") or "#3a4150")}">{esc(it.get("a") or it["name"][0])}</span>'   # owner 2026-11-27: every offer has an avatar
-        return (f'<article class="card bon" id="{c}-{it["id"]}"><div class="bxh">{av}<h3>{esc(it["name"])}</h3></div><table class="bont">{rows}'
-                f'<tr><th>{esc(t["until"])}</th><td>{esc(till)}</td></tr></table>'
-                f'<p class="bonb">{go}{more}</p><p class="muted" style="font-size:13px">{esc(t["checked"])}: {".".join(reversed(it["checked"].split("-")))} · {esc(t["src"])}: {src}</p></article>')
-    chips = ''.join(f'<a class="chip" href="#bc-{c}">{C[c]["flag"]} {esc(L(C[c]["name"]))} <small>{len(C[c]["items"])}</small></a>' for c in order)
-    secs = ''.join(f'<section class="section" id="bc-{c}"><h2>{C[c]["flag"]} {esc(L(C[c]["name"]))}</h2>'
-                   + ''.join(item(c, it) for it in sorted(C[c]['items'], key=lambda it: -(it.get('v') or 0))) + '</section>' for c in order)
+        rows = ''.join(f'<div><small>{esc(t[k])}</small><p>{esc(L(it[k]))}</p></div>' for k in ('need', 'cash'))
+        return (f'<article class="card bn" id="{c}-{it["id"]}"><div class="bnh">{logo(it)}<div><h3>{esc(it["name"])}</h3>'
+                f'<small class="muted">{esc(t["until"])}: {esc(till)}</small></div></div>'
+                f'<p class="bnyou">{esc(L(it["you"]))}</p><p class="bnfr"><small>{esc(t["friend"])}</small>{esc(L(it["friend"]))}</p>'
+                f'<details class="bnd"><summary>{esc(T3[2])}</summary>{rows}<p class="bnsrc">{esc(t["checked"])}: {".".join(reversed(it["checked"].split("-")))} · {src}</p></details>'
+                f'<div class="bnb">{go}{more}</div></article>')
+    secs = ''.join(f'<section class="section bns" id="bc-{c}" data-c="{c}"><h2>{C[c]["flag"]} {esc(L(C[c]["name"]))}</h2><div class="bng">'
+                   + ''.join(item(c, it) for it in sorted(C[c]['items'], key=lambda it: -(it.get('v') or 0))) + '</div></section>' for c in order)
     tx = BONX.get(lang, BONX['en'])
     def xcard(x):
-        big = (f'<div class="bxbig">{esc(tx["upto"])} {x["max"]:,} USDT</div>'.replace(',', '\u202f') if x.get('max') else '')
+        big = (f'<p class="bnyou big">{esc(tx["upto"])} {_thn(_num(x["max"], 0), lang)} USDT</p>' if x.get('max') else '')
         src = ' · '.join(f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(ti)}</a>' for ti, u in x.get('src', []))
-        lg = f'<img class="bxl" src="{x["logo"]}" alt="" width="34" height="34" loading="lazy">' if x.get('logo') else ''
-        return (f'<article class="card bon bx{" hot" if x.get("hot") else ""}"><div class="bxh">{lg}<h3>{esc(x["name"])}</h3>'
-                + (f'<span class="bxrec">{esc(tx["rec"])}</span>' if x.get('hot') else '') + f'</div>{big}<p>{esc(L(x["line"]))}</p>'
-                f'<p class="bonb"><a class="btn" href="/go/{x["go"]}?from=bonuses-x&l={lang}" target="_blank" rel="sponsored noopener">{esc(t["go"])} ↗</a></p>'
-                + (f'<p class="muted" style="font-size:13px">{esc(t["src"])}: {src}</p>' if src else '') + '</article>')
+        lg = f'<img class="bnl" src="{x["logo"]}" alt="" width="40" height="40" loading="lazy">' if x.get('logo') else f'<span class="bav bnl">{esc(x["name"][0])}</span>'
+        return (f'<article class="card bn{" hot" if x.get("hot") else ""}"><div class="bnh">{lg}<div><h3>{esc(x["name"])}</h3>'
+                + (f'<small class="bnrec">{esc(tx["rec"])}</small>' if x.get('hot') else '') + f'</div></div>{big}<p class="bnfr">{esc(L(x["line"]))}</p>'
+                + (f'<details class="bnd"><summary>{esc(t["src"])}</summary><p class="bnsrc">{src}</p></details>' if src else '')
+                + f'<div class="bnb"><a class="btn" href="/go/{x["go"]}?from=bonuses-x&l={lang}" target="_blank" rel="sponsored noopener">{esc(t["go"])}</a></div></article>')
     xs = BONUS.get('exchanges', [])
-    secs += ((f'<section class="section" id="bc-x"><h2>🪙 {esc(tx["ex"])}</h2><p class="muted">{esc(tx["note"])}</p>'
-              f'<div class="bsteps">' + ''.join(f'<span>{i_ + 1}. {esc(s_)}</span>' for i_, s_ in enumerate(tx['steps'])) + '</div>'
-              + ''.join(xcard(x) for x in sorted(xs, key=lambda x: (not x.get('hot'), -(x.get('max') or 0)))) + '</section>') if xs else '')
-    chips += f'<a class="chip" href="#bc-x">🪙 {esc(tx["ex"])} <small>{len(xs)}</small></a>' if xs else ''
-    n += len(xs)
-    how = '<section class="section card"><h2>' + esc(t['how_h']) + '</h2><ol>' + ''.join(f'<li>{esc(x)}</li>' for x in t['how']) + '</ol></section>'
-    warn = '<section class="section card"><h2>⚠️ ' + esc(t['warn_h']) + '</h2><ul>' + ''.join(f'<li>{esc(x)}</li>' for x in t['warn']) + '</ul>' + f'<p><a href="https://t.me/WhatIfStack" target="_blank" rel="noopener">{esc(t["suggest"])}</a></p></section>'
-    body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(t["nav"])}</nav><h1>🎁 {esc(t["h1"].format(n=n))}</h1>'
-            f'<p class="lead">{esc(t["lead"])}</p><p class="muted">{esc(t["upd"])}: {dmy}</p><div class="chips">{chips}</div>{secs}{how}{warn}')
-    css = ('<style>.bon{margin:12px 0;padding:16px}.bon h3{margin:0 0 8px}.bont{width:100%;border-collapse:collapse;font-size:15px}.bont th{text-align:left;vertical-align:top;'
-           'width:34%;padding:6px 10px 6px 0;color:var(--muted);font-weight:500}.bont td{padding:6px 0}.bont tr+tr{border-top:1px solid var(--line)}.bonb{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 6px}'
-           '@media(max-width:600px){.bont th{width:40%}}</style>')
-    return shell(lang, 'bonuses', t['title'].format(y=asof[:4], n=n) + ' | ' + BRAND, t['d'].format(d=dmy), css + body, {}, ver)
+    if xs:
+        secs += (f'<section class="section bns" id="bc-x" data-c="x"><h2>{esc(tx["ex"])}</h2><p class="muted bnnote">{esc(tx["note"])}</p><div class="bng">'
+                 + ''.join(xcard(x) for x in sorted(xs, key=lambda x: (not x.get('hot'), -(x.get('max') or 0)))) + '</div></section>')
+        n += len(xs)
+    opts = ''.join(f'<option value="{c}"{" selected" if c == order[0] else ""}>{C[c]["flag"]} {esc(L(C[c]["name"]))} ({len(C[c]["items"])})</option>' for c in order)
+    tools = (f'<div class="bntools" hidden><div class="seg" id="bnseg"><button type="button" class="on" data-k="c">{esc(T3[0])}</button>'
+             + (f'<button type="button" data-k="x">{esc(T3[1])} <small>{len(xs)}</small></button>' if xs else '') + '</div>'
+             f'<label class="bnsel"><span class="sr">{esc(T3[3])}</span><select id="bnsel" aria-label="{esc(T3[3])}">{opts}</select></label></div>')
+    how = f'<div class="card bnin"><h2>{esc(T3[4])}</h2><ol>' + ''.join(f'<li>{esc(x)}</li>' for x in t['how']) + '</ol></div>'
+    warn = (f'<div class="card bnin"><h2>{esc(T3[5])}</h2><ul>' + ''.join(f'<li>{esc(x)}</li>' for x in t['warn']) + '</ul>'
+            f'<p><a href="https://t.me/WhatIfStack" target="_blank" rel="noopener">{esc(t["suggest"])}</a></p></div>')
+    body = (f'<nav class="crumbs"><a href="{url(lang)}">{HM[lang]["nav"]}</a> / {esc(t["nav"])}</nav><h1>{esc(t["h1"].format(n=n))}</h1>'
+            f'<p class="lead">{esc(t["lead"])}</p><p class="muted bnupd">{esc(t["upd"])}: {dmy}</p>{tools}{secs}<section class="section bninfo">{how}{warn}</section>')
+    return shell(lang, 'bonuses', t['title'].format(y=asof[:4], n=n) + ' | ' + BRAND, t['d'].format(d=dmy), body, {}, ver)
 for _c in ('ua',):
     _f = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'deposits', _c + '.json')
     if os.path.exists(_f):
