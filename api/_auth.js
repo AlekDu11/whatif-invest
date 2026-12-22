@@ -19,14 +19,18 @@ async function redis(cmds) {
   const u = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL, k = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
   if (!u || !k) throw new Error('no-db');
   const r = await fetch(u.replace(/\/$/, '') + '/pipeline', { method: 'POST', headers: { Authorization: 'Bearer ' + k, 'Content-Type': 'application/json' }, body: JSON.stringify(cmds) });
-  return (await r.json()).map(x => x.result);
+  const j = await r.json();
+  if (!Array.isArray(j)) { console.error('upstash', r.status, JSON.stringify(j).slice(0, 200)); throw new Error('no-db'); }
+  j.forEach(x => { if (x && x.error) console.error('upstash cmd error', x.error); });
+  return j.map(x => x.result);
 }
 const rnd = n => crypto.randomBytes(n).toString('base64url');
 const sha = s => crypto.createHash('sha256').update(s).digest('hex').slice(0, 32);
 
 async function session(uid, prof) {
   const sid = rnd(32);
-  await redis([['SET', 'au:ses:' + sid, uid, 'EX', SES_TTL], ['HSETNX', 'au:users', uid, JSON.stringify({ ...prof, at: new Date().toISOString() })], ['INCR', 'au:logins']]);
+  const [ok] = await redis([['SET', 'au:ses:' + sid, uid, 'EX', String(SES_TTL)], ['HSETNX', 'au:users', uid, JSON.stringify({ ...prof, at: new Date().toISOString() })], ['INCR', 'au:logins']]);
+  if (ok !== 'OK') throw new Error('no-db');   // 2026-12-23: a failed write used to return a session that did not exist → instant logout
   return { sid, uid, name: prof.name || '' };
 }
 async function whoami(req) {

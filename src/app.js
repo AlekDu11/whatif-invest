@@ -1809,7 +1809,7 @@ if(innerWidth<640) $$('.fcols details').forEach(d=>d.open=false);
   const ls={ get:k=>{ try{ return localStorage.getItem(k) }catch(e){ return null } }, set:(k,v)=>{ try{ v==null?localStorage.removeItem(k):_set.call(localStorage,k,v) }catch(e){} } };
   let _set; try{ _set=Storage.prototype.setItem }catch(e){ return }
   const sid=()=>ls.get('wi_sid');
-  const api=(k,opt={})=>fetch('/api/forms?k='+k,{method:opt.body?'POST':'GET',headers:Object.assign({'Content-Type':'application/json'},sid()?{'x-sid':sid()}:{}),body:opt.body?JSON.stringify(opt.body):undefined})
+  const api=(k,opt={})=>fetch('/api/forms/?k='+k,{method:opt.body?'POST':'GET',headers:Object.assign({'Content-Type':'application/json'},sid()?{'x-sid':sid()}:{}),body:opt.body?JSON.stringify(opt.body):undefined})
     .then(async r=>{ const j=await r.json().catch(()=>({})); if(!r.ok){ const e=new Error(j.e||r.status); e.status=r.status; throw e } return j });
   const J=s=>{ try{ return JSON.parse(s) }catch(e){ return null } };
   const snap=()=>{ const d={}; KEYS.forEach(k=>{ const v=ls.get(k); if(v!=null) d[k]=v }); return d };
