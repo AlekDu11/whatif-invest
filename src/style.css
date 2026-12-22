@@ -2403,3 +2403,8 @@ span.bnl{display:inline-flex;align-items:center;justify-content:center;color:#ff
 .ewhen{display:none;font-style:normal}@media(max-width:600px){.ewhen{display:inline}}
 @media(min-width:901px) and (max-width:1520px){.nav a,.nav .dd>button,.nav button{padding-left:7px!important;padding-right:7px!important}.nav{gap:2px!important}html[lang=ru] .nav a,html[lang=ru] .nav button{font-size:13.5px}}
 @media(max-width:600px){main input,main select,main textarea{max-width:100%;min-width:0;box-sizing:border-box}main input[type=date]{min-width:0;width:100%}}
+html,body{overflow-x:clip}
+@media(max-width:600px){.glt,.gltab,.mt{max-width:100%}}
+@media(min-width:901px) and (max-width:1440px){.langsel{max-width:104px}.nav a,.nav button{font-size:13.5px}header .search,header .srch{max-width:170px}}
+@media(min-width:901px) and (max-width:1380px){.nav a,.nav .dd>button,.nav button{padding-left:5px!important;padding-right:5px!important}html[lang=ru] .nav a,html[lang=ru] .nav button{font-size:13px}.langsel{max-width:92px}}
+@media(min-width:901px) and (max-width:1320px){html[lang=ru] .nav a,html[lang=ru] .nav button{font-size:12.5px;padding-left:4px!important;padding-right:4px!important}}
