@@ -8,7 +8,7 @@
 Код виходу: 0 = чисто або лише попередження, 1 = є помилки (текст треба виправити).
 
 Що вважається помилкою:
-  * забагато довгих тире (—, а також « – » між словами): більше ніж max(2, слів/250);
+  * довгі тире (—, а також « – » між словами): жодного (власник 2026-12-23: тексти взагалі без тире);
   * штампи зі списку нижче (uk/ru/en);
   * шаблон «не просто X, а Y» / «not just X, but Y»;
   * залишки чату («сподіваюся, це допомогло», «I hope this helps»).
@@ -119,10 +119,10 @@ def check(text):
     errors, warns = [], []
     dashes = len(re.findall(r'—', t)) + len(re.findall(r'\s–\s', t))
     cyr = len(re.findall(r'[а-яіїєґё]', low)) > len(re.findall(r'[a-z]', low))
-    # Ukrainian/Russian grammar needs the dash in «X — це Y» and in omitted verbs, so the norm is looser there.
-    limit = max(3, words // 100) if cyr else max(2, words // 250)
+    # owner 2026-12-23: «взагалі без тире робити всі тексти» — no long dash at all (number ranges like 45 500–45 800 are fine).
+    limit = 0
     if dashes > limit:
-        errors.append(f'довгих тире {dashes} (норма до {limit} на {words} слів): заміни на крапку, кому або двокрапку')
+        errors.append(f'довгих тире {dashes} (має бути 0): перепиши речення — крапка, кома, двокрапка або «це»'.replace(' — ', ': '))
     found = []
     for lang, pats in CLICHES.items():
         for p in pats:
