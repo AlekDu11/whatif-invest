@@ -6257,9 +6257,9 @@ def hub(lang, slug, ver):
     if cat == 'stock' and lc_ids('mcap', None):   # owner 2026-11-20: the stocks page = the «largest companies» ranking + a DCA calculator table
         t = LC[lang]
         _, lch = lc_page(lang, 'mcap', None, ver, 1)
-        i0 = lch.index('<div class="cchips lcchips">'); i1 = lch.index('<p class="note">', i0)
+        i0 = lch.index('<div class="cchips lcchips lctabs">'); i1 = lch.index('<p class="note">', i0)   # 2026-12-22: lc_page v2 chip classes (lctabs / lcctry)
         rank = lch[i0:i1]
-        j0 = rank.index('<div class="cchips lcchips">', 1); j1 = rank.index('</div>', j0) + 6   # country row → every market (49) with stock counts, to the country pages
+        j0 = rank.index('<div class="cchips lcchips lcctry">'); j1 = rank.index('</div>', j0) + 6   # country row → every market (49) with stock counts, to the country pages
         rank = rank[:j0] + country_chips(lang, counts=True).replace('class="cchips"', 'class="cchips lcchips stkc"', 1) + rank[j1:]
         w = TR[lang]['w']
         def smv(sign):   # «Stocks today» (owner 2026-11-22): biggest movers among the ~300 largest companies; app.js refreshes them live (/api/quote?mv=1)
