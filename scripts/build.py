@@ -3962,7 +3962,7 @@ def xc_v3(lang, xid, e, d, name, h1, lead, cta, go, fee, tot, btc, static_rows):
     mx = max([v for _, v in ch] or [1]) or 1
     dd = lambda ts: __import__('datetime').datetime.utcfromtimestamp(ts).strftime('%d.%m')
     plain = lambda v: _re.sub(r'<[^>]+>', '', usd_h(v)).replace('&nbsp;', ' ')
-    bars = ''.join(f'<i style="height:{max(3, v / mx * 100):.1f}%" data-t="{dd(ts)} · {esc(plain(v * btc))}"></i>' for ts, v in ch)
+    bars = ''.join(f'<i style="height:{max(3, v / mx * 100):.1f}%" data-v="{v:.4g}" data-t="{dd(ts)} · {esc(plain(v * btc))}"></i>' for ts, v in ch)
     volc = (f'<div class="card xvol"><div class="xvh"><h2>{esc(T4[8])}</h2>'
             + (f'<div class="seg xbt"><button type="button" data-n="7">{esc(T[18])}</button><button type="button" data-n="30" class="on">{esc(T[19])}</button></div>' if bars else '') + '</div>'
             + (f'<div class="xch"><span class="xmx">{esc(plain(mx * btc))}</span><div class="xbars" data-n="30">{bars}</div>'
@@ -3996,7 +3996,7 @@ def xc_v3(lang, xid, e, d, name, h1, lead, cta, go, fee, tot, btc, static_rows):
               + (ftile(t['country'], esc(e['country'])) if e.get('country') else '')
               + (ftile(T[17], str(e['year'])) if e.get('year') else '')
               + (_re.sub(r'<div class="ks"><span>(.*?)</span><b>(.*?)</b><small>(.*?)</small></div>', lambda m: ftile(__import__('html').unescape(m.group(1)), m.group(2), m.group(3)), fee) if fee else ''))
-    if not live:   # no live parser: CoinGecko pairs (daily) in the same table
+    if True:   # CoinGecko pairs (daily): the table for exchanges without a live parser, and the fallback until/if the live API answers
         cg2aid = {a_.get('cgid'): i for i, a_ in A.items() if a_.get('cgid')}
         prs = d.get('pairs') or []
         pv = sum(p_.get('usd') or 0 for p_ in prs[:100]) or 1
@@ -4014,7 +4014,7 @@ def xc_v3(lang, xid, e, d, name, h1, lead, cta, go, fee, tot, btc, static_rows):
           f'<div class="xmkh"><h2>{esc(T[7].format(x=name))}</h2><small class="muted xlt"></small></div>'
           f'<div class="xmkbar"><div class="chips xq"></div><input class="xs" type="search" placeholder="{esc(T[8])}" aria-label="{esc(T[8])}"></div>'
           f'<div class="tw card"><table class="rt xmt{"" if live else " xstat"}"><thead><tr><th class="l n">#</th><th class="l">{esc(t["pair"])}</th><th>{esc(T[9])}</th><th>{esc(T[10])}</th><th class="hide-sm">{esc(T[11])}</th><th class="hide-sm">{esc(t["spread"])}</th><th>{esc(T[12])}</th><th class="hide-sm">{esc(T[13])}</th></tr></thead>'
-          f'<tbody>{"" if live else static_rows}</tbody></table><button type="button" class="xmore2" hidden>{esc(T[14])}</button></div></section>')
+          f'<tbody>{static_rows}</tbody></table><button type="button" class="xmore2" hidden>{esc(T[14])}</button></div></section>')
     return (idc + f'<div class="xhero{" one" if not movc else ""}">{volc}{movc}</div>' + (note.group(1) if note else '')
             + f'<div class="xrow2 xrf">{about}<div class="xfgrid">{ftiles}</div></div>' + ('' if cta else f'<div class="xrow2 one">{promo}</div>') + mk)
 

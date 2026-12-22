@@ -2402,3 +2402,4 @@ span.bnl{display:inline-flex;align-items:center;justify-content:center;color:#ff
 .section h2 .cn{display:inline-block;margin-left:10px;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--line2,rgba(127,127,127,.14));color:var(--muted);vertical-align:middle}
 .ewhen{display:none;font-style:normal}@media(max-width:600px){.ewhen{display:inline}}
 @media(min-width:901px) and (max-width:1520px){.nav a,.nav .dd>button,.nav button{padding-left:7px!important;padding-right:7px!important}.nav{gap:2px!important}html[lang=ru] .nav a,html[lang=ru] .nav button{font-size:13.5px}}
+@media(max-width:600px){main input,main select,main textarea{max-width:100%;min-width:0;box-sizing:border-box}main input[type=date]{min-width:0;width:100%}}

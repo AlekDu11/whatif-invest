@@ -811,6 +811,7 @@ new MutationObserver(()=>{ clearTimeout(window._wiStar); window._wiStar=setTimeo
   function allTot(){ const by={}; let pnl=0; PFS.S.list.forEach(p=>{ const r=PFS.calc(p); pnl+=r.realized||0;
       r.pos.forEach(g=>{ const a=BYID[g.id]; if(!a||!(g.qty>1e-12)) return; const v=g.qty*a.pr, k=a.c==='metal'||a.c==='cmd'?'gold':a.c==='etf'?'etf':a.c==='crypto'||a.st?'crypto':'stock'; by[k]=(by[k]||0)+v; pnl+=v-g.cost }) });
     window.WI_PFT={by,pnl}; document.dispatchEvent(new Event('wi:tot')) }
+  { let tt=0; document.addEventListener('wi:tick',()=>{ if(!tt) tt=setTimeout(()=>{ tt=0; allTot() },2000) }) }   // audit 2026-12-22: the «all my money» total follows live prices
   /* add / edit transaction (modal) */
   const M=$('#txm'); let side=1, editK=null;
   const setSide=s=>{ side=s; $$('.txside button').forEach(b=>b.classList.toggle('on',+b.dataset.s===s)); $('#txtl').textContent=s>0?q.spent:q.recv; $('#txok').textContent=editK!=null?q.save:(s>0?q.buy:q.sell); recalc('q') };
@@ -2632,7 +2633,7 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const hd=document.querySelector('.ahead2'); if(!hd||!window.WIX) return;
   const X=window.WIX, F=window.WIF||{};
   const run=()=>{ document.querySelectorAll('[data-dc]').forEach(el=>{ const a=X.BYID[el.dataset.dc]; if(!a||!(a.pr>0)||a.ch==null) return; const d=a.pr-a.pr/(1+a.ch);
-      el.textContent=(d>=0?'+':'−')+X.fmtPrice(Math.abs(d)) });
+      el.textContent=(d>=0?'+':'−')+X.fmtPrice(Math.abs(d)); el.classList.toggle('good',d>0); el.classList.toggle('bad',d<0) });
     document.querySelectorAll('[data-r24]').forEach(el=>{ const a=X.BYID[el.dataset.rg]; if(!a||!(a.h24>a.l24)) return; el.hidden=false; const lb=el.querySelector('.ahrh b'); if(lb&&el.dataset.r24) lb.textContent=el.dataset.r24;
       el.dataset.lo=Math.min(a.l24,a.pr); el.dataset.hi=Math.max(a.h24,a.pr);
       const lo=el.querySelector('.rlo'), hi=el.querySelector('.rhi'); if(lo) lo.textContent=X.fmtPrice(+el.dataset.lo); if(hi) hi.textContent=X.fmtPrice(+el.dataset.hi);
@@ -2759,7 +2760,11 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
    (quote chips, search, sort by volume / gainers / losers, 20 rows + «20 more»); pauses in hidden tabs */
 (function(){
   document.querySelectorAll('.xvol').forEach(v=>{ const b=v.querySelector('.xbars'); if(!b) return; const all=[...b.children];
-    v.querySelectorAll('.xbt button').forEach(x=>x.addEventListener('click',()=>{ v.querySelectorAll('.xbt button').forEach(y=>y.classList.toggle('on',y===x)); const n=+x.dataset.n; all.forEach((c,k)=>c.style.display=k>=all.length-n?'':'none') })) });
+    const mx=v.querySelector('.xmx'), a0=v.querySelector('.xa0'), mx0=mx?mx.textContent:'', a00=a0?a0.textContent:'';
+    v.querySelectorAll('.xbt button').forEach(x=>x.addEventListener('click',()=>{ v.querySelectorAll('.xbt button').forEach(y=>y.classList.toggle('on',y===x)); const n=+x.dataset.n;
+      const vis=all.filter((c,k)=>k>=all.length-n), top=Math.max(...vis.map(c=>+c.dataset.v||0))||1, best=vis.reduce((p,c)=>(+c.dataset.v||0)>(+p.dataset.v||0)?c:p,vis[0]);
+      all.forEach((c,k)=>{ c.style.display=k>=all.length-n?'':'none'; c.style.height=Math.max(3,(+c.dataset.v||0)/top*100).toFixed(1)+'%' });
+      if(mx) mx.textContent=n>=all.length?mx0:(best.dataset.t||'').split(' · ').pop(); if(a0) a0.textContent=n>=all.length?a00:(vis[0].dataset.t||'').split(' · ')[0] })) });
   const box=document.querySelector('.xmk'); if(!box) return;
   const tb=box.querySelector('tbody'), more=box.querySelector('.xmore2'), qbox=box.querySelector('.xq'), sch=box.querySelector('.xs');
   let lim=20, q='', srt='v', rows=[];
@@ -2772,10 +2777,13 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const chips=(qs,extra)=>{ qbox.innerHTML=qs.map(x=>`<button type="button" class="chip${x[0]===q?' on':''}" data-q="${x[0]}">${x[1]}</button>`).join('')+(extra||'');
     qbox.querySelectorAll('[data-q]').forEach(b=>b.addEventListener('click',()=>{ q=b.dataset.q; lim=20; qbox.querySelectorAll('[data-q]').forEach(x=>x.classList.toggle('on',x===b)); paint() }));
     qbox.querySelectorAll('[data-sort]').forEach(b=>b.addEventListener('click',()=>{ srt=b.dataset.sort; qbox.querySelectorAll('[data-sort]').forEach(x=>x.classList.toggle('on',x===b)); draw() })) };
-  if(!box.dataset.xc){ // static CoinGecko table: chips from the rows
+  const staticMode=()=>{ // CoinGecko table: chips from the rows (also the fallback when the live API does not answer)
     const c={}; [...tb.children].forEach(tr=>c[tr.dataset.q]=(c[tr.dataset.q]||0)+1);
     const L0=document.documentElement.lang==='uk'?'Усі':document.documentElement.lang==='ru'?'Все':'All';
-    chips([['',L0]].concat(Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,4).map(x=>[x[0],x[0]]))); paint(); return }
+    const t_=box.querySelector('.xmt'); if(t_) t_.classList.add('xstat');
+    chips([['',L0]].concat(Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,4).map(x=>[x[0],x[0]]))); paint() };
+  if(!box.dataset.xc){ staticMode(); return }
+  paint();
   const id=box.dataset.xc, L=JSON.parse(box.dataset.l||'[]'), X=window.WIX||{}, lang=document.documentElement.lang;
   const loc=lang==='uk'||lang==='ru'?lang:'en';
   const cf=new Intl.NumberFormat(loc,{notation:'compact',maximumFractionDigits:2}), nf=new Intl.NumberFormat(loc,{maximumFractionDigits:2}), sf=new Intl.NumberFormat(loc,{maximumSignificantDigits:5});
@@ -2799,7 +2807,7 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const qn=d=>{ const c={}; d.mk.forEach(x=>c[x[1]]=(c[x[1]]||0)+x[4]); return [['',L[6]]].concat(Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,4).map(x=>[x[0],x[0]])) };
   const sortc=`<span class="xsep"></span><button type="button" class="chip on" data-sort="v">${L[10]}</button><button type="button" class="chip" data-sort="u">${L[8]}</button><button type="button" class="chip" data-sort="d">${L[9]}</button>`;
   const tick=()=>{ const s=Math.round((Date.now()-last)/1000); box.querySelector('.xlt').textContent=last?L[7]+' · '+(s<5?'0 s':s<90?s+' s':Math.round(s/60)+(loc==='uk'?' хв':loc==='ru'?' мин':' min')):'' };
-  const set=d=>{ data=d; last=d.t||Date.now(); if(!qbox.children.length) chips(qn(d));
+  const set=d=>{ data=d; last=d.t||Date.now(); { const t_=box.querySelector('.xmt'); if(t_&&t_.classList.contains('xstat')){ t_.classList.remove('xstat'); qbox.innerHTML='' } } if(!qbox.children.length) chips(qn(d));
     const u=document.querySelector('.xvu'), bb=document.querySelector('.xvb'), btc=(d.mk.find(x=>x[0]==='BTC'&&(x[9]===1))||[])[2];
     if(u&&d.vol){ u.textContent=usd(d.vol); u.classList.add('lv') } if(bb&&btc&&d.vol) bb.textContent='₿ '+nf.format(Math.round(d.vol/btc));
     const nn=document.querySelector('.xvn'), cc=document.querySelector('.xvc');
@@ -2811,7 +2819,7 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     mv.querySelector('.xml').innerHTML=L2.map(x=>{ const a=IDXT[x[0]]; const ic=a&&X.icon?X.icon(a):`<i class="xli">${x[0].slice(0,1)}</i>`;
       const t=`${ic}<b>${x[0]}<small>/${x[1]}</small></b><span class="p">${pr(x[2])}</span><span class="c ${cl(x[3])}">${pc(x[3])}</span>`; return a&&X.url?`<a href="${X.url(a)}">${t}</a>`:`<span>${t}</span>` }).join('') };
   if(mv) mv.querySelectorAll('.xms button').forEach(b=>b.addEventListener('click',()=>{ mk=b.dataset.k; mv.querySelectorAll('.xms button').forEach(x=>x.classList.toggle('on',x===b)); movers() }));
-  const load=()=>{ if(document.hidden) return; fetch('/api/quote?xc='+id).then(r=>r.ok?r.json():Promise.reject()).then(set).catch(()=>{}) };
+  const load=()=>{ if(document.hidden) return; fetch('/api/quote?xc='+id).then(r=>r.ok?r.json():Promise.reject()).then(set).catch(()=>{ if(!data&&!qbox.children.length) staticMode() }) };
   load(); setInterval(load,60000); setInterval(tick,5000); document.addEventListener('visibilitychange',()=>{ if(!document.hidden&&Date.now()-last>55000) load() });
 })();
 /* bonuses v2 (owner 2026-12-22): one country at a time (segmented country | exchanges + picker); #bc-<cc> links open that country */
