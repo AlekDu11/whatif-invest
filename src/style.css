@@ -2342,3 +2342,17 @@ a.xst:hover b{text-decoration:underline;text-decoration-thickness:1px;text-under
 details.xnotice,p.xnotice{background:none!important;border:1px solid var(--line)!important;color:var(--muted)!important;border-radius:12px}details.xnotice summary{color:var(--muted)!important}
 .xvol .xch{flex:1;display:flex;flex-direction:column}.xvol .xch .xbars{flex:1;height:auto;min-height:150px}
 @media(max-width:640px){.xvol .xch .xbars{min-height:120px}}
+/* EXCHANGE PAGE v5 (owner 2026-12-22: no leaders card, no gaps, clean buttons) */
+.xrf{grid-template-columns:1fr 1fr!important;align-items:stretch}.xrf .xfgrid{grid-template-columns:1fr 1fr;margin:0}.xrf .xft{justify-content:center}
+.xmkbar{justify-content:space-between}
+.xq{flex:none!important;display:inline-flex!important;flex-wrap:nowrap!important;gap:3px!important;padding:3px;border-radius:12px;background:var(--line2,rgba(127,127,127,.12))}
+.xq .chip{border:0!important;background:none!important;color:var(--muted);padding:7px 14px;border-radius:9px;font-weight:600;font-size:13.5px;box-shadow:none}
+.xq .chip.on{background:var(--card)!important;color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.xs{min-width:240px}
+.xmore2{display:block;width:100%;border:0;border-top:1px solid var(--line);background:none;color:var(--accent,#2dd4a0);font-weight:600;font-size:14px;padding:14px;cursor:pointer}.xmore2:hover{background:color-mix(in srgb,var(--accent,#2dd4a0) 6%,transparent)}.xmore2[hidden]{display:none}
+.xmt.xstat th:nth-child(4),.xmt.xstat td:nth-child(4),.xmt.xstat th:nth-child(5),.xmt.xstat td:nth-child(5){display:none}
+.xmk .tw.card{padding-bottom:0!important;overflow:hidden}
+@media(max-width:900px){.xrf{grid-template-columns:1fr!important}}
+@media(max-width:640px){.xq{max-width:100%;overflow-x:auto}.xs{min-width:0}}
+.xrf .xfgrid{grid-auto-rows:1fr}.xrf .xft{justify-content:center}
+@media(max-width:640px){.xrf .xfgrid{grid-auto-rows:auto}.xrf .xft{justify-content:flex-start}}
