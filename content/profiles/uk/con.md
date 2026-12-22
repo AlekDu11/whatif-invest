@@ -21,7 +21,6 @@ kind: analysis
 ## Цифри зараз
 
 - Ціна зараз: {{price:con}}
-- Ринкова вартість: {{mcap:con}} ({{rank:con}} серед найбільших компаній світу на WhatIfStack)
 - Рекорд: {{ath:con}} ({{athd:con}}), від нього {{fromath:con}}
 - Зміна за 12 місяців: {{chg1y:con}}
 - $10 щодня протягом 10 років: {{dca:con:10}} із вкладених {{dcainv:10}} ({{dcaroi:con:10}})
