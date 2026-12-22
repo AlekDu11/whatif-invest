@@ -2443,3 +2443,21 @@ html,body{overflow-x:clip}
 .xoffer{max-width:none!important;margin-left:0!important;margin-right:0!important}
 .art .xoffer{max-width:760px!important}
 @media(min-width:1260px){.ahead2 h1,.ahead h1{font-size:clamp(21px,1.6vw,25px)!important}}
+/* OFFERS v3 + TRACK v4 (owner 2026-12-23 «криво і не рівно — на весь екран») */
+.xoffer{max-width:none!important;margin:24px 0!important;display:grid!important;grid-template-columns:auto repeat(3,minmax(0,1fr)) auto;align-items:center;gap:12px!important;padding:16px 18px!important;border-radius:16px!important;
+  background:radial-gradient(120% 160% at 100% 0,color-mix(in srgb,var(--accent) 12%,transparent),transparent 60%),var(--card)!important;border:1px solid color-mix(in srgb,var(--accent) 30%,var(--line))!important}
+.xoffer .xt{font-size:16px!important;white-space:nowrap}
+.xoffer a.xi{padding:10px 14px!important;border-radius:12px!important;min-width:0;background:var(--bg)}.xoffer a.xi span{font-size:15px;font-weight:700;min-width:0}.xoffer a.xi small{font-size:13px!important}
+.xoffer a.xi .bav,.xoffer a.xi img{width:30px!important;height:30px!important}
+.xoffer button,.xoffer .btn{height:44px!important;font-size:14.5px!important;padding:0 20px!important;margin:0!important;white-space:nowrap}
+@media(max-width:900px){.xoffer{grid-template-columns:1fr 1fr!important}.xoffer .xt,.xoffer button{grid-column:1/-1}.xoffer button{width:100%}}
+.trk{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:6px 24px}
+.trk h2,.trk>p{grid-column:1}.trk .trkb{grid-column:2;grid-row:1/3;margin:0!important;align-self:center;flex-wrap:wrap;justify-content:flex-end}
+.trk .trow{grid-column:1/-1;display:flex!important;width:100%;min-width:0;margin:6px 0 0!important;padding:14px 18px!important}
+.trk .trow>a{display:flex;align-items:center;gap:10px}.trk .trow .ic{width:32px!important;height:32px!important}
+@media(max-width:900px){.trk{display:block!important}.trk .trkb{margin-top:12px!important;justify-content:flex-start}}
+/* SCALE v2: the whole site ~15 % larger on desktops (owner 2026-12-23 «ще на 15 %») + more readable secondary text */
+@media(min-width:1660px){html{zoom:1.15}}
+@media(min-width:1500px) and (max-width:1659.98px){html{zoom:1.08}}
+html[data-theme=dark]{--muted:#aab9b2;--muted2:#879a91}
+html:not([data-theme=dark]){--muted:#53625b}
