@@ -2835,3 +2835,14 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
     const c=m[1]; if(c==='x'){ show('x'); return true } if([...sel.options].some(o=>o.value===c)){ show('c',c); const el=document.getElementById(location.hash.slice(1)); if(el) setTimeout(()=>el.scrollIntoView({block:'start'}),50); return true } return false };
   if(!fromHash()) show('c'); window.addEventListener('hashchange',fromHash);
 })();
+/* stale prices on load (owner 2026-12-23: «спочатку показує старі ціни, а потім оновлює»): the numbers baked into the page are from the last data
+   build, so they stay dimmed until the live feed (Binance stream / Yahoo / OKX…) sends the first tick for that asset; anything with no live feed
+   un-dims after 6 s. */
+(function(){
+  const sel='[data-p],[data-c],[data-dc]';
+  const els=[...document.querySelectorAll(sel)]; if(!els.length) return;
+  els.forEach(e=>e.classList.add('pstale'));
+  const done=id=>document.querySelectorAll(`[data-p="${id}"],[data-c="${id}"],[data-dc="${id}"]`).forEach(e=>e.classList.remove('pstale'));
+  document.addEventListener('wi:tick',ev=>{ const a=ev.detail; if(a&&a.i) done(a.i) });
+  setTimeout(()=>document.querySelectorAll('.pstale').forEach(e=>e.classList.remove('pstale')),6000);
+})();
