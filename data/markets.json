@@ -13054,5 +13054,11 @@
 "yahoo": "TM",
 "name": "Toyota Motor",
 "cat": "stock"
+},
+{
+"tk": "HESM",
+"yahoo": "HESM",
+"name": "Hess Midstream LP",
+"cat": "stock"
 }
 ]
