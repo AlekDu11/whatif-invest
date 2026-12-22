@@ -3866,16 +3866,86 @@ def xc_detail_page(lang, xid, ver):
            else (f'<a class="btn ghost" href="{esc(e["url"])}" target="_blank" rel="nofollow noopener">{esc(t["site"])} ↗</a>' if e.get('url') else ''))
     h1 = t['x_h1'].format(x=name)
     body = (f'<nav class="crumbs"><a href="{url(lang, "crypto-exchanges")}">{esc(t["nav"])}</a> / {esc(name)}</nav>'
-            f'<div class="ahead">{_xlogo(e)}<div><h1>{esc(h1)}</h1></div></div><p class="lead">{esc(lead)}</p><p>{cta}</p>'
-            f'<section class="section"><div class="ktiles">{tiles}</div></section>' + xc_live_block(lang, xid, name) + xc_facts_block(lang, xid, e)
-            
-            + (f'<section class="section card"><h2>{esc(t["chart"])}</h2>{_xvsvg([(ts, v * btc) for ts, v in d["chart"]])}</section>' if d.get('chart') else '')
+            + xc_v3(lang, xid, e, d, name, h1, lead, cta, go, fee, tot, btc, pr)
             + xc_reserves_block(lang, xid, name)
             + f'<p class="note">{esc(t["src"].format(d=XCH.get("updated", "")))}{f" · {esc(t["pairs_h"].replace("{x}", name).replace("{name}", name))}: {esc(name)} API, {esc(d["tp"])} UTC" if d.get("src") == "api" and d.get("tp") else ""}</p>')
     path = 'crypto-exchanges/' + xid
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": name, "url": e.get('url') or '', "foundingDate": str(e.get('year') or '')}
     return path, shell(lang, path, f'{h1} | {BRAND}', lead, body, {}, ver, [ld])
 
+
+
+XC_NATIVE = {'binance': 'bnb', 'okex': 'okb', 'kucoin': 'kcs', 'gate': 'gt', 'mxc': 'mx', 'bitget': 'bgb', 'huobi': 'htx', 'crypto_com': 'cro', 'bingx': None, 'bybit_spot': 'mnt', 'lbank': None}
+XC3 = dict(uk=('Резерви на гаманцях', 'оновлюється щодня', 'Обсяг торгів', 'Обсяг у BTC', 'Нативний токен', 'Про біржу', 'Читати повністю', 'Ринки {x}', 'Пошук монети', 'Ціна', '24 год', 'Макс / мін 24 год', 'Обсяг 24 год', 'Частка', 'Ще 20', 'Бонус для нових користувачів', 'Реєстрація за нашим посиланням', 'Рік заснування', '7 днів', '30 днів', 'наживо з API {x}, щохвилини', 'Ростуть', 'Падають', 'За обсягом'),
+           ru=('Резервы на кошельках', 'обновляется ежедневно', 'Объём торгов', 'Объём в BTC', 'Нативный токен', 'О бирже', 'Читать полностью', 'Рынки {x}', 'Поиск монеты', 'Цена', '24 ч', 'Макс / мин 24 ч', 'Объём 24 ч', 'Доля', 'Ещё 20', 'Бонус для новых пользователей', 'Регистрация по нашей ссылке', 'Год основания', '7 дней', '30 дней', 'вживую из API {x}, каждую минуту', 'Растут', 'Падают', 'По объёму'),
+           en=('Reserves in wallets', 'updated daily', 'Trading volume', 'Volume in BTC', 'Native token', 'About the exchange', 'Read more', '{x} markets', 'Search a coin', 'Price', '24h', '24h high / low', '24h volume', 'Share', '20 more', 'Bonus for new users', 'Sign up with our link', 'Founded', '7 days', '30 days', 'live from the {x} API, every minute', 'Gainers', 'Losers', 'By volume'))
+
+
+def xc_v3(lang, xid, e, d, name, h1, lead, cta, go, fee, tot, btc, static_rows):
+    """Exchange page v3 (owner 2026-12-22: «сторінки бірж жахливі — вивчи CryptoRank»): hero = identity + reserves | volume with bars;
+    about (folded) + socials | partner bonus; facts grid; one markets table (live from the exchange API every 60 s, CoinGecko pairs otherwise)."""
+    T, t = XC3.get(lang, XC3['en']), XC[lang]
+    r = (XCH.get('reserves') or {}).get(xid) or {}
+    vol_usd, vol_btc = (e.get('vol_btc') or 0) * btc, e.get('vol_btc') or 0
+    chips = (f'<span class="xchip">{esc(t["f_cex"] if ((d.get("prof") or {}).get("cen", True)) else t["f_dex"])}</span>'
+             f'<span class="xchip good">{esc(t["trust"])} {e.get("trust") or "—"}/10</span><span class="xchip">#{e.get("rank") or "—"}</span>')
+    por = (f'<a class="xpor" href="#reserves"><small>{esc(T[0])}</small><b>{usd_h(r["tvl"])}</b><em>{esc(T[1])} · DefiLlama</em></a>' if r.get('tvl') else '')
+    idc = (f'<div class="card xid">{_xlogo(e)}<div class="xidt"><h1>{esc(h1)}</h1><div class="xchips">{chips}</div></div>{por}'
+           + (f'<div class="xcta">{cta}</div>' if cta else '') + '</div>')
+    ch = d.get('chart') or []
+    mx = max([v for _, v in ch] or [1]) or 1
+    bars = ''.join(f'<i style="height:{max(4, v / mx * 100):.1f}%" title="{__import__('datetime').datetime.utcfromtimestamp(ts).strftime("%d.%m")}: {esc(_re.sub(r"<[^>]+>", "", usd_h(v * btc)))}"></i>' for ts, v in ch)
+    volc = (f'<div class="card xvol"><div class="xvh"><h2>{esc(T[2])}</h2>' + ('<span class="hllive"><i></i>LIVE</span>' if xid in XC_LIVE else '') + '</div>'
+            f'<div class="xvn"><div><small>USD</small><b class="xvu">{usd_h(vol_usd)}</b></div><div><small>BTC</small><b class="xvb">₿ {_thn(_num(vol_btc, 0), lang)}</b></div></div>'
+            + (f'<div class="xbars" data-n="30">{bars}</div><div class="seg xbt"><button type="button" data-n="7">{esc(T[18])}</button><button type="button" data-n="30" class="on">{esc(T[19])}</button></div>' if bars else '')
+            + '</div>')
+    pf = (d.get('prof') or {})
+    soc = pf.get('soc') or {}
+    SI = {'site': '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>',
+          'X': '<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M17.5 3h3.3l-7.2 8.2L22 21h-6.6l-5.2-6.8L4.3 21H1l7.7-8.8L1 3h6.8l4.7 6.2zm-1.1 16h1.8L7.7 4.9H5.8z"/></svg>',
+          'Telegram': '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13l-4.8-1.5c-1-.3-1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg>',
+          'Facebook': '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M14 8V6c0-.8.2-1.3 1.4-1.3H17V1.2C16.7 1.1 15.7 1 14.5 1 12 1 10.3 2.5 10.3 5.3V8H7.5v3.9h2.8V23H14V11.9h2.8l.4-3.9z"/></svg>',
+          'Reddit': '<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.8-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-.9l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.8 10.8 0 0 0-5.9 1.8 2.2 2.2 0 1 0-2.4 3.6 4.3 4.3 0 0 0 0 .6c0 3.3 3.8 6 8.6 6s8.6-2.7 8.6-6a4.3 4.3 0 0 0 0-.6 2.2 2.2 0 0 0 1.5-2zM7.7 13.6a1.5 1.5 0 1 1 1.5 1.5 1.5 1.5 0 0 1-1.5-1.5zm8.5 4c-1 .8-2.5 1.2-4.2 1.2s-3.2-.4-4.2-1.2a.4.4 0 0 1 .6-.6 6 6 0 0 0 3.6.9 6 6 0 0 0 3.6-.9.4.4 0 0 1 .6.6zm-.3-2.5a1.5 1.5 0 1 1 1.5-1.5 1.5 1.5 0 0 1-1.5 1.5z"/></svg>'}
+    links = ([('site', e['url'])] if e.get('url') else []) + ([('X', 'https://x.com/' + soc['tw'].lstrip('@'))] if soc.get('tw') else []) \
+        + [(n_, soc[k]) for k, n_ in (('tg', 'Telegram'), ('fb', 'Facebook'), ('rd', 'Reddit')) if soc.get(k)]
+    socs = ''.join(f'<a class="xsoc" href="{esc(u_)}" target="_blank" rel="nofollow noopener" title="{esc(t["site"] if n_ == "site" else n_)}">{SI[n_]}</a>' for n_, u_ in links)
+    facts = xc_facts_block(lang, xid, e)
+    para = _re.search(r'<p>(.*?)</p>', facts, _re.S)
+    note = _re.search(r'(<details class="xnotice">.*?</details>|<p class="xnotice">.*?</p>)', facts, _re.S)
+    about = (f'<div class="card xabout"><h2>{esc(T[5])}</h2><p class="lead">{esc(lead)}</p>'
+             + (f'<details class="xmore"><summary>{esc(T[6])}</summary><p>{para.group(1)}</p></details>' if para else '')
+             + (f'<div class="xsocs">{socs}</div>' if socs else '') + '</div>')
+    promo = (f'<div class="card xpromo"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M3 12h18M12 8v13M7.5 8a2.5 2.5 0 1 1 4.5-1.5V8M16.5 8A2.5 2.5 0 1 0 12 6.5V8"/></svg>'
+             f'<b>{esc(T[15])}</b><small class="muted">{esc(T[16])}</small><a class="btn" href="/go/{go}?from=xc-{xid}&l={lang}" target="_blank" rel="sponsored noopener">{esc(t["go"].format(x=name))}</a></div>') if go else ''
+    nat = XC_NATIVE.get(xid)
+    ap = d.get('api') or pf
+    ftile = lambda k, v, sub='': f'<div class="card xft"><small>{esc(k)}</small><b>{v}</b>' + (f'<em>{sub}</em>' if sub else '') + '</div>'
+    ftiles = ((ftile(T[4], f'<a href="{aurl(lang, nat)}">{icon(A[nat])}{esc(A[nat]["tk"])}</a>') if nat in A else '')
+              + (ftile(f'{t["f_coins"]} / {t["f_pairs"]}', f'{_thn(_num(ap.get("coins"), 0), lang)} / {_thn(_num(ap.get("pairs"), 0), lang)}') if ap.get('coins') else '')
+              + ftile(t['share'], pctu(vol_btc / tot))
+              + (ftile(t['country'], esc(e['country'])) if e.get('country') else '')
+              + (ftile(T[17], str(e['year'])) if e.get('year') else '')
+              + (_re.sub(r'<div class="ks"><span>(.*?)</span><b>(.*?)</b><small>(.*?)</small></div>', lambda m: ftile(__import__('html').unescape(m.group(1)), m.group(2), m.group(3)), fee) if fee else ''))
+    live = xid in XC_LIVE
+    if not live:   # no live parser: CoinGecko pairs (daily) in the same table
+        cg2aid = {a_.get('cgid'): i for i, a_ in A.items() if a_.get('cgid')}
+        prs = d.get('pairs') or []
+        pv = sum(p_.get('usd') or 0 for p_ in prs[:100]) or 1
+        static_rows = ''
+        for k, p_ in enumerate(prs[:100], 1):
+            aid = cg2aid.get(p_.get('cg'))
+            lab = f'{icon(A[aid]) if aid else stable_icon(p_.get("b"))}<b>{esc(p_.get("b", ""))}</b><small>/{esc(p_.get("q", ""))}</small>'
+            lab = f'<a href="{aurl(lang, aid)}">{lab}</a>' if aid else f'<span>{lab}</span>'
+            static_rows += (f'<tr data-q="{esc(p_.get("q", ""))}"{" hidden" if k > 20 else ""}><td class="l n">{k}</td><td class="l xlp">{lab}</td>'
+                            f'<td class="num">{_num(p_["last"], 6 if (p_.get("last") or 0) < 1 else 2) if p_.get("last") is not None else "—"}</td><td class="num">—</td><td class="num hide-sm">—</td>'
+                            f'<td class="num hide-sm">{pctu((p_.get("spread") or 0) / 100) if p_.get("spread") is not None else "—"}</td><td class="num"><b>{usd_h(p_.get("usd"))}</b></td><td class="num hide-sm">{pctu((p_.get("usd") or 0) / pv)}</td></tr>')
+    mk = (f'<section class="section xmk" id="markets"' + (f' data-xc="{xid}" data-l="{esc(json.dumps([T[9], T[10], T[11], T[12], T[13], T[14], t["q_all"], T[20].format(x=name), T[21], T[22], T[23]], ensure_ascii=False))}"' if live else '') + '>'
+          f'<div class="xmkh"><h2>{esc(T[7].format(x=name))}</h2><small class="muted xlt"></small></div>'
+          f'<div class="xmkbar"><div class="chips xq"></div><input class="xs" type="search" placeholder="{esc(T[8])}" aria-label="{esc(T[8])}"></div>'
+          f'<div class="tw card"><table class="rt xmt"><thead><tr><th class="l n">#</th><th class="l">{esc(t["pair"])}</th><th>{esc(T[9])}</th><th>{esc(T[10])}</th><th class="hide-sm">{esc(T[11])}</th><th class="hide-sm">{esc(t["spread"])}</th><th>{esc(T[12])}</th><th class="hide-sm">{esc(T[13])}</th></tr></thead>'
+          f'<tbody>{"" if live else static_rows}</tbody></table></div><p class="xmmore"><button type="button" class="btn ghost" hidden>{esc(T[14])}</button></p></section>')
+    return (f'<div class="xhero">{idc}{volc}</div>' + (note.group(1) if note else '')
+            + f'<div class="xrow2">{about}{promo}</div><div class="xfgrid">{ftiles}</div>' + mk)
 
 
 def xc_reserves_block(lang, xid, name):
@@ -3901,7 +3971,7 @@ def xc_reserves_block(lang, xid, name):
         lab = f'<a href="{aurl(lang, aid)}">{icon(A[aid])}{esc(tk)}</a>' if aid else stable_icon(tk) + esc(tk)
         toks += f'<tr><td class="l n">{k + 1}</td><td class="l">{lab}</td><td class="num"><b>{usd_h(v)}</b></td><td class="num">{pctu(sh)}</td></tr>'
     hist = f'<div class="card"><h3>{esc(t["rs_hist"])}</h3>{_xvsvg([(ts, v) for ts, v in r["hist"]])}</div>' if len(r.get('hist') or []) > 4 else ''
-    return (f'<section class="section rsv"><h2>{esc(t["rs_h"].format(x=name))}</h2><div class="ktiles">{tiles}</div>'
+    return (f'<section class="section rsv" id="reserves"><h2>{esc(t["rs_h"].format(x=name))}</h2><div class="ktiles">{tiles}</div>'
             f'<div class="rsgrid">' + (f'<div class="card"><h3>{esc(t["rs_ch"])}</h3>{chains}</div>' if chains else '')
             + (f'<div class="card"><h3>{esc(t["rs_tk"])}</h3><table class="mt"><tbody>{toks}</tbody></table></div>' if toks else '') + '</div>' + hist
             + f'<p class="note">{esc(t["rs_src"])} <a href="https://defillama.com/protocol/{esc(r.get("slug") or "")}" target="_blank" rel="nofollow noopener">DefiLlama ↗</a></p></section>')

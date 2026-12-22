@@ -2753,23 +2753,55 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const scan=()=>{ let k=0; document.querySelectorAll('svg.spk').forEach(s=>{ if(k>400||seen.has(s)) return; seen.add(s); k++; io.observe(s) }) };
   scan(); new MutationObserver(()=>{ clearTimeout(scan.t); scan.t=setTimeout(scan,250) }).observe(document.body,{childList:true,subtree:true});
 })();
-/* exchange live (owner 2026-12-22): /api/quote?xc=<id> every 60 s → volume, pairs, biggest pairs, movers; pauses in hidden tabs */
-(function(){ const box=document.querySelector('.xlive[data-xc]'); if(!box) return;
+
+
+/* exchange page v3 (owner 2026-12-22, CryptoRank-style): volume bars 7/30 days; markets table live from /api/quote?xc=<id> every 60 s
+   (quote chips, search, sort by volume / gainers / losers, 20 rows + «20 more»); pauses in hidden tabs */
+(function(){
+  document.querySelectorAll('.xvol').forEach(v=>{ const b=v.querySelector('.xbars'); if(!b) return; const all=[...b.children];
+    v.querySelectorAll('.xbt button').forEach(x=>x.addEventListener('click',()=>{ v.querySelectorAll('.xbt button').forEach(y=>y.classList.toggle('on',y===x)); const n=+x.dataset.n; all.forEach((c,k)=>c.style.display=k>=all.length-n?'':'none') })) });
+  const box=document.querySelector('.xmk'); if(!box) return;
+  const tb=box.querySelector('tbody'), more=box.querySelector('.xmmore button'), qbox=box.querySelector('.xq'), sch=box.querySelector('.xs');
+  let lim=20, q='', srt='v', rows=[];
+  const paint=()=>{ const s=(sch.value||'').trim().toUpperCase();
+    const trs=[...tb.children]; let shown=0;
+    trs.forEach(tr=>{ const ok=(!q||tr.dataset.q===q)&&(!s||(tr.dataset.s||tr.textContent).toUpperCase().includes(s)); tr.hidden=!ok||shown>=lim; if(ok) shown++ });
+    const tot=trs.filter(tr=>(!q||tr.dataset.q===q)&&(!s||(tr.dataset.s||tr.textContent).toUpperCase().includes(s))).length;
+    more.hidden=tot<=lim };
+  more.addEventListener('click',()=>{ lim+=20; paint() }); sch.addEventListener('input',()=>{ lim=20; paint() });
+  const chips=(qs,extra)=>{ qbox.innerHTML=qs.map(x=>`<button type="button" class="chip${x[0]===q?' on':''}" data-q="${x[0]}">${x[1]}</button>`).join('')+(extra||'');
+    qbox.querySelectorAll('[data-q]').forEach(b=>b.addEventListener('click',()=>{ q=b.dataset.q; lim=20; qbox.querySelectorAll('[data-q]').forEach(x=>x.classList.toggle('on',x===b)); paint() }));
+    qbox.querySelectorAll('[data-sort]').forEach(b=>b.addEventListener('click',()=>{ srt=b.dataset.sort; qbox.querySelectorAll('[data-sort]').forEach(x=>x.classList.toggle('on',x===b)); draw() })) };
+  if(!box.dataset.xc){ // static CoinGecko table: chips from the rows
+    const c={}; [...tb.children].forEach(tr=>c[tr.dataset.q]=(c[tr.dataset.q]||0)+1);
+    const L0=document.documentElement.lang==='uk'?'Усі':document.documentElement.lang==='ru'?'Все':'All';
+    chips([['',L0]].concat(Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,6).map(x=>[x[0],x[0]]))); paint(); return }
   const id=box.dataset.xc, L=JSON.parse(box.dataset.l||'[]'), X=window.WIX||{}, lang=document.documentElement.lang;
-  const nf=new Intl.NumberFormat(lang==='uk'?'uk':lang,{maximumFractionDigits:2}), cf=new Intl.NumberFormat(lang==='uk'||lang==='ru'?lang:'en',{notation:'compact',maximumFractionDigits:2});
-  const usd=v=>(lang==='uk'||lang==='ru')?cf.format(v).replace(/\s/g,'\u00a0')+'\u00a0$':'$'+cf.format(v);
-  const sf=new Intl.NumberFormat(lang==='uk'?'uk':lang,{maximumSignificantDigits:4}); const pr=v=>v>=1?nf.format(+v.toFixed(v>=100?2:4)):sf.format(v);
+  const loc=lang==='uk'||lang==='ru'?lang:'en';
+  const cf=new Intl.NumberFormat(loc,{notation:'compact',maximumFractionDigits:2}), nf=new Intl.NumberFormat(loc,{maximumFractionDigits:2}), sf=new Intl.NumberFormat(loc,{maximumSignificantDigits:5});
+  const usd=v=>loc==='en'?'$'+cf.format(v):cf.format(v).replace(/\s/g,'\u00a0')+'\u00a0$';
+  const pr=v=>!v?'—':v>=1000?nf.format(Math.round(v)):v>=1?nf.format(+v.toFixed(v>=100?2:4)):sf.format(v);
   const pc=v=>(v>0?'+':'')+(v*100).toFixed(2)+'%', cl=v=>v>0?'good':v<0?'bad':'';
-  const ic=s=>{ try{ const a=(X.IDX||[]).find(r=>r&&(r.t||'').toUpperCase()===s&&r.c==='crypto'); return a&&X.icon?X.icon(a):'' }catch(e){return ''} };
-  const href=s=>{ try{ const a=(X.IDX||[]).find(r=>r&&(r.t||'').toUpperCase()===s&&r.c==='crypto'); return a&&X.url?X.url(a):null }catch(e){return null} };
-  const nm=(s,q)=>{ const h=href(s); const t=`${ic(s)||'<i class="xli"></i>'}<b>${s}</b><small>/${q}</small>`; return h?`<a href="${h}">${t}</a>`:`<span>${t}</span>` };
-  let last=0, timer;
-  const draw=d=>{ last=d.t||Date.now();
-    const tv=document.querySelector('.ks.xlvol'); if(tv&&d.vol>0){ tv.classList.add('xlon'); tv.querySelector('b').textContent=usd(d.vol) }
-    box.querySelector('.xltop tbody').innerHTML=(d.top||[]).slice(0,12).map(r=>`<tr><td class="l xlp">${nm(r[0],r[1])}</td><td class="num">${pr(r[2])}</td><td class="num ${cl(r[3])}">${pc(r[3])}</td><td class="num hide-sm">${usd(r[4])}</td></tr>`).join('');
-    const mv=(sel,a)=>{ box.querySelector(sel).innerHTML=(a||[]).map(r=>`<li><span class="xlp">${nm(r[0],r[1])}</span><em class="${cl(r[3])}">${pc(r[3])}</em></li>`).join('') };
-    mv('.xlup',d.up); mv('.xldn',d.dn); box.classList.add('ok'); tick() };
-  const tick=()=>{ const s=Math.round((Date.now()-last)/1000); box.querySelector('.xlt').textContent=last?(s<5?L[6]:s+' '+L[7]):'' };
-  const load=()=>{ if(document.hidden) return; fetch('/api/quote?xc='+id).then(r=>r.ok?r.json():Promise.reject()).then(draw).catch(()=>{ if(!last) box.querySelector('.xlt').textContent=L[8] }) };
-  load(); timer=setInterval(load,60000); setInterval(tick,5000); document.addEventListener('visibilitychange',()=>{ if(!document.hidden&&Date.now()-last>55000) load() });
+  const IDXT={}; try{ (X.IDX||[]).forEach(a=>{ if(a&&a.t&&a.c==='crypto'&&!IDXT[a.t.toUpperCase()]) IDXT[a.t.toUpperCase()]=a }) }catch(e){}
+  const lab=(b,qq)=>{ const a=IDXT[b]; const ic=a&&X.icon?X.icon(a):'<i class="xli"></i>'; const nmv=a&&X.nm?X.nm(a):'';
+    const t=`${ic}<span class="xpn"><b>${b}<small>/${qq}</small></b>${nmv&&nmv.toUpperCase()!==b?`<em>${X.esc?X.esc(nmv):nmv}</em>`:''}</span>`; return a&&X.url?`<a href="${X.url(a)}">${t}</a>`:`<span>${t}</span>` };
+  let last=0, data=null;
+  const draw=()=>{ if(!data) return; let r=data.mk.slice();
+    if(srt==='u') r.sort((a,b)=>b[3]-a[3]); else if(srt==='d') r.sort((a,b)=>a[3]-b[3]);
+    if(srt!=='v') r=r.filter(x=>x[4]>=100000);
+    const tot=data.vol||1;
+    tb.innerHTML=r.map((x,k)=>`<tr data-q="${x[1]}" data-s="${x[0]} ${(IDXT[x[0]]&&X.nm?X.nm(IDXT[x[0]]):'')}"><td class="l n">${k+1}</td><td class="l xlp">${lab(x[0],x[1])}</td>`
+      +`<td class="num"><b>${pr(x[2])}</b><small class="xus">${x[9]&&x[9]!==1?'$'+pr(x[2]*x[9]):''}</small></td><td class="num ${cl(x[3])}">${pc(x[3])}</td>`
+      +`<td class="num hide-sm"><small>${x[5]?pr(x[5])+' / '+pr(x[6]):'—'}</small></td><td class="num hide-sm"><small>${x[7]==null?'—':x[7]<0.00001?'&lt;0.001%':(x[7]*100).toFixed(3)+'%'}</small></td>`
+      +`<td class="num"><b>${usd(x[4])}</b></td><td class="num hide-sm">${(x[4]/tot*100).toFixed(2)}%</td></tr>`).join('');
+    paint() };
+  const qn=d=>{ const c={}; d.mk.forEach(x=>c[x[1]]=(c[x[1]]||0)+x[4]); return [['',L[6]]].concat(Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,6).map(x=>[x[0],x[0]])) };
+  const sortc=`<span class="xsep"></span><button type="button" class="chip on" data-sort="v">${L[10]}</button><button type="button" class="chip" data-sort="u">${L[8]}</button><button type="button" class="chip" data-sort="d">${L[9]}</button>`;
+  const tick=()=>{ const s=Math.round((Date.now()-last)/1000); box.querySelector('.xlt').textContent=last?L[7]+' · '+(s<5?'0':s)+' s':'' };
+  const set=d=>{ data=d; last=d.t||Date.now(); if(!qbox.children.length) chips(qn(d),sortc);
+    const u=document.querySelector('.xvu'), bb=document.querySelector('.xvb'), btc=(d.mk.find(x=>x[0]==='BTC'&&(x[9]===1))||[])[2];
+    if(u&&d.vol){ u.textContent=usd(d.vol); u.classList.add('lv') } if(bb&&btc&&d.vol) bb.textContent='₿ '+nf.format(Math.round(d.vol/btc));
+    draw(); tick() };
+  const load=()=>{ if(document.hidden) return; fetch('/api/quote?xc='+id).then(r=>r.ok?r.json():Promise.reject()).then(set).catch(()=>{}) };
+  load(); setInterval(load,60000); setInterval(tick,5000); document.addEventListener('visibilitychange',()=>{ if(!document.hidden&&Date.now()-last>55000) load() });
 })();
