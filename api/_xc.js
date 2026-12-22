@@ -66,7 +66,7 @@ function summarise(x, rows) {
   // markets table (owner 2026-12-22, CryptoRank-style): biggest 300 pairs — [base, quote, last, chg, usdVol, high, low, spread, baseVol, quoteUsd]
   const p6 = v => v ? +(+v).toPrecision(6) : 0;
   const mk = show.slice(0, 300).map(r => [r[0], r[1], p6(r[2]), +r[3].toFixed(4), Math.round(r[4]), p6(r[5]), p6(r[6]), r[7] == null ? null : +r[7].toFixed(5), Math.round(r[8]), p6(r[9])]);
-  return { x, t: Date.now(), vol: Math.round(vol), n: out.length, top: show.slice(0, 20).map(rnd), up: up.map(rnd), dn: dn.map(rnd), mk };
+  return { x, t: Date.now(), vol: Math.round(vol), n: out.length, c: new Set(out.map(r => r[0])).size, top: show.slice(0, 20).map(rnd), up: up.map(rnd), dn: dn.map(rnd), mk };
 }
 
 module.exports = async function XC(req, send) {

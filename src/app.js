@@ -2783,7 +2783,7 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const pr=v=>!v?'—':v>=1000?nf.format(Math.round(v)):v>=1?nf.format(+v.toFixed(v>=100?2:4)):sf.format(v);
   const pc=v=>(v>0?'+':'')+(v*100).toFixed(2)+'%', cl=v=>v>0?'good':v<0?'bad':'';
   const IDXT={}; try{ (X.IDX||[]).forEach(a=>{ if(a&&a.t&&a.c==='crypto'&&!IDXT[a.t.toUpperCase()]) IDXT[a.t.toUpperCase()]=a }) }catch(e){}
-  const lab=(b,qq)=>{ const a=IDXT[b]; const ic=a&&X.icon?X.icon(a):'<i class="xli"></i>'; const nmv=a&&X.nm?X.nm(a):'';
+  const lab=(b,qq)=>{ const a=IDXT[b]; const ic=a&&X.icon?X.icon(a):`<i class="xli">${b.slice(0,1)}</i>`; const nmv=a&&X.nm?X.nm(a):'';
     const t=`${ic}<span class="xpn"><b>${b}<small>/${qq}</small></b>${nmv&&nmv.toUpperCase()!==b?`<em>${X.esc?X.esc(nmv):nmv}</em>`:''}</span>`; return a&&X.url?`<a href="${X.url(a)}">${t}</a>`:`<span>${t}</span>` };
   let last=0, data=null;
   const draw=()=>{ if(!data) return; let r=data.mk.slice();
@@ -2801,7 +2801,15 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const set=d=>{ data=d; last=d.t||Date.now(); if(!qbox.children.length) chips(qn(d),sortc);
     const u=document.querySelector('.xvu'), bb=document.querySelector('.xvb'), btc=(d.mk.find(x=>x[0]==='BTC'&&(x[9]===1))||[])[2];
     if(u&&d.vol){ u.textContent=usd(d.vol); u.classList.add('lv') } if(bb&&btc&&d.vol) bb.textContent='₿ '+nf.format(Math.round(d.vol/btc));
-    draw(); tick() };
+    const nn=document.querySelector('.xvn'), cc=document.querySelector('.xvc');
+    if(nn&&d.n) nn.textContent=nf.format(d.n); if(cc&&d.c) cc.textContent=nf.format(d.c);
+    if(u&&d.vol&&u.dataset.v&&u.dataset.v!==String(d.vol)){ u.classList.remove('flash'); void u.offsetWidth; u.classList.add('flash') } if(u) u.dataset.v=d.vol;
+    movers(); draw(); tick() };
+  const mv=document.querySelector('.xmov'); let mk='up';
+  const movers=()=>{ if(!mv||!data) return; const L2=(data[mk]||[]); if(!L2.length) return; mv.hidden=false;
+    mv.querySelector('.xml').innerHTML=L2.map(x=>{ const a=IDXT[x[0]]; const ic=a&&X.icon?X.icon(a):`<i class="xli">${x[0].slice(0,1)}</i>`;
+      const t=`${ic}<b>${x[0]}<small>/${x[1]}</small></b><span class="p">${pr(x[2])}</span><span class="c ${cl(x[3])}">${pc(x[3])}</span>`; return a&&X.url?`<a href="${X.url(a)}">${t}</a>`:`<span>${t}</span>` }).join('') };
+  if(mv) mv.querySelectorAll('.xms button').forEach(b=>b.addEventListener('click',()=>{ mk=b.dataset.k; mv.querySelectorAll('.xms button').forEach(x=>x.classList.toggle('on',x===b)); movers() }));
   const load=()=>{ if(document.hidden) return; fetch('/api/quote?xc='+id).then(r=>r.ok?r.json():Promise.reject()).then(set).catch(()=>{}) };
   load(); setInterval(load,60000); setInterval(tick,5000); document.addEventListener('visibilitychange',()=>{ if(!document.hidden&&Date.now()-last>55000) load() });
 })();

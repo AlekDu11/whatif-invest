@@ -3881,24 +3881,43 @@ XC3 = dict(uk=('Резерви на гаманцях', 'оновлюється �
            en=('Reserves in wallets', 'updated daily', 'Trading volume', 'Volume in BTC', 'Native token', 'About the exchange', 'Read more', '{x} markets', 'Search a coin', 'Price', '24h', '24h high / low', '24h volume', 'Share', '20 more', 'Bonus for new users', 'Sign up with our link', 'Founded', '7 days', '30 days', 'live from the {x} API, every minute', 'Gainers', 'Losers', 'By volume'))
 
 
+XC4 = dict(uk=('Обсяг за 24 год', 'Торгових пар', 'монет', 'Частка ринку', 'серед спотових бірж', 'Резерви', 'Довіра', 'місце {r} у рейтингу', 'Обсяг торгів по днях', 'Лідери за 24 год', 'Ростуть', 'Падають', 'пари з обсягом від 250 тис. $', 'наживо з API біржі', 'дані CoinGecko, раз на добу'),
+           ru=('Объём за 24 ч', 'Торговых пар', 'монет', 'Доля рынка', 'среди спотовых бирж', 'Резервы', 'Доверие', 'место {r} в рейтинге', 'Объём торгов по дням', 'Лидеры за 24 ч', 'Растут', 'Падают', 'пары с объёмом от 250 тыс. $', 'вживую из API биржи', 'данные CoinGecko, раз в сутки'),
+           en=('24h volume', 'Trading pairs', 'coins', 'Market share', 'among spot exchanges', 'Reserves', 'Trust', 'rank {r}', 'Daily trading volume', '24h leaders', 'Gainers', 'Losers', 'pairs with $250k+ volume', 'live from the exchange API', 'CoinGecko data, daily'))
+
+
 def xc_v3(lang, xid, e, d, name, h1, lead, cta, go, fee, tot, btc, static_rows):
     """Exchange page v3 (owner 2026-12-22: «сторінки бірж жахливі — вивчи CryptoRank»): hero = identity + reserves | volume with bars;
     about (folded) + socials | partner bonus; facts grid; one markets table (live from the exchange API every 60 s, CoinGecko pairs otherwise)."""
     T, t = XC3.get(lang, XC3['en']), XC[lang]
     r = (XCH.get('reserves') or {}).get(xid) or {}
     vol_usd, vol_btc = (e.get('vol_btc') or 0) * btc, e.get('vol_btc') or 0
-    chips = (f'<span class="xchip">{esc(t["f_cex"] if ((d.get("prof") or {}).get("cen", True)) else t["f_dex"])}</span>'
-             f'<span class="xchip good">{esc(t["trust"])} {e.get("trust") or "—"}/10</span><span class="xchip">#{e.get("rank") or "—"}</span>')
-    por = (f'<a class="xpor" href="#reserves"><small>{esc(T[0])}</small><b>{usd_h(r["tvl"])}</b><em>{esc(T[1])} · DefiLlama</em></a>' if r.get('tvl') else '')
-    idc = (f'<div class="card xid">{_xlogo(e)}<div class="xidt"><h1>{esc(h1)}</h1><div class="xchips">{chips}</div></div>{por}'
-           + (f'<div class="xcta">{cta}</div>' if cta else '') + '</div>')
+    T4 = XC4.get(lang, XC4['en'])
+    live = xid in XC_LIVE
+    pf0 = d.get('prof') or {}
+    chips = (f'<span class="xchip">{esc(t["f_cex"] if pf0.get("cen", True) else t["f_dex"])}</span>'
+             + ('<span class="hllive"><i></i>LIVE</span>' if live else ''))
+    ap0 = d.get('api') or pf0
+    st = lambda k, v, sub='', cl='', href='': (f'<a class="xst" href="{href}">' if href else '<div class="xst">') + f'<small>{esc(k)}</small><b{cl}>{v}</b><em>{sub}</em>' + ('</a>' if href else '</div>')
+    stats = (st(T4[0], usd_h(vol_usd), f'<span class="xvb">₿ {_thn(_num(vol_btc, 0), lang)}</span>', ' class="xvu"')
+             + (st(T4[1], _thn(_num(ap0.get("pairs"), 0), lang), f'<span class="xvc">{_thn(_num(ap0.get("coins"), 0), lang)}</span> {esc(T4[2])}', ' class="xvn"') if ap0.get('pairs') else '')
+             + st(T4[3], pctu(vol_btc / tot), esc(T4[4]))
+             + (st(T4[5], usd_h(r['tvl']), 'DefiLlama ›', ' class="blue"', '#reserves') if r.get('tvl') else '')
+             + st(T4[6], f'{e.get("trust") or "—"}<small>/10</small>', esc(T4[7].format(r=e.get('rank') or '—')), ' class="good"'))
+    idc = (f'<div class="card xtop"><div class="xtid">{_xlogo(e)}<div class="xidt"><h1>{esc(h1)}</h1><div class="xchips">{chips}</div></div>'
+           + (f'<div class="xcta">{cta}</div>' if cta else '') + f'</div><div class="xstats">{stats}</div></div>')
     ch = d.get('chart') or []
     mx = max([v for _, v in ch] or [1]) or 1
-    bars = ''.join(f'<i style="height:{max(4, v / mx * 100):.1f}%" title="{__import__('datetime').datetime.utcfromtimestamp(ts).strftime("%d.%m")}: {esc(_re.sub(r"<[^>]+>", "", usd_h(v * btc)))}"></i>' for ts, v in ch)
-    volc = (f'<div class="card xvol"><div class="xvh"><h2>{esc(T[2])}</h2>' + ('<span class="hllive"><i></i>LIVE</span>' if xid in XC_LIVE else '') + '</div>'
-            f'<div class="xvn"><div><small>USD</small><b class="xvu">{usd_h(vol_usd)}</b></div><div><small>BTC</small><b class="xvb">₿ {_thn(_num(vol_btc, 0), lang)}</b></div></div>'
-            + (f'<div class="xbars" data-n="30">{bars}</div><div class="seg xbt"><button type="button" data-n="7">{esc(T[18])}</button><button type="button" data-n="30" class="on">{esc(T[19])}</button></div>' if bars else '')
+    dd = lambda ts: __import__('datetime').datetime.utcfromtimestamp(ts).strftime('%d.%m')
+    plain = lambda v: _re.sub(r'<[^>]+>', '', usd_h(v)).replace('&nbsp;', ' ')
+    bars = ''.join(f'<i style="height:{max(3, v / mx * 100):.1f}%" data-t="{dd(ts)} · {esc(plain(v * btc))}"></i>' for ts, v in ch)
+    volc = (f'<div class="card xvol"><div class="xvh"><h2>{esc(T4[8])}</h2>'
+            + (f'<div class="seg xbt"><button type="button" data-n="7">{esc(T[18])}</button><button type="button" data-n="30" class="on">{esc(T[19])}</button></div>' if bars else '') + '</div>'
+            + (f'<div class="xch"><span class="xmx">{esc(plain(mx * btc))}</span><div class="xbars" data-n="30">{bars}</div>'
+               f'<div class="xax"><span class="xa0">{dd(ch[0][0])}</span><span>{dd(ch[-1][0])}</span></div></div>' if bars else '')
             + '</div>')
+    movc = (f'<div class="card xmov" hidden><div class="xvh"><h2>{esc(T4[9])}</h2><div class="seg xms"><button type="button" class="on" data-k="up">{esc(T4[10])}</button>'
+            f'<button type="button" data-k="dn">{esc(T4[11])}</button></div></div><div class="xml"></div><small class="muted">{esc(T4[12])}</small></div>') if live else ''
     pf = (d.get('prof') or {})
     soc = pf.get('soc') or {}
     SI = {'site': '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>',
@@ -3921,12 +3940,9 @@ def xc_v3(lang, xid, e, d, name, h1, lead, cta, go, fee, tot, btc, static_rows):
     ap = d.get('api') or pf
     ftile = lambda k, v, sub='': f'<div class="card xft"><small>{esc(k)}</small><b>{v}</b>' + (f'<em>{sub}</em>' if sub else '') + '</div>'
     ftiles = ((ftile(T[4], f'<a href="{aurl(lang, nat)}">{icon(A[nat])}{esc(A[nat]["tk"])}</a>') if nat in A else '')
-              + (ftile(f'{t["f_coins"]} / {t["f_pairs"]}', f'{_thn(_num(ap.get("coins"), 0), lang)} / {_thn(_num(ap.get("pairs"), 0), lang)}') if ap.get('coins') else '')
-              + ftile(t['share'], pctu(vol_btc / tot))
               + (ftile(t['country'], esc(e['country'])) if e.get('country') else '')
               + (ftile(T[17], str(e['year'])) if e.get('year') else '')
               + (_re.sub(r'<div class="ks"><span>(.*?)</span><b>(.*?)</b><small>(.*?)</small></div>', lambda m: ftile(__import__('html').unescape(m.group(1)), m.group(2), m.group(3)), fee) if fee else ''))
-    live = xid in XC_LIVE
     if not live:   # no live parser: CoinGecko pairs (daily) in the same table
         cg2aid = {a_.get('cgid'): i for i, a_ in A.items() if a_.get('cgid')}
         prs = d.get('pairs') or []
@@ -3944,8 +3960,8 @@ def xc_v3(lang, xid, e, d, name, h1, lead, cta, go, fee, tot, btc, static_rows):
           f'<div class="xmkbar"><div class="chips xq"></div><input class="xs" type="search" placeholder="{esc(T[8])}" aria-label="{esc(T[8])}"></div>'
           f'<div class="tw card"><table class="rt xmt"><thead><tr><th class="l n">#</th><th class="l">{esc(t["pair"])}</th><th>{esc(T[9])}</th><th>{esc(T[10])}</th><th class="hide-sm">{esc(T[11])}</th><th class="hide-sm">{esc(t["spread"])}</th><th>{esc(T[12])}</th><th class="hide-sm">{esc(T[13])}</th></tr></thead>'
           f'<tbody>{"" if live else static_rows}</tbody></table></div><p class="xmmore"><button type="button" class="btn ghost" hidden>{esc(T[14])}</button></p></section>')
-    return (f'<div class="xhero">{idc}{volc}</div>' + (note.group(1) if note else '')
-            + f'<div class="xrow2">{about}{promo}</div><div class="xfgrid">{ftiles}</div>' + mk)
+    return (idc + f'<div class="xhero{" one" if not movc else ""}">{volc}{movc}</div>' + (note.group(1) if note else '')
+            + f'<div class="xrow2{" one" if cta else ""}">{about}{"" if cta else promo}</div><div class="xfgrid">{ftiles}</div>' + mk)
 
 
 def xc_reserves_block(lang, xid, name):
