@@ -86,6 +86,8 @@ Committed, not live yet — goes out with the next deploy the owner approves (co
 - Google drip (drip_ok, data/drip.json) works live in api/page.py only after the deploy.
 - BUG LIST: docs/bugs.md (owner 2026-12-22: «запам'ятовуй») — every bug the owner reports goes there with its status; check it before each deploy.
 OWNER 2026-12-22: finish polishing ALL remaining pages first (compare, market-cap-of, fear-and-greed, exchanges, bonuses, OVDP hub, earnings calendar, gainers-losers, categories, halving, guide/widgets/ai-connect), THEN one deploy with his «так».
+DONE 22.12 night (waiting for deploy): compare + VS duel pages, compare chart v2 (glow, end labels, draw-in), market-cap-of v2 (bubbles + price path), fear&greed v2 («what happened next» block), exchanges v2, LIVE v1 site-wide (heading scale, hover lift, bars grow, sparklines draw in).
+NEXT (owner «завтра продовжимо»): bonuses → OVDP hub → earnings calendar → gainers-losers → categories → halving → guide/widgets/ai-connect; then deploy with his «так». Open questions for him: live top-10 exchange pages from exchange APIs (proposed, not answered); Google Ads bid back to 0.20 UAH (asked, not answered); heading font options.
 Idea under the owner's consideration (not built): «Ask AI» buttons → our own assistant first, partner card under the answer, ChatGPT/Claude as a small secondary link.
 
 ## Principles (check every decision against them)
