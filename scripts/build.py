@@ -1514,22 +1514,46 @@ def avgprice_page(lang, ver):
 OVDP_CCY = [('UAH', 14.9, 13.7, '₴', '#f0b53a'), ('USD', 3.7, 0.8, '$', '#16a34a'), ('EUR', 3.2, 0.3, '€', '#4f8cff')]
 
 
+OV2 = {'uk': ('Параметри', 'Ставки на {dt}: ОВДП у гривні {b}% (Мінфін), середній депозит на 12 місяців {d}% (індекс UIRD). Валютні ОВДП і депозити: середні ставки банків.'),
+       'ru': ('Параметры', 'Ставки на {dt}: ОВГЗ в гривне {b}% (Минфин), средний депозит на 12 месяцев {d}% (индекс UIRD). Валютные ОВГЗ и депозиты: средние ставки банков.'),
+       'en': ('Settings', 'Rates as of {dt}: UAH war bonds {b}% (Minfin), average 12-month deposit {d}% (UIRD index). FX bonds and deposits: average bank rates.')}
+
+
+def _ovdp_ccy():
+    """OVDP cards from data/deposits/ua.json (refreshed weekly) when it is there, the fixed rates otherwise."""
+    D = DEPO.get('ua') or {}
+    o = D.get('ovdp') or {}
+    out = []
+    for c, b, d, s_, col in OVDP_CCY:
+        if c == 'UAH':
+            b, d = o.get('uah') or b, D.get('uird12') or d
+        elif c == 'USD':
+            b = o.get('usd') or b
+        out.append((c, b, d, s_, col))
+    return out
+
+
 def ovdp_page(lang, ver):
     t = OV[lang]
+    O2 = OV2.get(lang, OV2['en'])
+    pc = lambda v: f'{v:g}'.replace('.', ',') if lang in ('uk', 'ru') else f'{v:g}'
+    CC = _ovdp_ccy()
+    D = DEPO.get('ua') or {}
     cards = '<div class="icards">' + ''.join(
         f'<button type="button" class="icard{" on" if i == 0 else ""}" data-c="{c}" data-b="{b}" data-d="{d}" data-s="{s}" style="--c:{col}"><span class="ii">{s}</span>'
-        f'<b>{t["b"]} {c}</b><span class="ir">{b:g}%</span><small>{esc(t["dp"])} {d:g}%</small></button>' for i, (c, b, d, s, col) in enumerate(OVDP_CCY)) + '</div>'
+        f'<b>{t["b"]} {c}</b><span class="ir">{pc(b)}%</span><small>{esc(t["dp"])} {pc(d)}%</small></button>' for i, (c, b, d, s, col) in enumerate(CC)) + '</div>'
     terms = ''.join(f'<button type="button" data-v="{m}"{" class=on" if m == 12 else ""}>{m} {esc(t["m"])}</button>' for m in (6, 12, 24, 36))
-    left = (f'<section class="card icl"><h2>⚙️ {esc(t["h1"])}</h2>{_cnum("ova", t["amt"], 100000, "₴")}'
+    srcn = O2[1].format(b=pc(CC[0][1]), d=pc(CC[0][2]), dt='.'.join(reversed(str(D['asof']).split('-')))) if D.get('asof') else t['src']
+    left = (f'<section class="card icl"><h2>{esc(O2[0])}</h2>{_cnum("ova", t["amt"], 100000, "₴")}'
             f'<div class="f">{esc(t["term"])}<div class="seg full" id="ovt">{terms}</div></div>'
-            f'{_cnum("ovb", t["yld"], 14.9, "", " step=0.01")}{_cnum("ovd", t["dep"], 13.7, "", " step=0.01")}'
+            f'{_cnum("ovb", t["yld"], CC[0][1], "", " step=0.01")}{_cnum("ovd", t["dep"], CC[0][2], "", " step=0.01")}'
             f'<p class="muted icnote2">{esc(t["tax"])}: 23%</p><div id="ovdevw">{_cnum("ovv", t["dev"], 8, "", " step=0.5")}</div></section>')
     right = (f'<section class="card icr2"><div class="icsum"><div class="kv big"><span>🏛️ {esc(t["res_b"])}</span><b id="ov_b">—</b></div>'
              f'<div class="kv"><span>🏦 {esc(t["res_d"])} ({esc(t["net"])})</span><b id="ov_d">—</b></div>'
              f'<div class="kv"><span>{esc(t["diff"])}</span><b class="good" id="ov_x">—</b></div>'
              f'<div class="kv"><span>{esc(t["per_m"])}</span><b id="ov_m">—</b></div></div>'
              f'<div class="iccmp" id="ovbars"></div><div class="icbox" id="ovusd" style="margin-top:14px"><h3>💵 {esc(t["in_usd"])}</h3><div class="kv"><span>UAH → USD</span><b id="ov_u">—</b></div></div>'
-             f'<p class="muted icnote2">{esc(t["src"])}</p></section>')
+             f'<p class="muted icnote2">{esc(srcn)}</p></section>')
     lk = _calc_links(lang, ['compound-interest', 'dividends', 'average-price'])
     if lang in UA_LANGS:
         lk = (f'<a class="card hcard" href="{url(lang, "deposits-ukraine")}"><span>💰</span><b>{esc(DEP[lang]["nav"])}</b></a>'

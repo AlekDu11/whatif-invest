@@ -2378,3 +2378,7 @@ span.bnl{display:inline-flex;align-items:center;justify-content:center;color:#ff
 .bninfo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}.bnin{padding:18px 20px!important}.bnin h2{font-size:17px;margin:0 0 8px!important}.bnin ol,.bnin ul{margin:0;padding-left:20px;font-size:14.5px;line-height:1.6}
 @media(max-width:760px){.bninfo{grid-template-columns:1fr}.bng{grid-template-columns:1fr}.bntools{flex-direction:column;align-items:stretch}.bntools .seg{width:100%}.bntools .seg button{flex:1}.bnsel select{width:100%}}
 .bns{margin-top:18px!important}.bns:first-of-type{margin-top:14px!important}
+/* OVDP v2 (owner 2026-12-22 polish): currency cards side by side on phones */
+@media(max-width:640px){.icpage:has(#ovt) .icards{grid-template-columns:repeat(3,1fr)!important;gap:8px}
+  .icpage:has(#ovt) .icard{display:flex!important;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 12px!important;min-width:0}
+  .icpage:has(#ovt) .icard .ii{display:none}.icpage:has(#ovt) .icard b{font-size:13px}.icpage:has(#ovt) .icard .ir{font-size:20px;margin:0;order:2}.icpage:has(#ovt) .icard small{order:3;font-size:11px;white-space:nowrap}}
