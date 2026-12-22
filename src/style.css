@@ -2410,3 +2410,36 @@ html,body{overflow-x:clip}
 @media(min-width:901px) and (max-width:1320px){html[lang=ru] .nav a,html[lang=ru] .nav button{font-size:12.5px;padding-left:4px!important;padding-right:4px!important}}
 .pstale{opacity:.38;transition:opacity .35s ease}
 @media (prefers-reduced-motion:reduce){.pstale{transition:none}}
+/* SCALE v1 (owner 2026-12-23 «все дуже маленьке — як у CryptoRank, більше і на весь екран»): wider page, bigger type on desktop */
+@media(min-width:1260px){
+  .wrap,.strip .in,.top .in,.icpage{max-width:1440px}
+  body{font-size:16.5px}
+  .strip{font-size:13.5px}
+  .nav a,.dd summary{font-size:14px!important;padding:8px 7px!important}
+  .lead{font-size:17.5px;line-height:1.6;max-width:780px}
+  h1{font-size:clamp(30px,2.6vw,42px)}
+  .section>h2,section>h2,.card>h2{font-size:clamp(21px,1.7vw,26px)}
+  .chips .chip,.seg button{font-size:14.5px}
+  .muted,.note{font-size:inherit}
+  /* home hero: bigger price cards so the left column fills the height of the calculator card */
+  .herox .pulse{gap:12px}
+  .herox .pt{padding:16px 16px 12px!important;min-height:150px;display:flex;flex-direction:column;gap:4px}
+  .herox .pt .ptn{font-size:15px}.herox .pt .ptn .ic{width:24px!important;height:24px!important}
+  .herox .pt .ptp{font-size:21px;font-weight:800}
+  .herox .pt .ptc{font-size:14.5px;font-weight:700}
+  .herox .pt .spk{height:46px!important;margin-top:auto}
+  .herox .hx{display:flex;flex-direction:column;justify-content:center}
+}
+@media(max-width:1960px){.bonbtn b{display:none}.bonbtn{padding:7px 9px}}
+@media(min-width:1260px) and (max-width:1380px){html[lang=ru] .nav a,html[lang=ru] .dd summary{font-size:13px!important;padding:8px 5px!important}}
+@media(min-width:1260px) and (max-width:1700px){.herox .pt .ptp{font-size:18.5px}}
+/* TRACK v3 (owner 2026-12-23 «на весь екран і щоб не було просто в рамці»): full width, no frame; asset rows side by side */
+.trk{max-width:none!important;border:0!important;background:none!important;box-shadow:none!important;padding:8px 0 4px!important;margin:30px 0 10px!important;display:block!important}
+.trk h2{font-size:clamp(20px,1.6vw,24px)!important;margin:0 0 4px!important}.trk>p{font-size:15px!important;margin:0 0 14px!important;max-width:760px}
+.trk .trow{display:inline-flex!important;width:auto;min-width:min(100%,340px);margin:0 10px 10px 0!important;padding:12px 16px!important;border-radius:14px!important;background:var(--card)!important;border:1px solid var(--line)!important}
+.trk .trow b{font-size:15.5px}.trk .trkb{display:flex;margin-top:6px!important}
+.trk .trbtn .btn,.trk .trkb .btn{height:40px!important;font-size:14.5px!important;padding:0 18px!important}
+.art .trk{max-width:760px!important}
+.xoffer{max-width:none!important;margin-left:0!important;margin-right:0!important}
+.art .xoffer{max-width:760px!important}
+@media(min-width:1260px){.ahead2 h1,.ahead h1{font-size:clamp(21px,1.6vw,25px)!important}}

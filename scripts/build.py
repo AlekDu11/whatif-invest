@@ -5117,12 +5117,13 @@ def asset(aid, lang, ver):
         lead_top = dca_lead
     # owner 2026-12-21 (quality pass): removed here — markets/pairs table, DCA bars (dviz), 2nd DCA lead, offer card (Inzhur), Telegram card, embed;
     # whales moved to the end; 2026-12-21 later: the market/DCA lead sentence and the top «What's happening» news box removed (news list stays lower)
-    body = (f'{head}<div class="chartside section">{tv}{side_block(lang, aid)}</div>{qconv(lang, aid)}{mco_asset_block(lang, aid)}{hot_more(lang, aid)}{stock_block(lang, aid)}{analysis_block(lang, aid)}{'' if cr or analysis_block(lang, aid) else xoffer_ph(lang)}{long_block(lang, aid)}{seas_block(lang, aid)}{calc_block(lang)}{tech_news}{(whale_box(lang, hl_coin(aid)) if hl_coin(aid) else '') if cr else ''}'
+    body = (f'{head}<div class="chartside section">{tv}{side_block(lang, aid)}</div>{qconv(lang, aid)}{mco_asset_block(lang, aid)}{stock_block(lang, aid)}{analysis_block(lang, aid)}{'' if cr or analysis_block(lang, aid) else xoffer_ph(lang)}{long_block(lang, aid)}{seas_block(lang, aid)}{calc_block(lang)}{tech_news}{(whale_box(lang, hl_coin(aid)) if hl_coin(aid) else '') if cr else ''}'
             f'<div class="cols2 section"><section class="card"><h2>{S["a_periods"].format(**fe)}</h2>{ptable}</section>'
             f'<section class="card faq"><h2>{S["faq"]}</h2>' + ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(x)}</p></details>' for q, x in faq) + '</section></div>'
             + (f'<section class="section">{table_block(lang, peers, esc(KS[lang]["peers"]), interactive=False)}</section>' if (peers := stock_peers(aid)) else '') +
             f'<section class="section">{table_block(lang, sim, S["a_similar"] + ": " + esc(cat), interactive=False)}</section>'
-            f'<p class="note">{esc(S["about"].format(**f))}</p>')
+            + hot_more(lang, aid)   # owner 2026-12-23: the asset's news list at the very bottom
+            + f'<p class="note">{esc(S["about"].format(**f))}</p>')
     jsonld = [{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": S['loc'],
                "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": x}} for q, x in faq]},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
