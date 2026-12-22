@@ -3867,7 +3867,7 @@ def xc_detail_page(lang, xid, ver):
     h1 = t['x_h1'].format(x=name)
     body = (f'<nav class="crumbs"><a href="{url(lang, "crypto-exchanges")}">{esc(t["nav"])}</a> / {esc(name)}</nav>'
             f'<div class="ahead">{_xlogo(e)}<div><h1>{esc(h1)}</h1></div></div><p class="lead">{esc(lead)}</p><p>{cta}</p>'
-            f'<section class="section"><div class="ktiles">{tiles}</div></section>' + xc_facts_block(lang, xid, e)
+            f'<section class="section"><div class="ktiles">{tiles}</div></section>' + xc_live_block(lang, xid, name) + xc_facts_block(lang, xid, e)
             
             + (f'<section class="section card"><h2>{esc(t["chart"])}</h2>{_xvsvg([(ts, v * btc) for ts, v in d["chart"]])}</section>' if d.get('chart') else '')
             + xc_reserves_block(lang, xid, name)
@@ -3962,6 +3962,26 @@ def xc_facts_block(lang, xid, e):
 
 XNOT = dict(uk='CoinGecko показує попередження щодо цієї біржі (оригінал англійською)', ru='CoinGecko показывает предупреждение об этой бирже (оригинал на английском)',
             en='CoinGecko shows a notice for this exchange')
+
+
+XC_LIVE = ('binance', 'okex', 'gate', 'kucoin', 'mxc', 'bitget', 'huobi', 'kraken', 'gdax')   # api/_xc.js parsers (Bybit blocks US datacenters)
+XLV = dict(uk=('Наживо з біржі', 'Дані щохвилини беремо напряму з API {x}.', 'Обсяг за 24 год', 'Торгових пар', 'Оновлено', 'Найбільші пари зараз', 'Пара', 'Ціна', '24 год', 'Обсяг', 'Ростуть на {x}', 'Падають на {x}', 'щойно', 'с тому', 'Не вдалося отримати дані з біржі, спробуємо ще раз за хвилину.'),
+           ru=('Вживую с биржи', 'Данные каждую минуту берём напрямую из API {x}.', 'Объём за 24 ч', 'Торговых пар', 'Обновлено', 'Крупнейшие пары сейчас', 'Пара', 'Цена', '24 ч', 'Объём', 'Растут на {x}', 'Падают на {x}', 'только что', 'с назад', 'Не удалось получить данные с биржи, попробуем снова через минуту.'),
+           en=('Live from the exchange', 'Every minute, straight from the {x} API.', '24h volume', 'Trading pairs', 'Updated', 'Biggest pairs right now', 'Pair', 'Price', '24h', 'Volume', 'Rising on {x}', 'Falling on {x}', 'just now', 's ago', 'Could not reach the exchange, retrying in a minute.'))
+
+
+def xc_live_block(lang, xid, name):
+    """Owner 2026-12-22 «апі бірж — як годинник»: a live layer from the exchange's own API (api/_xc.js via /api/quote?xc=),
+    refreshed every 60 s in the browser; CoinGecko facts and ranking below stay as they are. Filled by app.js «exchange live»."""
+    if xid not in XC_LIVE:
+        return ''
+    t = XLV.get(lang, XLV['en'])
+    return (f'<section class="section xlive" data-xc="{xid}" data-l="{esc(json.dumps(t[6:], ensure_ascii=False))}">'
+            f'<div class="xlh"><h2>{esc(t[0])}</h2><span class="hllive"><i></i>LIVE</span><small class="muted xlt"></small></div>'
+            f'<p class="muted">{esc(t[1].format(x=name))}</p>'
+            f'<div class="xlk"><div class="card"><small>{esc(t[2])}</small><b class="xlv">…</b></div><div class="card"><small>{esc(t[3])}</small><b class="xln">…</b></div></div>'
+            f'<div class="xlg"><div class="card xltop"><h3>{esc(t[5])}</h3><div class="tw"><table class="rt"><thead><tr><th class="l">{esc(t[6])}</th><th>{esc(t[7])}</th><th>{esc(t[8])}</th><th class="hide-sm">{esc(t[9])}</th></tr></thead><tbody></tbody></table></div></div>'
+            f'<div class="xlmv"><div class="card"><h3>{esc(t[10].format(x=name))}</h3><ol class="xlup"></ol></div><div class="card"><h3>{esc(t[11].format(x=name))}</h3><ol class="xldn"></ol></div></div></div></section>')
 
 
 def xc_topcoins_block(lang, xid, e):

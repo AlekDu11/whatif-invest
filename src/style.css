@@ -2252,3 +2252,13 @@ details.xnotice p{margin:8px 0 0;font-size:13.5px;color:var(--muted)}
 .xfacts .mt td{white-space:normal}.xfacts .mt td a{white-space:nowrap}
 .rsv .mt .asset,.rsv td.l a,.rsv td .ic{vertical-align:middle}.rsv td.l{display:flex;align-items:center;gap:8px}.rsv td.l a{text-decoration:none;color:var(--text);font-weight:600}
 @media(max-width:640px){.xfacts .mt td:first-child{width:34%}.xfacts{overflow:hidden}}
+/* exchange live block (owner 2026-12-22) */
+.xlh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.xlh h2{margin:0!important}.xlt{margin-left:auto;font-size:12px}
+.xlk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}.xlk .card{padding:14px 16px}.xlk small{color:var(--muted);font-size:12.5px;display:block}.xlk b{font:800 26px var(--fn);font-variant-numeric:tabular-nums}
+.xlive.ok .xlk b{animation:lvfade .5s ease}
+.xlg{display:grid;grid-template-columns:1.5fr 1fr;gap:12px}.xlg h3{font-size:15px;margin:0 0 8px}.xltop{padding:14px!important}
+.xlp a,.xlp span{display:inline-flex;align-items:center;gap:7px;color:var(--text);text-decoration:none}.xlp .ic{width:20px!important;height:20px!important}.xlp small{color:var(--muted);font-size:11.5px}
+.xlmv{display:grid;gap:12px}.xlmv .card{padding:14px}.xlmv ol{list-style:none;margin:0;padding:0;display:grid;gap:7px}.xlmv li{display:flex;justify-content:space-between;align-items:center;font-size:14px}.xlmv em{font-style:normal;font-weight:800;font-variant-numeric:tabular-nums}
+@media(max-width:800px){.xlg{grid-template-columns:1fr}.xlmv{grid-template-columns:1fr 1fr}.xlk b{font-size:20px}.xlmv li{font-size:13px}}
+.xli{display:inline-block;width:20px;height:20px;border-radius:50%;background:var(--line);flex:none}
+@media(max-width:640px){.xlmv{grid-template-columns:1fr}.xltop table{table-layout:fixed;width:100%}.xltop th:nth-child(2),.xltop td:nth-child(2){width:34%}.xltop th:nth-child(3),.xltop td:nth-child(3){width:24%}.xltop td,.xltop th{padding-left:6px!important;padding-right:6px!important}.xlp small{font-size:10px}.xltop{padding:10px!important}.xlh .xlt{width:100%;margin:0}}

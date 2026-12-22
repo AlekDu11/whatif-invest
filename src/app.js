@@ -2753,3 +2753,23 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const scan=()=>{ let k=0; document.querySelectorAll('svg.spk').forEach(s=>{ if(k>400||seen.has(s)) return; seen.add(s); k++; io.observe(s) }) };
   scan(); new MutationObserver(()=>{ clearTimeout(scan.t); scan.t=setTimeout(scan,250) }).observe(document.body,{childList:true,subtree:true});
 })();
+/* exchange live (owner 2026-12-22): /api/quote?xc=<id> every 60 s → volume, pairs, biggest pairs, movers; pauses in hidden tabs */
+(function(){ const box=document.querySelector('.xlive[data-xc]'); if(!box) return;
+  const id=box.dataset.xc, L=JSON.parse(box.dataset.l||'[]'), X=window.WIX||{}, lang=document.documentElement.lang;
+  const nf=new Intl.NumberFormat(lang==='uk'?'uk':lang,{maximumFractionDigits:2}), cf=new Intl.NumberFormat(lang==='uk'||lang==='ru'?lang:'en',{notation:'compact',maximumFractionDigits:2});
+  const usd=v=>(lang==='uk'||lang==='ru')?cf.format(v).replace(/\s/g,'\u00a0')+'\u00a0$':'$'+cf.format(v);
+  const sf=new Intl.NumberFormat(lang==='uk'?'uk':lang,{maximumSignificantDigits:4}); const pr=v=>v>=1?nf.format(+v.toFixed(v>=100?2:4)):sf.format(v);
+  const pc=v=>(v>0?'+':'')+(v*100).toFixed(2)+'%', cl=v=>v>0?'good':v<0?'bad':'';
+  const ic=s=>{ try{ const a=(X.IDX||[]).find(r=>r&&(r.t||'').toUpperCase()===s&&r.c==='crypto'); return a&&X.icon?X.icon(a):'' }catch(e){return ''} };
+  const href=s=>{ try{ const a=(X.IDX||[]).find(r=>r&&(r.t||'').toUpperCase()===s&&r.c==='crypto'); return a&&X.url?X.url(a):null }catch(e){return null} };
+  const nm=(s,q)=>{ const h=href(s); const t=`${ic(s)||'<i class="xli"></i>'}<b>${s}</b><small>/${q}</small>`; return h?`<a href="${h}">${t}</a>`:`<span>${t}</span>` };
+  let last=0, timer;
+  const draw=d=>{ last=d.t||Date.now();
+    box.querySelector('.xlv').textContent=usd(d.vol); box.querySelector('.xln').textContent=nf.format(d.n);
+    box.querySelector('.xltop tbody').innerHTML=(d.top||[]).slice(0,12).map(r=>`<tr><td class="l xlp">${nm(r[0],r[1])}</td><td class="num">${pr(r[2])}</td><td class="num ${cl(r[3])}">${pc(r[3])}</td><td class="num hide-sm">${usd(r[4])}</td></tr>`).join('');
+    const mv=(sel,a)=>{ box.querySelector(sel).innerHTML=(a||[]).map(r=>`<li><span class="xlp">${nm(r[0],r[1])}</span><em class="${cl(r[3])}">${pc(r[3])}</em></li>`).join('') };
+    mv('.xlup',d.up); mv('.xldn',d.dn); box.classList.add('ok'); tick() };
+  const tick=()=>{ const s=Math.round((Date.now()-last)/1000); box.querySelector('.xlt').textContent=last?(s<5?L[6]:s+' '+L[7]):'' };
+  const load=()=>{ if(document.hidden) return; fetch('/api/quote?xc='+id).then(r=>r.ok?r.json():Promise.reject()).then(draw).catch(()=>{ if(!last) box.querySelector('.xlt').textContent=L[8] }) };
+  load(); timer=setInterval(load,60000); setInterval(tick,5000); document.addEventListener('visibilitychange',()=>{ if(!document.hidden&&Date.now()-last>55000) load() });
+})();
