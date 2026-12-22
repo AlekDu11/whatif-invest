@@ -3842,7 +3842,7 @@ def xc_detail_page(lang, xid, ver):
         if fz:
             fee = f'<div class="ks"><span>{esc(t["fees"])}</span><b>{fz[0]}</b><small>{esc(t["dca"])}: {esc(fz[1])}</small></div>'
     yr = f'<small>{esc(t["year"])}: {e["year"]}</small>' if e.get('year') else ''
-    tiles = (f'<div class="ks"><span>{esc(t["vol"])}</span><b>{usd_h((e.get("vol_btc") or 0) * btc)}</b></div>'
+    tiles = (f'<div class="ks xlvol"><span>{esc(t["vol"])}</span><b>{usd_h((e.get("vol_btc") or 0) * btc)}</b></div>'
              f'<div class="ks"><span>{esc(t["share"])}</span><b>{pctu((e.get("vol_btc") or 0) / tot)}</b></div>'
              f'<div class="ks"><span>{esc(t["trust"])}</span><b>{e.get("trust") or "—"}/10</b><small>#{e.get("rank") or "—"}</small></div>'
              + (f'<div class="ks"><span>{esc(t["country"])}</span><b>{esc(e["country"])}</b>{yr}</div>' if e.get('country') else '')
@@ -3979,7 +3979,7 @@ def xc_live_block(lang, xid, name):
     return (f'<section class="section xlive" data-xc="{xid}" data-l="{esc(json.dumps(t[6:], ensure_ascii=False))}">'
             f'<div class="xlh"><h2>{esc(t[0])}</h2><span class="hllive"><i></i>LIVE</span><small class="muted xlt"></small></div>'
             f'<p class="muted">{esc(t[1].format(x=name))}</p>'
-            f'<div class="xlk"><div class="card"><small>{esc(t[2])}</small><b class="xlv">…</b></div><div class="card"><small>{esc(t[3])}</small><b class="xln">…</b></div></div>'
+
             f'<div class="xlg"><div class="card xltop"><h3>{esc(t[5])}</h3><div class="tw"><table class="rt"><thead><tr><th class="l">{esc(t[6])}</th><th>{esc(t[7])}</th><th>{esc(t[8])}</th><th class="hide-sm">{esc(t[9])}</th></tr></thead><tbody></tbody></table></div></div>'
             f'<div class="xlmv"><div class="card"><h3>{esc(t[10].format(x=name))}</h3><ol class="xlup"></ol></div><div class="card"><h3>{esc(t[11].format(x=name))}</h3><ol class="xldn"></ol></div></div></div></section>')
 

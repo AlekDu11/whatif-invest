@@ -2765,7 +2765,7 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const nm=(s,q)=>{ const h=href(s); const t=`${ic(s)||'<i class="xli"></i>'}<b>${s}</b><small>/${q}</small>`; return h?`<a href="${h}">${t}</a>`:`<span>${t}</span>` };
   let last=0, timer;
   const draw=d=>{ last=d.t||Date.now();
-    box.querySelector('.xlv').textContent=usd(d.vol); box.querySelector('.xln').textContent=nf.format(d.n);
+    const tv=document.querySelector('.ks.xlvol'); if(tv&&d.vol>0){ tv.classList.add('xlon'); tv.querySelector('b').textContent=usd(d.vol) }
     box.querySelector('.xltop tbody').innerHTML=(d.top||[]).slice(0,12).map(r=>`<tr><td class="l xlp">${nm(r[0],r[1])}</td><td class="num">${pr(r[2])}</td><td class="num ${cl(r[3])}">${pc(r[3])}</td><td class="num hide-sm">${usd(r[4])}</td></tr>`).join('');
     const mv=(sel,a)=>{ box.querySelector(sel).innerHTML=(a||[]).map(r=>`<li><span class="xlp">${nm(r[0],r[1])}</span><em class="${cl(r[3])}">${pc(r[3])}</em></li>`).join('') };
     mv('.xlup',d.up); mv('.xldn',d.dn); box.classList.add('ok'); tick() };

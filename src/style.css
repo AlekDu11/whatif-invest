@@ -2250,7 +2250,7 @@ details.xnotice{margin:0 0 12px;padding:10px 14px;border:1px solid rgba(234,179,
 details.xnotice summary{cursor:pointer;font-weight:600;font-size:14px;color:#eab308;list-style:none}details.xnotice summary::before{content:"⚠ "}
 details.xnotice p{margin:8px 0 0;font-size:13.5px;color:var(--muted)}
 .xfacts .mt td{white-space:normal}.xfacts .mt td a{white-space:nowrap}
-.rsv .mt .asset,.rsv td.l a,.rsv td .ic{vertical-align:middle}.rsv td.l{display:flex;align-items:center;gap:8px}.rsv td.l a{text-decoration:none;color:var(--text);font-weight:600}
+.rsv td .ic{vertical-align:middle;margin-right:8px}.rsv td a{text-decoration:none;color:var(--text);font-weight:600}
 @media(max-width:640px){.xfacts .mt td:first-child{width:34%}.xfacts{overflow:hidden}}
 /* exchange live block (owner 2026-12-22) */
 .xlh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.xlh h2{margin:0!important}.xlt{margin-left:auto;font-size:12px}
@@ -2262,3 +2262,6 @@ details.xnotice p{margin:8px 0 0;font-size:13.5px;color:var(--muted)}
 @media(max-width:800px){.xlg{grid-template-columns:1fr}.xlmv{grid-template-columns:1fr 1fr}.xlk b{font-size:20px}.xlmv li{font-size:13px}}
 .xli{display:inline-block;width:20px;height:20px;border-radius:50%;background:var(--line);flex:none}
 @media(max-width:640px){.xlmv{grid-template-columns:1fr}.xltop table{table-layout:fixed;width:100%}.xltop th:nth-child(2),.xltop td:nth-child(2){width:34%}.xltop th:nth-child(3),.xltop td:nth-child(3){width:24%}.xltop td,.xltop th{padding-left:6px!important;padding-right:6px!important}.xlp small{font-size:10px}.xltop{padding:10px!important}.xlh .xlt{width:100%;margin:0}}
+
+/* exchange page: live numbers go into the top tiles (one volume figure, not two) */
+.ks.xlon b{color:var(--text)}.ks.xlon span::after{content:" · LIVE";color:#ef4444;font-weight:700;font-size:10px;letter-spacing:.04em}
