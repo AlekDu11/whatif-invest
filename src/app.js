@@ -459,7 +459,7 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
   const SPX={}; $$('#cvf option[data-p]').forEach(o=>SPX[o.value]=+o.dataset.p);
   const px=id=>id==='usd'?1:id.startsWith('fx:')?(FX[id.slice(3)]?1/FX[id.slice(3)]:null):id.startsWith('st:')?SPX[id]:(BYID[id]&&BYID[id].pr);
   const lab=id=>id==='usd'?'USD':(id.startsWith('fx:')||id.startsWith('st:'))?id.slice(3):BYID[id].t;
-  const fmtN=(x,fiat)=>fiat?x.toLocaleString(T.intl||'en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):x>=1?x.toLocaleString('en-US',{maximumFractionDigits:4}):x.toLocaleString('en-US',{maximumSignificantDigits:6});
+  const fmtN=(x,fiat)=>fiat?x.toLocaleString(T.intl||'en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):x>=1?x.toLocaleString(T.intl||'en-US',{maximumFractionDigits:4}):x.toLocaleString(T.intl||'en-US',{maximumSignificantDigits:6});
   const run=()=>{ const a=+$('#cva').value||0, f=$('#cvf').value, to=$('#cvt').value, pf=px(f), pt=px(to); if(!pf||!pt) return;
     const v=a*pf/pt, r=pf/pt;
     $('#cvres').innerHTML=`<b>${fmtN(a,false)} ${esc(lab(f))}</b> = <b class="big">${fmtN(v,isFiat(to))} ${esc(lab(to))}</b>`;
@@ -469,7 +469,7 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
   ['#cva','#cvf','#cvt'].forEach(s=>$(s).addEventListener('input',run));
   $('#cvsw').onclick=()=>{ const f=$('#cvf').value; $('#cvf').value=$('#cvt').value; $('#cvt').value=f; run() };
   run(); document.addEventListener('wi:tick',run);
-  fetch('https://open.er-api.com/v6/latest/USD').then(r=>r.json()).then(d=>{ if(d&&d.rates){ Object.keys(FX).forEach(c=>{ if(d.rates[c]) FX[c]=d.rates[c] }); WI.fxu=(d.time_last_update_utc||'').slice(5,16); run() } }).catch(()=>{});
+  fetch('https://open.er-api.com/v6/latest/USD').then(r=>r.json()).then(d=>{ if(d&&d.rates){ Object.keys(FX).forEach(c=>{ if(d.rates[c]) FX[c]=d.rates[c] }); WI.fxu=d.time_last_update_unix?new Date(d.time_last_update_unix*1000).toISOString():''; run() } }).catch(()=>{});
 })();
 
 /* ---------- habits -> money calculator ---------- */
@@ -1571,19 +1571,19 @@ document.addEventListener('click',async e=>{
   const segv=id=>($('#'+id+' button.on')||{}).dataset?.v;
   const PER={m:1,q:3,h:6,y:12}, SC={o:1.25,r:1,p:0.6};
   function sim(p0,pmt,years,rate,per,reinv,tax){ let bal=p0,acc=0,paid=0,contrib=p0,taxT=0; const yrs=[{y:0,contrib:p0,total:p0}]; const N=Math.round(years*12);
-    for(let m=1;m<=N;m++){ if(m>1){ bal+=pmt; contrib+=pmt } acc+=bal*rate/12;
+    for(let m=1;m<=N;m++){ bal+=pmt; contrib+=pmt; acc+=bal*rate/12;   // audit 2026-12-22: a payment every month (10 years = 120)
       if(m%per===0||m===N){ const tx=acc*tax; taxT+=tx; const net=acc-tx; if(reinv) bal+=net; else paid+=net; acc=0 }
       if(m%12===0||m===N) yrs.push({y:+(m/12).toFixed(1),contrib,total:bal+paid}) }
     return {final:bal+paid,contrib,taxT,yrs} }
   const opt=()=>$('#ici').selectedOptions[0];
   function inputs(){ const o=opt(); return { p0:num('icp'), pmt:num('icm'), y:Math.min(60,Math.max(1,Math.round(num('icy'))||1)),
-      rate:(+$('#icr').value||0)/100*SC[segv('ics')||'r'], per:PER[segv('icc')||'m'], reinv:$('#icre').checked,
+      rate:Math.max(-50,Math.min(100,+$('#icr').value||0))/100*SC[segv('ics')||'r'], per:PER[segv('icc')||'m'], reinv:$('#icre').checked,
       tax:$('#ictx').checked&&o.dataset.tf!=='1'?num('ictr')/100:0, inf:$('#icin').checked?num('icir')/100:0, inst:o.value, col:o.dataset.c } }
   function run(){
     const I=inputs(), R=sim(I.p0,I.pmt,I.y,I.rate,I.per,I.reinv,I.tax), defl=Math.pow(1+I.inf,I.y);
     const interest=R.final-R.contrib+R.taxT, real=R.final/defl;
     $('#icyl').textContent=I.y; $('#icys').value=Math.min(40,I.y);
-    $('#ic_p0').textContent=nf(I.p0); $('#ic_contrib').textContent=nf(R.contrib); $('#ic_interest').textContent='+'+nf(interest); $('#ic_taxes').textContent=R.taxT?'−'+nf(R.taxT):nf(0);
+    $('#ic_p0').textContent=nf(I.p0); $('#ic_contrib').textContent=nf(R.contrib); $('#ic_interest').textContent=(interest>=0?'+':'')+nf(interest); $('#ic_taxes').textContent=R.taxT?'−'+nf(R.taxT):nf(0);
     $('#icv').textContent=nf(R.final);
     const re=$('#ic_realv'); re.textContent=nf(real); re.className=real>=R.contrib?'good':'bad';
     const cashReal=R.contrib/defl; $('#ic_cash').textContent=nf(cashReal); $('#ic_cashs').textContent=I.inf?fmt(t.cash_t,{v:nf(R.contrib-cashReal),inv:nf(R.contrib)}):'';
@@ -1609,13 +1609,13 @@ document.addEventListener('click',async e=>{
     $$('.glg i.b',box).forEach(i=>i.style.background=I.col);
     // table
     $('#ictable').innerHTML=`<thead><tr><th>${esc(t.year)}</th><th>${esc(t.contrib)}</th><th>${esc(t.interest)}</th><th>${esc(t.total)}</th></tr></thead><tbody>`+
-      ys.slice(1).map(r=>`<tr><td>${Math.round(r.y)}</td><td>${nf(r.contrib)}</td><td class="good">+${nf(r.total-r.contrib)}</td><td><b>${nf(r.total)}</b></td></tr>`).join('')+'</tbody>';
+      ys.slice(1).map(r=>`<tr><td>${Math.round(r.y)}</td><td>${nf(r.contrib)}</td><td class="${r.total>=r.contrib?'good':'bad'}">${r.total>=r.contrib?'+':''}${nf(r.total-r.contrib)}</td><td><b>${nf(r.total)}</b></td></tr>`).join('')+'</tbody>';
     // reverse
     const base=sim(I.p0,0,I.y,I.rate,I.per,I.reinv,I.tax).final, unit=sim(0,1,I.y,I.rate,I.per,I.reinv,I.tax).final, G=num('icg');
     $('#icgv').textContent=nf(Math.max(0,(G-base)/(unit||1)));
     // FIRE (today's money) + income from the final capital
     const need=num('icx')*12/0.04; $('#icfn').textContent=short(need);
-    let bal=I.p0, mm=0; const rm=I.rate*(1-I.tax)/12; while(mm<720){ mm++; if(mm>1) bal+=I.pmt; bal*=1+rm; if(bal/Math.pow(1+I.inf,mm/12)>=need) break }
+    let bal=I.p0, mm=0; const rm=I.rate*(1-I.tax)/12; while(mm<720){ mm++; bal+=I.pmt; bal*=1+rm; if(bal/Math.pow(1+I.inf,mm/12)>=need) break }
     $('#icfy').textContent=mm>=720?'—':`${Math.ceil(mm/12)} ${C.yr}`; $('#icfy').title=mm>=720?t.fire_never:'';
     const yInc=R.final*I.rate*(1-I.tax); $('#icid').textContent=nf(yInc/365); $('#iciw').textContent=nf(yInc/52); $('#icfi').textContent=nf(yInc/12);
     try{ const q=new URLSearchParams({p:I.p0,m:I.pmt,y:I.y,i:I.inst,r:$('#icr').value,s:segv('ics'),c:segv('icc')}); new URLSearchParams(location.search).forEach((v,k)=>{ if(k.startsWith('utm_')) q.set(k,v) }); history.replaceState(null,'','?'+q) }catch(e){}
@@ -1718,7 +1718,7 @@ $$('details.dd').forEach(d=>d.addEventListener('toggle',()=>{ if(d.open) $$('det
     const a=num('ova'), m=+(($('#ovt button.on')||{}).dataset||{}).v||12, b=num('ovb')/100, d=num('ovd')/100, dev=num('ovv')/100;
     const ib=a*b*m/12, id=a*d*m/12*(1-0.23);
     $('#ov_b').textContent='+'+nf(ib); $('#ov_d').textContent='+'+nf(id); $('#ov_m').textContent='+'+nf(ib/m);
-    const x=$('#ov_x'); x.textContent=(ib>=id?'+':'−')+nf(Math.abs(ib-id)); x.className=ib>=id?'good':'bad';
+    const x=$('#ov_x'); x.textContent='+'+nf(Math.abs(ib-id)); x.className='good'; { const lb=x.previousElementSibling; if(lb){ lb.dataset.o=lb.dataset.o||lb.textContent; lb.textContent=ib>=id?lb.dataset.o:({uk:'Депозит вигідніший на',ru:'Депозит выгоднее на'}[lang]||'Deposit pays more by') } }
     const top=Math.max(ib,id,1);
     $('#ovbars').innerHTML=[[C.b,ib,'#f0b53a'],[C.dp,id,'#4f8cff']].map(r=>`<div class="icrow"><div class="h"><span>${esc(r[0])}</span><b>+${esc(nf(r[1]))}</b></div><div class="bar"><i style="width:${(r[1]/top*100).toFixed(1)}%;background:${r[2]}"></i></div></div>`).join('');
     const u=$('#ovusd'), w=$('#ovdevw'); u.hidden=w.hidden=ccy!=='UAH';
