@@ -466,6 +466,8 @@ _CVS = {}
 
 
 def has_page(lang, aid):
+    if aid == 'deposits-ukraine':   # owner «так» 2026-12-22: uk + ru only — no switcher/hreflang link to a missing /en/ page
+        return lang in UA_LANGS
     if aid is None or aid == 'compare' or aid in HUBS or aid in TOOLS:
         return True
     if aid in ('ai', 'me', 'memes', 'world-assets', 'activities', 'portfolios', 'largest-companies', 'calculators', 'memes/token') or (aid or '').startswith(('portfolios/', 'largest-companies/')):
