@@ -12,7 +12,7 @@ Compared with v2 (scripts/race_video.py, still the live template):
 Buys: $amt on the first day of each month (daily) or each month's close (monthly). Needs pillow + ffmpeg.
 """
 import argparse, json, math, os, re, subprocess, sys, datetime as dt
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import race_video as rv  # logos, fonts, palette
@@ -20,7 +20,7 @@ import race_video as rv  # logos, fonts, palette
 ROOT = rv.ROOT
 FPS = 30
 BG, CARD, TEXT, MUTED, LINE, ACC, RED = (11, 20, 17), (21, 35, 29), (238, 245, 241), (142, 162, 153), (36, 54, 46), (63, 209, 155), (255, 112, 100)
-PAL = [(247, 160, 40), (60, 205, 150), (110, 160, 255), (255, 112, 100)]
+PAL = [(255, 178, 36), (38, 232, 162), (92, 152, 255), (255, 96, 128)]   # owner 2026-12-22: brighter, like the site's compare chart
 MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 F = lambda w, z: ImageFont.truetype({'b': rv.F_BOLD, 's': rv.F_SEMI, 't': rv.F_TEXT}[w], z)
 
@@ -173,6 +173,11 @@ def main():
             keep.append((ef, txt, c))
             last = ef
     ev_fr = keep
+    GRAD = Image.new('L', (W, H), 0)   # area fill alpha: 0.32 at the top of the chart → 0.03 at the axis
+    gdr = ImageDraw.Draw(GRAD)
+    for yy in range(int(CY0) - 40, int(CY1) + 1):
+        tt = min(1, max(0, (yy - CY0 + 40) / (CY1 - CY0 + 40)))
+        gdr.line((0, yy, W, yy), fill=int(255 * (0.32 - 0.29 * tt)))
     for fr in range(total):
         im = bg_static.copy()
         d = ImageDraw.Draw(im, 'RGBA')
@@ -239,16 +244,28 @@ def main():
             step = max(1, int(pos / 420))              # ~420 points per line keeps drawing fast
             idx = list(range(0, j + 1, step)) + [j]
             order = sorted(ids, key=lambda i: -cv[i])   # biggest first, so the smaller one's fill is on top
-            for i in order:
+            for i in order:   # gradient area: strong under the line, fading to the axis
                 pts = [(X(q), Y(S[i][q])) for q in idx] + [(X(pos), Y(cv[i]))]
-                d.polygon(pts + [(X(pos), CY1), (CX0, CY1)], fill=col[i] + (38,))
+                mk = Image.new('L', (W, H), 0)
+                ImageDraw.Draw(mk).polygon(pts + [(X(pos), CY1), (CX0, CY1)], fill=255)
+                im.paste(col[i], mask=ImageChops.multiply(mk, GRAD))
             # invested (dashed)
             ipts = [(X(q), Y(inv[q])) for q in idx] + [(X(pos), Y(invd))]
             for q in range(0, len(ipts) - 1, 2):
                 d.line(ipts[q] + ipts[q + 1], fill=MUTED + (200,), width=3)
+            # glow: the lines drawn at quarter size, blurred, screened onto the frame
+            gl = Image.new('RGB', (W // 4, H // 4), (0, 0, 0))
+            gd = ImageDraw.Draw(gl)
+            for i in order:
+                pts = [(X(q) / 4, Y(S[i][q]) / 4) for q in idx] + [(X(pos) / 4, Y(cv[i]) / 4)]
+                gd.line(pts, fill=col[i], width=3, joint='curve')
+                hx4, hy4 = X(pos) / 4, Y(cv[i]) / 4
+                gd.ellipse((hx4 - 5, hy4 - 5, hx4 + 5, hy4 + 5), fill=col[i])
+            im = ImageChops.screen(im, gl.filter(ImageFilter.GaussianBlur(5)).resize((W, H), Image.BILINEAR))
+            d = ImageDraw.Draw(im, 'RGBA')
             for i in order:
                 pts = [(X(q), Y(S[i][q])) for q in idx] + [(X(pos), Y(cv[i]))]
-                d.line(pts, fill=col[i], width=5, joint='curve')
+                d.line(pts, fill=col[i], width=6, joint='curve')
             # peak markers once passed
             for i in ids:
                 pk = peaks[i]

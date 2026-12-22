@@ -72,8 +72,10 @@ def eve_post(now):
     title, desc = m.get('title', '').strip('"\''), m.get('description', '').strip('"\'')
     link = f'whatifstack.com/en/blog/{slug}/'
     lines = [['b', f'📰 {title}'], '', desc, '', f'👉 Read it: {link}']
-    cover = f'content/covers/blog/en/{slug}.jpg'
-    return '📰 Best of the day', lines, f'auto: article "{title}"', link, None, cover if os.path.exists(os.path.join(ROOT, cover)) else None
+    # owner 2026-12-22 («то нова версія, то стара»): always draw a fresh v3 card instead of the article's old cover
+    q = lambda k: (m.get(k) or '').strip().strip('"\'')
+    card = dict(title=title, stat=q('stat'), stat_label=q('stat_label'), assets=q('assets').strip('[]').replace(' ', ''), label='Best of the day')
+    return '📰 Best of the day', lines, f'auto: article "{title}"', link, card, None
 
 
 def main():
