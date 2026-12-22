@@ -1,0 +1,7 @@
+# Analyses skipped (uk)
+
+Assets the analysis task did not write, and why. Check before picking them again.
+
+- 2026-12-22 · wbd (Warner Bros. Discovery): taken over by Paramount Skydance, merger closed in October 2026; our WBD series starts 2026-07 with 4 months, unclear what the ticker now is.
+- 2026-12-22 · de (Deere & Company), ko (Coca-Cola, KO): ids are not in build.A (they clash with language codes de/ko), so no asset page exists; Coca-Cola already has uk/ko-stock.md.
+- 2026-12-22 · note: tm (Toyota ADR), asml-etf (ASML ADR), brk-a (Berkshire class A) duplicate toyota / asml / brk-b, which already have uk analyses — left for later to avoid near-duplicate pages.
