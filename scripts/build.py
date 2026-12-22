@@ -1964,7 +1964,7 @@ def row_html_dca(aid, lang, n):
             f'<span class="tk">{esc(a["tk"])}{'<i class="enb" title="English">EN</i>' if lang != 'en' and not has_page(lang, aid) else ''}</span></span></a></td><td class="hide-sm"></td><td class="num" data-p="{aid}">{price(m["price"])}</td>'
             f'<td class="num {cls(m["chg"])}" data-c="{aid}">{pct(m["chg"])}</td>{to_rec_td(aid, ' hide-sm')}'
             f'<td class="num hide-sm {cls(m["r3"])}">{pct(m["r3"])}</td><td><span class="pill {cls(m["r5"])}">{pct(m["r5"])}</span></td>'
-            f'<td class="hide-sm">{spark(m["spark"])}</td><td class="hide-sm"><a class="calc" href="{href}">→</a></td></tr>')
+            f'<td class="hide-sm">{spark(m["spark"], 150, 44)}</td><td class="hide-sm"><a class="calc" href="{href}">→</a></td></tr>')
 
 
 def row_html(aid, lang, n):
@@ -1975,7 +1975,7 @@ def row_html(aid, lang, n):
             f'<span class="tk">{esc(a["tk"])}{'<i class="enb" title="English">EN</i>' if lang != 'en' and not has_page(lang, aid) else ''}</span></span></a></td><td class="hide-sm"></td><td class="num" data-p="{aid}">{price(m["price"])}</td>'
             f'<td class="num {cls(m["chg"])}" data-c="{aid}">{pct(m["chg"])}</td><td class="num hide-sm {cls(c7)}">{pct(c7) if c7 is not None else "—"}</td>{to_rec_td(aid, ' hide-sm')}'
             f'<td class="num hide-sm">{fbig(mc) if mc else "—"}</td><td class="num hide-md">{fbig(vol) if vol else "—"}</td>'
-            f'<td class="hide-sm">{spark(s7 or m["spark"])}</td><td class="hide-sm"><a class="calc" href="{href}">→</a></td></tr>')
+            f'<td class="hide-sm">{spark(s7 or m["spark"], 150, 44)}</td><td class="hide-sm"><a class="calc" href="{href}">→</a></td></tr>')
 
 
 def table_block(lang, ids, title=None, interactive=True, start=0, dca=False):

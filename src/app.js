@@ -128,11 +128,11 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
       ${trc(a)}
       <td class="num hide-sm ${cls(a.r3)}">${fmtPct(a.r3)}</td>
       <td><span class="pill ${cls(a.r5)}">${fmtPct(a.r5)}</span></td>
-      <td class="hide-sm">${spark(a.sp)}</td>`:`
+      <td class="hide-sm">${spark(a.sp,150,44)}</td>`:`
       <td class="num hide-sm ${cls(a.w7)}">${fmtPct(a.w7)}</td>${trc(a)}
       <td class="num hide-sm">${a.mc?fmtUsd(a.mc):'—'}</td>
       <td class="num hide-md">${a.vo?fmtUsd(a.vo):'—'}</td>
-      <td class="hide-sm">${spark(a.k7||a.sp)}</td>`;
+      <td class="hide-sm">${spark(a.k7||a.sp,150,44)}</td>`;
     const tr=(a,i)=>a.st?`<tr class="strow">
       <td class="l n hide-sm">${off+i+1}</td>
       <td class="l"><button class="star" data-s="${a.i}" aria-label="☆">☆</button><a class="asset" href="${PAGE.prefix}/${a.t.toLowerCase()}/">${icon(a)}<span><span class="nm">${esc(a.n)}</span><span class="tk">${esc(a.t)} · ${esc(T.mk_stable||'Stablecoin')}</span></span></a></td>

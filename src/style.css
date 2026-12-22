@@ -2382,3 +2382,19 @@ span.bnl{display:inline-flex;align-items:center;justify-content:center;color:#ff
 @media(max-width:640px){.icpage:has(#ovt) .icards{grid-template-columns:repeat(3,1fr)!important;gap:8px}
   .icpage:has(#ovt) .icard{display:flex!important;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 12px!important;min-width:0}
   .icpage:has(#ovt) .icard .ii{display:none}.icpage:has(#ovt) .icard b{font-size:13px}.icpage:has(#ovt) .icard .ir{font-size:20px;margin:0;order:2}.icpage:has(#ovt) .icard small{order:3;font-size:11px;white-space:nowrap}}
+/* MARKET TABLE v2 (owner 2026-12-22 «дуже зжато» vs CryptoRank): roomier rows, bigger names/icons/numbers, wider sparklines;
+   «Купити» + «Калькулятор» stay but only show on row hover (desktop) so the row reads calmly */
+.mt td{padding:15px 14px;font-size:15px}.mt th{padding:14px 14px;font-size:13px}
+.mt td.num{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
+.mt td.n{font-size:14px;width:40px}
+.mt .asset{gap:12px;align-items:center;text-decoration:none}.mt .asset .ic,.mt .asset img.ic{width:32px!important;height:32px!important}
+.mt .asset>span{display:flex;flex-direction:column;line-height:1.25}.mt .nm{font-size:15.5px;font-weight:700;color:var(--text)}.mt .tk{font-size:13px;color:var(--muted);font-weight:500}
+.mt .star{font-size:18px;color:var(--muted);opacity:.55;padding:0 12px 0 0;background:none;border:0;cursor:pointer;vertical-align:middle;transition:opacity .15s,color .15s}.mt tr:hover .star{opacity:1}.mt .star.on{color:#f5b301;opacity:1}
+.mt td.l>.star+.asset{vertical-align:middle}
+
+.mt .pill{font-size:14px;padding:4px 10px}
+@media(hover:hover) and (min-width:901px){.mt a.buy,.mt a.calc{opacity:0;transition:opacity .15s}.mt tr:hover a.buy,.mt tr:hover a.calc,.mt a.buy:focus,.mt a.calc:focus{opacity:1}}
+@media(max-width:600px){.mt td{padding:13px 6px;font-size:14px}.mt td.num{font-size:14px}.mt .asset .ic,.mt .asset img.ic{width:28px!important;height:28px!important}.mt .nm{font-size:14.5px}.mt .tk{font-size:12px}}
+@media(max-width:600px){.mt .star{padding:0 6px 0 0;font-size:16px}.mt .asset{gap:8px}.mt .asset>span{min-width:0;max-width:112px}.mt .nm,.mt .tk{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}.mt td.l{max-width:170px}}
+.mt svg.spk{max-width:none;min-width:150px}@media(max-width:900px){.mt svg.spk{min-width:110px}}
+@media(max-width:600px){.mt td.num{font-size:13.5px}.mt td{padding:13px 5px}.mt .asset>span{max-width:96px}.mt td.l{max-width:150px}}
