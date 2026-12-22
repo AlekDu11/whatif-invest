@@ -1,6 +1,6 @@
 ---
 title: США внесли до чорного списку підрозділ Alibaba і Megaspeed через чипи Nvidia
-description: США внесли сингапурський підрозділ Alibaba Apex і шість компаній Megaspeed до Entity List через підозру в перенаправленні чипів Nvidia. Обмеження — з 25 листопада.
+description: США внесли сингапурський підрозділ Alibaba Apex і шість компаній Megaspeed до Entity List через підозру в перенаправленні чипів Nvidia. Обмеження: з 25 листопада.
 date: 2026-11-24 12:50
 tags: ai, markets, regulation
 assets: nvda, alibaba, qqq
@@ -16,12 +16,12 @@ assets: nvda, alibaba, qqq
 
 ## Наш погляд: чому це важливо для акцій ШІ
 
-Рішення з'явилося через день після того, як рада директорів Nvidia повернула Дженсена Хуанга на посаду CEO, а акції підскочили приблизно на 31%. Експортні ризики, пов'язані з Китаєм, — одне з головних відкритих питань для Nvidia. Зараз вона коштує {{price:nvda}}, {{chg1y:nvda}} за 12 місяців, при рекорді {{ath:nvda}} ({{athd:nvda}}). Хто вкладав $10 на день у Nvidia протягом п'яти років, інвестував {{dcainv:5}} і має {{dca:nvda:5}} ({{dcaroi:nvda:5}}); такий самий план в Alibaba дає {{dca:alibaba:5}} ({{dcaroi:alibaba:5}}). Це історія, а не прогноз. Стежте за сектором на нашій [сторінці про ШІ]({lang}/ai/) і перевірте власні цифри в [калькуляторі]({lang}/compare/).
+Рішення з'явилося через день після того, як рада директорів Nvidia повернула Дженсена Хуанга на посаду CEO, а акції підскочили приблизно на 31%. Експортні ризики, пов'язані з Китаєм, одне з головних відкритих питань для Nvidia. Зараз вона коштує {{price:nvda}}, {{chg1y:nvda}} за 12 місяців, при рекорді {{ath:nvda}} ({{athd:nvda}}). Хто вкладав $10 на день у Nvidia протягом п'яти років, інвестував {{dcainv:5}} і має {{dca:nvda:5}} ({{dcaroi:nvda:5}}); такий самий план в Alibaba дає {{dca:alibaba:5}} ({{dcaroi:alibaba:5}}). Це історія, а не прогноз. Стежте за сектором на нашій [сторінці про ШІ]({lang}/ai/) і перевірте власні цифри в [калькуляторі]({lang}/compare/).
 
 ## Джерела
 
-- [TipRanks — Alibaba unit blacklisted by U.S. as Nvidia faces more China chip scrutiny](https://www.tipranks.com/news/alibaba-unit-blacklisted-by-u-s-as-nvidia-faces-more-china-chip-scrutiny)
-- [Seeking Alpha — U.S. adds Alibaba unit, six Megaspeed affiliates to trade blacklist](https://seekingalpha.com/news/4675969-us-adds-alibaba-unit-six-megaspeed-affiliates-to-trade-blacklist)
-- [Punjab Kesari — US blacklists Alibaba's Apex over AI chip risk](https://english.punjabkesari.com/us-news/us-blacklists-alibaba-apex-ai-chip-smuggling)
+- [TipRanks: Alibaba unit blacklisted by U.S. as Nvidia faces more China chip scrutiny](https://www.tipranks.com/news/alibaba-unit-blacklisted-by-u-s-as-nvidia-faces-more-china-chip-scrutiny)
+- [Seeking Alpha: U.S. adds Alibaba unit, six Megaspeed affiliates to trade blacklist](https://seekingalpha.com/news/4675969-us-adds-alibaba-unit-six-megaspeed-affiliates-to-trade-blacklist)
+- [Punjab Kesari, US blacklists Alibaba's Apex over AI chip risk](https://english.punjabkesari.com/us-news/us-blacklists-alibaba-apex-ai-chip-smuggling)
 
 *Не є інвестиційною порадою.*

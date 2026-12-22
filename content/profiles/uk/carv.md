@@ -34,7 +34,7 @@ CARV почався як платформа для гравців і ігров�
 
 ## Альтернативи
 
-Серед ігрових криптопроєктів CARV конкурує з [Immutable]({lang}/imx/), [Yield Guild Games]({lang}/ygg/) і [Ronin]({lang}/ron/). У ніші цифрової особи та даних користувачів схожу ідею розвивають [SPACE ID]({lang}/id-crypto/) і [Worldcoin]({lang}/wld/). У частині AI-агентів суперники — [Virtuals Protocol]({lang}/virtual/) та інші платформи агентів.
+Серед ігрових криптопроєктів CARV конкурує з [Immutable]({lang}/imx/), [Yield Guild Games]({lang}/ygg/) і [Ronin]({lang}/ron/). У ніші цифрової особи та даних користувачів схожу ідею розвивають [SPACE ID]({lang}/id-crypto/) і [Worldcoin]({lang}/wld/). У частині AI-агентів суперники: [Virtuals Protocol]({lang}/virtual/) та інші платформи агентів.
 
 ## Головні ризики
 

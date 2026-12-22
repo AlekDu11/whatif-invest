@@ -5,13 +5,13 @@ date: 2026-11-27 18:30
 tags: movers, ai
 assets: fet, btc
 ---
-FET — токен Artificial Superintelligence Alliance (Fetch.ai, SingularityNET і Ocean) — у п'ятницю, 27 листопада, за добу подорожчав приблизно на 12%. Це один із найсильніших рухів серед 150 найбільших монет. Окремого оголошення від проєкту ми не знайшли: стрибок відбувся на зростанні обсягів торгів, коли відскочили акції ШІ-компаній і весь крипторинок.
+FET, токен Artificial Superintelligence Alliance (Fetch.ai, SingularityNET і Ocean), у п'ятницю, 27 листопада, за добу подорожчав приблизно на 12%. Це один із найсильніших рухів серед 150 найбільших монет. Окремого оголошення від проєкту ми не знайшли: стрибок відбувся на зростанні обсягів торгів, коли відскочили акції ШІ-компаній і весь крипторинок.
 
 ## Що сталося
 
 - **П'ятниця, 27 листопада (приблизно 06:00–14:00 UTC).** FET піднявся з приблизно $0,113 майже до $0,13, за даними CoinGecko і Binance, на які посилаються Coin-Turk і The Coin Republic; ринкова вартість зросла до приблизно $310–320 млн.
 - **Більше торгів.** Обсяг за 24 години був приблизно на 26–33% вищим, ніж напередодні, а відкритий інтерес на ф'ючерсах зріс приблизно на 14% (CoinGlass, за даними The Coin Republic).
-- **Інші ШІ-токени відстали.** Bittensor (TAO) за той самий час додав близько 2,6%, а Render — близько 4% (TokenPost).
+- **Інші ШІ-токени відстали.** Bittensor (TAO) за той самий час додав близько 2,6%, а Render: близько 4% (TokenPost).
 - **Після глибокого падіння.** Від початку жовтня, коли FET був біля $0,24–0,25, він втратив понад 60% і опускався приблизно до $0,10.
 
 ## Чому FET виріс?
@@ -24,13 +24,13 @@ FET коштує {{price:fet}} ({{chg1y:fet}} за 12 місяців), що на
 
 ## Що це означає, якщо купуєш регулярно
 
-Хто вкладав $10 щодня у FET останній рік, вклав {{dcainv:1}} і зараз має {{dca:fet:1}} ({{dcaroi:fet:1}}); такий самий план у біткоїні — {{dca:btc:1}} ({{dcaroi:btc:1}}). Плюс 12% за день після падіння на 60% — це лише невеликий крок угору. Це історія, а не прогноз. Порівняйте в [DCA-калькуляторі]({lang}/compare/).
+Хто вкладав $10 щодня у FET останній рік, вклав {{dcainv:1}} і зараз має {{dca:fet:1}} ({{dcaroi:fet:1}}); такий самий план у біткоїні, {{dca:btc:1}} ({{dcaroi:btc:1}}). Плюс 12% за день після падіння на 60% це лише невеликий крок угору. Це історія, а не прогноз. Порівняйте в [DCA-калькуляторі]({lang}/compare/).
 
 ## Джерела
 
-- [TokenPost — токен Artificial Superintelligence Alliance зріс на 12,5% станом на 27 листопада](https://www.tokenpost.com/news/investing/63440)
-- [The Coin Republic — ціна FET зросла на 11%, ШІ-токен наближається до ключового опору](https://www.thecoinrepublic.com/2026/11/27/fet-price-jumps-11-as-ai-crypto-approaches-key-resistance-zone/)
-- [Coin-Turk — FET зріс на 12,5% і очолив ралі ШІ-криптовалют](https://en.coin-turk.com/fet-jumps-12-5yuzde-leads-ai-crypto-rally-as-traders-focus-on-0-1410-resistance/)
-- [Crypto News Flash — ціна FET зросла на 12% після обвалу на 60%](https://www.crypto-news-flash.com/fet-price-jumps-12-after-60-collapse/)
+- [TokenPost, токен Artificial Superintelligence Alliance зріс на 12,5% станом на 27 листопада](https://www.tokenpost.com/news/investing/63440)
+- [The Coin Republic, ціна FET зросла на 11%, ШІ-токен наближається до ключового опору](https://www.thecoinrepublic.com/2026/11/27/fet-price-jumps-11-as-ai-crypto-approaches-key-resistance-zone/)
+- [Coin-Turk, FET зріс на 12,5% і очолив ралі ШІ-криптовалют](https://en.coin-turk.com/fet-jumps-12-5yuzde-leads-ai-crypto-rally-as-traders-focus-on-0-1410-resistance/)
+- [Crypto News Flash, ціна FET зросла на 12% після обвалу на 60%](https://www.crypto-news-flash.com/fet-price-jumps-12-after-60-collapse/)
 
 *Не є інвестиційною порадою.*

@@ -5,7 +5,7 @@ date: 2026-11-23 06:50
 tags: ai, markets
 assets: qqq, nvda, tsm
 ---
-На початку тижня американські ф'ючерси різко відскочили: у понеділок, 23 листопада, на ранніх азійських торгах ф'ючерси на Nasdaq 100 додали майже 3%, на S&P 500 — близько 2%. Сама Азія відкрилася важче: уряди Південної Кореї, Тайваню та Китаю взялися заспокоювати ринки після минулотижневого обвалу через ШІ.
+На початку тижня американські ф'ючерси різко відскочили: у понеділок, 23 листопада, на ранніх азійських торгах ф'ючерси на Nasdaq 100 додали майже 3%, на S&P 500, близько 2%. Сама Азія відкрилася важче: уряди Південної Кореї, Тайваню та Китаю взялися заспокоювати ринки після минулотижневого обвалу через ШІ.
 
 ## Що сталося
 
@@ -16,16 +16,16 @@ assets: qqq, nvda, tsm
 
 ## Цифри зараз
 
-Фонд Nasdaq-100 коштує {{price:qqq}} ({{chg1y:qqq}} за 12 місяців), Nvidia — {{price:nvda}} ({{chg1y:nvda}}), TSMC — {{price:tsm}}. Відскок ф'ючерсів після обвалу — звична річ і не означає, що розпродаж закінчився. У короткий святковий тиждень — звіт Dell у вівторок і дані про інфляцію PCE у середу, а потім ринки США закриються на День подяки. Стежте за акціями й токенами ШІ на нашій [сторінці ШІ]({lang}/ai/).
+Фонд Nasdaq-100 коштує {{price:qqq}} ({{chg1y:qqq}} за 12 місяців), Nvidia, {{price:nvda}} ({{chg1y:nvda}}), TSMC, {{price:tsm}}. Відскок ф'ючерсів після обвалу: звична річ і не означає, що розпродаж закінчився. У короткий святковий тиждень: звіт Dell у вівторок і дані про інфляцію PCE у середу, а потім ринки США закриються на День подяки. Стежте за акціями й токенами ШІ на нашій [сторінці ШІ]({lang}/ai/).
 
 ## Що це означає, якщо купувати регулярно
 
-$10 на день у Nasdaq-100 протягом 5 років — це {{dcainv:5}} внесків, які зараз коштують {{dca:qqq:5}} ({{dcaroi:qqq:5}}). Це історія, а не прогноз — порівняйте з біткоїном і золотом у [DCA-калькуляторі]({lang}/compare/).
+$10 на день у Nasdaq-100 протягом 5 років це {{dcainv:5}} внесків, які зараз коштують {{dca:qqq:5}} ({{dcaroi:qqq:5}}). Це історія, а не прогноз: порівняйте з біткоїном і золотом у [DCA-калькуляторі]({lang}/compare/).
 
 ## Джерела
 
-- [Rallies.ai / Reuters — US futures bounce as Asia scrambles to shore up stocks after AI-driven rout](https://rallies.ai/news/us-futures-bounce-as-asia-scrambles-to-shore-up-stocks-after-ai-driven-rout-db3bef411b88c709)
-- [Crypto Briefing — US stock futures rise as AI selloff pressures Asian markets](https://cryptobriefing.com/us-stock-futures-rise-ai-selloff-asia/)
-- [KuCoin — Crypto daily market report, November 23, 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-november-23-2026)
+- [Rallies.ai / Reuters, US futures bounce as Asia scrambles to shore up stocks after AI-driven rout](https://rallies.ai/news/us-futures-bounce-as-asia-scrambles-to-shore-up-stocks-after-ai-driven-rout-db3bef411b88c709)
+- [Crypto Briefing, US stock futures rise as AI selloff pressures Asian markets](https://cryptobriefing.com/us-stock-futures-rise-ai-selloff-asia/)
+- [KuCoin, Crypto daily market report, November 23, 2026](https://www.kucoin.com/news/articles/crypto-daily-market-report-november-23-2026)
 
 *Не є інвестиційною порадою.*

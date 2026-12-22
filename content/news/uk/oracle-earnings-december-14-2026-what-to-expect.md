@@ -6,21 +6,21 @@ updated: 2026-12-15 15:30
 tags: ai, markets
 assets: orcl, nvda, spy
 ---
-**Оновлення 15 грудня, 15:30 UTC:** на основних торгах реакція виявилася сильнішою, ніж уночі: після відкриття о 14:30 UTC акції Oracle злетіли приблизно на 8–10% — це найбільший внесок у зростання Nasdaq (близько +0,7% на старті) після понеділкового падіння S&P 500 і Nasdaq приблизно на 1,2%. Інвесторів заспокоїли прогноз виручки на поточний квартал вище за очікування і $42 млрд нових хмарних контрактів, зокрема з Google і Meta: страх, що гроші на ШІ-дата-центри закінчуються, трохи відступив. Але він не зник — в опитуванні Bank of America 56% керуючих фондами чекають, що хтось із великих ШІ-інвесторів скоротить капітальні витрати протягом півроку. Того ж ранку ціни виробників у США за листопад знизилися на 0,1% за місяць, а без їжі та енергії зросли на 0,4% — більше, ніж чекали.
+**Оновлення 15 грудня, 15:30 UTC:** на основних торгах реакція виявилася сильнішою, ніж уночі: після відкриття о 14:30 UTC акції Oracle злетіли приблизно на 8–10% це найбільший внесок у зростання Nasdaq (близько +0,7% на старті) після понеділкового падіння S&P 500 і Nasdaq приблизно на 1,2%. Інвесторів заспокоїли прогноз виручки на поточний квартал вище за очікування і $42 млрд нових хмарних контрактів, зокрема з Google і Meta: страх, що гроші на ШІ-дата-центри закінчуються, трохи відступив. Але він не зник: в опитуванні Bank of America 56% керуючих фондами чекають, що хтось із великих ШІ-інвесторів скоротить капітальні витрати протягом півроку. Того ж ранку ціни виробників у США за листопад знизилися на 0,1% за місяць, а без їжі та енергії зросли на 0,4%: більше, ніж чекали.
 
-**Оновлення 15 грудня, 06:40 UTC:** Oracle відзвітувала краще за очікування — виручка $22,1 млрд (+38% за рік) проти прогнозу близько $21,3 млрд, скоригований прибуток $2,04 на акцію проти $1,89. На позабіржових торгах акції підскакували більш ніж на 6%, а потім трималися приблизно на 4–5% вище за закриття ($98,62). Ринок опціонів готувався до значно сильнішого руху.
+**Оновлення 15 грудня, 06:40 UTC:** Oracle відзвітувала краще за очікування, виручка $22,1 млрд (+38% за рік) проти прогнозу близько $21,3 млрд, скоригований прибуток $2,04 на акцію проти $1,89. На позабіржових торгах акції підскакували більш ніж на 6%, а потім трималися приблизно на 4–5% вище за закриття ($98,62). Ринок опціонів готувався до значно сильнішого руху.
 
 ## Що показав звіт Oracle
 
-- **Хмара.** Хмарна виручка — $14,3 млрд (+80%), з них хмарна інфраструктура OCI — близько $10 млрд (+146%, прискорення з 121% кварталом раніше).
-- **Портфель замовлень.** RPO — $638 млрд: на $115 млрд більше, ніж рік тому, але менше за $664 млрд у серпні й нижче очікуваних аналітиками ~$692 млрд. За квартал підписано нових контрактів на хмарну інфраструктуру на $42 млрд.
-- **Гроші.** Капітальні витрати за квартал — $30,8 млрд (рік тому $12 млрд), прогноз на рік лишився $90–95 млрд. Вільний грошовий потік — мінус $24,4 млрд. Компанія залучила $20 млрд (приблизно навпіл акціями та облігаціями) і чекає ще $25 млрд фінансування від постачальників.
+- **Хмара.** Хмарна виручка, $14,3 млрд (+80%), з них хмарна інфраструктура OCI, близько $10 млрд (+146%, прискорення з 121% кварталом раніше).
+- **Портфель замовлень.** RPO, $638 млрд: на $115 млрд більше, ніж рік тому, але менше за $664 млрд у серпні й нижче очікуваних аналітиками ~$692 млрд. За квартал підписано нових контрактів на хмарну інфраструктуру на $42 млрд.
+- **Гроші.** Капітальні витрати за квартал: $30,8 млрд (рік тому $12 млрд), прогноз на рік лишився $90–95 млрд. Вільний грошовий потік: мінус $24,4 млрд. Компанія залучила $20 млрд (приблизно навпіл акціями та облігаціями) і чекає ще $25 млрд фінансування від постачальників.
 - **Прибуток.** Скоригований EPS прикрасив разовий дохід $2,7 млрд від продажу частки в Ampere; чистий прибуток знизився до $4,96 млрд з $6,14 млрд.
-- **Прогноз.** На поточний квартал Oracle чекає зростання виручки на 36–40% (близько $23,7 млрд у середині діапазону проти ~$23,35 млрд у прогнозах аналітиків), хмари — на 75–81%, EPS $2,03–2,11.
+- **Прогноз.** На поточний квартал Oracle чекає зростання виручки на 36–40% (близько $23,7 млрд у середині діапазону проти ~$23,35 млрд у прогнозах аналітиків), хмари: на 75–81%, EPS $2,03–2,11.
 
-Сам понеділок був слабким для ринку: S&P 500 знизився приблизно на 1,1%, Nasdaq — на 1,2%, тоді як Oracle закрилася з плюсом близько 1,5% ще до звіту.
+Сам понеділок був слабким для ринку: S&P 500 знизився приблизно на 1,1%, Nasdaq, на 1,2%, тоді як Oracle закрилася з плюсом близько 1,5% ще до звіту.
 
-**Що писали перед звітом (14 грудня):** Oracle публікує результати другого фінансового кварталу сьогодні, у понеділок, 14 грудня, після закриття торгів у США; конференц-дзвінок починається о 22:00 UTC (00:00 за Києвом). Це перший великий звіт компанії з AI-інфраструктури після підвищення ставки ФРС, і ринок опціонів закладає рух акцій приблизно на 16% в будь-який бік — удвічі більше за середню реакцію на чотири попередні звіти.
+**Що писали перед звітом (14 грудня):** Oracle публікує результати другого фінансового кварталу сьогодні, у понеділок, 14 грудня, після закриття торгів у США; конференц-дзвінок починається о 22:00 UTC (00:00 за Києвом). Це перший великий звіт компанії з AI-інфраструктури після підвищення ставки ФРС, і ринок опціонів закладає рух акцій приблизно на 16% в будь-який бік: удвічі більше за середню реакцію на чотири попередні звіти.
 
 > **Головне**
 > - Аналітики чекають виручки близько $21,3 млрд (+32%) і скоригованого прибутку $1,89 на акцію (торішні $2,26 включали разовий прибуток від продажу частки в Ampere).
@@ -30,14 +30,14 @@ assets: orcl, nvda, spy
 ## Коли Oracle звітує і на що дивитися
 
 - **Час.** Результати вийдуть після закриття о 21:00 UTC у понеділок; акції відреагують на позабіржових торгах і у вівторок.
-- **Портфель замовлень.** Залишкові зобов'язання за контрактами (RPO) — підписані угоди, ще не враховані у виручці, — на кінець серпня становили $664 млрд. Інвестори хочуть побачити, яка їх частина стане виручкою протягом 12 місяців.
-- **Рахунок.** Цього фінансового року Oracle планує $90–95 млрд капітальних витрат; вільний грошовий потік у минулому кварталі був близько −$5,4 млрд, а позики — близько $125 млрд. Будь-які ознаки нового боргу чи фінансування через постачальників матимуть значення.
+- **Портфель замовлень.** Залишкові зобов'язання за контрактами (RPO): підписані угоди, ще не враховані у виручці, на кінець серпня становили $664 млрд. Інвестори хочуть побачити, яка їх частина стане виручкою протягом 12 місяців.
+- **Рахунок.** Цього фінансового року Oracle планує $90–95 млрд капітальних витрат; вільний грошовий потік у минулому кварталі був близько −$5,4 млрд, а позики: близько $125 млрд. Будь-які ознаки нового боргу чи фінансування через постачальників матимуть значення.
 - **Річна мета.** Oracle цілиться щонайменше в $90 млрд виручки за 2027 фінансовий рік; після $19,3 млрд у першому кварталі наступні три мають приносити в середньому близько $24,7 млрд.
 - **Аналітики.** Більшість досі радить купувати, але Mizuho і Citi цього місяця знизили цільові ціни.
 
 ## Цифри зараз
 
-Після звіту Oracle коштує {{price:orcl}}, за 12 місяців {{chg1y:orcl}}; рекорд — {{ath:orcl}} ({{athd:orcl}}). Для порівняння: Nvidia — {{price:nvda}}, фонд S&P 500 SPY — {{price:spy}}. Живий графік — на [сторінці Oracle]({lang}/orcl/), відстань AI-акцій від піків — на [сторінці «від рекорду»]({lang}/ath/), інші AI-компанії — на [сторінці AI]({lang}/ai/), а фон — у матеріалі [чи підвищила ФРС ставку]({lang}/news/fed-raises-rates-december-2026-more-hikes-2027/).
+Після звіту Oracle коштує {{price:orcl}}, за 12 місяців {{chg1y:orcl}}; рекорд, {{ath:orcl}} ({{athd:orcl}}). Для порівняння: Nvidia, {{price:nvda}}, фонд S&P 500 SPY, {{price:spy}}. Живий графік, на [сторінці Oracle]({lang}/orcl/), відстань AI-акцій від піків, на [сторінці «від рекорду»]({lang}/ath/), інші AI-компанії, на [сторінці AI]({lang}/ai/), а фон, у матеріалі [чи підвищила ФРС ставку]({lang}/news/fed-raises-rates-december-2026-more-hikes-2027/).
 
 ## Що це означає, якщо купувати регулярно
 
@@ -45,15 +45,15 @@ assets: orcl, nvda, spy
 
 ## Джерела
 
-- [Invezz — Nasdaq opens higher as Oracle jumps 10% on upbeat revenue forecast](https://invezz.com/news/2026/12/15/nasdaq-opens-higher-as-oracle-jumps-10-on-upbeat-revenue-forecast/)
-- [Yahoo Finance — Stock market today, December 15: Oracle, PPI, bitcoin](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-ppi-bitcoin-135520987.html)
-- [StockAnalysis — US producer inflation eases to 5.7% in November](https://stockanalysis.com/news/ppi-inflation-november-2026/)
-- [The Bay Area Brief — Oracle earnings: AI cloud up 146%, stock rises after hours](https://thebayareabrief.com/articles/oracle-earnings-q2-fiscal-2027-cloud-infrastructure-146-percent-rpo-638-billion-stock-after-hours-dec-14-2026)
-- [TradingKey — Oracle Q2: OCI and free cash flow](https://www.tradingkey.com/analysis/stocks/us-stocks/262348498-oracle-q2-earnings-oci-free-cash-flow-tradingkey)
-- [Benzinga — Oracle tops Q2 estimates as cloud revenue jumps 80%](https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80)
-- [TipRanks — What to expect from ORCL's Q2 earnings on December 14](https://www.tipranks.com/news/oracle-stock-price-forecast-what-to-expect-from-orcls-q2-earnings-on-december-14)
-- [Trend and Ticker — Oracle Q2 preview: revenue guide and $90B target](https://trendandticker.com/news/markets/software/2026-12-11/oracle-orcl-q2-preview-revenue-guide-90-billion-target)
-- [ValueAdd VC — Oracle earnings December 14: $664B RPO, what to watch](https://valueaddvc.com/blog/oracle-earnings-december-14-2026-q2-fy27-preview-rpo-openai)
-- [Saxo — Asia market quick take, December 14, 2026](https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take--14-december-2026-14122026)
+- [Invezz, Nasdaq opens higher as Oracle jumps 10% on upbeat revenue forecast](https://invezz.com/news/2026/12/15/nasdaq-opens-higher-as-oracle-jumps-10-on-upbeat-revenue-forecast/)
+- [Yahoo Finance, Stock market today, December 15: Oracle, PPI, bitcoin](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-ppi-bitcoin-135520987.html)
+- [StockAnalysis, US producer inflation eases to 5.7% in November](https://stockanalysis.com/news/ppi-inflation-november-2026/)
+- [The Bay Area Brief, Oracle earnings: AI cloud up 146%, stock rises after hours](https://thebayareabrief.com/articles/oracle-earnings-q2-fiscal-2027-cloud-infrastructure-146-percent-rpo-638-billion-stock-after-hours-dec-14-2026)
+- [TradingKey, Oracle Q2: OCI and free cash flow](https://www.tradingkey.com/analysis/stocks/us-stocks/262348498-oracle-q2-earnings-oci-free-cash-flow-tradingkey)
+- [Benzinga, Oracle tops Q2 estimates as cloud revenue jumps 80%](https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80)
+- [TipRanks, What to expect from ORCL's Q2 earnings on December 14](https://www.tipranks.com/news/oracle-stock-price-forecast-what-to-expect-from-orcls-q2-earnings-on-december-14)
+- [Trend and Ticker, Oracle Q2 preview: revenue guide and $90B target](https://trendandticker.com/news/markets/software/2026-12-11/oracle-orcl-q2-preview-revenue-guide-90-billion-target)
+- [ValueAdd VC, Oracle earnings December 14: $664B RPO, what to watch](https://valueaddvc.com/blog/oracle-earnings-december-14-2026-q2-fy27-preview-rpo-openai)
+- [Saxo, Asia market quick take, December 14, 2026](https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take--14-december-2026-14122026)
 
 *Не є інвестиційною порадою.*

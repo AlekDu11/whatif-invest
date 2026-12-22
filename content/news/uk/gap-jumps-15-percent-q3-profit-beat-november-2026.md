@@ -1,6 +1,6 @@
 ---
 title: Що відбувається з Gap (GAP)? Акції злетіли на 15% після кращого прибутку
-description: 20 листопада Gap зріс приблизно на 15%: прибуток за III квартал — $0,82 на акцію проти очікуваних $0,78, хоча річний прогноз знизили через слабкий попит.
+description: 20 листопада Gap зріс приблизно на 15%: прибуток за III квартал, $0,82 на акцію проти очікуваних $0,78, хоча річний прогноз знизили через слабкий попит.
 date: 2026-11-20 18:30
 tags: movers, markets
 assets: gap, spy
@@ -9,9 +9,9 @@ Gap, власник Old Navy, Gap, Banana Republic та Athleta, став одн
 
 ## Що сталося
 
-- **Четвер, 19 листопада, після закриття біржі.** Gap звітував про прибуток $0,82 на акцію за третій квартал — більше за очікувані аналітиками ~$0,78 і на 30% з гаком більше, ніж рік тому.
+- **Четвер, 19 листопада, після закриття біржі.** Gap звітував про прибуток $0,82 на акцію за третій квартал: більше за очікувані аналітиками ~$0,78 і на 30% з гаком більше, ніж рік тому.
 - **Продажі майже на місці.** Чисті продажі зросли на 2%, до ~$4,0 млрд, трохи нижче прогнозу $4,02 млрд. Порівнянні продажі не змінилися; онлайн виріс на 3% і дає 40% виручки.
-- **Прогноз знизили.** Тепер Gap чекає річного прибутку $2,29–2,34 на акцію, трохи нижче консенсусу $2,35, — через слабший попит у жовтні й на початку листопада.
+- **Прогноз знизили.** Тепер Gap чекає річного прибутку $2,29–2,34 на акцію, трохи нижче консенсусу $2,35, через слабший попит у жовтні й на початку листопада.
 - **П'ятниця, 20 листопада.** До відкриття акції були в плюсі лише на ~4%, але до середини дня в Нью-Йорку піднялися приблизно на 15%.
 
 ## Чому зросла ціна
@@ -20,7 +20,7 @@ Gap, власник Old Navy, Gap, Banana Republic та Athleta, став одн
 
 ## Цифри зараз
 
-Gap коштує {{price:gap}}. Новою головою Athleta з 14 грудня стане Ешлі Кехтер, яка прийшла з Vuori. Як інші акції виглядають на тлі своїх максимумів — на сторінці [від максимуму]({lang}/ath/).
+Gap коштує {{price:gap}}. Новою головою Athleta з 14 грудня стане Ешлі Кехтер, яка прийшла з Vuori. Як інші акції виглядають на тлі своїх максимумів: на сторінці [від максимуму]({lang}/ath/).
 
 ## Що це означає, якщо купувати регулярно
 
@@ -28,8 +28,8 @@ Gap коштує {{price:gap}}. Новою головою Athleta з 14 груд
 
 ## Джерела
 
-- [Investing.com — Gap shares rise after third-quarter earnings beat estimates](https://www.investing.com/news/earnings/gap-shares-rise-after-third-quarter-earnings-beat-estimates-5040050)
-- [Stock Titan — Stock market today live, November 20, 2026](https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026)
-- [Seeking Alpha — Gap jumps 15% after third-quarter profit beat](https://seekingalpha.com/news/4675214-gap-jumps-15-percent-after-third-quarter-profit-beat)
+- [Investing.com, Gap shares rise after third-quarter earnings beat estimates](https://www.investing.com/news/earnings/gap-shares-rise-after-third-quarter-earnings-beat-estimates-5040050)
+- [Stock Titan, Stock market today live, November 20, 2026](https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026)
+- [Seeking Alpha, Gap jumps 15% after third-quarter profit beat](https://seekingalpha.com/news/4675214-gap-jumps-15-percent-after-third-quarter-profit-beat)
 
 *Не є інвестиційною порадою.*

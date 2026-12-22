@@ -34,7 +34,7 @@ kind: analysis
 
 ## Альтернативи
 
-Як «цифрове золото» біткоїн насамперед конкурує зі справжнім золотом. Серед криптовалют головний суперник за гроші інвесторів — [Ethereum]({lang}/eth/), але це платформа для застосунків і смарт-контрактів, а не просто цифрові гроші. Для повсякденних платежів у крипті люди здебільшого користуються стейблкоїнами, прив'язаними до долара, а не біткоїном.
+Як «цифрове золото» біткоїн насамперед конкурує зі справжнім золотом. Серед криптовалют головний суперник за гроші інвесторів: [Ethereum]({lang}/eth/), але це платформа для застосунків і смарт-контрактів, а не просто цифрові гроші. Для повсякденних платежів у крипті люди здебільшого користуються стейблкоїнами, прив'язаними до долара, а не біткоїном.
 
 ## Головні ризики
 
@@ -52,6 +52,6 @@ kind: analysis
 
 ## Джерела
 
-- [Bitcoin: A Peer-to-Peer Electronic Cash System — Satoshi Nakamoto (bitcoin.org)](https://bitcoin.org/bitcoin.pdf)
+- [Bitcoin: A Peer-to-Peer Electronic Cash System, Satoshi Nakamoto (bitcoin.org)](https://bitcoin.org/bitcoin.pdf)
 - [Statement on the approval of spot bitcoin exchange-traded products (SEC, 10 January 2024)](https://www.sec.gov/news/statement/gensler-statement-spot-bitcoin-011023)
 - [Bitcoin price, market cap and all-time high (CoinGecko)](https://www.coingecko.com/en/coins/bitcoin)

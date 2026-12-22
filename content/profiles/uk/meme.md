@@ -52,6 +52,6 @@ MEME є токеном стандарту ERC-20 у мережі Ethereum. Вл�
 
 ## Джерела
 
-- [Memecoin (MEME) — IQ.wiki](https://www.iq.wiki/en/wiki/memecoin-meme)
+- [Memecoin (MEME), IQ.wiki](https://www.iq.wiki/en/wiki/memecoin-meme)
 - [What is Memecoin (MEME)? (Bitfinex)](https://blog.bitfinex.com/token/what-is-memecoin-meme/)
 - [Binance adds Memecoin to Launchpool, partners with 9GAG's Memeland (crypto.news)](https://crypto.news/binance-adds-memecoin-to-launchpool-partners-with-9gags-memeland/)

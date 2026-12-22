@@ -52,6 +52,6 @@ CATI з першого дня торгів здебільшого дешевша
 
 ## Джерела
 
-- [Catizen (CATI) — Binance Research](https://www.binance.com/research/projects/catizen)
+- [Catizen (CATI), Binance Research](https://www.binance.com/research/projects/catizen)
 - [Telegram Game Catizen (CATI) Token Is Live on Binance (Cryptonews, 21.09.2024)](https://cryptonews.com/exclusives/telegram-game-catizen-cati-token-goes-live-on-binance-what-to-know/)
 - [Binance lists Catizen (CATI) (BeInCrypto)](https://beincrypto.com/binance-lists-catizen-cati)

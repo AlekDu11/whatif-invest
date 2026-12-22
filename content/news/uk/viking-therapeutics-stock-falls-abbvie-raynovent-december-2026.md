@@ -32,8 +32,8 @@ Viking Therapeutics коштує {{price:vktx}} ({{chg1y:vktx}} за 12 міся
 
 ## Джерела
 
-- [Yahoo Finance — Viking Therapeutics plunges 21% as AbbVie obesity deal dents takeover hopes](https://finance.yahoo.com/healthcare/articles/viking-therapeutics-plunges-21-abbvie-144200185.html)
-- [Stocktwits — VKTX stock faces worst year since COVID after AbbVie backs a rival drug](https://stocktwits.com/news-articles/markets/equity/vktx-stock-worst-year-since-covid-hit-abbvie-deal-delay-buyout-until-2027-analyst/cNdhREoRaEv)
-- [StockStory — Why Viking Therapeutics shares are trading lower](https://stockstory.org/us/stocks/nasdaq/vktx/news/why-up-down/why-viking-therapeutics-shares-are-trading-lower-today)
+- [Yahoo Finance, Viking Therapeutics plunges 21% as AbbVie obesity deal dents takeover hopes](https://finance.yahoo.com/healthcare/articles/viking-therapeutics-plunges-21-abbvie-144200185.html)
+- [Stocktwits, VKTX stock faces worst year since COVID after AbbVie backs a rival drug](https://stocktwits.com/news-articles/markets/equity/vktx-stock-worst-year-since-covid-hit-abbvie-deal-delay-buyout-until-2027-analyst/cNdhREoRaEv)
+- [StockStory, Why Viking Therapeutics shares are trading lower](https://stockstory.org/us/stocks/nasdaq/vktx/news/why-up-down/why-viking-therapeutics-shares-are-trading-lower-today)
 
 *Не інвестиційна порада.*

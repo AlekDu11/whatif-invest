@@ -5,7 +5,7 @@ date: 2026-11-26 06:40
 tags: ai, markets
 assets: nvda, qqq
 ---
-У середу, 25 листопада, S&P Global Ratings поставила кредитний рейтинг Nvidia AA на перегляд CreditWatch із негативними наслідками: за словами агентства, рада директорів виробника чипів досі не відповіла на його запитання про нагляд за гендиректором. S&P планує ухвалити рішення протягом 90 днів і вважає, що зниження найімовірніше буде на один щабель — до AA−.
+У середу, 25 листопада, S&P Global Ratings поставила кредитний рейтинг Nvidia AA на перегляд CreditWatch із негативними наслідками: за словами агентства, рада директорів виробника чипів досі не відповіла на його запитання про нагляд за гендиректором. S&P планує ухвалити рішення протягом 90 днів і вважає, що зниження найімовірніше буде на один щабель: до AA−.
 
 ## Що сталося
 
@@ -16,12 +16,12 @@ assets: nvda, qqq
 
 ## Що це означає, якщо купуєш регулярно
 
-Перегляд кредитного рейтингу стосується облігацій Nvidia, а не її чипів: наприкінці жовтня компанія мала близько $53,5 млрд грошей і цінних паперів проти $32,4 млрд довгострокового боргу. Але питання до корпоративного управління можуть тримати акції у волатильності. Nvidia зараз коштує {{price:nvda}} ({{chg1y:nvda}} за 12 місяців), а рекорд — {{ath:nvda}} ({{athd:nvda}}). $10 на день у Nvidia протягом 5 років — це {{dcainv:5}} вкладень, які зараз коштують {{dca:nvda:5}} ({{dcaroi:nvda:5}}) — це історія, а не прогноз. Порівняйте акції та токени ШІ на нашій [сторінці про ШІ]({lang}/ai/) і перевірте свій план у [DCA-калькуляторі]({lang}/compare/).
+Перегляд кредитного рейтингу стосується облігацій Nvidia, а не її чипів: наприкінці жовтня компанія мала близько $53,5 млрд грошей і цінних паперів проти $32,4 млрд довгострокового боргу. Але питання до корпоративного управління можуть тримати акції у волатильності. Nvidia зараз коштує {{price:nvda}} ({{chg1y:nvda}} за 12 місяців), а рекорд, {{ath:nvda}} ({{athd:nvda}}). $10 на день у Nvidia протягом 5 років це {{dcainv:5}} вкладень, які зараз коштують {{dca:nvda:5}} ({{dcaroi:nvda:5}}) це історія, а не прогноз. Порівняйте акції та токени ШІ на нашій [сторінці про ШІ]({lang}/ai/) і перевірте свій план у [DCA-калькуляторі]({lang}/compare/).
 
 ## Джерела
 
-- [Stock Analysis — S&P може знизити кредитний рейтинг Nvidia AA через нагляд ради](https://stockanalysis.com/news/nvidia-sp-rating-creditwatch-negative/)
-- [Investing.com — S&P поставила NVIDIA на CreditWatch через питання до управління](https://www.investing.com/news/stock-market-news/sp-puts-nvidia-on-creditwatch-over-governance-concerns-5051348)
-- [Benzinga via AOL — S&P поставила Nvidia на негативний перегляд; позиція Moody's](https://www.aol.com/articles/nvidia-put-negative-credit-watch-033558000.html)
+- [Stock Analysis, S&P може знизити кредитний рейтинг Nvidia AA через нагляд ради](https://stockanalysis.com/news/nvidia-sp-rating-creditwatch-negative/)
+- [Investing.com, S&P поставила NVIDIA на CreditWatch через питання до управління](https://www.investing.com/news/stock-market-news/sp-puts-nvidia-on-creditwatch-over-governance-concerns-5051348)
+- [Benzinga via AOL, S&P поставила Nvidia на негативний перегляд; позиція Moody's](https://www.aol.com/articles/nvidia-put-negative-credit-watch-033558000.html)
 
 *Не є інвестиційною порадою.*

@@ -1,5 +1,5 @@
 ---
-title: Чому ростуть акції Snowflake? SNOW злетіла — зростання виручки до 43%
+title: Чому ростуть акції Snowflake? SNOW злетіла: зростання виручки до 43%
 description: Чому ростуть акції Snowflake сьогодні? 2 грудня після закриття SNOW подорожчала на 7–10%: зростання виручки прискорилося до 43%, а прогноз підняли вище очікувань.
 date: 2026-12-03 07:10
 tags: movers, ai, markets
@@ -9,7 +9,7 @@ assets: snow, spy
 
 ## Що сталося
 
-- **2 грудня, після закриття біржі в США:** Snowflake повідомила про виручку за третій фінансовий квартал $1,74 млрд — на 43% більше, ніж рік тому (кварталом раніше +37%), і вище за очікувані аналітиками близько $1,65 млрд. Виручка від продуктів зросла на 45%, до $1,68 млрд.
+- **2 грудня, після закриття біржі в США:** Snowflake повідомила про виручку за третій фінансовий квартал $1,74 млрд, на 43% більше, ніж рік тому (кварталом раніше +37%), і вище за очікувані аналітиками близько $1,65 млрд. Виручка від продуктів зросла на 45%, до $1,68 млрд.
 - **Прогноз підняли:** на наступний квартал компанія чекає $1,719–1,724 млрд виручки від продуктів проти очікуваних близько $1,652 млрд, а річний прогноз підвищила до близько $6,23 млрд з $6,07 млрд.
 - **Хмарні угоди:** багатомільярдне зобов'язання витрачати кошти на Microsoft Azure впродовж приблизно п'яти років, інтеграція Cortex AI в Microsoft Foundry, а також партнерство з Oracle Cloud.
 - **Позабіржові торги:** SNOW зросла приблизно на 7–10%; ще до звіту акція подорожчала з початку року приблизно на 35%.
@@ -22,16 +22,16 @@ assets: snow, spy
 
 ## Цифри зараз
 
-Snowflake торгується за {{price:snow}}, {{chg1y:snow}} за 12 місяців, ринкова вартість — {{mcap:snow}}. Рекорд — {{ath:snow}} ({{athd:snow}}). Наскільки найбільші акції далекі від піків, дивіться на сторінці [від ATH]({lang}/ath/), а більше новин про ШІ — на [сторінці ШІ]({lang}/ai/).
+Snowflake торгується за {{price:snow}}, {{chg1y:snow}} за 12 місяців, ринкова вартість, {{mcap:snow}}. Рекорд, {{ath:snow}} ({{athd:snow}}). Наскільки найбільші акції далекі від піків, дивіться на сторінці [від ATH]({lang}/ath/), а більше новин про ШІ: на [сторінці ШІ]({lang}/ai/).
 
 ## Що це означає, якщо ви купуєте регулярно
 
-Хто вкладав по $10 на день в Snowflake 5 років, інвестував {{dcainv:5}} і тепер має {{dca:snow:5}} ({{dcaroi:snow:5}}); той самий план в S&P 500 дає {{dca:spy:5}} ({{dcaroi:spy:5}}). Одна акція може коливатися значно сильніше за індекс через один заголовок. Це історія, а не прогноз — порівняйте обидва варіанти в [калькуляторі DCA]({lang}/compare/).
+Хто вкладав по $10 на день в Snowflake 5 років, інвестував {{dcainv:5}} і тепер має {{dca:snow:5}} ({{dcaroi:snow:5}}); той самий план в S&P 500 дає {{dca:spy:5}} ({{dcaroi:spy:5}}). Одна акція може коливатися значно сильніше за індекс через один заголовок. Це історія, а не прогноз: порівняйте обидва варіанти в [калькуляторі DCA]({lang}/compare/).
 
 ## Джерела
 
-- [Snowflake — Q3 fiscal 2027 results (SEC 8-K)](https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm)
-- [SiliconANGLE — Snowflake's shares surge as strong revenue growth and guidance outweigh earnings miss](https://siliconangle.com/2026/12/02/snowflakes-stock-surges-as-strong-revenue-growth-and-guidance-outweigh-earnings-miss/)
-- [StockTitan — Stock market today, December 2, 2026](https://stocktitan.net/articles/stock-market-today-live-december-2-2026)
+- [Snowflake, Q3 fiscal 2027 results (SEC 8-K)](https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm)
+- [SiliconANGLE, Snowflake's shares surge as strong revenue growth and guidance outweigh earnings miss](https://siliconangle.com/2026/12/02/snowflakes-stock-surges-as-strong-revenue-growth-and-guidance-outweigh-earnings-miss/)
+- [StockTitan, Stock market today, December 2, 2026](https://stocktitan.net/articles/stock-market-today-live-december-2-2026)
 
 *Не є інвестиційною порадою.*

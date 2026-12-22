@@ -1,11 +1,11 @@
 ---
 title: Binance отримала світовий наказ про заморожування на $6,5 млрд через жовтневий злам
-description: Суд в Абу-Дабі видав Binance світовий наказ про заморожування $6,5 млрд проти невідомих хакерів атаки 29 жовтня; у списку — близько 26 000 гаманців.
+description: Суд в Абу-Дабі видав Binance світовий наказ про заморожування $6,5 млрд проти невідомих хакерів атаки 29 жовтня; у списку, близько 26 000 гаманців.
 date: 2026-11-20 10:40
 tags: hacks, regulation
 assets: bnb, btc, eth
 ---
-Binance пішла до суду, щоб повернути гроші, викрадені під час атаки минулого місяця. Біржа повідомила, що суд в Абу-Дабі видав світовий наказ про заморожування активів на $6,5 млрд проти досі не встановлених виконавців зламу 29 жовтня — один із найбільших таких наказів, про які відомо публічно.
+Binance пішла до суду, щоб повернути гроші, викрадені під час атаки минулого місяця. Біржа повідомила, що суд в Абу-Дабі видав світовий наказ про заморожування активів на $6,5 млрд проти досі не встановлених виконавців зламу 29 жовтня: один із найбільших таких наказів, про які відомо публічно.
 
 ## Що сталося
 
@@ -16,12 +16,12 @@ Binance пішла до суду, щоб повернути гроші, викр
 
 ## Що це означає для вас
 
-BNB коштує {{price:bnb}} — далеко від історичного максимуму $1369,99 від 13 жовтня 2025 року; біткоїн — {{price:btc}}. Судовий наказ не може заморозити біткоїн у його власному блокчейні, тож повернення коштів залежить від того, чи потраплять вони на біржі або до емітентів, які виконують вимоги. Простий висновок для власних заощаджень — розподіляти ризик: порівняйте біржі за комісіями та безпекою на [сторінці бірж]({lang}/exchanges/) і подумайте, чи не тримати довгострокові активи поза однією платформою.
+BNB коштує {{price:bnb}}, далеко від історичного максимуму $1369,99 від 13 жовтня 2025 року; біткоїн, {{price:btc}}. Судовий наказ не може заморозити біткоїн у його власному блокчейні, тож повернення коштів залежить від того, чи потраплять вони на біржі або до емітентів, які виконують вимоги. Простий висновок для власних заощаджень, розподіляти ризик: порівняйте біржі за комісіями та безпекою на [сторінці бірж]({lang}/exchanges/) і подумайте, чи не тримати довгострокові активи поза однією платформою.
 
 ## Джерела
 
-- [The Block — Binance obtains $6.5 billion freezing order from Abu Dhabi court](https://theblock.co/news/business/2026-11-18-binance-freezing-court-order-adgm-crypto-october-hack-443491)
-- [Cointelegraph — Binance says it won a $6.5B worldwide freezing order](https://cointelegraph.com/news/binance-says-won-65b-worldwide-freezing-order-after-hack)
-- [CoinMarketCap Academy — DOJ gets court OK to seize or restrain $1.2B stolen from Binance](https://coinmarketcap.com/academy/article/doj-seize-restrain-1-2b-binance-hack-crypto)
+- [The Block, Binance obtains $6.5 billion freezing order from Abu Dhabi court](https://theblock.co/news/business/2026-11-18-binance-freezing-court-order-adgm-crypto-october-hack-443491)
+- [Cointelegraph, Binance says it won a $6.5B worldwide freezing order](https://cointelegraph.com/news/binance-says-won-65b-worldwide-freezing-order-after-hack)
+- [CoinMarketCap Academy, DOJ gets court OK to seize or restrain $1.2B stolen from Binance](https://coinmarketcap.com/academy/article/doj-seize-restrain-1-2b-binance-hack-crypto)
 
 *Не є інвестиційною порадою.*

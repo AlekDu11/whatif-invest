@@ -52,6 +52,6 @@ NXPC торгується з травня 2025 року, тож історія �
 
 ## Джерела
 
-- [NEXPACE (NXPC) — Binance Research](https://www.binance.com/research/projects/nxpc)
+- [NEXPACE (NXPC), Binance Research](https://www.binance.com/research/projects/nxpc)
 - [MapleStory Universe NXPC token economy (DappRadar)](https://dappradar.com/blog/maplestory-universe-nxpc-token-economy-tokenomics)
 - [NEXPACE price and market data (CoinGecko)](https://www.coingecko.com/en/coins/nexpace)

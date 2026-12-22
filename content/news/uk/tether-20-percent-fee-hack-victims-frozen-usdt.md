@@ -1,11 +1,11 @@
 ---
-title: Tether брала з частини жертв зламів до 20% за перевипуск замороженого USDT — Bloomberg
+title: Tether брала з частини жертв зламів до 20% за перевипуск замороженого USDT, Bloomberg
 description: За даними Bloomberg, Tether просила частину жертв зламів сплатити до 20% за повернення замороженого USDT. Компанія каже, що вже перевипустила $1,2 млрд.
 date: 2026-11-25 12:45
 tags: stablecoins, hacks
 assets: btc, eth, bnb
 ---
-Tether — компанія, що стоїть за найбільшим стейблкоїном USDT, — вимагала від частини жертв криптозламів комісію до 20%, перш ніж перевипустити їхні заморожені монети. Про це йдеться в розслідуванні Bloomberg, опублікованому після рекордного зламу Binance. У Tether кажуть, що комісія покриває витрати на повернення коштів, зокрема юридичні.
+Tether: компанія, що стоїть за найбільшим стейблкоїном USDT, вимагала від частини жертв криптозламів комісію до 20%, перш ніж перевипустити їхні заморожені монети. Про це йдеться в розслідуванні Bloomberg, опублікованому після рекордного зламу Binance. У Tether кажуть, що комісія покриває витрати на повернення коштів, зокрема юридичні.
 
 ## Що сталося
 
@@ -20,8 +20,8 @@ Tether — компанія, що стоїть за найбільшим сте�
 
 ## Джерела
 
-- [Bloomberg via BusinessWorld — Behind Binance hack, a reckoning over who controls crypto](https://bworldonline.com/bloomberg/2026/11/25/796726/behind-binance-hack-a-reckoning-over-who-controls-crypto-market/)
-- [crypto.news — Tether reportedly sought 20% fees from crypto hack victims](https://crypto.news/tether-reportedly-sought-20-fees-from-crypto-hack-victims-to-return-frozen-usdt/)
-- [BitcoinWorld — Tether charged some hack victims 20% to reissue frozen USDT](https://bitcoinworld.co.in/tether-20-percent-fee-hack-victims-frozen-usdt/)
+- [Bloomberg via BusinessWorld, Behind Binance hack, a reckoning over who controls crypto](https://bworldonline.com/bloomberg/2026/11/25/796726/behind-binance-hack-a-reckoning-over-who-controls-crypto-market/)
+- [crypto.news, Tether reportedly sought 20% fees from crypto hack victims](https://crypto.news/tether-reportedly-sought-20-fees-from-crypto-hack-victims-to-return-frozen-usdt/)
+- [BitcoinWorld, Tether charged some hack victims 20% to reissue frozen USDT](https://bitcoinworld.co.in/tether-20-percent-fee-hack-victims-frozen-usdt/)
 
 *Не є інвестиційною порадою.*

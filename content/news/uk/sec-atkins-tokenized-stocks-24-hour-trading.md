@@ -16,11 +16,11 @@ assets: spy, btc
 
 ## Що це означає для звичайних інвесторів
 
-У вашому брокерському рахунку поки нічого не змінюється, але межа між фондовим і крипторинком далі розмивається. Крипта вже торгується 24/7 — цими вихідними біткоїн рухався на тисячі доларів, поки Уолл-стріт була закрита. Зараз ETF на S&P 500 коштує {{price:spy}}, а біткоїн — {{price:btc}}. $10 на день в S&P 500 протягом 5 років: вкладено {{dcainv:5}}, зараз {{dca:spy:5}} ({{dcaroi:spy:5}}); так само в біткоїн: {{dca:btc:5}} ({{dcaroi:btc:5}}). Це історія, а не прогноз — дивіться [DCA-калькулятор]({lang}/compare/).
+У вашому брокерському рахунку поки нічого не змінюється, але межа між фондовим і крипторинком далі розмивається. Крипта вже торгується 24/7: цими вихідними біткоїн рухався на тисячі доларів, поки Уолл-стріт була закрита. Зараз ETF на S&P 500 коштує {{price:spy}}, а біткоїн, {{price:btc}}. $10 на день в S&P 500 протягом 5 років: вкладено {{dcainv:5}}, зараз {{dca:spy:5}} ({{dcaroi:spy:5}}); так само в біткоїн: {{dca:btc:5}} ({{dcaroi:btc:5}}). Це історія, а не прогноз: дивіться [DCA-калькулятор]({lang}/compare/).
 
 ## Джерела
 
 
-- [The Coin Republic — US SEC eyes capital market overhaul as Atkins discusses tokenization and 24/7 trading](https://www.thecoinrepublic.com/2026/11/21/us-sec-eyes-capital-market-overhaul-as-paul-atkins-discusses-tokenization-and-24/)
+- [The Coin Republic, US SEC eyes capital market overhaul as Atkins discusses tokenization and 24/7 trading](https://www.thecoinrepublic.com/2026/11/21/us-sec-eyes-capital-market-overhaul-as-paul-atkins-discusses-tokenization-and-24/)
 
 *Не є інвестиційною порадою.*

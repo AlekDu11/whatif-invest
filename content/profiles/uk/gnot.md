@@ -34,7 +34,7 @@ GNOT використовують для оплати комісій за роз
 
 ## Альтернативи
 
-У екосистемі Cosmos Gno.land конкурує з [Cosmos Hub]({lang}/atom/), [Osmosis]({lang}/osmo/), [Injective]({lang}/inj/) і [Sei]({lang}/sei/). Серед нових блокчейнів зі зручною мовою смарт-контрактів є [Sui]({lang}/sui/) і [Aptos]({lang}/apt/), обидва на мові Move. Головний суперник за розробників — [Ethereum]({lang}/eth/).
+У екосистемі Cosmos Gno.land конкурує з [Cosmos Hub]({lang}/atom/), [Osmosis]({lang}/osmo/), [Injective]({lang}/inj/) і [Sei]({lang}/sei/). Серед нових блокчейнів зі зручною мовою смарт-контрактів є [Sui]({lang}/sui/) і [Aptos]({lang}/apt/), обидва на мові Move. Головний суперник за розробників: [Ethereum]({lang}/eth/).
 
 ## Головні ризики
 

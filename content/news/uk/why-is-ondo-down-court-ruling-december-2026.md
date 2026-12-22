@@ -24,17 +24,17 @@ Ondo падає через суперечку за контроль над ко�
 
 ## Цифри зараз
 
-Ondo коштує {{price:ondo}} ({{chg1y:ondo}} за 12 місяців), біткоїн — {{price:btc}}. Рекордна ціна ONDO становила {{ath:ondo}} ({{athd:ondo}}), тож від максимуму токен дешевший приблизно в десять разів. Наскільки далеко інші монети від своїх вершин, видно на сторінці [від рекорду]({lang}/ath/).
+Ondo коштує {{price:ondo}} ({{chg1y:ondo}} за 12 місяців), біткоїн, {{price:btc}}. Рекордна ціна ONDO становила {{ath:ondo}} ({{athd:ondo}}), тож від максимуму токен дешевший приблизно в десять разів. Наскільки далеко інші монети від своїх вершин, видно на сторінці [від рекорду]({lang}/ath/).
 
 ## Що це означає, якщо купувати регулярно
 
-Хто останні 2 роки купував ONDO по $10 щодня, вклав {{dcainv:2}} і тепер має {{dca:ondo:2}} ({{dcaroi:ondo:2}}). У біткоїн за ті самі гроші — {{dca:btc:2}} ({{dcaroi:btc:2}}). Для токена однієї компанії суд, спадок і податки важать більше, ніж для біткоїна, якого не контролює жодна особа. Це історія, а не прогноз; порівняйте варіанти в [калькуляторі DCA]({lang}/compare/).
+Хто останні 2 роки купував ONDO по $10 щодня, вклав {{dcainv:2}} і тепер має {{dca:ondo:2}} ({{dcaroi:ondo:2}}). У біткоїн за ті самі гроші, {{dca:btc:2}} ({{dcaroi:btc:2}}). Для токена однієї компанії суд, спадок і податки важать більше, ніж для біткоїна, якого не контролює жодна особа. Це історія, а не прогноз; порівняйте варіанти в [калькуляторі DCA]({lang}/compare/).
 
 ## Джерела
 
-- [The Block — ONDO drops 14% as late founder's mother wins Delaware ruling](https://theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249)
-- [BeInCrypto — Who Runs Ondo? A Delaware Court Weighed In](https://beincrypto.com/ondo-founder-mother-wins-court-ruling/)
-- [AMBCrypto — ONDO crypto crashes 14%](https://ambcrypto.com/ondo-crypto-crashes-14-hits-an-all-time-low-why-recovery-remains-uncertain/)
-- [Coindoo — ONDO price and the estate](https://coindoo.com/ondo-price-new-low-estate-owes-400m/)
+- [The Block, ONDO drops 14% as late founder's mother wins Delaware ruling](https://theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249)
+- [BeInCrypto: Who Runs Ondo? A Delaware Court Weighed In](https://beincrypto.com/ondo-founder-mother-wins-court-ruling/)
+- [AMBCrypto, ONDO crypto crashes 14%](https://ambcrypto.com/ondo-crypto-crashes-14-hits-an-all-time-low-why-recovery-remains-uncertain/)
+- [Coindoo, ONDO price and the estate](https://coindoo.com/ondo-price-new-low-estate-owes-400m/)
 
 *Не інвестиційна порада.*

@@ -9,19 +9,19 @@ assets: btc, eth
 
 ## Що сталося
 
-- **Заборона.** Правило FCA (CRYPTO 6.6.1R) забороняє операторам виставляти ціни купівлі й продажу власними грошима на своєму майданчику. Причина — конфлікт інтересів: біржа першою бачить кожну заявку клієнта.
-- **Сторонні фірми — можна.** Акт Казначейства, підписаний 18 листопада (SI 2026/1219), дозволяє незалежним компаніям бути маркетмейкерами на цих платформах, зокрема для спотового біткоїна, без окремої дилерської ліцензії.
+- **Заборона.** Правило FCA (CRYPTO 6.6.1R) забороняє операторам виставляти ціни купівлі й продажу власними грошима на своєму майданчику. Причина, конфлікт інтересів: біржа першою бачить кожну заявку клієнта.
+- **Сторонні фірми: можна.** Акт Казначейства, підписаний 18 листопада (SI 2026/1219), дозволяє незалежним компаніям бути маркетмейкерами на цих платформах, зокрема для спотового біткоїна, без окремої дилерської ліцензії.
 - **Вузькі винятки.** Оператор може діяти як «matched principal» з додатковим дозволом і без права впливати на зведення заявок, а окрема афілійована компанія може торгувати на тих самих умовах доступу, що й усі. Біржі також мають ідентифікувати й відстежувати своїх маркетмейкерів і розкривати стимули, які їм платять.
 - **Терміни.** Чинні компанії мають подати заявку на авторизацію до 28 лютого 2027 року, щоб працювати в перехідний період.
 
 ## Що це означає для вас
 
-Для британських користувачів мета — чесніші ціни: майданчик, що веде книгу заявок, більше не зможе торгувати проти них. Великим біржам, можливо, доведеться виокремити торгові підрозділи. Біткоїн коштує {{price:btc}} ({{chg1y:btc}} за 12 місяців) — нижче за рекорд {{ath:btc}} ({{athd:btc}}). Порівняйте комісії й надійність регульованих платформ на [сторінці бірж]({lang}/exchanges/), а як спрацював би план «$10 на день»: {{dcainv:5}} за 5 років зараз коштують {{dca:btc:5}} ({{dcaroi:btc:5}}) — у [DCA-калькуляторі]({lang}/compare/).
+Для британських користувачів мета, чесніші ціни: майданчик, що веде книгу заявок, більше не зможе торгувати проти них. Великим біржам, можливо, доведеться виокремити торгові підрозділи. Біткоїн коштує {{price:btc}} ({{chg1y:btc}} за 12 місяців), нижче за рекорд {{ath:btc}} ({{athd:btc}}). Порівняйте комісії й надійність регульованих платформ на [сторінці бірж]({lang}/exchanges/), а як спрацював би план «$10 на день»: {{dcainv:5}} за 5 років зараз коштують {{dca:btc:5}} ({{dcaroi:btc:5}}), у [DCA-калькуляторі]({lang}/compare/).
 
 ## Джерела
 
-- [Cryptonews / Crypto Briefing — UK FCA bars crypto exchanges from acting as market makers on their own platforms](https://cryptonews.net/news/market/33793023/)
-- [KuCoin / CryptoSlate — UK to ban crypto exchanges from market making on their own platforms from 2027](https://www.kucoin.com/news/flash/uk-to-ban-crypto-exchanges-from-market-making-on-their-own-platforms-from-2027)
-- [KuCoin — UK Treasury exempts certain market-making activities from crypto rules (SI 2026/1219)](https://www.kucoin.com/news/flash/uk-treasury-exempts-certain-self-trading-and-market-making-activities-from-crypto-rules)
+- [Cryptonews / Crypto Briefing, UK FCA bars crypto exchanges from acting as market makers on their own platforms](https://cryptonews.net/news/market/33793023/)
+- [KuCoin / CryptoSlate, UK to ban crypto exchanges from market making on their own platforms from 2027](https://www.kucoin.com/news/flash/uk-to-ban-crypto-exchanges-from-market-making-on-their-own-platforms-from-2027)
+- [KuCoin, UK Treasury exempts certain market-making activities from crypto rules (SI 2026/1219)](https://www.kucoin.com/news/flash/uk-treasury-exempts-certain-self-trading-and-market-making-activities-from-crypto-rules)
 
 *Не є інвестиційною порадою.*

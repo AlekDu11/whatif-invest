@@ -5,7 +5,7 @@ date: 2026-11-22 14:30
 tags: bitcoin, markets
 assets: btc
 ---
-У суботу на кілька хвилин біткоїн «коштував» близько $17 000 на одному з ринків Kraken. Пара BTC/CAD впала до C$24 250, тоді як на тій самій біржі біткоїн торгувався біля $57 650 до долара США — різниця приблизно 71%. Kraken каже, що слідів зламу не знайшов і угоди не скасовуватиме.
+У суботу на кілька хвилин біткоїн «коштував» близько $17 000 на одному з ринків Kraken. Пара BTC/CAD впала до C$24 250, тоді як на тій самій біржі біткоїн торгувався біля $57 650 до долара США: різниця приблизно 71%. Kraken каже, що слідів зламу не знайшов і угоди не скасовуватиме.
 
 ## Що сталося
 
@@ -16,12 +16,12 @@ assets: btc
 
 ## Що це означає для вас
 
-Це був збій ліквідності на одному «тонкому» ринку, а не справжній обвал: на основних ринках біткоїн у п'ятницю опускався приблизно до $55 130 і відтоді відскочив. Зараз біткоїн коштує {{price:btc}} ({{chg1y:btc}} за 12 місяців) — значно нижче за рекорд {{ath:btc}} ({{athd:btc}}); дивіться [сторінку «від максимуму»]({lang}/ath/). Урок для звичайних покупців: стоп-лоси та ринкові заявки на маленькій торговій парі можуть виконатися за абсурдною ціною, коли ліквідність зникає. Лімітні заявки та найглибші пари (зазвичай до USD або USDT) безпечніші — порівняйте платформи на нашій [сторінці бірж]({lang}/exchanges/). Хто вкладав $10 на день у біткоїн п'ять років, інвестував {{dcainv:5}} і має {{dca:btc:5}} ({{dcaroi:btc:5}}) — це історія, а не прогноз ([калькулятор]({lang}/compare/)).
+Це був збій ліквідності на одному «тонкому» ринку, а не справжній обвал: на основних ринках біткоїн у п'ятницю опускався приблизно до $55 130 і відтоді відскочив. Зараз біткоїн коштує {{price:btc}} ({{chg1y:btc}} за 12 місяців), значно нижче за рекорд {{ath:btc}} ({{athd:btc}}); дивіться [сторінку «від максимуму»]({lang}/ath/). Урок для звичайних покупців: стоп-лоси та ринкові заявки на маленькій торговій парі можуть виконатися за абсурдною ціною, коли ліквідність зникає. Лімітні заявки та найглибші пари (зазвичай до USD або USDT) безпечніші: порівняйте платформи на нашій [сторінці бірж]({lang}/exchanges/). Хто вкладав $10 на день у біткоїн п'ять років, інвестував {{dcainv:5}} і має {{dca:btc:5}} ({{dcaroi:btc:5}}) це історія, а не прогноз ([калькулятор]({lang}/compare/)).
 
 ## Джерела
 
-- [Cointelegraph via TradingView — Bitcoin briefly drops to $17K on Kraken, exchange upholds trades](https://www.tradingview.com/news/cointelegraph:8169d7dc0094b:0-bitcoin-briefly-drops-to-17k-on-kraken-exchange-upholds-trades/)
-- [U.Today — Адам Бек пояснює, чому біткоїн упав до $17 000 на ринку Kraken у канадських доларах](https://u.today/adam-back-explains-why-bitcoin-btc-fell-to-17000-on-krakens-canadian-dollar-market)
-- [Coin-Turk — ціна BTC/CAD на Kraken упала до $16 900, біржа не скасовує угоди](https://en.coin-turk.com/krakens-btc-cad-price-drops-to-16900-after-heavy-selling-exchange-upholds-trades)
+- [Cointelegraph via TradingView, Bitcoin briefly drops to $17K on Kraken, exchange upholds trades](https://www.tradingview.com/news/cointelegraph:8169d7dc0094b:0-bitcoin-briefly-drops-to-17k-on-kraken-exchange-upholds-trades/)
+- [U.Today, Адам Бек пояснює, чому біткоїн упав до $17 000 на ринку Kraken у канадських доларах](https://u.today/adam-back-explains-why-bitcoin-btc-fell-to-17000-on-krakens-canadian-dollar-market)
+- [Coin-Turk, ціна BTC/CAD на Kraken упала до $16 900, біржа не скасовує угоди](https://en.coin-turk.com/krakens-btc-cad-price-drops-to-16900-after-heavy-selling-exchange-upholds-trades)
 
 *Не є інвестиційною порадою.*

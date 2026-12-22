@@ -11,16 +11,16 @@ assets: btc, eth
 
 - **Спершу реклама, потім чати.** За даними SEC, через рекламу в соцмережах людей заманювали в групові та приватні чати, які, ймовірно, вели з-за кордону. Там спершу роздавали «поради» щодо акцій, а згодом умовляли переказувати гроші на криптовалютні «біржі».
 - **Чотири пари, що змінювали одна одну.** З серпня 2024 по травень 2026 року схема працювала через чотири пари «інвестиційний радник + торгова платформа»: кожну пару кидали за кілька місяців і запускали нову.
-- **Назви.** Серед компаній — Advisor WeChat Capital, IdeaCrypto Exchange, RealSimple Crypto Exchange і Essential Crypto Exchange.
+- **Назви.** Серед компаній: Advisor WeChat Capital, IdeaCrypto Exchange, RealSimple Crypto Exchange і Essential Crypto Exchange.
 - **Чого вимагає SEC.** Безстрокової судової заборони, повернення грошей із відсотками і цивільних штрафів.
 
 ## Як захиститися
 
-Тривожні сигнали класичні: «інвестиційний клуб» незнайомців у месенджері, гарантований дохід і платформа, про яку ви ніколи не чули, — на ній великі прибутки «на папері», але вивести гроші важко. Купуйте лише на великих регульованих біржах — дивіться наше [порівняння бірж]({lang}/exchanges/) — і дотримуйтеся простого плану. Для довідки: біткоїн коштує {{price:btc}}, а $10 щодня протягом 5 років (усього {{dcainv:5}}) зараз коштували б {{dca:btc:5}} ({{dcaroi:btc:5}}).
+Тривожні сигнали класичні: «інвестиційний клуб» незнайомців у месенджері, гарантований дохід і платформа, про яку ви ніколи не чули, на ній великі прибутки «на папері», але вивести гроші важко. Купуйте лише на великих регульованих біржах, дивіться наше [порівняння бірж]({lang}/exchanges/), і дотримуйтеся простого плану. Для довідки: біткоїн коштує {{price:btc}}, а $10 щодня протягом 5 років (усього {{dcainv:5}}) зараз коштували б {{dca:btc:5}} ({{dcaroi:btc:5}}).
 
 ## Джерела
 
-- [TokenPost — SEC charges eight entities in alleged $37 million crypto fraud](https://tokenpost.com/news/regulation/61522)
-- [Stockhouse — SEC: eight entities used fake crypto asset trading platforms](https://stockhouse.com/news/press-releases/2026/11/19/sec-eight-entities-used-fake-crypto-asset-trading-platforms-to-steal-more-than)
+- [TokenPost, SEC charges eight entities in alleged $37 million crypto fraud](https://tokenpost.com/news/regulation/61522)
+- [Stockhouse, SEC: eight entities used fake crypto asset trading platforms](https://stockhouse.com/news/press-releases/2026/11/19/sec-eight-entities-used-fake-crypto-asset-trading-platforms-to-steal-more-than)
 
 *Не є інвестиційною порадою.*

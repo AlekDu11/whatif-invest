@@ -9,19 +9,19 @@ assets: nvda, amd, avgo, tao
 
 ## Що сталося
 
-- **Мінус $608 млрд на 2030 рік.** Тепер SemiAnalysis чекає $923 млрд витрат на AI-прискорювачі у 2030-му замість $1.531 трлн (-40%). Оцінка на 2028 рік впала на 28% до $758 млрд, на 2029-й — на 41% до $796 млрд; 2026-й лишається біля $392 млрд.
+- **Мінус $608 млрд на 2030 рік.** Тепер SemiAnalysis чекає $923 млрд витрат на AI-прискорювачі у 2030-му замість $1.531 трлн (-40%). Оцінка на 2028 рік впала на 28% до $758 млрд, на 2029-й: на 41% до $796 млрд; 2026-й лишається біля $392 млрд.
 - **Причини.** Повільніше зростання нової виручки у провідних AI-лабораторій у третьому кварталі, слабший апетит інвесторів фінансувати дата-центри та затримка близько 5.8 ГВт потужностей дата-центрів у США.
 - **Найбільше дістається Nvidia.** На неї припадає близько двох третин скорочення прогнозованих обсягів пластин, бо частку забирають AMD і власні чипи великих технокомпаній.
-- **Банки знижують цілі.** HSBC зменшив ціль для Nvidia з $365 до $170 і понизив рейтинг до Hold, UBS — з $300 до $240, Mizuho — з $250 до $220. Причини: зміна керівництва після відходу Дженсена Хуанга та жорсткіші експортні правила.
+- **Банки знижують цілі.** HSBC зменшив ціль для Nvidia з $365 до $170 і понизив рейтинг до Hold, UBS, з $300 до $240, Mizuho, з $250 до $220. Причини: зміна керівництва після відходу Дженсена Хуанга та жорсткіші експортні правила.
 
 ## Що це означає, якщо ви купуєте регулярно
 
-Nvidia коштує {{price:nvda}} після падіння на 4.1% у понеділок і приблизно на 24% за листопад. Хто вкладав $10 на день у Nvidia останні 5 років, інвестував {{dcainv:5}} і тепер має {{dca:nvda:5}} ({{dcaroi:nvda:5}}). Знижений прогноз — це не факт про майбутнє, але нагадування, що одна тема може сильно гойдатися в обидва боки; тому багато регулярних інвесторів розподіляють гроші через широкий індекс. AMD коштує {{price:amd}}, Broadcom — {{price:avgo}}, AI-токен Bittensor — {{price:tao}}. Стежте за сектором на [сторінці AI]({lang}/ai/) або перевірте свій мікс у [DCA-калькуляторі]({lang}/compare/).
+Nvidia коштує {{price:nvda}} після падіння на 4.1% у понеділок і приблизно на 24% за листопад. Хто вкладав $10 на день у Nvidia останні 5 років, інвестував {{dcainv:5}} і тепер має {{dca:nvda:5}} ({{dcaroi:nvda:5}}). Знижений прогноз це не факт про майбутнє, але нагадування, що одна тема може сильно гойдатися в обидва боки; тому багато регулярних інвесторів розподіляють гроші через широкий індекс. AMD коштує {{price:amd}}, Broadcom, {{price:avgo}}, AI-токен Bittensor, {{price:tao}}. Стежте за сектором на [сторінці AI]({lang}/ai/) або перевірте свій мікс у [DCA-калькуляторі]({lang}/compare/).
 
 ## Джерела
 
-- [Tiger Brokers — SemiAnalysis cuts AI compute forecasts](https://www.itiger.com/news/1126271736)
-- [TradingKey — Nvidia falls as major banks cut price targets](https://www.tradingkey.com/analysis/stocks/us-stocks/262306963-nvidia-drops-premarket-major-banks-cut-price-targets-jensen-huang-return-rumors-tradingkey)
-- [GuruFocus — Futures slip as Nvidia shares drop before earnings](https://www.gurufocus.com/news/9204475/stock-index-futures-slip-as-nvidia-nvda-shares-drop-amid-ceo-departure-and-earnings-anticipation)
+- [Tiger Brokers, SemiAnalysis cuts AI compute forecasts](https://www.itiger.com/news/1126271736)
+- [TradingKey, Nvidia falls as major banks cut price targets](https://www.tradingkey.com/analysis/stocks/us-stocks/262306963-nvidia-drops-premarket-major-banks-cut-price-targets-jensen-huang-return-rumors-tradingkey)
+- [GuruFocus, Futures slip as Nvidia shares drop before earnings](https://www.gurufocus.com/news/9204475/stock-index-futures-slip-as-nvidia-nvda-shares-drop-amid-ceo-departure-and-earnings-anticipation)
 
 *Не є інвестиційною порадою. Статті WhatIfStack готуються з допомогою AI-інструментів, зокрема Claude від Anthropic.*

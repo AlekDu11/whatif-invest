@@ -9,9 +9,9 @@ assets: nvda, spy, smh
 
 ## Що сталося
 
-- **П'ятниця, 20 листопада — падіння.** NVDA закрилася на $125,53, мінус $20,45, або 14,0%. Діапазон дня — від $124,50 до $143,73; власника змінили близько 633 млн акцій, приблизно вчетверо більше, ніж зазвичай.
+- **П'ятниця, 20 листопада: падіння.** NVDA закрилася на $125,53, мінус $20,45, або 14,0%. Діапазон дня: від $124,50 до $143,73; власника змінили близько 633 млн акцій, приблизно вчетверо більше, ніж зазвичай.
 - **Сьомий тиждень падіння поспіль.** Це найдовша серія збитків Nvidia з 2008 року, пише CNBC.
-- **Ринок пішов слідом.** Nasdaq упав на 5,3%, S&P 500 — на 3,7%; Dow і S&P 500 увійшли в зону корекції, повідомляє Fox Business.
+- **Ринок пішов слідом.** Nasdaq упав на 5,3%, S&P 500: на 3,7%; Dow і S&P 500 увійшли в зону корекції, повідомляє Fox Business.
 
 ## Чому впала ціна
 
@@ -19,7 +19,7 @@ Reuters написав, що розслідування SEC щодо Nvidia ст
 
 ## Цифри зараз
 
-Nvidia коштує {{price:nvda}}. Максимум за 52 тижні — $243,37 у жовтні, тож акція нижча за пік майже на 50%. Наскільки інші активи далекі від своїх вершин — на сторінці [від максимуму]({lang}/ath/).
+Nvidia коштує {{price:nvda}}. Максимум за 52 тижні: $243,37 у жовтні, тож акція нижча за пік майже на 50%. Наскільки інші активи далекі від своїх вершин: на сторінці [від максимуму]({lang}/ath/).
 
 ## Що це означає, якщо купувати регулярно
 
@@ -27,9 +27,9 @@ Nvidia коштує {{price:nvda}}. Максимум за 52 тижні — $243
 
 ## Джерела
 
-- [CNBC — Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008](https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html)
-- [Yahoo Finance — Nvidia rout extends as SEC probe reportedly examines its accounting](https://finance.yahoo.com/markets/article/nvidia-stock-extends-25-trillion-rout-as-sec-probe-reportedly-investigates-its-accounting-194945274.html)
-- [The Motley Fool — Here's why Nvidia stock crashed on Friday](https://www.fool.com/investing/2026/11/20/here-is-why-nvidia-stock-crashed-on-friday/)
-- [Fox Business — Dow and S&P 500 fall into correction territory](https://www.foxbusiness.com/markets/wall-street-suffers-historic-losses-dow-sp-500-plunge-correction-territory)
+- [CNBC, Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008](https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html)
+- [Yahoo Finance, Nvidia rout extends as SEC probe reportedly examines its accounting](https://finance.yahoo.com/markets/article/nvidia-stock-extends-25-trillion-rout-as-sec-probe-reportedly-investigates-its-accounting-194945274.html)
+- [The Motley Fool, Here's why Nvidia stock crashed on Friday](https://www.fool.com/investing/2026/11/20/here-is-why-nvidia-stock-crashed-on-friday/)
+- [Fox Business, Dow and S&P 500 fall into correction territory](https://www.foxbusiness.com/markets/wall-street-suffers-historic-losses-dow-sp-500-plunge-correction-territory)
 
 *Не є інвестиційною порадою.*

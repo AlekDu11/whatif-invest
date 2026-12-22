@@ -26,14 +26,14 @@ stat_label: опціонів на BTC спливає 25 грудня
 
 ## Що це означає, якщо купувати регулярно
 
-Експірація опціонів часто додає різких рухів у кілька днів до і після дати, але напрямок ніхто не знає наперед. Хто останні 5 років купував біткоїн по $10 щодня, вклав {{dcainv:5}} і має {{dca:btc:5}} ({{dcaroi:btc:5}}); для порівняння, S&P 500 ({{price:spy}}) за той самий час дав {{dcaroi:spy:5}}. Це історія, а не прогноз. Порівняти активи можна в [калькуляторі]({lang}/compare/). Про страхи навколо нової роботи OpenAI — [окрема новина]({lang}/news/openai-birch-swinnerton-dyer-proof-bitcoin-security-december-2026/).
+Експірація опціонів часто додає різких рухів у кілька днів до і після дати, але напрямок ніхто не знає наперед. Хто останні 5 років купував біткоїн по $10 щодня, вклав {{dcainv:5}} і має {{dca:btc:5}} ({{dcaroi:btc:5}}); для порівняння, S&P 500 ({{price:spy}}) за той самий час дав {{dcaroi:spy:5}}. Це історія, а не прогноз. Порівняти активи можна в [калькуляторі]({lang}/compare/). Про страхи навколо нової роботи OpenAI: [окрема новина]({lang}/news/openai-birch-swinnerton-dyer-proof-bitcoin-security-december-2026/).
 
 ## Джерела
 
-- [crypto.news — Bitcoin price slides amid renewed AI security fears](https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/)
-- [Bitcoinist — Bitcoin options expiry: $12.4 billion on Christmas](https://bitcoinist.com/bitcoin-options-expiry-christmas)
-- [Bitcoin.com News — Bitcoin faces a $12B Christmas options expiry](https://news.bitcoin.com/market-updates/bitcoin-faces-a-12b-christmas-options-expiry-as-traders-turn-defensive/)
-- [Bloomberg Law — Fed's Musalem says «a few» more rate hikes needed](https://news.bloomberglaw.com/banking-law/feds-musalem-says-a-few-more-rate-hikes-needed-1)
-- [The Crypto Times — Bitcoin price today, 21 December](https://www.cryptotimes.io/2026/12/21/bitcoin-price-today-btc-hovers-at-45k-amid-extreme-fear-mixed-etf-flows-and-elevated-india-premium/)
+- [crypto.news, Bitcoin price slides amid renewed AI security fears](https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/)
+- [Bitcoinist, Bitcoin options expiry: $12.4 billion on Christmas](https://bitcoinist.com/bitcoin-options-expiry-christmas)
+- [Bitcoin.com News, Bitcoin faces a $12B Christmas options expiry](https://news.bitcoin.com/market-updates/bitcoin-faces-a-12b-christmas-options-expiry-as-traders-turn-defensive/)
+- [Bloomberg Law, Fed's Musalem says «a few» more rate hikes needed](https://news.bloomberglaw.com/banking-law/feds-musalem-says-a-few-more-rate-hikes-needed-1)
+- [The Crypto Times, Bitcoin price today, 21 December](https://www.cryptotimes.io/2026/12/21/bitcoin-price-today-btc-hovers-at-45k-amid-extreme-fear-mixed-etf-flows-and-elevated-india-premium/)
 
 *Не інвестиційна порада.*

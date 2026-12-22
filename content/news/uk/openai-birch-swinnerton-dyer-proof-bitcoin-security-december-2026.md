@@ -18,7 +18,7 @@ stat_label: рукопис OpenAI про еліптичні криві
 
 ## Чому це не злам біткоїна
 
-Біткоїн використовує криву secp256k1 над скінченним полем. Захист ключа тримається на задачі дискретного логарифма: з публічного ключа неможливо швидко обчислити приватний. Рукопис OpenAI стосується кривих над раціональними числами і цю задачу не розв'язує — спільна тут лише назва об'єкта. Реальна довгострокова загроза інша: квантові комп'ютери, і розробники вже обговорюють захисні оновлення (наприклад, пропозицію Waystone), але дати активації немає. Ринок уже реагував на подібні страхи на початку грудня, [тоді BTC падав до $40 800]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
+Біткоїн використовує криву secp256k1 над скінченним полем. Захист ключа тримається на задачі дискретного логарифма: з публічного ключа неможливо швидко обчислити приватний. Рукопис OpenAI стосується кривих над раціональними числами і цю задачу не розв'язує: спільна тут лише назва об'єкта. Реальна довгострокова загроза інша: квантові комп'ютери, і розробники вже обговорюють захисні оновлення (наприклад, пропозицію Waystone), але дати активації немає. Ринок уже реагував на подібні страхи на початку грудня, [тоді BTC падав до $40 800]({lang}/news/why-is-bitcoin-crashing-today-quantum-december-2026/).
 
 Біткоїн зараз коштує {{price:btc}} ({{chg1y:btc}} за 12 місяців), рекорд {{ath:btc}} ({{athd:btc}}), див. [рекорди]({lang}/ath/). Ефір коштує {{price:eth}}.
 
@@ -26,13 +26,13 @@ stat_label: рукопис OpenAI про еліптичні криві
 
 Що роблять найбільші трейдери? Довгі та короткі позиції китів на BTC у реальному часі: [трекер китів Hyperliquid](/trading/hyperliquid/).
 
-Хто 5 років купував біткоїн по $10 щодня, вклав {{dcainv:5}} і має {{dca:btc:5}} ({{dcaroi:btc:5}}). Це історія, а не прогноз. Порівняти можна в [калькуляторі]({lang}/compare/). Про інші новини з AI — у розділі [AI та ринки]({lang}/ai/).
+Хто 5 років купував біткоїн по $10 щодня, вклав {{dcainv:5}} і має {{dca:btc:5}} ({{dcaroi:btc:5}}). Це історія, а не прогноз. Порівняти можна в [калькуляторі]({lang}/compare/). Про інші новини з AI: у розділі [AI та ринки]({lang}/ai/).
 
 ## Джерела
 
-- [Crypto Briefing — OpenAI posts claimed proof of Birch and Swinnerton-Dyer rank conjecture](https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer/)
-- [crypto.news — Bitcoin price slides amid renewed AI security fears](https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/)
-- [BigGo Finance — OpenAI's 896-page math paper triggers Bitcoin security alarm](https://finance.biggo.com/news/07d80eb0-5823-4fae-a9bc-24e6b50f3d59)
-- [The Crypto Times — Bitcoin price today, 21 December](https://www.cryptotimes.io/2026/12/21/bitcoin-price-today-btc-hovers-at-45k-amid-extreme-fear-mixed-etf-flows-and-elevated-india-premium/)
+- [Crypto Briefing, OpenAI posts claimed proof of Birch and Swinnerton-Dyer rank conjecture](https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer/)
+- [crypto.news, Bitcoin price slides amid renewed AI security fears](https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/)
+- [BigGo Finance, OpenAI's 896-page math paper triggers Bitcoin security alarm](https://finance.biggo.com/news/07d80eb0-5823-4fae-a9bc-24e6b50f3d59)
+- [The Crypto Times, Bitcoin price today, 21 December](https://www.cryptotimes.io/2026/12/21/bitcoin-price-today-btc-hovers-at-45k-amid-extreme-fear-mixed-etf-flows-and-elevated-india-premium/)
 
 *Не інвестиційна порада.*

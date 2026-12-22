@@ -52,7 +52,7 @@ MEW з'явився наприкінці березня 2024 року, у роз
 
 ## Джерела
 
-- [cat in a dogs world — офіційний сайт (mew.xyz)](https://mew.xyz)
-- [cat in a dogs world (MEW) — IQ.wiki](https://iq.wiki/wiki/cat-in-a-dogs-world-mew)
+- [cat in a dogs world, офіційний сайт (mew.xyz)](https://mew.xyz)
+- [cat in a dogs world (MEW), IQ.wiki](https://iq.wiki/wiki/cat-in-a-dogs-world-mew)
 - [What Is cat in a dogs world (MEW) Memecoin on Solana? (KuCoin Learn)](https://www.kucoin.com/learn/crypto/what-is-cat-in-a-dogs-world-mew-memecoin-on-solana)
 - [cat in a dogs world price and market cap (CoinGecko)](https://www.coingecko.com/en/coins/mew)

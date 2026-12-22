@@ -32,9 +32,9 @@ stat_label: ETH 21 грудня, рівень червневого мініму�
 
 ## Джерела
 
-- [The Crypto Times — Ethereum price drops below $1,500 after rally stalls near $1,590](https://www.cryptotimes.io/2026/12/21/ethereum-price-drops-below-1500-after-rally-stalls-near-1590/)
-- [CoinCentral — ETH slips to $1,500 after record 11-week ETF outflow streak ends](https://coincentral.com/ethereum-eth-price-slips-to-1500-after-record-11-week-etf-outflow-streak-ends/)
-- [CryptoTicker — Ethereum price slips below $1,500 ahead of options expiry](https://cryptoticker.io/en/ether-options-expiry-ethereum-price-below-1500/)
-- [TokenPost — Ether trades below $1,500 on OKX](https://www.tokenpost.com/news/investing/79294)
+- [The Crypto Times, Ethereum price drops below $1,500 after rally stalls near $1,590](https://www.cryptotimes.io/2026/12/21/ethereum-price-drops-below-1500-after-rally-stalls-near-1590/)
+- [CoinCentral, ETH slips to $1,500 after record 11-week ETF outflow streak ends](https://coincentral.com/ethereum-eth-price-slips-to-1500-after-record-11-week-etf-outflow-streak-ends/)
+- [CryptoTicker, Ethereum price slips below $1,500 ahead of options expiry](https://cryptoticker.io/en/ether-options-expiry-ethereum-price-below-1500/)
+- [TokenPost, Ether trades below $1,500 on OKX](https://www.tokenpost.com/news/investing/79294)
 
 *Не інвестиційна порада.*

@@ -5,13 +5,13 @@ date: 2026-11-23 18:50
 tags: movers, ai
 assets: iren, crwv, btc
 ---
-Акції IREN у понеділок, 23 листопада, злетіли приблизно на 29% — через одну торгову сесію після закриття на новому 52-тижневому мінімумі. Колишній біткоїн-майнер, що став хмарним ШІ-провайдером, зростав разом з усією групою компаній з оренди GPU після того, як Nvidia повернула Дженсена Хуанга на посаду CEO.
+Акції IREN у понеділок, 23 листопада, злетіли приблизно на 29%: через одну торгову сесію після закриття на новому 52-тижневому мінімумі. Колишній біткоїн-майнер, що став хмарним ШІ-провайдером, зростав разом з усією групою компаній з оренди GPU після того, як Nvidia повернула Дженсена Хуанга на посаду CEO.
 
 ## Що сталося
 
-- **П'ятниця, 20 листопада:** IREN упав майже на 18% до $11,82 на закритті, торкнувшись 52-тижневого мінімуму $11,75 — приблизно на 83% нижче від річного максимуму $70,71.
-- **Понеділок, близько 15:10 UTC:** акції торгувалися біля $15,30, приблизно +29%, обсяг — понад 45 млн акцій.
-- **Схожі компанії:** CoreWeave і Nebius — до +30%; майнери MARA і Hut 8 — понад +15%.
+- **П'ятниця, 20 листопада:** IREN упав майже на 18% до $11,82 на закритті, торкнувшись 52-тижневого мінімуму $11,75, приблизно на 83% нижче від річного максимуму $70,71.
+- **Понеділок, близько 15:10 UTC:** акції торгувалися біля $15,30, приблизно +29%, обсяг, понад 45 млн акцій.
+- **Схожі компанії:** CoreWeave і Nebius, до +30%; майнери MARA і Hut 8, понад +15%.
 
 ## Чому так
 
@@ -19,16 +19,16 @@ assets: iren, crwv, btc
 
 ## Цифри зараз
 
-IREN коштує {{price:iren}} ({{chg1y:iren}} за 12 місяців), рекорд — {{ath:iren}} ({{athd:iren}}); біткоїн — {{price:btc}}. Наскільки майнери та ШІ-акції далекі від піків — на [сторінці «від рекорду»]({lang}/ath/) і нашій [сторінці про ШІ]({lang}/ai/).
+IREN коштує {{price:iren}} ({{chg1y:iren}} за 12 місяців), рекорд, {{ath:iren}} ({{athd:iren}}); біткоїн, {{price:btc}}. Наскільки майнери та ШІ-акції далекі від піків: на [сторінці «від рекорду»]({lang}/ath/) і нашій [сторінці про ШІ]({lang}/ai/).
 
 ## Що це означає, якщо купуєш регулярно
 
-$10 на день в IREN протягом 3 років — це {{dcainv:3}} вкладень, які зараз коштують {{dca:iren:3}} ({{dcaroi:iren:3}}); той самий план у біткоїні — {{dca:btc:3}} ({{dcaroi:btc:3}}). Акція, що за дві сесії падає на 18% і росте на 29%, сильно розгойдує регулярний план — це історія, а не прогноз. Порівняйте активи в [калькуляторі DCA]({lang}/compare/).
+$10 на день в IREN протягом 3 років це {{dcainv:3}} вкладень, які зараз коштують {{dca:iren:3}} ({{dcaroi:iren:3}}); той самий план у біткоїні, {{dca:btc:3}} ({{dcaroi:btc:3}}). Акція, що за дві сесії падає на 18% і росте на 29%, сильно розгойдує регулярний план це історія, а не прогноз. Порівняйте активи в [калькуляторі DCA]({lang}/compare/).
 
 ## Джерела
 
-- [IBTimes — IREN soars 29% as neocloud shares rebound after Nvidia brings back Huang](https://www.ibtimes.com.au/iren-shares-surge-nvidia-ai-stock-rebound-1879237)
-- [Bitcoin.com News — Bitcoin miner and crypto stocks jump after Nvidia reinstates Huang](https://news.bitcoin.com/market-updates/bitcoin-miner-crypto-stocks-skyrocket-nvidia-reinstates-ceo-jensen-huang/)
-- [Yahoo Finance — Stock market today, November 23](https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-nvidia-reinstates-jensen-huang-141511975.html)
+- [IBTimes, IREN soars 29% as neocloud shares rebound after Nvidia brings back Huang](https://www.ibtimes.com.au/iren-shares-surge-nvidia-ai-stock-rebound-1879237)
+- [Bitcoin.com News, Bitcoin miner and crypto stocks jump after Nvidia reinstates Huang](https://news.bitcoin.com/market-updates/bitcoin-miner-crypto-stocks-skyrocket-nvidia-reinstates-ceo-jensen-huang/)
+- [Yahoo Finance, Stock market today, November 23](https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-nvidia-reinstates-jensen-huang-141511975.html)
 
 *Не є інвестиційною порадою.*

@@ -24,7 +24,7 @@ Vistra зараз коштує {{price:vst}} ({{chg1y:vst}} за 12 місяці
 
 ## Джерела
 
-- [StockTitan — Stock market today, December 21, 2026: Amazon signs a deal for power from a Vistra nuclear plant](https://www.stocktitan.net/articles/stock-market-today-live-december-21-2026)
-- [CEO Economy — S&P 500 climbs 0.66%, extends four-session winning streak](https://ceoeconomy.com/article/nyse-market-close-2026-12-21)
+- [StockTitan, Stock market today, December 21, 2026: Amazon signs a deal for power from a Vistra nuclear plant](https://www.stocktitan.net/articles/stock-market-today-live-december-21-2026)
+- [CEO Economy, S&P 500 climbs 0.66%, extends four-session winning streak](https://ceoeconomy.com/article/nyse-market-close-2026-12-21)
 
 *Не інвестиційна порада.*

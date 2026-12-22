@@ -5,7 +5,7 @@ date: 2026-12-18 15:14
 tags: movers, markets
 assets: kmx, spy
 ---
-Акції CarMax ростуть, бо найбільший у США продавець вживаних авто показав квартал набагато кращий, ніж чекав ринок: скоригований прибуток $0,76 на акцію проти прогнозу аналітиків $0,44, а продажі в тих самих магазинах зросли на 13,5%. У четвер, 17 грудня, KMX піднялися на 14–17% — це один із найбільших денних стрибків серед акцій США того дня.
+Акції CarMax ростуть, бо найбільший у США продавець вживаних авто показав квартал набагато кращий, ніж чекав ринок: скоригований прибуток $0,76 на акцію проти прогнозу аналітиків $0,44, а продажі в тих самих магазинах зросли на 13,5%. У четвер, 17 грудня, KMX піднялися на 14–17% це один із найбільших денних стрибків серед акцій США того дня.
 
 > **Головне**
 > - Виручка $6,68 млрд (+15% за рік) проти очікуваних $6,62 млрд.
@@ -16,26 +16,26 @@ assets: kmx, spy
 
 - **17 грудня, до відкриття біржі** CarMax опублікувала результати третього кварталу 2027 фінансового року. Уже на передторгах акції додавали близько 8%.
 - **Прибуток майже вдвічі вищий за прогноз.** Валовий прибуток зріс на 16%, до $683 млн, а програма скорочення витрат на $200 млн іде за планом.
-- **Гендиректор Кіт Барр** сказав на дзвінку з інвесторами, що покупці лишаються стійкими: більше купують люди із середніми і вищими доходами, трохи більше — і з нижчими.
+- **Гендиректор Кіт Барр** сказав на дзвінку з інвесторами, що покупці лишаються стійкими: більше купують люди із середніми і вищими доходами, трохи більше, і з нижчими.
 - **Аналітики підняли цільові ціни** після звіту; на момент публікації Benzinga акція торгувалася біля $57,87 (+17%).
 
 ## Чому ростуть акції CarMax?
 
-Ринок чекав слабкого кварталу: протягом 2026 року CarMax кілька разів розчаровувала інвесторів, а продажі падали. Тепер ріст продажів у двозначних відсотках показав, що стратегія з нижчими цінами працює. Мінус теж є: прибуток з однієї проданої машини впав на $74, до $2 161, — компанія свідомо жертвує маржею заради обсягів. Але керівництво пообіцяло, що за рік падіння маржі на машину буде меншим за $150, і підняло прогноз доходу від продажу розширених гарантій.
+Ринок чекав слабкого кварталу: протягом 2026 року CarMax кілька разів розчаровувала інвесторів, а продажі падали. Тепер ріст продажів у двозначних відсотках показав, що стратегія з нижчими цінами працює. Мінус теж є: прибуток з однієї проданої машини впав на $74, до $2 161, компанія свідомо жертвує маржею заради обсягів. Але керівництво пообіцяло, що за рік падіння маржі на машину буде меншим за $150, і підняло прогноз доходу від продажу розширених гарантій.
 
 ## Цифри зараз
 
-CarMax коштує {{price:kmx}}, {{chg1y:kmx}} за 12 місяців; рекорд — {{ath:kmx}} ({{athd:kmx}}), до нього {{fromath:kmx}}. Фонд на S&P 500 SPY — {{price:spy}}. Живий графік — на [сторінці CarMax]({lang}/kmx/), наскільки акції далекі від піків — на [сторінці «від рекорду»]({lang}/ath/).
+CarMax коштує {{price:kmx}}, {{chg1y:kmx}} за 12 місяців; рекорд, {{ath:kmx}} ({{athd:kmx}}), до нього {{fromath:kmx}}. Фонд на S&P 500 SPY, {{price:spy}}. Живий графік, на [сторінці CarMax]({lang}/kmx/), наскільки акції далекі від піків, на [сторінці «від рекорду»]({lang}/ath/).
 
 ## Що це означає, якщо купувати регулярно
 
-Хто вкладав $10 на день у CarMax останні 5 років, вклав {{dcainv:5}} і зараз має {{dca:kmx:5}} ({{dcaroi:kmx:5}}); такий самий план у SPY — {{dca:spy:5}} ({{dcaroi:spy:5}}). Це історія, а не прогноз: один вдалий квартал не скасовує попередніх падінь. Порівняйте варіанти в [DCA-калькуляторі]({lang}/compare/).
+Хто вкладав $10 на день у CarMax останні 5 років, вклав {{dcainv:5}} і зараз має {{dca:kmx:5}} ({{dcaroi:kmx:5}}); такий самий план у SPY, {{dca:spy:5}} ({{dcaroi:spy:5}}). Це історія, а не прогноз: один вдалий квартал не скасовує попередніх падінь. Порівняйте варіанти в [DCA-калькуляторі]({lang}/compare/).
 
 ## Джерела
 
-- [Yahoo Finance — CarMax Reports Third Quarter Fiscal 2027 Results](https://finance.yahoo.com/markets/stocks/articles/carmax-reports-third-quarter-fiscal-105000832.html)
-- [Benzinga — Why Is CarMax Stock Skyrocketing Thursday?](https://www.benzinga.com/markets/earnings/26/12/64258798/carmax-ceo-says-consumers-remain-resilient)
-- [Unusual Whales — CarMax jumps 8.1% premarket after fiscal third-quarter revenue rises](https://unusualwhales.com/news/carmax-stock-premarket-fiscal-third-quarter-results-2026-12-17)
-- [Benzinga — CarMax analysts boost their forecasts following better-than-expected Q3](https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64288200/carmax-analysts-boost-their-forecasts-following-better-than-expected-q3-results)
+- [Yahoo Finance, CarMax Reports Third Quarter Fiscal 2027 Results](https://finance.yahoo.com/markets/stocks/articles/carmax-reports-third-quarter-fiscal-105000832.html)
+- [Benzinga, Why Is CarMax Stock Skyrocketing Thursday?](https://www.benzinga.com/markets/earnings/26/12/64258798/carmax-ceo-says-consumers-remain-resilient)
+- [Unusual Whales, CarMax jumps 8.1% premarket after fiscal third-quarter revenue rises](https://unusualwhales.com/news/carmax-stock-premarket-fiscal-third-quarter-results-2026-12-17)
+- [Benzinga, CarMax analysts boost their forecasts following better-than-expected Q3](https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64288200/carmax-analysts-boost-their-forecasts-following-better-than-expected-q3-results)
 
 *Не є інвестиційною порадою.*

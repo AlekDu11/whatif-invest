@@ -7,25 +7,25 @@ assets: gme, ebay, spy
 stat: 600 млн
 stat_label: нових акцій може продати GameStop
 ---
-Акції GameStop падають, бо в четвер, 10 грудня, компанія подала документи на продаж до 600 млн нових акцій — це більше, ніж у неї є акцій зараз. Основну сесію GME закрили на $25,23 (−0,4%), а в позабіржовій та нічній торгівлі впали приблизно на 13%, до ~$22.
+Акції GameStop падають, бо в четвер, 10 грудня, компанія подала документи на продаж до 600 млн нових акцій це більше, ніж у неї є акцій зараз. Основну сесію GME закрили на $25,23 (−0,4%), а в позабіржовій та нічній торгівлі впали приблизно на 13%, до ~$22.
 
 > **Головне**
 > - Програма «at-the-market» дозволяє GameStop поступово продавати до 600 млн акцій класу A за ринковою ціною через банк Jefferies.
-> - Станом на 3 грудня в обігу було близько 505 млн акцій. Якщо продати всі 600 млн, їх стане ~1,1 млрд — і кожна стара акція володітиме лише ~46% від нинішньої частки компанії.
+> - Станом на 3 грудня в обігу було близько 505 млн акцій. Якщо продати всі 600 млн, їх стане ~1,1 млрд, і кожна стара акція володітиме лише ~46% від нинішньої частки компанії.
 > - Частина грошей може піти на можливе поглинання eBay, де GameStop уже має ~9,9%. Обов'язкової угоди немає.
 
 ## Чому акції GameStop падають сьогодні?
 
 - **Розмивання частки (документ подано після закриття в четвер).** Коли компанія випускає нові акції, кожна стара акція отримує меншу частку бізнесу. За ціною закриття четверга повний продаж дав би ~$15 млрд до комісій. GameStop не зобов'язана продавати все, і продаж не прив'язаний до угоди з eBay.
-- **План щодо eBay.** У травні 2026 року GameStop без запрошення запропонувала по $125 за акцію eBay грошима й акціями — рада директорів eBay відмовила. GameStop має ~43,4 млн акцій eBay і каже, що грошову частину угоди можна покрити власними коштами, цим продажем акцій або кредитом.
+- **План щодо eBay.** У травні 2026 року GameStop без запрошення запропонувала по $125 за акцію eBay грошима й акціями: рада директорів eBay відмовила. GameStop має ~43,4 млн акцій eBay і каже, що грошову частину угоди можна покрити власними коштами, цим продажем акцій або кредитом.
 - **Таке вже було.** Програма продажу акцій через Jefferies у 2024 році принесла ~$3,5 млрд за 140 млн акцій.
 - **Сам бізнес.** В останньому кварталі виторг упав приблизно на 9%, до $746 млн, а продажі колекційних товарів зросли на 47%. На кінець кварталу GameStop мала ~$5,2 млрд грошей і цінних паперів плюс акції eBay на ~$5,3 млрд.
 
-До падіння GME з початку року зросли приблизно на 22%; діапазон за 52 тижні — ~$17,79–28,30.
+До падіння GME з початку року зросли приблизно на 22%; діапазон за 52 тижні: ~$17,79–28,30.
 
 ## Цифри зараз
 
-GameStop коштує {{price:gme}}, {{chg1y:gme}} за 12 місяців; рекорд — {{ath:gme}} ({{athd:gme}}). eBay — {{price:ebay}}, фонд S&P 500 SPY — {{price:spy}}. Живий графік — на [сторінці GameStop]({lang}/gme/), а наскільки великі акції далеко від піків — на [сторінці «від рекорду»]({lang}/ath/).
+GameStop коштує {{price:gme}}, {{chg1y:gme}} за 12 місяців; рекорд, {{ath:gme}} ({{athd:gme}}). eBay, {{price:ebay}}, фонд S&P 500 SPY, {{price:spy}}. Живий графік, на [сторінці GameStop]({lang}/gme/), а наскільки великі акції далеко від піків, на [сторінці «від рекорду»]({lang}/ath/).
 
 ## Що це означає, якщо купувати регулярно
 
@@ -33,9 +33,9 @@ GameStop коштує {{price:gme}}, {{chg1y:gme}} за 12 місяців; ре�
 
 ## Джерела
 
-- [TipRanks — Why is GameStop stock falling over 13% in overnight trading?](https://www.tipranks.com/news/why-is-gamestop-stock-gme-falling-over-13-in-after-hours-trading)
-- [Benzinga — GameStop shares drop 12.8% in overnight trading](https://www.benzinga.com/markets/equities/26/12/64064469/gamestop-shares-plunge-overnight-trading-600-million-share-offering)
-- [TradingKey — GME drops 13% as GameStop plans to issue up to 600 million shares](https://www.tradingkey.com/analysis/stocks/us-stocks/262344954-gamestop-eyes-600m-share-ebay-buyout-gme-tumbles-tradingkey)
-- [Stock Titan — Stock market today, December 10, 2026](https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026)
+- [TipRanks, Why is GameStop stock falling over 13% in overnight trading?](https://www.tipranks.com/news/why-is-gamestop-stock-gme-falling-over-13-in-after-hours-trading)
+- [Benzinga, GameStop shares drop 12.8% in overnight trading](https://www.benzinga.com/markets/equities/26/12/64064469/gamestop-shares-plunge-overnight-trading-600-million-share-offering)
+- [TradingKey, GME drops 13% as GameStop plans to issue up to 600 million shares](https://www.tradingkey.com/analysis/stocks/us-stocks/262344954-gamestop-eyes-600m-share-ebay-buyout-gme-tumbles-tradingkey)
+- [Stock Titan, Stock market today, December 10, 2026](https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026)
 
 *Не є інвестиційною порадою.*

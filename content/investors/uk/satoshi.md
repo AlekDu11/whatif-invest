@@ -2,7 +2,7 @@
 title: Satoshi Nakamoto
 date: 2026-11-23
 ---
-**Satoshi Nakamoto** це невідома людина або група людей, яка створила [біткоїн]({lang}/btc/). Satoshi опублікував white paper біткоїна 31 жовтня 2008 року, добув перший блок 3 січня 2009-го і працював над програмою до 2010 року, а потім зник. Дослідження найперших блоків свідчать, що Satoshi добув близько 1,1 мільйона BTC — і ці монети ніколи не переміщувалися.
+**Satoshi Nakamoto** це невідома людина або група людей, яка створила [біткоїн]({lang}/btc/). Satoshi опублікував white paper біткоїна 31 жовтня 2008 року, добув перший блок 3 січня 2009-го і працював над програмою до 2010 року, а потім зник. Дослідження найперших блоків свідчать, що Satoshi добув близько 1,1 мільйона BTC, і ці монети ніколи не переміщувалися.
 
 > **Головне**
 > - Близько 1,1 мільйона BTC це оцінка на основі аналізу блокчейну, а не підтверджена цифра.
@@ -26,5 +26,5 @@ Satoshi вільно писав англійською, спілкувався �
 
 ## Джерела
 
-- [Bitcoin: A Peer-to-Peer Electronic Cash System — Satoshi Nakamoto (bitcoin.org)](https://bitcoin.org/bitcoin.pdf)
+- [Bitcoin: A Peer-to-Peer Electronic Cash System, Satoshi Nakamoto (bitcoin.org)](https://bitcoin.org/bitcoin.pdf)
 - [The well-deserved fortune of Satoshi Nakamoto (Sergio Lerner, 2013)](https://bitslog.com/2013/04/17/the-well-deserved-fortune-of-satoshi-nakamoto/)

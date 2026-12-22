@@ -52,7 +52,7 @@ PUNDIX роками торгується значно нижче за рекор
 
 ## Джерела
 
-- [Summary of Function X — Pundi X Chain merger community call (Function X, 25 липня 2024)](https://medium.com/functionx/summary-of-function-x-pundi-x-chain-merger-community-call-25-jul-2024-e1be75bf4c06)
+- [Summary of Function X, Pundi X Chain merger community call (Function X, 25 липня 2024)](https://medium.com/functionx/summary-of-function-x-pundi-x-chain-merger-community-call-25-jul-2024-e1be75bf4c06)
 - [NPXS migrates to PUNDIX, reduces supply (Investing.com, березень 2021)](https://www.investing.com/news/cryptocurrency-news/npxs-migrates-to-pundix-reduces-supply-to-10001-2451543)
 - [Pundi AI rebrands FX to PUNDIAI with token supply reduction (The Defiant, лютий 2025)](https://thedefiant.io/news/press-releases/pundi-ai-rebrands-fx-to-pundiai-with-token-supply-reduction)
 - [Pundi X price, market cap and all-time high (CoinGecko)](https://www.coingecko.com/en/coins/pundi-x-2)

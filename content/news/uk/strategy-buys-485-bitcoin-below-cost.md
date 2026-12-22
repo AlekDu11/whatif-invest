@@ -12,20 +12,20 @@ Strategy, найбільший корпоративний власник біт�
 - **Невелика покупка.** З 9 по 15 листопада Strategy купила 485 BTC у середньому по $68 887. Тепер у неї 850 849 BTC із середньою ціною купівлі $75 452 за монету.
 - **На викуп пішло більше, ніж на біткоїн.** Компанія витратила $228,1 млн на викуп своїх привілейованих акцій STRC, переважно за рахунок продажу звичайних акцій MSTR на $244,7 млн.
 - **Крипто-акції просіли.** MSTR торгувалася біля $102,50, Coinbase і MARA втратили близько 7%. MSCI виключить Strategy зі своїх індексів після закриття 30 листопада, тож індексні фонди мусять продавати.
-- **Інші теж купують.** Strive додала 251 BTC (приблизно $17,5 млн), а Bitmine купила 7 653 ETH і тепер володіє близько 4,97% усього ефіру — майже досягла цілі в 5%.
+- **Інші теж купують.** Strive додала 251 BTC (приблизно $17,5 млн), а Bitmine купила 7 653 ETH і тепер володіє близько 4,97% усього ефіру: майже досягла цілі в 5%.
 
 ## Цифри зараз
 
-Біткоїн коштує {{price:btc}} — приблизно на 49% нижче за історичний максимум $126 080 (6 жовтня 2025 року). За такої ціни монети Strategy коштують менше, ніж вона за них заплатила: паперовий збиток — близько $9,6 млрд. Ефір — {{price:eth}}, приблизно на 63% нижче рекорду серпня 2025 року. Наскільки кожна монета далека від піку, дивіться на [сторінці «від ATH»]({lang}/ath/).
+Біткоїн коштує {{price:btc}}, приблизно на 49% нижче за історичний максимум $126 080 (6 жовтня 2025 року). За такої ціни монети Strategy коштують менше, ніж вона за них заплатила: паперовий збиток, близько $9,6 млрд. Ефір, {{price:eth}}, приблизно на 63% нижче рекорду серпня 2025 року. Наскільки кожна монета далека від піку, дивіться на [сторінці «від ATH»]({lang}/ath/).
 
 ## Що це означає, якщо ви купуєте регулярно
 
-По суті, Strategy — гігантський DCA-покупець, але фінансує покупки новими акціями та боргом, а це посилює кожне коливання. Звичайний план «$10 на день у біткоїн» за 5 років — це {{dcainv:5}} вкладень, які зараз коштують {{dca:btc:5}} ({{dcaroi:btc:5}}), без плеча і без ризику вилетіти з індексу. Порівняйте біткоїн, ефір і акції в [DCA-калькуляторі]({lang}/compare/).
+По суті, Strategy: гігантський DCA-покупець, але фінансує покупки новими акціями та боргом, а це посилює кожне коливання. Звичайний план «$10 на день у біткоїн» за 5 років це {{dcainv:5}} вкладень, які зараз коштують {{dca:btc:5}} ({{dcaroi:btc:5}}), без плеча і без ризику вилетіти з індексу. Порівняйте біткоїн, ефір і акції в [DCA-калькуляторі]({lang}/compare/).
 
 ## Джерела
 
-- [The Block — Strategy buys another 485 BTC as bitcoin tumbles](https://www.theblock.co/news/business/2026-11-16-this-dip-could-use-a-little-orange-michael-saylor-strategy-bitcoin-tumbles-440886)
-- [CoinDesk — Live updates: bitcoin posts sixth weekly loss](https://www.coindesk.com/tech/2026/11/16/live-news-bitcoin-posts-sixth-weekly-loss-as-tech-stocks-and-metals-slide)
-- [24/7 Wall St. — Strategy sinks 8%; Coinbase and MARA fall 7%](https://247wallst.com/investing/2026/11/16/strategy-sinks-8-as-bitcoin-selloff-deepens-coinbase-and-mara-fall-7/)
+- [The Block, Strategy buys another 485 BTC as bitcoin tumbles](https://www.theblock.co/news/business/2026-11-16-this-dip-could-use-a-little-orange-michael-saylor-strategy-bitcoin-tumbles-440886)
+- [CoinDesk, Live updates: bitcoin posts sixth weekly loss](https://www.coindesk.com/tech/2026/11/16/live-news-bitcoin-posts-sixth-weekly-loss-as-tech-stocks-and-metals-slide)
+- [24/7 Wall St. Strategy sinks 8%; Coinbase and MARA fall 7%](https://247wallst.com/investing/2026/11/16/strategy-sinks-8-as-bitcoin-selloff-deepens-coinbase-and-mara-fall-7/)
 
 *Не є інвестиційною порадою. Статті WhatIfStack готуються з допомогою AI-інструментів, зокрема Claude від Anthropic.*

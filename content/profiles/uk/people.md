@@ -14,7 +14,7 @@ kind: analysis
 
 ## Як це працює
 
-PEOPLE — звичайний токен стандарту ERC-20 у мережі Ethereum. Під час збору коштів на платформі Juicebox кожен, хто надсилав ETH, автоматично отримував PEOPLE пропорційно внеску. Задумка була така: власники токена голосуватимуть, де виставляти Конституцію і як нею розпоряджатися. Після програшу людям запропонували повернути PEOPLE і забрати свій ETH назад. Частина донаторів так і зробила, а решта токенів лишилася в обігу та потрапила на біржі.
+PEOPLE: звичайний токен стандарту ERC-20 у мережі Ethereum. Під час збору коштів на платформі Juicebox кожен, хто надсилав ETH, автоматично отримував PEOPLE пропорційно внеску. Задумка була така: власники токена голосуватимуть, де виставляти Конституцію і як нею розпоряджатися. Після програшу людям запропонували повернути PEOPLE і забрати свій ETH назад. Частина донаторів так і зробила, а решта токенів лишилася в обігу та потрапила на біржі.
 
 ## Навіщо потрібен токен
 
@@ -53,5 +53,5 @@ PEOPLE — звичайний токен стандарту ERC-20 у мереж
 ## Джерела
 
 - [What is ConstitutionDAO (OKX Learn)](https://www.okx.com/learn/what-is-constitutiondao)
-- [ConstitutionDAO (PEOPLE) — IQ.wiki](https://iq.wiki/en/wiki/constitutiondao-people)
+- [ConstitutionDAO (PEOPLE), IQ.wiki](https://iq.wiki/en/wiki/constitutiondao-people)
 - [ConstitutionDAO price, market cap and all-time high (CoinGecko)](https://www.coingecko.com/en/coins/constitutiondao)
