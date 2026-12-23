@@ -2480,3 +2480,7 @@ blockquote a[href^="https://www.inzhur.reit/r/"]::after{content:"→"}
 /* offer cards on phones: text never runs past the card edge (owner 2026-12-23) */
 .xoffer a.xi>span{display:block;min-width:0;overflow:hidden}.xoffer a.xi small{white-space:normal;overflow-wrap:anywhere}
 @media(max-width:640px){.xoffer{padding:14px!important;gap:10px!important}.xoffer a.xi{padding:10px 10px!important;gap:8px!important}.xoffer a.xi .bav,.xoffer a.xi img{width:26px!important;height:26px!important;flex:0 0 26px}.xoffer a.xi span{font-size:14px!important}.xoffer a.xi small{font-size:12px!important;line-height:1.25}}
+
+/* live numbers inside text: tabular digits so a tick never changes their width; sources box: no green focus ring offset (owner 2026-12-23) */
+p [data-p],p [data-c],p [data-dc],li [data-p],li [data-c],td [data-p],td [data-c]{font-variant-numeric:tabular-nums}
+details.srcs summary{outline:none;border-radius:10px}details.srcs summary:focus-visible{box-shadow:0 0 0 2px var(--accent) inset}

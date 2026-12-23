@@ -2680,7 +2680,9 @@ document.querySelectorAll('.obcnt[data-until]').forEach(el=>{ const t=new Date(e
   const lock=()=>document.querySelectorAll('p [data-p],p [data-c],p [data-dc],.ahead2 [data-p],.ahead2 [data-c],.ahead2 [data-dc],li [data-p],li [data-c],td [data-p],td [data-c]').forEach(e=>{
     const w=e.getBoundingClientRect().width; if(!w) return;
     if(getComputedStyle(e).display==='inline') e.style.display='inline-block';
-    const m=parseFloat(e.style.minWidth)||0; if(w>m) e.style.minWidth=Math.ceil(w)+'px' });
+    // owner 2026-12-23 («криво, дірки після цифр»): the reserved width follows the CURRENT number (was: the widest ever seen, so a long
+    // first value or a placeholder left a gap). Re-measure from scratch; digits are tabular, so ticks of the same length never move text.
+    e.style.minWidth=''; const w2=e.getBoundingClientRect().width; if(w2) e.style.minWidth=Math.ceil(w2)+'px' });
   addEventListener('load', ()=>{ lock(); setTimeout(lock, 4000) });
   document.addEventListener('wi:tick', ()=>{ if(lock.t) return; lock.t=setTimeout(()=>{ lock.t=0; lock() }, 1500) });   // throttle (ticks stream every second)
 })();
