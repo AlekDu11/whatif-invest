@@ -1,7 +1,7 @@
 // Accounts: sign in by e-mail link or Telegram, then sync the visitor's portfolios/watchlists/bonds between devices.
 // Called through /api/forms?k=login|verify|tg|me|data|logout (one function: Hobby allows 12).
 // Storage: Upstash Redis (same env as the forms). No passwords are stored anywhere.
-//   au:tok:<token>  → e-mail, 20 min (one-time login link)
+//   (2026-12-23) sessions + e-mail links are HMAC-signed tokens (no database); au:tok/au:ses only for old links/sessions
 //   au:ses:<sid>    → uid, 180 days (session; the browser keeps sid in localStorage wi_sid)
 //   au:user:<uid>   → {name, em|tg, at}
 //   au:data:<uid>   → {v: timestamp, d: {wi_pfs, wi_wls, wi_bonds, wi_pfccy}} (max 300 KB)
@@ -59,17 +59,30 @@ async function redis(cmds) {
 const rnd = n => crypto.randomBytes(n).toString('base64url');
 const sha = s => crypto.createHash('sha256').update(s).digest('hex').slice(0, 32);
 
+// 2026-12-23 (owner: «вхід без бази»): sessions and e-mail links are SIGNED TOKENS, checked with HMAC, no database read or write.
+// Sign-in keeps working when the Upstash free limit is reached; the database is only needed for syncing portfolios (k=data).
+const SECRET = process.env.AUTH_SECRET || process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN || process.env.BREVO_KEY || '';
+const b64 = o => Buffer.from(JSON.stringify(o)).toString('base64url');
+const mac = s => crypto.createHmac('sha256', SECRET).update(s).digest('base64url').slice(0, 32);
+const signTok = o => { const p = b64(o); return p + '.' + mac(p); };
+function readTok(t, kind) {
+  t = String(t || ''); if (!SECRET || t.length > 600 || !/^[A-Za-z0-9_-]+\.[A-Za-z0-9_-]{32}$/.test(t)) return null;
+  const [p, m] = t.split('.'); const want = mac(p);
+  if (m.length !== want.length || !crypto.timingSafeEqual(Buffer.from(m), Buffer.from(want))) return null;
+  let o = null; try { o = JSON.parse(Buffer.from(p, 'base64url').toString()) } catch (e) { return null }
+  return o && o.k === kind && o.x > Date.now() / 1000 ? o : null;
+}
 async function session(uid, prof) {
-  const sid = rnd(32);
-  const [ok] = await redis([['SET', 'au:ses:' + sid, uid, 'EX', String(SES_TTL)], ['HSETNX', 'au:users', uid, JSON.stringify({ ...prof, at: new Date().toISOString() })], ['INCR', 'au:logins']]);
-  if (ok !== 'OK') throw new Error('no-db');   // 2026-12-23: a failed write used to return a session that did not exist → instant logout
+  if (!SECRET) throw new Error('no-db');
+  const sid = signTok({ k: 's', u: uid, n: String(prof.name || '').slice(0, 40), x: Math.floor(Date.now() / 1000) + SES_TTL, r: rnd(6) });
+  redis([['HSETNX', 'au:users', uid, JSON.stringify({ ...prof, at: new Date().toISOString() })], ['INCR', 'au:logins']]).catch(() => {});   // stats only, best effort
   return { sid, uid, name: prof.name || '' };
 }
 async function whoami(req) {
   const sid = String((req.headers || {})['x-sid'] || '');
-  if (!/^[A-Za-z0-9_-]{30,60}$/.test(sid)) return null;
-  const [uid] = await redis([['GET', 'au:ses:' + sid]]);
-  return uid ? { sid, uid } : null;
+  const o = readTok(sid, 's'); if (o) return { sid, uid: o.u, name: o.n };
+  if (!/^[A-Za-z0-9_-]{30,60}$/.test(sid)) return null;   // sessions made before 2026-12-23 still live in the database
+  try { const [uid] = await redis([['GET', 'au:ses:' + sid]]); return uid ? { sid, uid } : null } catch (e) { return null }
 }
 
 module.exports = async (req, res) => {
@@ -84,10 +97,10 @@ module.exports = async (req, res) => {
       const em = String(b.em || '').trim().toLowerCase().slice(0, 120), l = LANGS.has(b.l) ? b.l : 'en';
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em) || b.hp) return send(400, { e: 'email' });
       if (!process.env.BREVO_KEY) return send(503, { e: 'mail-off' });
-      const [ni, ne] = await redis([['INCR', `au:rl:${hour}:${ip}`], ['INCR', `au:rl:${hour}:${sha(em)}`], ['EXPIRE', `au:rl:${hour}:${ip}`, 3700], ['EXPIRE', `au:rl:${hour}:${sha(em)}`, 3700]]);
-      if (ni > 8 || ne > 3) return send(429, { e: 'limit' });
-      const tok = rnd(24);
-      await redis([['SET', 'au:tok:' + tok, em, 'EX', 1200]]);
+      try { const [ni, ne] = await redis([['INCR', `au:rl:${hour}:${ip}`], ['INCR', `au:rl:${hour}:${sha(em)}`], ['EXPIRE', `au:rl:${hour}:${ip}`, 3700], ['EXPIRE', `au:rl:${hour}:${sha(em)}`, 3700]]);
+        if (ni > 8 || ne > 3) return send(429, { e: 'limit' }) } catch (e) {}   // rate limit is best effort (Brevo itself caps 300 e-mails/day)
+      if (!SECRET) return send(503, { e: 'server' });
+      const tok = signTok({ k: 'm', e: em, x: Math.floor(Date.now() / 1000) + 1200 });
       const pre = l === 'uk' ? '' : '/' + l;
       const link = `https://whatifstack.com${pre}/me/?login=${tok}`;
       const m = MAIL[l] || MAIL.en;
@@ -97,9 +110,9 @@ module.exports = async (req, res) => {
       return r.ok ? send(200, { ok: 1 }) : send(502, { e: 'mail' });
     }
     if (k === 'verify') {                      // 2. link opened → session
-      const tok = String(b.t || '');
-      if (!/^[A-Za-z0-9_-]{20,40}$/.test(tok)) return send(400, { e: 'token' });
-      const [em] = await redis([['GETDEL', 'au:tok:' + tok]]);
+      const tok = String(b.t || ''), o = readTok(tok, 'm');
+      let em = o && o.e;
+      if (!em && /^[A-Za-z0-9_-]{20,40}$/.test(tok)) { try { [em] = await redis([['GETDEL', 'au:tok:' + tok]]) } catch (e) {} }   // links sent before 2026-12-23
       if (!em) return send(410, { e: 'expired' });
       return send(200, await session('e:' + sha(em), { em, name: em.split('@')[0] }));
     }
@@ -136,13 +149,13 @@ module.exports = async (req, res) => {
     }
     const me = await whoami(req);
     if (!me) return send(401, { e: 'session' });
-    if (k === 'me') { const [u] = await redis([['HGET', 'au:users', me.uid]]); return send(200, { uid: me.uid, ...(u ? JSON.parse(u) : {}) }); }
-    if (k === 'logout') { await redis([['DEL', 'au:ses:' + me.sid]]); return send(200, { ok: 1 }); }
+    if (k === 'me') { let u = null; try { [u] = await redis([['HGET', 'au:users', me.uid]]) } catch (e) {} return send(200, { uid: me.uid, name: me.name, ...(u ? JSON.parse(u) : {}) }); }
+    if (k === 'logout') { if (!me.sid.includes('.')) await redis([['DEL', 'au:ses:' + me.sid]]).catch(() => {}); return send(200, { ok: 1 }); }   // signed sessions end in the browser
     if (k === 'data') {
       if (req.method === 'POST') {
         const body = JSON.stringify({ v: Date.now(), d: b.d || {} });
         if (body.length > 300000) return send(413, { e: 'size' });
-        await redis([['SET', 'au:data:' + me.uid, body]]);
+        const [ok] = await redis([['SET', 'au:data:' + me.uid, body]]); if (ok !== 'OK') return send(503, { e: 'server' });
         return send(200, { v: JSON.parse(body).v });
       }
       const [raw] = await redis([['GET', 'au:data:' + me.uid]]);
