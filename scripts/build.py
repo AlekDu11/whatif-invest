@@ -891,7 +891,8 @@ def footer_cols(lang):
         ico = ''.join(f'<a class="fsi" href="{u}" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="{_G[l][0]}"/>{_G[l][1]}</svg>{esc(l)}</a>'
                       if l in _G else f'<a class="fsi" href="{u}" target="_blank" rel="me noopener">{esc(l)}</a>' for l, u in SOCIAL)
         mails = ''.join(f'<a class="fml" href="mailto:{e}">{e}</a>' for e in (CONTACT_EMAIL, PARTNER_EMAIL) if e)
-        soc = f'<details open class="fsoc"><summary><b>{esc(f[2])}</b></summary><div><div class="fsig">{ico}</div>{mails}</div></details>'
+        cdl = f'<a class="fcdir" href="{url(lang, "ai/connect")}">✓ {esc(CDIR.get(lang, CDIR["en"])["f"])}</a>'   # owner 2026-12-24: listed in the Claude directory
+        soc = f'<details open class="fsoc"><summary><b>{esc(f[2])}</b></summary><div><div class="fsig">{ico}</div>{mails}{cdl}</div></details>'
     return ('<div class="fcols">' + soc + ''.join(f'<details open><summary><b>{esc(t)}</b></summary><div>' + ''.join(f'<a href="{h}"{" rel=\"me noopener\" target=\"_blank\"" if h.startswith("https://") and "whatifstack.com" not in h else ""}>{esc(l)}</a>' for h, l in items) + '</div></details>' for t, items in cols) + '</div>')
 
 
@@ -5992,7 +5993,7 @@ CONN = {
                d='Підключіть WhatIfStack до свого ШІ-помічника: Claude чи ChatGPT відповідатимуть на питання про ринки нашими живими цифрами — ціни, «що було б, якби», порівняння, аналізи, ОВДП і депозити. Безкоштовно, без реєстрації.',
                url='Адреса конектора', copy='Копіювати', copied='Скопійовано',
                claude='Як додати в Claude', claude_s=['Відкрийте Claude → «Налаштування» → «Конектори».', 'Натисніть «Додати власний конектор» (Add custom connector).', 'Назва — WhatIfStack, адреса — ця, що вище. Збережіть.', 'У новому чаті увімкніть WhatIfStack у меню інструментів і питайте.'],
-               claude_n='Власні конектори доступні на платних планах Claude. Коли WhatIfStack з’явиться в каталозі конекторів, його можна буде додати в один клік.',
+               claude_n='Найпростіше підключити з каталогу Claude кнопкою вище. Вручну власні конектори додаються на платних планах Claude.',
                gpt='Як додати в ChatGPT', gpt_s=['Відкрийте chatgpt.com → «Плагіни» (або «Налаштування» → «Застосунки» → «Додаткові» → увімкніть режим розробника).', 'Натисніть «+» → «Додати власний MCP-сервер» (Add custom MCP server).', 'Назва — WhatIfStack, адреса — ця, що вище, без авторизації.', 'У чаті оберіть WhatIfStack в інструментах або напишіть @WhatIfStack.'],
                gpt_n='Власні MCP-сервери в ChatGPT доступні на платних планах; назви пунктів меню можуть трохи відрізнятися.',
                can='Що вміє WhatIfStack у чаті', tools=['Ціна зараз: криптовалюти, акції 49 ринків, ETF, золото', '«Що було б, якби»: разова сума або щомісяця з будь-якої дати', 'Порівняння двох активів за роки', 'Наші аналізи компаній і монет простою мовою', 'Настрій ринку: індекс страху і жадібності', 'Україна: ОВДП, найкращі депозити, податки з інвестицій'],
@@ -6003,7 +6004,7 @@ CONN = {
                d='Connect WhatIfStack to your AI assistant: Claude or ChatGPT will answer market questions with our live numbers — prices, «what if», comparisons, analyses. Free, no sign-up.',
                url='Connector URL', copy='Copy', copied='Copied',
                claude='Add it to Claude', claude_s=['Open Claude → Settings → Connectors.', 'Click «Add custom connector».', 'Name: WhatIfStack, URL: the one above. Save.', 'In a new chat turn WhatIfStack on in the tools menu and ask away.'],
-               claude_n='Custom connectors are available on paid Claude plans. Once WhatIfStack is in the Connectors Directory you will be able to add it in one click.',
+               claude_n='The easiest way is the Claude directory button above. Adding a custom connector by hand works on paid Claude plans.',
                gpt='Add it to ChatGPT', gpt_s=['Open chatgpt.com → Plugins (or Settings → Apps → Advanced → turn on developer mode).', 'Click «+» → «Add custom MCP server».', 'Name: WhatIfStack, URL: the one above, no authentication.', 'In a chat pick WhatIfStack in the tools or type @WhatIfStack.'],
                gpt_n='Custom MCP servers in ChatGPT need a paid plan; menu names may differ slightly.',
                can='What WhatIfStack can do in your chat', tools=['Price now: crypto, stocks from 49 markets, ETFs, gold', '«What if»: a one-time amount or every month from any date', 'Compare two assets over the years', 'Our plain-language analyses of companies and coins', 'Market mood: the Fear & Greed index', 'Ukraine: OVDP bonds, best deposits, investment taxes'],
@@ -6014,7 +6015,7 @@ CONN = {
                d='Подключите WhatIfStack к своему ИИ-помощнику: Claude или ChatGPT будут отвечать на вопросы о рынках нашими живыми цифрами — цены, «что было бы, если», сравнения, анализы. Бесплатно, без регистрации.',
                url='Адрес коннектора', copy='Копировать', copied='Скопировано',
                claude='Как добавить в Claude', claude_s=['Откройте Claude → «Настройки» → «Коннекторы».', 'Нажмите «Добавить свой коннектор» (Add custom connector).', 'Название — WhatIfStack, адрес — тот, что выше. Сохраните.', 'В новом чате включите WhatIfStack в меню инструментов и спрашивайте.'],
-               claude_n='Свои коннекторы доступны на платных планах Claude. Когда WhatIfStack появится в каталоге коннекторов, его можно будет добавить в один клик.',
+               claude_n='Проще всего подключить из каталога Claude кнопкой выше. Вручную свои коннекторы добавляются на платных планах Claude.',
                gpt='Как добавить в ChatGPT', gpt_s=['Откройте chatgpt.com → «Плагины» (или «Настройки» → «Приложения» → «Дополнительно» → включите режим разработчика).', 'Нажмите «+» → «Добавить свой MCP-сервер» (Add custom MCP server).', 'Название — WhatIfStack, адрес — тот, что выше, без авторизации.', 'В чате выберите WhatIfStack в инструментах или напишите @WhatIfStack.'],
                gpt_n='Свои MCP-серверы в ChatGPT доступны на платных планах; названия пунктов меню могут немного отличаться.',
                can='Что умеет WhatIfStack в чате', tools=['Цена сейчас: криптовалюты, акции 49 рынков, ETF, золото', '«Что было бы, если»: разовая сумма или каждый месяц с любой даты', 'Сравнение двух активов за годы', 'Наши анализы компаний и монет простым языком', 'Настроение рынка: индекс страха и жадности', 'Украина: ОВДП, лучшие депозиты, налоги с инвестиций'],
@@ -6024,13 +6025,22 @@ CONN = {
 }
 
 
+CLAUDE_DIR = 'https://claude.ai/directory/connectors/whatifstack'   # published 2026-12-24
+CDIR = {'uk': dict(b='Є в каталозі конекторів Claude', d='WhatIfStack пройшов перевірку і опублікований у каталозі Claude. Підключається в один клік, без адреси і налаштувань.', go='Підключити з каталогу Claude', alt='Або додайте вручну:', f='WhatIfStack у каталозі Claude'),
+        'ru': dict(b='Есть в каталоге коннекторов Claude', d='WhatIfStack прошёл проверку и опубликован в каталоге Claude. Подключается в один клик, без адреса и настроек.', go='Подключить из каталога Claude', alt='Или добавьте вручную:', f='WhatIfStack в каталоге Claude'),
+        'en': dict(b='Listed in the Claude connectors directory', d='WhatIfStack passed review and is published in the Claude directory. Connect it in one click, no URL or setup needed.', go='Connect from the Claude directory', alt='Or add it by hand:', f='WhatIfStack in the Claude directory')}
+
 def connect_page(lang, ver):
     t = CONN[lang]
+    cd = CDIR.get(lang, CDIR['en'])
     from urllib.parse import quote as _q
     steps = lambda xs: '<ol class="cnsteps">' + ''.join(f'<li>{esc(x)}</li>' for x in xs) + '</ol>'
     qs = ''.join(f'<div class="card cnq"><p>{esc(q)}</p><div class="cnqb"><a class="btn ghost sm" href="https://claude.ai/new?q={_q(q)}" target="_blank" rel="noopener">{esc(t["open_c"])} ↗</a>'
                  f'<a class="btn ghost sm" href="https://chatgpt.com/?q={_q(q)}" target="_blank" rel="noopener">{esc(t["open_g"])} ↗</a></div></div>' for q in t['qs'])
     body = (f'<h1>{esc(t["h1"])}</h1><p class="lead">{esc(t["d"])}</p>'
+            f'<div class="card cndir"><div><span class="cnbadge">✓ {esc(cd["b"])}</span><p>{esc(cd["d"])}</p></div>'
+            f'<a class="btn" href="{CLAUDE_DIR}" target="_blank" rel="noopener">{esc(cd["go"])} ↗</a></div>'
+            f'<p class="muted cnalt">{esc(cd["alt"])}</p>'
             f'<div class="card cnurl"><div class="muted">{esc(t["url"])}</div><div class="cnrow"><code id="cnu">{MCP_URL}</code>'
             f'<button class="btn sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(\'{MCP_URL}\').then(()=>{{this.textContent=\'{esc(t["copied"])}\'}})">{esc(t["copy"])}</button></div></div>'
             f'<div class="cngrid"><section class="card"><h2>{esc(t["claude"])}</h2>{steps(t["claude_s"])}<p class="muted">{esc(t["claude_n"])}</p></section>'
