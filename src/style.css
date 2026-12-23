@@ -2477,3 +2477,6 @@ blockquote a[href^="https://www.inzhur.reit/r/"]::after{content:"→"}
 /* in the 760 px article column: title row, offers in a row, full-width button (owner 2026-12-23) */
 .art .xoffer{grid-template-columns:repeat(3,minmax(0,1fr))!important}.art .xoffer .xt,.art .xoffer button,.art .xoffer>.btn{grid-column:1/-1}.art .xoffer button,.art .xoffer>.btn{width:100%;justify-content:center}
 @media(max-width:640px){.art .xoffer{grid-template-columns:1fr 1fr!important}}
+/* offer cards on phones: text never runs past the card edge (owner 2026-12-23) */
+.xoffer a.xi>span{display:block;min-width:0;overflow:hidden}.xoffer a.xi small{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:640px){.xoffer{padding:14px!important;gap:10px!important}.xoffer a.xi{padding:10px 10px!important;gap:8px!important}.xoffer a.xi .bav,.xoffer a.xi img{width:26px!important;height:26px!important;flex:0 0 26px}.xoffer a.xi span{font-size:14px!important}.xoffer a.xi small{font-size:12px!important;line-height:1.25}}
