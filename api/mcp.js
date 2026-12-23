@@ -6,11 +6,11 @@ const G = require('./_guard');
 
 const SITE = 'https://whatifstack.com';
 const RAW = 'https://raw.githubusercontent.com/AlekDu11/whatif-invest/main';
-const VERSION = '1.0.0';
+const VERSION = '1.1.0';
 const PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 const LANGS = ['uk', 'en', 'ru', 'es', 'zh', 'de', 'pl', 'pt', 'tr', 'ja', 'fr', 'it', 'nl', 'ko', 'hi', 'id', 'vi', 'th', 'ar', 'fil'];
 const NOTE = 'Data: WhatIfStack (whatifstack.com). Past results do not guarantee future results. Not investment advice.';
-const UA = { 'User-Agent': 'Mozilla/5.0 (WhatIfStack MCP)', Accept: 'application/json' };
+const UA = { 'User-Agent': 'Mozilla/5.0 (WhatIfStack MCP)', Accept: 'application/json' };  // all fetches go to whatifstack.com or our own GitHub repo
 
 // ---------- data (cached in the function instance) ----------
 const C = new Map();
@@ -51,40 +51,39 @@ async function find(q, n = 5) {
 }
 async function resolve(q) { const r = await find(q, 1); return r[0] || null; }
 
-// live price: Binance public market data for coins, Yahoo chart for stocks / ETFs / metals; fallback = price at our last build
-async function yahoo(sym) {
-  for (const h of ['query1', 'query2']) {
-    try {
-      const y = await fetch(`https://${h}.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=1d&interval=1m&includePrePost=true`, { headers: UA });
-      if (!y.ok) continue;
-      const m = ((((await y.json()).chart || {}).result || [])[0] || {}).meta || {};
-      let p = m.regularMarketPrice; const pc = m.chartPreviousClose || m.previousClose;
-      if (p == null) continue;
-      if (m.currency === 'USX') p /= 100;
-      return { p, ch: pc ? p / (m.currency === 'USX' ? pc / 100 : pc) - 1 : null, cur: m.currency === 'USX' ? 'USD' : (m.currency || 'USD'), live: true };
-    } catch (e) { /* next host */ }
-  }
-  return null;
+// live price, first-party only (owner 2026-12-23, Claude directory rule «calls our own APIs»): the connector reads WhatIfStack's
+// own endpoints, never an exchange or Yahoo directly. Stocks / ETFs / metals: /api/quote?s= (our quote API, CDN 30 s);
+// coins: /api/quote?gl=1 (our top-1000 market table, CDN 5 min); fallback = the price of our last build (index.js).
+async function quoteStock(sym) {
+  const d = await getJson(`${SITE}/api/quote/?s=${encodeURIComponent(sym)}`);
+  const q = d && d[sym];
+  return q && q.p != null ? { p: q.p, ch: q.c, cur: 'USD', live: true } : null;
 }
-async function binance(t) {
-  for (const h of ['https://data-api.binance.vision', 'https://api.binance.com']) {
-    try {
-      const r = await fetch(`${h}/api/v3/ticker/24hr?symbol=${encodeURIComponent(t)}USDT`, { headers: UA });
-      if (!r.ok) continue;
-      const d = await r.json();
-      if (d && d.lastPrice) return { p: +d.lastPrice, ch: +d.priceChangePercent / 100, cur: 'USD', live: true };
-    } catch (e) { /* next host */ }
-  }
-  return null;
+const coinTable = () => cached('gl', 5 * 60e3, async () => {
+  const d = await getJson(`${SITE}/api/quote/?gl=1`);
+  const by = {};
+  for (const r of (d && d.c) || []) { const t = r[0]; if (!by[t] || (r[5] || 0) > (by[t][5] || 0)) by[t] = r; }
+  return by;
+});
+async function quoteCoin(t) {
+  const by = await coinTable(); const r = by && by[t];
+  return r ? { p: r[2], ch: r[3], cur: 'USD', live: true } : null;
 }
 async function live(a) {
   return cached('px:' + a.i, 60e3, async () => {
     let q = null;
-    if (a.c === 'crypto' && a.t) q = await binance(String(a.t).toUpperCase());
-    if (!q && a.y) q = await yahoo(a.y);
+    try { if (a.c === 'crypto' && a.t) q = await quoteCoin(String(a.t).toUpperCase()); } catch (e) { /* fallback */ }
+    try { if (!q && a.y) q = await quoteStock(a.y); } catch (e) { /* fallback */ }
     return q || { p: a.pr, ch: a.ch, cur: 'USD', live: false };
   });
 }
+// market mood: our own Fear & Greed history (data/fng.json, refreshed daily by fng.yml)
+const FNG_L = v => v < 25 ? 'Extreme Fear' : v < 45 ? 'Fear' : v <= 55 ? 'Neutral' : v <= 75 ? 'Greed' : 'Extreme Greed';
+const fngNow = () => cached('fng', 30 * 60e3, async () => {
+  const d = await getJson(RAW + '/data/fng.json');
+  const v = d && d.v && d.v[d.v.length - 1];
+  return v == null ? null : { value: v, value_classification: FNG_L(v), updated: d.updated };
+});
 
 // ---------- helpers ----------
 const link = (lang, path) => `${SITE}${lang === 'uk' ? '' : '/' + lang}/${path ? path + '/' : ''}`;
@@ -108,19 +107,19 @@ const TOOLS = [
   {
     name: 'find_asset',
     title: 'Find an asset',
-    description: 'Search the WhatIfStack catalogue (≈1,000 cryptocurrencies, ≈2,400 stocks from 49 markets, ETFs, gold, silver, commodities) by name or ticker. Returns ids to use with the other tools.',
+    description: 'Search the WhatIfStack catalogue (≈1,000 cryptocurrencies, ≈2,400 stocks from 49 markets, ETFs, gold, silver, commodities) by name or ticker. Returns matching assets with their WhatIfStack id, type, history start and page link.',
     inputSchema: { type: 'object', properties: { query: { type: 'string', description: 'Name or ticker, e.g. "bitcoin", "NVDA", "gold", "Сбербанк"' }, limit: { type: 'integer', minimum: 1, maximum: 10, default: 5 } }, required: ['query'] },
     async run({ query, limit }) {
       const r = await find(query, Math.min(+limit || 5, 10));
       if (!r.length) return notFound(query);
       const rows = r.map(a => ({ id: a.i, name: nameOf(a), ticker: a.t, type: a.c, history_since: a.s, url: link('en', a.i) }));
-      return ok(rows.map(x => `• ${x.name} (${x.ticker}) — id: ${x.id}, ${x.type}, monthly history since ${x.history_since} — ${x.url}`).join('\n'), { results: rows });
+      return ok(rows.map(x => `• ${x.name} (${x.ticker}): id ${x.id}, ${x.type}, monthly history since ${x.history_since}, ${x.url}`).join('\n'), { results: rows });
     },
   },
   {
     name: 'get_price',
     title: 'Price and key numbers',
-    description: 'Current price of a cryptocurrency, stock, ETF or metal with the 24-hour change, market cap, rank, record high and distance from it, plus 1-year change — and a link to the full live chart on WhatIfStack.',
+    description: 'Current price of a cryptocurrency, stock, ETF or metal with the 24-hour change, market cap, rank, record high and distance from it, plus 1-year change, and a link to the full live chart on WhatIfStack.',
     inputSchema: { type: 'object', properties: { asset: { type: 'string', description: 'Asset id, name or ticker' }, lang: { type: 'string', description: 'Language of the page link (uk, en, ru, es, zh, de, pl, pt, tr, ja…). Default en.' } }, required: ['asset'] },
     async run({ asset, lang }) {
       const a = await resolve(asset); if (!a) return notFound(asset);
@@ -130,7 +129,7 @@ const TOOLS = [
       const data = { id: a.i, name: nameOf(a), ticker: a.t, type: a.c, price_usd: q.p, change_24h: q.ch, live: q.live, market_cap_usd: mcap || null, rank: rank || null, record_high_usd: ath || null, from_record: ath ? q.p / ath - 1 : null, change_1y: y1, url: link(L, a.i) };
       const t = [`${data.name} (${a.t}): $${money(q.p)} (${pct(q.ch)} in 24 h${q.live ? '' : ', last close'})`,
         mcap ? `Market cap: $${big(mcap)}${rank ? ` (#${rank})` : ''}` : null,
-        ath ? `Record high: $${money(ath)} — now ${pct(q.p / ath - 1)} from it` : null,
+        ath ? `Record high: $${money(ath)}, now ${pct(q.p / ath - 1)} from it` : null,
         y1 != null ? `1-year change: ${pct(y1)}` : null,
         `Live chart, calculator and analysis: ${data.url}`].filter(Boolean).join('\n');
       return ok(t, data);
@@ -204,7 +203,7 @@ const TOOLS = [
         body = body.split(/\n##\s+(Джерела|Sources|Источники|Fuentes|来源|资料来源)/)[0].trim();
         if (body.length > 6000) body = body.slice(0, 6000).replace(/\s+\S*$/, '') + ' …';
         const url = link(l, a.i);
-        return ok(`${title || nameOf(a)} — WhatIfStack analysis (${l})\n\n${body}\n\nFull analysis with live numbers: ${url}`, { id: a.i, lang: l, title: title || null, url });
+        return ok(`${title || nameOf(a)}: WhatIfStack analysis (${l})\n\n${body}\n\nFull analysis with live numbers: ${url}`, { id: a.i, lang: l, title: title || null, url });
       }
       return err(`We have no written analysis for ${nameOf(a)} yet. Price and chart: ${link(L, a.i)}`);
     },
@@ -216,7 +215,7 @@ const TOOLS = [
     inputSchema: { type: 'object', properties: { lang: { type: 'string' } } },
     async run({ lang }) {
       const L = pickLang(lang);
-      const fng = await cached('fng', 15 * 60e3, async () => ((await getJson('https://api.alternative.me/fng/?limit=1')).data || [])[0]);
+      const fng = await fngNow();
       const ix = await index(), rows = [];
       for (const id of ['btc', 'eth', 'spy', 'qqq', 'gold']) {
         const a = ix && ix.by[id]; if (!a) continue;
@@ -231,7 +230,7 @@ const TOOLS = [
   {
     name: 'ukraine_savings',
     title: 'Ukraine: OVDP, deposits and investment taxes',
-    description: 'For people in Ukraine: current yields of hryvnia and dollar government bonds (OVDP), the best bank deposit rates, the NBU rate and inflation, and how crypto and stock profits are taxed — from WhatIfStack Ukrainian pages.',
+    description: 'For people in Ukraine: current yields of hryvnia and dollar government bonds (OVDP), the best bank deposit rates, the NBU rate and inflation, and how crypto and stock profits are taxed, from WhatIfStack Ukrainian pages.',
     inputSchema: { type: 'object', properties: { topic: { type: 'string', enum: ['overview', 'deposits', 'ovdp', 'taxes'], default: 'overview' }, lang: { type: 'string', description: 'uk (default), ru or en' } } },
     async run({ topic, lang }) {
       const L = ['uk', 'ru', 'en'].includes(lang) ? lang : 'uk', T = topic || 'overview';

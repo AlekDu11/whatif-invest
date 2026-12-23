@@ -3,6 +3,19 @@
 Server: `https://whatifstack.com/mcp/` · transport: Streamable HTTP (stateless, JSON) · authentication: none · all tools read-only.
 Code: `api/mcp.js`. Human page: `/ai/connect/` (uk, en, ru). Privacy: https://whatifstack.com/en/privacy/ (section «AI assistant connector»).
 
+## Data sources (for the reviewers' «first-party APIs» question)
+
+Since v1.1.0 (2026-12-23) the server calls only WhatIfStack's own endpoints and files: `/assets/index.js`, `/assets/mkt.json`,
+`/assets/p/<id>.json`, our quote API `/api/quote/?s=` (stocks, ETFs, metals) and `/api/quote/?gl=1` (coins), and data files in our
+own GitHub repo (analyses, deposits, taxes, Fear & Greed history). No exchange, Yahoo or other third-party API is called by the
+connector. The site itself compiles market prices from public exchange market data, like any price site.
+
+**Additional notes (paste into the form):** WhatIfStack is our own free markets site (whatifstack.com, 20 languages). The connector
+only calls our own site endpoints and data files: our asset catalogue, monthly price history, quote API, written analyses and
+Ukrainian savings data. Market prices on our site are compiled from public exchange market data, as on any price site; the
+calculations, comparisons, analyses and Ukrainian data are ours. Read-only, no sign-in, no user data stored, no sponsored content.
+The server URL is https://whatifstack.com/mcp/ (the address without the trailing slash redirects to it).
+
 ## Listing text
 
 - **Name:** WhatIfStack
