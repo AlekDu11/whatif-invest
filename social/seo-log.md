@@ -307,6 +307,17 @@ Rule (owner 2026-11-25): each URL is requested ONCE — never request a URL that
 | 2026-12-22 | https://whatifstack.com/hon/ | not indexed (URL unknown to Google) | requested («Indexing requested») |
 | 2026-12-22 | https://whatifstack.com/duk/ | not indexed (URL unknown to Google) | requested («Indexing requested») |
 | 2026-12-22 | https://whatifstack.com/csx/ | not indexed (URL unknown to Google) | requested («Indexing requested») |
+| 2026-12-23 | https://whatifstack.com/news/why-is-bitcoin-up-today-short-squeeze-december-2026/ | not on Google | Indexing requested |
+| 2026-12-23 | https://whatifstack.com/news/why-is-zcash-up-anthropic-claude-notes-december-2026/ | not on Google | Indexing requested |
+| 2026-12-23 | https://whatifstack.com/blog/market-wrap-2026-12-22/ | not on Google | Indexing requested |
+| 2026-12-23 | https://whatifstack.com/td/ | not on Google (unknown to Google) | REJECTED: live test «Excluded by noindex» (Google drip, held page for Googlebot) |
+| 2026-12-23 | https://whatifstack.com/etn/ | not on Google | Indexing requested |
+| 2026-12-23 | https://whatifstack.com/mdt/ | not on Google | Indexing requested |
+| 2026-12-23 | https://whatifstack.com/cmi/ | not on Google | Indexing requested |
+| 2026-12-23 | https://whatifstack.com/dpz/ | not on Google | Indexing requested |
+| 2026-12-23 | https://whatifstack.com/crh/ | not on Google | Indexing requested |
+| 2026-12-23 | https://whatifstack.com/dxcm/ | not on Google | Indexing requested |
+| 2026-12-23 | https://whatifstack.com/coti/ | not on Google | Indexing requested |
 
 Note 2026-12-10 (indexing task): «Квота превышена» on the first request (https://whatifstack.com/en/blog/how-to-buy-bitcoin-in-the-united-states/ — inspected: not indexed, URL unknown to Google). NOT requested, so not added to the table — retry it next run, then: /en/blog/how-to-buy-bitcoin-in-the-uk/, /es/blog/how-to-buy-bitcoin-in-the-united-states/, /en|id|ja/blog/largest-indonesian-companies/, /en/blog/rea-group-qbe-asx-shares/, /en|zh/blog/xiaomi-stock-why-falling/, /ja/blog/megabank-kabu-10-doru-5-nen/, /en/news/fed-raises-rates-december-2026-more-hikes-2027/ (all 200, indexable on 2026-12-10).
 Note 2026-12-11 (indexing task): 10 requests, no quota error (all 10 checked live 200 + indexable first). Still to request next run: /id/blog/largest-indonesian-companies/, /ja/blog/largest-indonesian-companies/, /ja/blog/megabank-kabu-10-doru-5-nen/, /ru/blog/crypto-exchange-sign-up-bonuses/.
@@ -326,3 +337,5 @@ Note 2026-12-21 (indexing task): 10 URLs requested (2 uk news + market wraps 19.
 Note 2026-12-22 (indexing task): 10 URLs requested (4 uk news of 21–22.12 + market wrap 21.12 + 5 uk analyses written 22.12: shop, kkr, hon, duk, csx — all checked 200, no googlebot noindex, title with «аналіз»), no quota error. Same flow as 20–21.12 (fresh Overview → top search field → Enter → Request indexing, ~30 s). Bing: sitemap-bing.xml still 404 (not deployed) → not submitted; weekly Bing snapshot not due (last 2026-12-21). Still to request next run (200 + indexable on 2026-12-22 where checked): /noc/, /etn/, /mdt/, /mco/, /msi/, /hwm/, /mrsh/, /rcl/, /tgt/, /nio/, /rivn/, /cmi/, /dpz/, /crh/, /dxcm/, /ong/, /kta/, /iost/, /coti/, /fil-crypto/, /osmo/, /knc/, then /bby/, /lsk/, /xvg/, /snt/, /sign/, /usual/, /nock/, /irys/, /bnt/, /mask/, /dep/.
 
 Note 2026-12-23 (owner session): sitemap-bing.xml is live since the 22.12 deploy and was SUBMITTED in Bing Webmaster Tools at ~00:20Z (status Processing). Indexing task: do not submit again; check its «URLs discovered» in the weekly Bing snapshot.
+
+Note 2026-12-23 (indexing task): 10 URLs requested (2 uk news of 23.12 + market wrap 22.12 + 7 uk analyses of 22.12: etn, mdt, cmi, dpz, crh, dxcm, coti), no quota error. IMPORTANT: the Google drip serves <meta name="robots" content="noindex, follow"> only to a Googlebot user agent (a normal browser/curl sees no noindex), so check candidates with `curl -A "...Googlebot/2.1..."` first; /td/ was rejected by the live test for that reason. Held for Google today (Googlebot UA noindex): td, snap, yum, kdp, etr and the other analyses of 23.12, plus noc, mco, msi, hwm, mrsh, rcl, tgt, nio, rivn, ong, kta, iost, osmo, knc. Open for Google and still to request: /fil-crypto/; then re-check the held list as the drip opens 60/day. Bing: sitemap-bing.xml already submitted by the owner 23.12; weekly Bing snapshot not due (last 2026-12-21). GSC 28-day window: 826 impressions (the 16–23.11 test days dropped out).
