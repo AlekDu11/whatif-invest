@@ -6108,7 +6108,8 @@ def acct_nudge_cfg(lang):
     a = ACC2[lang]
     return dict(h=a['nh'], d=a['nd'], b=a['nb'], save=a['save'], u=url(lang, 'me') + '#acct', login=a['login'], cab=a['cab'], d1=a['d1'],
                 out=ACC[lang]['out'], err=ACC[lang]['err'], wl=PF2[lang]['wl'], wlu=url(lang, 'watchlist'), me=url(lang, 'me'),
-                g=GOOGLE_CLIENT_ID, loc=TR[lang]['loc']) if GOOGLE_CLIENT_ID or AUTH_EMAIL else None
+                g=GOOGLE_CLIENT_ID, loc=TR[lang]['loc'],
+                mail=dict(ph=ACC[lang]['em'], send=ACC[lang]['send'], sent=ACC[lang]['sent'], orw=ACC[lang]['or'], l=lang) if AUTH_EMAIL else None) if GOOGLE_CLIENT_ID or AUTH_EMAIL else None
 
 
 def acct_block(lang):

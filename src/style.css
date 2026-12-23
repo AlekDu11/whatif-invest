@@ -2468,3 +2468,6 @@ blockquote a[href^="https://www.inzhur.reit/r/"]::after{content:"→"}
 @media(max-width:600px){blockquote :is(a[href^="https://t.me/Aleks1Du"],a[href^="https://t.me/+R_D_QTsSgjw2NWUy"]){display:flex;justify-content:center;padding:14px 18px;font-size:17px}}
 /* article tables on phones: no forced 520px width, so 2–3 column tables fit the screen without a hidden side scroll (2026-12-23) */
 @media(max-width:640px){.art .artbody table.mdt{min-width:0;width:100%}.art .artbody table.mdt td:last-child,.art .artbody table.mdt th:last-child{white-space:nowrap}}
+
+/* header sign-in popup: e-mail form under the Google button (owner 2026-12-23) */
+.acpop .acpor{text-align:center;font-size:13px;margin:10px 0 6px}.acpop .acpmail{display:flex;flex-direction:column;gap:8px}.acpop .acpmail input[type=email]{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1px solid var(--line,#2a3632);background:var(--bg2,transparent);color:inherit;font:inherit}.acpop .acpmail .btn{width:100%;justify-content:center}.acpop .acpok{margin:8px 0 0;font-size:13.5px}

@@ -1962,7 +1962,15 @@ if(innerWidth<640) $$('.fcols details').forEach(d=>d.open=false);
       pop.innerHTML=`<b>👤 ${esc(n)}</b><a href="${esc(N.me)}">💼 ${esc(N.cab)}</a><a href="${esc(N.wlu)}">★ ${esc(N.wl)}</a><button type="button" class="btn ghost sm" id="acpout">${esc(N.out)}</button>`;
       document.body.appendChild(pop);
       $('#acpout').onclick=()=>{ const A=window.WIACC; (A?A.api('logout',{body:{}}):Promise.resolve()).catch(()=>{}).finally(()=>{ ['wi_sid','wi_user','wi_syncv'].forEach(k=>{ try{ localStorage.removeItem(k) }catch(e){} }); location.reload() }) } }
-    else{ pop.innerHTML=`<b>${esc(N.login)}</b><p class="muted">${esc(N.d1)}</p><div id="gpop"></div><p class="acperr bad" hidden></p>`; document.body.appendChild(pop);
+    else{ const M=N.mail;   // owner 2026-12-23: e-mail sign-in right in the header popup too, not only on /me/
+      pop.innerHTML=`<b>${esc(N.login)}</b><p class="muted">${esc(N.d1)}</p><div id="gpop"></div>`
+        +(M?`<div class="acpor muted">${esc(M.orw)}</div><form class="acpmail"><input name="em" type="email" required autocomplete="email" placeholder="${esc(M.ph)}"><input name="hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true"><button class="btn sm" type="submit">${esc(M.send)}</button></form><p class="acpok good" hidden></p>`:'')
+        +`<p class="acperr bad" hidden></p>`; document.body.appendChild(pop);
+      const mf=pop.querySelector('.acpmail');
+      if(mf) mf.onsubmit=e=>{ e.preventDefault(); const A=window.WIACC, er=pop.querySelector('.acperr'), ok=pop.querySelector('.acpok'), b=mf.querySelector('button'); if(!A) return;
+        er.hidden=true; b.disabled=true;
+        A.api('login',{body:{em:mf.em.value,l:M.l,hp:mf.hp.value}}).then(()=>{ ok.hidden=false; ok.textContent=M.sent; mf.hidden=true })
+          .catch(()=>{ er.hidden=false; er.textContent=N.err }).finally(()=>{ b.disabled=false }) };
       const go=()=>{ try{ google.accounts.id.initialize({client_id:N.g, callback:res=>{ const A=window.WIACC; if(!A) return;
           A.api('google',{body:{c:res.credential}}).then(async j=>{ A.set('wi_sid',j.sid); A.set('wi_user',JSON.stringify({name:j.name})); A.set('wi_syncv',null); A.set('wi_dirty','1'); await A.pull(); location.reload() })
             .catch(()=>{ const m=pop.querySelector('.acperr'); m.hidden=false; m.textContent=N.err }) }});
