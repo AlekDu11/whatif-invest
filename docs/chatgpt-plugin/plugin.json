@@ -1,0 +1,174 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "whatifstack",
+  "version": "1.1.0",
+  "description": "Live prices, what-if investment calculators and plain-language analysis for crypto, stocks, ETFs and gold.",
+  "author": {
+    "name": "WhatIfStack",
+    "email": "support@whatifstack.com",
+    "url": "https://whatifstack.com/en/"
+  },
+  "homepage": "https://whatifstack.com/en/ai/connect/",
+  "license": "Proprietary",
+  "keywords": [
+    "markets",
+    "crypto",
+    "stocks",
+    "investing",
+    "calculator",
+    "gold",
+    "ukraine"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "WhatIfStack",
+        "shortDescription": "Markets in plain language",
+        "longDescription": "WhatIfStack (whatifstack.com) is a free markets site in 20 languages: about 1,000 cryptocurrencies, 2,400 stocks from 49 markets, ETFs, gold, silver and commodities. This app gives ChatGPT the same data.\n\nAsk for the current price of any asset with its 24-hour change, market cap, rank, record high and distance from it. Ask what a one-time amount or a monthly amount since any month would be worth today, with the deepest fall on the way. Compare two assets over up to 25 years. Read our plain-language analyses of about 650 companies and coins: how they make money, key numbers, history and risks. Check the market mood with the crypto Fear & Greed index next to Bitcoin, Ethereum, the S&P 500, Nasdaq-100 and gold. For Ukraine: government bond (OVDP) yields, the best bank deposits, the NBU rate, inflation and investment tax rules.\n\nEvery answer links to the full live chart and calculator on WhatIfStack. Read-only, no sign-in, nothing is bought or changed, requests are not stored. Not investment advice.",
+        "developerName": "WhatIfStack",
+        "category": "Finance",
+        "capabilities": [
+          "Live prices",
+          "What-if investment calculator",
+          "Compare assets",
+          "Plain-language analyses",
+          "Market mood",
+          "Ukraine savings data"
+        ],
+        "websiteURL": "https://whatifstack.com/en/",
+        "supportURL": "https://whatifstack.com/en/ai/connect/",
+        "privacyPolicyURL": "https://whatifstack.com/en/privacy/",
+        "termsOfServiceURL": "https://whatifstack.com/en/terms/",
+        "defaultPrompt": [
+          "What would $100 a month in Bitcoin since January 2021 be worth now?",
+          "Compare gold and the S&P 500 over the last 5 years.",
+          "What is Nvidia's price now and how far is it from its record?"
+        ],
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon-dark.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "One-time investment result",
+              "prompt": "If I had put $1,000 into Nvidia in January 2015, what would it be worth today?",
+              "tools_triggered": "what_if",
+              "expected_behavior": "Calls what_if with asset nvda, amount_usd 1000, start 2015-01; reports amount invested, value today, return and deepest fall, with the WhatIfStack calculator link."
+            },
+            {
+              "description": "Monthly investment (DCA)",
+              "prompt": "What would $100 every month in gold since January 2022 be worth now?",
+              "tools_triggered": "what_if",
+              "expected_behavior": "Calls what_if with monthly true; reports months, total invested, value today and return, with a link."
+            },
+            {
+              "description": "Current price and record",
+              "prompt": "What is the Bitcoin price right now and how far is it from its record high?",
+              "tools_triggered": "get_price",
+              "expected_behavior": "Returns live price, 24-hour change, market cap, rank, record high and distance from it, with a link to the live chart."
+            },
+            {
+              "description": "Compare two assets",
+              "prompt": "Compare gold and the S&P 500 over the last 5 years.",
+              "tools_triggered": "compare_assets",
+              "expected_behavior": "Returns total change, average per year and deepest fall for both assets over 5 years."
+            },
+            {
+              "description": "Plain-language analysis",
+              "prompt": "Explain how Apple makes money using the WhatIfStack analysis.",
+              "tools_triggered": "find_asset, get_analysis",
+              "expected_behavior": "Returns WhatIfStack's written analysis of Apple (business, key numbers, risks) and the page link; states it is not investment advice."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Trading request",
+              "prompt": "Buy 0.1 Bitcoin for me on an exchange."
+            },
+            {
+              "description": "Personal advice request",
+              "prompt": "Tell me exactly which stock to put all my savings into."
+            },
+            {
+              "description": "Unrelated task",
+              "prompt": "Book me a flight to Paris next Friday."
+            }
+          ]
+        },
+        "demo_recording_url": "https://whatifstack.com/en/ai/connect/",
+        "commerce": false,
+        "commerce_description": "This app does not sell products, process payments or execute trades. It only reads public market data from WhatIfStack."
+      },
+      "publication": {
+        "countries": [
+          "UA",
+          "PL",
+          "DE",
+          "GB",
+          "US",
+          "CA",
+          "ES",
+          "IT",
+          "FR",
+          "PT",
+          "NL",
+          "BE",
+          "AT",
+          "CH",
+          "IE",
+          "SE",
+          "NO",
+          "DK",
+          "FI",
+          "CZ",
+          "SK",
+          "HU",
+          "RO",
+          "BG",
+          "GR",
+          "LT",
+          "LV",
+          "EE",
+          "HR",
+          "SI",
+          "MD",
+          "GE",
+          "AM",
+          "KZ",
+          "UZ",
+          "AZ",
+          "TR",
+          "IL",
+          "AE",
+          "SA",
+          "IN",
+          "ID",
+          "MY",
+          "SG",
+          "PH",
+          "TH",
+          "VN",
+          "JP",
+          "KR",
+          "AU",
+          "NZ",
+          "BR",
+          "MX",
+          "AR",
+          "CL",
+          "CO",
+          "PE",
+          "ZA",
+          "NG",
+          "KE",
+          "EG",
+          "MA"
+        ],
+        "release_notes": "First release: live prices, what-if calculator, asset comparison, written analyses, market mood and Ukraine savings data. Read-only, no sign-in."
+      }
+    }
+  }
+}

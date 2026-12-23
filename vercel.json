@@ -179,6 +179,10 @@
   ],
   "rewrites": [
     {
+      "source": "/.well-known/openai-apps-challenge",
+      "destination": "https://raw.githubusercontent.com/AlekDu11/whatif-invest/main/data/openai-apps-challenge.txt"
+    },
+    {
       "source": "/mcp",
       "destination": "/api/mcp"
     },
