@@ -2471,3 +2471,9 @@ blockquote a[href^="https://www.inzhur.reit/r/"]::after{content:"→"}
 
 /* header sign-in popup: e-mail form under the Google button (owner 2026-12-23) */
 .acpop .acpor{text-align:center;font-size:13px;margin:10px 0 6px}.acpop .acpmail{display:flex;flex-direction:column;gap:8px}.acpop .acpmail input[type=email]{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1px solid var(--line,#2a3632);background:var(--bg2,transparent);color:inherit;font:inherit}.acpop .acpmail .btn{width:100%;justify-content:center}.acpop .acpok{margin:8px 0 0;font-size:13.5px}
+
+/* owner 2026-12-23: inside the 760 px article column the «Track it» header stacks (title, text, then buttons), no squeezed text column */
+.art .trk{display:block!important}.art .trk .trkb{margin-top:12px!important;justify-content:flex-start}
+/* in the 760 px article column: title row, offers in a row, full-width button (owner 2026-12-23) */
+.art .xoffer{grid-template-columns:repeat(3,minmax(0,1fr))!important}.art .xoffer .xt,.art .xoffer button,.art .xoffer>.btn{grid-column:1/-1}.art .xoffer button,.art .xoffer>.btn{width:100%;justify-content:center}
+@media(max-width:640px){.art .xoffer{grid-template-columns:1fr 1fr!important}}
