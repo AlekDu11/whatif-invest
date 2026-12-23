@@ -77,6 +77,7 @@ QUALITY PASS page by page (owner 2026-12-21, each item = owner's «так»): HO
 
 ## WAITING FOR THE NEXT DEPLOY (owner 2026-12-19: «запам'ятай, коли зберемось більше — так і зробимо»)
 DEPLOYED 2026-12-22 ~21:01 UTC (owner «так»): EVERYTHING listed below up to the site audit fixes is LIVE (checked: 9 exchange APIs answer from Vercel, /mcp/, sitemap-bing.xml, author page). After it, committed and waiting: stale-price dimming until the first live tick, ad article CTAs → invite link.
+DEPLOYED 2026-12-23 ~17:19 UTC (owner «так» «ну все роби деплой»): everything listed below is LIVE (checked: /mcp/ v1.1.0, uk titles without dashes, exchange live APIs, e-mail sign-in block on /me/). Next: test Google + e-mail sign-in with the owner, re-test MCP tools, Claude Directory submission.
 Committed, not live yet — goes out with the next deploy the owner approves (collect more changes first, do not deploy for these alone):
 - SIGN-IN BY E-MAIL ON (owner 2026-12-23): Vercel env BREVO_KEY added by the owner (Brevo free plan, 300 e-mails/day, restricted key «whatifstack-login», transactional e-mail only); AUTH_EMAIL = True; branded sign-in e-mail mailHtml() in api/_auth.js. After the deploy: test e-mail sign-in + Google sign-in live with the owner.
 - NO AUTO ONBOARDING TOUR for anyone (owner 2026-12-23 «запам'ятай, що виключити тур»; GA4: 177 tour pop-ups over the ad article in 2 days). Replay only from the Tools menu / #tour. Do not switch the auto tour back on.
