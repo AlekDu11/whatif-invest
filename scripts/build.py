@@ -5789,7 +5789,8 @@ def hot_block(lang, aid):
 
 
 def hot_more(lang, aid):
-    items = hot_items(lang, aid)[1:]
+    # 2026-12-23: the top «What's happening» box (hot_block) is gone, so this list starts with the newest brief (was [1:], hid it)
+    items = hot_items(lang, aid)
     if not items:
         return ''
     tl = news_tl(lang)
