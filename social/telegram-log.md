@@ -101,3 +101,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-22 14:20 | 💵 $10 a day | auto: 5 years of $10/day: Nasdaq-100 ETF +60.6%, S&P 500 ETF +46.1%, Bitcoin +3.93% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-22 20:16 | 📰 Best of the day | auto: article "Regeneron Pharmaceuticals: what it makes, why the stock is up 113% from its 2025 low, and $10 a day" (backup bot) | whatifstack.com/en/blog/regeneron-pharmaceuticals-stock/ | |
 | 2026-12-23 15:23 | 💵 $10 a day | auto: 5 years of $10/day: Pepe +28.8%, Dogecoin −54.0%, Shiba Inu −62.7% (backup bot) | whatifstack.com/en/compare/ | |
+| 2026-12-23 21:18 | 📰 Best of the day | auto: article "Copper price in India per kg: how the MCX rate works after a 17% fall in 2026" (backup bot) | whatifstack.com/en/blog/copper-price-india-per-kg/ | |
