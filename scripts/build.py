@@ -4516,7 +4516,7 @@ def holder_page(lang, fid, ver):
 
 # ---------------- Telegram price alerts ----------------
 GOOGLE_CLIENT_ID = '930815987991-42dlv5pn1onokham9bcq0dqbo4pstpc3.apps.googleusercontent.com'   # public OAuth client id from Google Cloud (also Vercel env GOOGLE_CLIENT_ID): shows «Sign in with Google» on /me/
-AUTH_EMAIL = False   # True once Vercel env BREVO_KEY (+ AUTH_FROM) is set: shows «sign in by e-mail» on /me/ (api/_auth.js)
+AUTH_EMAIL = True    # True once Vercel env BREVO_KEY (+ AUTH_FROM) is set: shows «sign in by e-mail» on /me/ (api/_auth.js)
 ALERTS_ON = False   # owner 2026-12-08: Telegram price alerts switched off (GitHub ran the checker only ~3×/day) — hides the 🔔 buttons
 TG_BOT = 'WhatIfStack_bot'   # bot username without @ (set when the owner creates it in @BotFather); empty = no alert button
 

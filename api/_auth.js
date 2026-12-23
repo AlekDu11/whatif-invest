@@ -10,10 +10,42 @@ const crypto = require('crypto');
 const SES_TTL = 180 * 86400;
 const LANGS = new Set('uk en ru es pt de fr it pl tr nl id vi th hi ja ko zh ar fil'.split(' '));
 const MAIL = {
-  uk: ['Вхід на WhatIfStack', 'Натисни кнопку, щоб увійти. Посилання діє 20 хвилин і спрацює один раз.', 'Увійти', 'Якщо ти не просив вхід — просто проігноруй цей лист.'],
-  ru: ['Вход на WhatIfStack', 'Нажми кнопку, чтобы войти. Ссылка действует 20 минут и сработает один раз.', 'Войти', 'Если ты не запрашивал вход — просто проигнорируй это письмо.'],
-  en: ['Sign in to WhatIfStack', 'Tap the button to sign in. The link works once and expires in 20 minutes.', 'Sign in', 'If you did not ask to sign in, just ignore this e-mail.'],
+  // [subject, text, button, ignore line, preheader, hint title, hint text, footer]
+  uk: ['Вхід на WhatIfStack', 'Натисни кнопку, щоб увійти у свій кабінет. Посилання діє 20 хвилин і спрацює один раз.', 'Увійти на WhatIfStack', 'Якщо ти не просив вхід, просто проігноруй цей лист. Без кнопки ніхто не зможе увійти.', 'Твоє посилання для входу, діє 20 хвилин', 'Що буде після входу', 'Портфелі, списки стеження, ОВДП і депозити збережуться й будуть однакові на телефоні та комп\'ютері.', 'Ринки простою мовою: крипта, акції, золото, ОВДП'],
+  ru: ['Вход на WhatIfStack', 'Нажми кнопку, чтобы войти в свой кабинет. Ссылка действует 20 минут и сработает один раз.', 'Войти на WhatIfStack', 'Если ты не запрашивал вход, просто проигнорируй это письмо. Без кнопки никто не сможет войти.', 'Твоя ссылка для входа, действует 20 минут', 'Что будет после входа', 'Портфели, списки наблюдения, ОВГЗ и депозиты сохранятся и будут одинаковыми на телефоне и компьютере.', 'Рынки простым языком: крипта, акции, золото'],
+  en: ['Sign in to WhatIfStack', 'Tap the button to open your dashboard. The link works once and expires in 20 minutes.', 'Sign in to WhatIfStack', 'If you did not ask to sign in, just ignore this e-mail. Nobody can sign in without the button.', 'Your sign-in link, valid for 20 minutes', 'After you sign in', 'Your portfolios and watchlists are saved and stay the same on your phone and computer.', 'Markets in plain language: crypto, stocks, gold'],
 };
+
+// Branded sign-in e-mail: table layout + inline styles (works in Gmail, Outlook, Apple Mail), PNG logo, light card on a soft background.
+function mailHtml(m, link) {
+  const F = "font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif";
+  return `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>${m[0]}</title></head>`
+  + `<body style="margin:0;padding:0;background:#eef3f1">`
+  + `<div style="display:none;max-height:0;overflow:hidden;opacity:0">${m[4]}</div>`
+  + `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#eef3f1"><tr><td align="center" style="padding:32px 14px">`
+  + `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;background:#ffffff;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(16,40,32,.08)">`
+  // header
+  + `<tr><td style="background:#0d1714;padding:22px 28px"><table role="presentation" cellpadding="0" cellspacing="0"><tr>`
+  + `<td style="vertical-align:middle"><img src="https://whatifstack.com/assets/icon-192.png" width="40" height="40" alt="WhatIfStack" style="display:block;border:0;border-radius:10px"></td>`
+  + `<td style="vertical-align:middle;padding-left:12px;${F};font-size:19px;font-weight:800;color:#ffffff">WhatIfStack</td></tr></table></td></tr>`
+  // body
+  + `<tr><td style="padding:30px 28px 8px;${F}">`
+  + `<div style="font-size:24px;line-height:1.25;font-weight:800;color:#0d1714;margin:0 0 12px">${m[0]}</div>`
+  + `<div style="font-size:16px;line-height:1.55;color:#3b4a45;margin:0 0 24px">${m[1]}</div>`
+  + `<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="border-radius:12px;background:#10b981">`
+  + `<a href="${link}" style="display:block;padding:16px 22px;${F};font-size:17px;font-weight:800;color:#ffffff;text-decoration:none;border-radius:12px">${m[2]} →</a></td></tr></table>`
+  + `<div style="font-size:13px;line-height:1.5;color:#7a8884;margin:18px 0 0">${m[3]}</div>`
+  + `</td></tr>`
+  // hint
+  + `<tr><td style="padding:20px 28px 28px;${F}"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f2f8f5;border-radius:12px"><tr><td style="padding:16px 18px">`
+  + `<div style="font-size:14px;font-weight:800;color:#0d1714;margin:0 0 4px">💼 ${m[5]}</div>`
+  + `<div style="font-size:14px;line-height:1.5;color:#3b4a45">${m[6]}</div></td></tr></table></td></tr>`
+  + `</table>`
+  // footer
+  + `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px"><tr><td align="center" style="padding:18px 10px;${F};font-size:12px;line-height:1.6;color:#8a9893">`
+  + `${m[7]}<br><a href="https://whatifstack.com/" style="color:#10b981;text-decoration:none;font-weight:700">whatifstack.com</a> · <a href="https://t.me/WhatIfStack" style="color:#10b981;text-decoration:none;font-weight:700">Telegram</a> · support@whatifstack.com`
+  + `</td></tr></table></td></tr></table></body></html>`;
+}
 
 async function redis(cmds) {
   const u = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL, k = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
@@ -59,9 +91,7 @@ module.exports = async (req, res) => {
       const pre = l === 'uk' ? '' : '/' + l;
       const link = `https://whatifstack.com${pre}/me/?login=${tok}`;
       const m = MAIL[l] || MAIL.en;
-      const html = `<div style="font-family:Arial,sans-serif;max-width:460px;margin:auto;padding:24px"><h2 style="margin:0 0 12px">${m[0]}</h2><p>${m[1]}</p>`
-        + `<p><a href="${link}" style="display:inline-block;background:#10b981;color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:bold">${m[2]}</a></p>`
-        + `<p style="color:#667;font-size:13px">${m[3]}</p><p style="color:#667;font-size:12px">WhatIfStack · whatifstack.com</p></div>`;
+      const html = mailHtml(m, link);
       const r = await fetch('https://api.brevo.com/v3/smtp/email', { method: 'POST', headers: { 'api-key': process.env.BREVO_KEY, 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({ sender: { email: process.env.AUTH_FROM || 'login@whatifstack.com', name: 'WhatIfStack' }, to: [{ email: em }], subject: m[0], htmlContent: html }) });
       return r.ok ? send(200, { ok: 1 }) : send(502, { e: 'mail' });
