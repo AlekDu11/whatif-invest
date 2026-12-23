@@ -2461,3 +2461,10 @@ html,body{overflow-x:clip}
 @media(min-width:1500px) and (max-width:1659.98px){html{zoom:1.08}}
 html[data-theme=dark]{--muted:#aab9b2;--muted2:#879a91}
 html:not([data-theme=dark]){--muted:#53625b}
+/* Inzhur referral button inside an article quote (owner 2026-12-23 ad article «ОВДП + 20 сертифікатів»): big, thumb-sized on phones */
+blockquote a[href^="https://www.inzhur.reit/r/"]{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px 0 4px;padding:14px 18px;border-radius:14px;background:#f5b83d;color:#111!important;text-decoration:none!important;font-weight:800;font-size:17px;text-align:center;box-shadow:0 6px 20px rgba(245,184,61,.25)}
+blockquote a[href^="https://www.inzhur.reit/r/"]:hover{background:#ffc552}
+blockquote a[href^="https://www.inzhur.reit/r/"]::after{content:"→"}
+@media(max-width:600px){blockquote :is(a[href^="https://t.me/Aleks1Du"],a[href^="https://t.me/+R_D_QTsSgjw2NWUy"]){display:flex;justify-content:center;padding:14px 18px;font-size:17px}}
+/* article tables on phones: no forced 520px width, so 2–3 column tables fit the screen without a hidden side scroll (2026-12-23) */
+@media(max-width:640px){.art .artbody table.mdt{min-width:0;width:100%}.art .artbody table.mdt td:last-child,.art .artbody table.mdt th:last-child{white-space:nowrap}}
