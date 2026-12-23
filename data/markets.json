@@ -13060,5 +13060,11 @@
 "yahoo": "HESM",
 "name": "Hess Midstream LP",
 "cat": "stock"
+},
+{
+"tk": "BIDU",
+"yahoo": "BIDU",
+"name": "Baidu",
+"cat": "stock"
 }
 ]
