@@ -51,9 +51,9 @@ def day_post(b, now):
              ['b', 'In numbers']]
     lines += [f"{medals[k]} {name(i)}  {b.pct(r['roi'])} → {money(r['val'])}" for k, (i, r) in enumerate(res)]
     lines += ['', f"Each one: {money(r0['inv'])} put in.", '', '👉 Try your own coin and amount: whatifstack.com/en/compare/']
-    topic = f"auto: 5 years of $10/day: " + ', '.join(f"{name(i)} {b.pct(r['roi'])}" for i, r in res)
+    topic = f"auto: {yrs} years of $10/day: " + ', '.join(f"{name(i)} {b.pct(r['roi'])}" for i, r in res)
     card = dict(title=f"$10 a day in {name(lead)} for {yrs} years", stat=b.pct(r0['roi']), stat_label=f"{money(r0['inv'])} → {money(r0['val'])}",
-                assets=','.join(g), label='$10 a day')
+                assets=','.join(i for i, _ in res), label='$10 a day')   # leader first: the card's chart is the first asset (was the group order → Pepe title over a Dogecoin chart, 23.12)
     return '💵 $10 a day', lines, topic, 'whatifstack.com/en/compare/', card, None
 
 

@@ -21,6 +21,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      # Two runs started a minute apart (two pushes) both checked out the commit before the first run's log row, so both
+      # posted the same backup post (23.12). The concurrency group makes them wait; this makes the second one see the first's row.
+      - name: Latest main
+        run: git fetch -q origin main && git reset -q --hard origin/main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
