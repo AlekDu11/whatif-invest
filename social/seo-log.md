@@ -318,6 +318,16 @@ Rule (owner 2026-11-25): each URL is requested ONCE — never request a URL that
 | 2026-12-23 | https://whatifstack.com/crh/ | not on Google | Indexing requested |
 | 2026-12-23 | https://whatifstack.com/dxcm/ | not on Google | Indexing requested |
 | 2026-12-23 | https://whatifstack.com/coti/ | not on Google | Indexing requested |
+| 2026-12-24 | https://whatifstack.com/ddog/ | URL is unknown to Google | requested → Indexing requested |
+| 2026-12-24 | https://whatifstack.com/ebay/ | URL is unknown to Google | requested → Indexing requested |
+| 2026-12-24 | https://whatifstack.com/cmg/ | URL is unknown to Google | requested → Indexing requested |
+| 2026-12-24 | https://whatifstack.com/fdx/ | URL is unknown to Google | requested → Indexing requested |
+| 2026-12-24 | https://whatifstack.com/hca/ | URL is unknown to Google | requested → Indexing requested |
+| 2026-12-24 | https://whatifstack.com/news/why-is-nvidia-stock-up-trump-chip-bill-december-2026/ | URL is unknown to Google | requested → Indexing requested |
+| 2026-12-24 | https://whatifstack.com/news/us-inflation-core-pce-3-4-percent-fed-january-hike-december-2026/ | URL is unknown to Google | requested → Indexing requested |
+| 2026-12-24 | https://whatifstack.com/news/binance-monitoring-tag-8-altcoins-december-2026/ | URL is unknown to Google | requested → Indexing requested |
+| 2026-12-24 | https://whatifstack.com/blog/podatok-na-kryptu-2027-zakon-pidpysano/ | URL is unknown to Google | requested → Indexing requested |
+| 2026-12-24 | https://whatifstack.com/blog/ovdp-inzhur-20-sertyfikativ-2027/ | URL is unknown to Google | requested → Indexing requested |
 
 Note 2026-12-10 (indexing task): «Квота превышена» on the first request (https://whatifstack.com/en/blog/how-to-buy-bitcoin-in-the-united-states/ — inspected: not indexed, URL unknown to Google). NOT requested, so not added to the table — retry it next run, then: /en/blog/how-to-buy-bitcoin-in-the-uk/, /es/blog/how-to-buy-bitcoin-in-the-united-states/, /en|id|ja/blog/largest-indonesian-companies/, /en/blog/rea-group-qbe-asx-shares/, /en|zh/blog/xiaomi-stock-why-falling/, /ja/blog/megabank-kabu-10-doru-5-nen/, /en/news/fed-raises-rates-december-2026-more-hikes-2027/ (all 200, indexable on 2026-12-10).
 Note 2026-12-11 (indexing task): 10 requests, no quota error (all 10 checked live 200 + indexable first). Still to request next run: /id/blog/largest-indonesian-companies/, /ja/blog/largest-indonesian-companies/, /ja/blog/megabank-kabu-10-doru-5-nen/, /ru/blog/crypto-exchange-sign-up-bonuses/.
@@ -339,3 +349,5 @@ Note 2026-12-22 (indexing task): 10 URLs requested (4 uk news of 21–22.12 + ma
 Note 2026-12-23 (owner session): sitemap-bing.xml is live since the 22.12 deploy and was SUBMITTED in Bing Webmaster Tools at ~00:20Z (status Processing). Indexing task: do not submit again; check its «URLs discovered» in the weekly Bing snapshot.
 
 Note 2026-12-23 (indexing task): 10 URLs requested (2 uk news of 23.12 + market wrap 22.12 + 7 uk analyses of 22.12: etn, mdt, cmi, dpz, crh, dxcm, coti), no quota error. IMPORTANT: the Google drip serves <meta name="robots" content="noindex, follow"> only to a Googlebot user agent (a normal browser/curl sees no noindex), so check candidates with `curl -A "...Googlebot/2.1..."` first; /td/ was rejected by the live test for that reason. Held for Google today (Googlebot UA noindex): td, snap, yum, kdp, etr and the other analyses of 23.12, plus noc, mco, msi, hwm, mrsh, rcl, tgt, nio, rivn, ong, kta, iost, osmo, knc. Open for Google and still to request: /fil-crypto/; then re-check the held list as the drip opens 60/day. Bing: sitemap-bing.xml already submitted by the owner 23.12; weekly Bing snapshot not due (last 2026-12-21). GSC 28-day window: 826 impressions (the 16–23.11 test days dropped out).
+
+Note 2026-12-24 (indexing task): 10 URLs requested, no quota error — 5 uk analyses of 22.12 that the drip opened today (ddog, ebay, cmg, fdx, hca; checked with a Googlebot user agent: 200, no robots/googlebot noindex, title with «аналіз») + 3 uk news of 23–24.12 + 2 uk articles (podatok-na-kryptu-2027, ovdp-inzhur-20). Still open for Google and not requested: dal, cmcsa, bhp, gsk, ceg and the rest of the 22.12 drip batch (first 180 by date+id open on 24.12); /fil-crypto/; uk posts market-wrap-2026-12-23, whatifstack-v-claude-konektor, why-is-bitway-btw-down-december-2026. No new Ukrainian query groups in GSC (0 topics queued). Bing weekly snapshot not due.
