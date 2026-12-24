@@ -2489,3 +2489,7 @@ details.srcs summary{outline:none;border-radius:10px}details.srcs summary:focus-
 .cndir{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-color:color-mix(in srgb,var(--accent) 45%,var(--line))!important}
 .cndir p{margin:8px 0 0;max-width:620px}.cnbadge{display:inline-block;font-weight:800;color:var(--accent);font-size:15px}.cnalt{margin:18px 0 8px}
 .fcdir{display:block;margin-top:10px;font-weight:700;color:var(--accent)!important;font-size:13.5px}
+
+/* asset header (owner 2026-12-24 «скаче»): the header lays out its own price/change; never take reserved widths from the text lock (they
+   were caught at a wrong moment and stretched the 24 h pill across the card, squeezing the title into a narrow column) */
+.ahead2 [data-p],.ahead2 [data-c],.ahead2 [data-dc]{min-width:0!important;font-variant-numeric:tabular-nums}
