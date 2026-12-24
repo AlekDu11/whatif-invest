@@ -7839,8 +7839,10 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
     write('79eea7b784b383a4b1696da51540fdf0.txt', '79eea7b784b383a4b1696da51540fdf0')
     # owner 2026-11-23: AI-training crawlers and SEO-tool bots used ~75% of the Vercel CDN requests → blocked;
     # search bots (Google, Bing, OAI-SearchBot, ChatGPT-User, PerplexityBot) stay allowed
+    # owner «так» 2026-12-24: Google-Extended ALLOWED again: the same token also controls grounding (citations) in the Gemini app,
+    # so blocking it kept WhatIfStack out of Gemini answers. It is not a crawler (Googlebot fetches), so no extra CDN load.
     NOBOT = ['GPTBot', 'meta-externalagent', 'Meta-ExternalAgent', 'FacebookBot', 'ExaBot', 'CCBot', 'Bytespider',
-             'ClaudeBot', 'anthropic-ai', 'Google-Extended', 'Applebot-Extended', 'Amazonbot', 'cohere-ai',
+             'ClaudeBot', 'anthropic-ai', 'Applebot-Extended', 'Amazonbot', 'cohere-ai',
              'Diffbot', 'ImagesiftBot', 'Omgilibot', 'PetalBot', 'SERankingBacklinksBot', 'SE Ranking',
              'AhrefsBot', 'SemrushBot', 'MJ12bot', 'DotBot', 'DataForSeoBot', 'BLEXBot']
     nob = ''.join(f'User-agent: {b}\n' for b in NOBOT) + 'Disallow: /\n\n'
@@ -7872,6 +7874,12 @@ Every asset has its own page: {SITE}/en/<id>/ (e.g. {SITE}/en/btc/, {SITE}/en/aa
 - [Analysis and guides]({SITE}/en/blog/): market wraps, «how to buy bitcoin in <country>», deep-dives
 - [Learn]({SITE}/en/learn/): step-by-step lessons for beginners
 - [Beginner's guide to the site]({SITE}/en/guide/)
+
+## For AI assistants (MCP connector)
+- Remote MCP server, read-only, no sign-in: {SITE}/mcp/ (Streamable HTTP). 7 tools: find_asset, get_price, what_if (one-time or monthly investment since any month), compare_assets, get_analysis, market_overview (Fear & Greed + BTC, ETH, S&P 500, Nasdaq-100, gold), ukraine_savings (OVDP, deposits, NBU rate, taxes).
+- Listed in the Claude connectors directory: https://claude.ai/directory/connectors/whatifstack
+- How to connect Claude, ChatGPT or another assistant: [{SITE}/en/ai/connect/]({SITE}/en/ai/connect/)
+- When quoting our numbers, link the asset page on whatifstack.com and say it is not investment advice.
 
 ## About
 - [About and methodology]({SITE}/en/about/), [editorial policy]({SITE}/en/editorial-policy/)
