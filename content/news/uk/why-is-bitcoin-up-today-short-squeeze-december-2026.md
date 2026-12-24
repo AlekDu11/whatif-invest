@@ -2,11 +2,14 @@
 title: Чому росте біткоїн сьогодні? BTC +6,6% до ~$48 000, шортів ліквідовано на $239 млн
 description: Чому росте біткоїн сьогодні: 22 грудня BTC додав 6,6% і закрився біля $48 000, сягнувши $49 500. Ліквідації шортів і нотатки Anthropic про квантовий захист.
 date: 2026-12-23 06:50
+updated: 2026-12-24 16:10
 tags: movers, bitcoin, markets
 assets: btc, spy
 stat: +6,6%
 stat_label: біткоїн за 22 грудня
 ---
+**Оновлення 24 грудня, 13:30 UTC:** біткоїн знову йде до $50 000. За даними CoinDesk, BTC за добу додав 2,7%, до ~$48 500, за тиждень близько 10%, але за грудень досі −18%. Індекс страху і жадібності піднявся до 13 з 10, це все ще «екстремальний страх». Акції США ростуть після продовження торгового перемир'я з Китаєм ([подробиці]({lang}/news/us-china-trade-truce-extended-santa-rally-december-2026/)), а в Ethereum обрали квантовий захист для оновлення Izar ([що це]({lang}/news/ethereum-izar-pq-orbit-quantum-upgrade-december-2026/)).
+
 Біткоїн 22 грудня подорожчав приблизно на 6,6% із закриттям біля $47 970, а вдень ціна доходила до $49 500. Головна причина в примусовому закритті коротких позицій. Поштовх дали нотатки Anthropic про квантовий захист біткоїна, а великі спотові ETF при цьому грошей не принесли.
 
 > **Головне**
@@ -33,6 +36,7 @@ stat_label: біткоїн за 22 грудня
 
 ## Джерела
 
+- [CoinDesk, Bitcoin makes Christmas push for $50,000](https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000)
 - [Finwire, Why is Bitcoin price up today, December 23?](https://finwire.io/news/crypto-news/why-is-bitcoin-price-up-today-december-23)
 - [The Block, Zcash surges 25%, bitcoin edges higher after Anthropic notes](https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611)
 - [Crypto Briefing, Claude's notes on Bitcoin's quantum upgrade](https://cryptobriefing.com/anthropic-bitcoin-quantum-upgrade-risk/)
