@@ -672,6 +672,9 @@ def esc(s):
     return html.escape(str(s), quote=True)
 
 
+INDEXNOW_KEY = 'c09ba3ce8fdaef9cb04c95cec7606c79'   # public by design (IndexNow protocol); same value in scripts/indexnow.py
+
+
 def url(lang, p=None):
     pre = BASE + ('' if lang == DEFAULT else '/' + lang)
     return pre + '/' + (p + '/' if p else '')
@@ -7849,6 +7852,8 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
     # llms.txt (owner 2026-11-28): a short map of the site for AI assistants and agents (llmstxt.org format)
     nc = sum(1 for a in A.values() if a['cat'] == 'crypto'); ns = sum(1 for a in A.values() if a['cat'] == 'stock')
     taxl = ', '.join(f'[{c["name"]["en"]}]({SITE}{url("en", "taxes/" + k)})' for k, c in TAXD.items())
+    # IndexNow (owner «так» 2026-12-25): key file at the site root so Bing/Yandex accept pings from scripts/indexnow.py
+    write(INDEXNOW_KEY + '.txt', INDEXNOW_KEY)
     write('llms.txt', f"""# WhatIfStack
 
 > Markets in plain language with real numbers: live prices, charts, key numbers and plain-language analyses for {nc:,} cryptocurrencies, {ns:,} stocks, ETFs, metals and commodities, in 20 languages. Data from exchanges and Yahoo Finance, updated daily (prices live in the browser). Not investment advice.

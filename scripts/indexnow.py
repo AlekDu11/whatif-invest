@@ -1,26 +1,76 @@
-"""Tell IndexNow search engines (Bing, Yandex, Seznam, Naver) which pages changed. Google does not use IndexNow; it reads the sitemap."""
-import json, os, re, subprocess, sys, urllib.request
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-KEY = open(os.path.join(ROOT, 'src', 'indexnow.txt')).read().strip()
+#!/usr/bin/env python3
+"""IndexNow ping (owner «так» 2026-12-25): tells Bing, Yandex and other IndexNow engines about new or changed
+posts right after they are pushed, so they get crawled in hours instead of weeks. Google does not use IndexNow.
+
+Usage: python scripts/indexnow.py <before_sha> <after_sha>   (feed.yml passes the push range)
+       python scripts/indexnow.py --urls https://whatifstack.com/news/x/ ...
+Never fails the workflow: network errors and rejections are printed and the script exits 0.
+The key file https://whatifstack.com/<KEY>.txt is written by build.py (live after a deploy); until then the
+engines answer 403 and nothing happens.
+"""
+import json
+import os
+import subprocess
+import sys
+import urllib.request
+
+KEY = 'c09ba3ce8fdaef9cb04c95cec7606c79'   # same as INDEXNOW_KEY in scripts/build.py
 SITE = 'https://whatifstack.com'
-changed = subprocess.run(['git', 'diff', '--name-only', 'HEAD^', 'HEAD'], capture_output=True, text=True, cwd=ROOT).stdout.split()
-urls = {SITE + '/', SITE + '/en/', SITE + '/world-assets/', SITE + '/en/world-assets/', SITE + '/news/', SITE + '/en/news/'}
-for f in changed:
-    parts = f.split('/')
-    if len(parts) == 4 and parts[0] == 'content' and f.endswith('.md'):     # content/<blog|news|profiles>/<lang>/<slug>.md
-        kind, lang, slug = parts[1], parts[2], parts[3][:-3]
-        # profiles/analyses live on the asset page (/<lang>/<asset>/), not under /profiles/ (that URL 404s — growth report 2026-11-23)
-        urls.add(f"{SITE}{'' if lang == 'uk' else '/' + lang}/{slug if kind == 'profiles' else kind + '/' + slug}/")
-if '--all' in sys.argv:   # one-off: every URL in the live sitemaps (Bing had only 4.7K of ~76K, 2026-11-26)
-    get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'WhatIfStack-IndexNow'}), timeout=60).read().decode()
-    for sm in re.findall(r'<loc>([^<]+)</loc>', get(SITE + '/sitemap.xml')):
-        urls |= set(re.findall(r'<loc>([^<]+)</loc>', get(sm)))
-urls = sorted(urls)
-for i in range(0, len(urls), 10000):
-    body = json.dumps({'host': 'whatifstack.com', 'key': KEY, 'keyLocation': f'{SITE}/{KEY}.txt', 'urlList': urls[i:i + 10000]}).encode()
-    req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
+HOST = 'whatifstack.com'
+DEFAULT = 'uk'   # Ukrainian pages live at the root, other languages under /<lang>/
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def page_url(path):
+    """content/news/<lang>/<slug>.md → page URL; content/blog/… → /blog/; content/profiles/uk/<id>.md → /<id>/."""
+    parts = path.split('/')
+    if len(parts) != 4 or parts[0] != 'content' or not parts[3].endswith('.md'):
+        return None
+    kind, lang, slug = parts[1], parts[2], parts[3][:-3]
+    pre = SITE + ('' if lang == DEFAULT else '/' + lang)
+    if kind in ('news', 'blog'):
+        return f'{pre}/{kind}/{slug}/'
+    if kind == 'profiles':
+        return f'{pre}/{slug}/'
+    return None
+
+
+def changed(before, after):
+    zero = not before or set(before) == {'0'}
+    paths = ['--', 'content/news', 'content/blog', 'content/profiles']
+    r = None
+    if not zero:
+        r = subprocess.run(['git', 'diff', '--name-only', '--diff-filter=AM', before, after, *paths],
+                           cwd=ROOT, capture_output=True, text=True)
+    if r is None or r.returncode:   # first push of a branch, or the range is outside the shallow clone
+        r = subprocess.run(['git', 'diff', '--name-only', '--diff-filter=AM', after + '~1', after, *paths],
+                           cwd=ROOT, capture_output=True, text=True)
+    out = r.stdout
+    return [p for p in out.split() if os.path.exists(os.path.join(ROOT, p))]
+
+
+def ping(urls):
+    urls = list(dict.fromkeys(u for u in urls if u))[:10000]
+    if not urls:
+        print('indexnow: nothing to send')
+        return
+    body = json.dumps({'host': HOST, 'key': KEY, 'keyLocation': f'{SITE}/{KEY}.txt', 'urlList': urls}).encode()
+    req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body, method='POST',
+                                 headers={'Content-Type': 'application/json; charset=utf-8'})
     try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            print('IndexNow', r.status, len(urls[i:i + 10000]), 'urls')
-    except Exception as e:
-        print('IndexNow failed:', e)
+        with urllib.request.urlopen(req, timeout=30) as r:
+            print(f'indexnow: {r.status} for {len(urls)} URLs')
+    except urllib.error.HTTPError as e:
+        print(f'indexnow: HTTP {e.code} for {len(urls)} URLs (403 = key file not live yet)')
+    except Exception as e:   # network trouble must never break the feed job
+        print(f'indexnow: failed: {e}')
+    for u in urls[:20]:
+        print('  ', u)
+
+
+if __name__ == '__main__':
+    a = sys.argv[1:]
+    if a[:1] == ['--urls']:
+        ping(a[1:])
+    else:
+        ping([page_url(p) for p in changed(a[0] if a else '', a[1] if len(a) > 1 else 'HEAD')])
