@@ -104,3 +104,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-23 21:18 | 📰 Best of the day | auto: article "Copper price in India per kg: how the MCX rate works after a 17% fall in 2026" (backup bot) | whatifstack.com/en/blog/copper-price-india-per-kg/ | |
 | 2026-12-24 14:15 | 💵 $10 a day | auto: 5 years of $10/day: JPMorgan Chase +74.2%, Visa Inc. +65.1%, Mastercard +53.2% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-24 21:17 | 📰 Best of the day | auto: article "How to buy Bitcoin in Italy in 2026: Consob, MiCA and the new 33% tax" (backup bot) | whatifstack.com/en/blog/how-to-buy-bitcoin-in-italy/ | |
+| 2026-12-25 15:19 | 💵 $10 a day | auto: 5 years of $10/day: Broadcom +276%, AMD +267%, TSMC +162% (backup bot) | whatifstack.com/en/compare/ | |
