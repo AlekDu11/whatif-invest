@@ -7853,7 +7853,7 @@ self.addEventListener('fetch',e=>{{const r=e.request,u=new URL(r.url);if(r.metho
 
 > Markets in plain language with real numbers: live prices, charts, key numbers and plain-language analyses for {nc:,} cryptocurrencies, {ns:,} stocks, ETFs, metals and commodities, in 20 languages. Data from exchanges and Yahoo Finance, updated daily (prices live in the browser). Not investment advice.
 
-Every asset has its own page: {SITE}/en/<id>/ (e.g. {SITE}/en/btc/, {SITE}/en/aapl/), Ukrainian at {SITE}/<id>/, other languages at {SITE}/<lang>/<id>/ (es pt de fr it pl tr nl ru id vi th hi ja ko zh ar fil). Pages show price, chart, market cap, 1/5/10-year returns, a «$10 a day» (DCA) calculator, description and — for the biggest assets — a full analysis with sources.
+Every asset has its own page: {SITE}/en/<id>/ (e.g. {SITE}/en/btc/, {SITE}/en/aapl/), Ukrainian at {SITE}/<id>/, other languages at {SITE}/<lang>/<id>/ (es pt de fr it pl tr nl ru id vi th hi ja ko zh ar fil). Pages show price, chart, market cap, 1/5/10-year returns, a «$10 a day» (DCA) calculator, description and, for the biggest assets, a full analysis with sources.
 
 ## Markets
 - [Cryptocurrencies by market cap]({SITE}/en/crypto/): live table, 24h/7d, volume
@@ -7868,6 +7868,7 @@ Every asset has its own page: {SITE}/en/<id>/ (e.g. {SITE}/en/btc/, {SITE}/en/aa
 - [Crypto and stock taxes by country]({SITE}/en/taxes/) with a tax calculator: {taxl}
 - [Famous investors' portfolios]({SITE}/en/investors/) from SEC 13F filings
 - [Portfolio and watchlist]({SITE}/en/me/): free, no sign-up
+- [Ukraine: OVDP government bonds, bank deposits and taxes]({SITE}/ovdp/brokers/) (Ukrainian), [deposit rates]({SITE}/deposits-ukraine/)
 
 ## Learn and news
 - [News]({SITE}/en/news/): short original briefs, «why is X up/down today»
