@@ -106,3 +106,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-24 21:17 | 📰 Best of the day | auto: article "How to buy Bitcoin in Italy in 2026: Consob, MiCA and the new 33% tax" (backup bot) | whatifstack.com/en/blog/how-to-buy-bitcoin-in-italy/ | |
 | 2026-12-25 15:19 | 💵 $10 a day | auto: 5 years of $10/day: Broadcom +276%, AMD +267%, TSMC +162% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-25 21:16 | 📰 Best of the day | auto: article "How to buy Bitcoin in France in 2026: AMF, MiCA and the 31.4% flat tax" (backup bot) | whatifstack.com/en/blog/how-to-buy-bitcoin-in-france/ | |
+| 2026-12-26 14:49 | 💵 $10 a day | auto: 5 years of $10/day: Broadcom +276%, AMD +267%, TSMC +162% (backup bot) | whatifstack.com/en/compare/ | |
