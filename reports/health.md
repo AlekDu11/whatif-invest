@@ -59,3 +59,26 @@
 **Coverage.** 3,507 assets; page_ok uk 3,491 / en 3,499 / de 3,452 / ja 3,452; index_ok uk 980, en 1,156. Analyses: uk 1,172 (crypto 517, other 655), en 437 (crypto 194).
 **Fixed.** Nothing needed.
 **Proposals.** Threads: unlock the account (phone check) or remove Threads from the daily task.
+
+## Boss check 2026-12-26 (private repo whatif-private not available to this run, so the report is here)
+**Site.** Workflows green: update-prices 26.12 01:44Z, stock-stats / exchanges / coin-markets / site-check 25.12, feed 26.12 05:31Z; alerts.yml off on purpose since 08.12. Last deploy 24.12 14:50Z (Vercel success); next deploy only on the owner's «так». site-check 25.12: 950 pages, 0 broken. Live (curl) / , /en/btc/ (static $47,831, live ticks client-side), /en/aapl/ (342.43), /memes/ , /en/stocks/ all 200, no raw {{ }}; new BTC Christmas brief 200. WebFetch permission timed out, curl used.
+**Vercel cost.** Not read: no browser in this cloud run.
+**Tasks (last 26 h)**
+
+| task | ran | produced | verdict |
+|---|---|---|---|
+| Stock analyses (uk) | ok | 17 commits (e.g. epd, argx-etf, foxa, fitb, sqm-b, ntap, ter, Chinese large caps) | keep |
+| Crypto analyses (uk) | ok | 16 (omg, bar, banana, quai, fuel, b3, srx, psg, alcx…) | keep |
+| News briefs | ok | 4 new (STRK, PUMP, crypto tax law 23 %, BTC above $50k) | keep |
+| Market wrap | ok | 25.12 | keep |
+| Race video | ok | 2 (hood-schw, btc-mstr) | keep |
+| Threads + Bluesky | ok | Bluesky 1; Threads NOT posted 6th day (checkpoint) | owner decision |
+| Indexing + topics | ok | 1 request, quota exceeded, 0 topics | watch |
+| Telegram backup | ok | 2 posts | keep |
+| Binance Square | ok | runs 5×/day (other project) | keep |
+| Deposits / Blog platforms / Growth | not due | Thu / Mon+Thu / Mon | — |
+
+Telegram Ads (ads/log.md): balance 2.86, only set D active.
+**Coverage.** 3,484 assets (−23 vs yesterday, coin filters); page_ok uk 3,468 / en 3,477 / de 3,428 / ja 3,428; index_ok uk 1,040 (+60 drip), en 1,156. Analyses: uk 1,206 (crypto 530, other 676; +34), en 437.
+**Fixed.** Nothing needed.
+**Proposals.** Threads: unlock or drop from the task. Indexing quota hit after 1 request: check in Search Console whether the daily quota is spent elsewhere.
