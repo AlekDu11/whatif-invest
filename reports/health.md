@@ -82,3 +82,26 @@ Telegram Ads (ads/log.md): balance 2.86, only set D active.
 **Coverage.** 3,484 assets (−23 vs yesterday, coin filters); page_ok uk 3,468 / en 3,477 / de 3,428 / ja 3,428; index_ok uk 1,040 (+60 drip), en 1,156. Analyses: uk 1,206 (crypto 530, other 676; +34), en 437.
 **Fixed.** Nothing needed.
 **Proposals.** Threads: unlock or drop from the task. Indexing quota hit after 1 request: check in Search Console whether the daily quota is spent elsewhere.
+
+## Boss check 2026-12-27 (private repo whatif-private not available to this run, so the report is here)
+**Site.** Workflows green: update-prices 26.12 07:15Z, stock-stats / exchanges / coin-markets / site-check 26.12, feed 27.12 05:27Z (cancelled feed runs = superseded by the next push, fine); alerts.yml off on purpose since 08.12. Last deploy 24.12 14:43Z (deploy.yml success; hook deploys leave no commit status); next deploy only on the owner's «так». site-check 26.12: 950 pages, 1 broken: /pt/epd/ 404. Cause: EPD (Enterprise Products Partners) joined data/market.json after the 24.12 deploy, so the live index has no epd and /epd/, /en/epd/ also 404; not linked on the live site, fixes itself with the next deploy. Live (curl) / , /en/btc/ , /en/aapl/ , /memes/ , /en/stocks/ , /blog/market-wrap-2026-12-26/ all 200, no raw {{ }}.
+**Vercel cost.** Not read: no browser in this cloud run.
+**Tasks (last 26 h)**
+
+| task | ran | produced | verdict |
+|---|---|---|---|
+| Stock analyses (uk) | ok | 18 (chd, cinf, bidu, zts, bxp, dom, isp, enel, cci, eqt, syy, pru…) | keep |
+| Crypto analyses (uk) | ok, 05:43Z run waiting for owner permission in its session | 16 (pivx, prime, bob, anime, fogo, tlos, supra, pixel, parti, soph, boba…) | keep; owner: answer the waiting run |
+| News briefs | ok | 3 new (Coinbase loss, IREN/MSTR/Galaxy, crypto 2026 year) | keep |
+| Market wrap | ok | 26.12 | keep |
+| Race video | ok | 2 (pltr-snow, sol-trx) | keep |
+| Threads + Bluesky | ok | Bluesky 1 (0 likes); Threads NOT posted 7th day (checkpoint) | owner decision |
+| Indexing + topics | ok | 10 requests, 0 new topics | keep |
+| Telegram backup | ok | 2 posts | keep |
+| Binance Square | ok | other project | keep |
+| Deposits / Blog platforms / Growth | not due | Thu / Mon+Thu / Mon | — |
+
+Telegram Ads (ads/log.md): balance 2.86, only set D active.
+**Coverage.** 3,482 assets; page_ok uk 3,468 / en 3,476 / de 3,427 / ja 3,427; index_ok uk 1,099 (+59 drip), en 1,155. Analyses: uk 1,236 (crypto 544, other 692; +30), en 437 (crypto 195, other 242).
+**Fixed.** Nothing needed.
+**Proposals.** (1) Threads: unlock the account or drop it from the task (7 days with no post). (2) Assets added since 24.12 (e.g. EPD with its analysis) 404 until the next deploy: worth including in the planned deploy.
