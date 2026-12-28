@@ -105,3 +105,26 @@ Telegram Ads (ads/log.md): balance 2.86, only set D active.
 **Coverage.** 3,482 assets; page_ok uk 3,468 / en 3,476 / de 3,427 / ja 3,427; index_ok uk 1,099 (+59 drip), en 1,155. Analyses: uk 1,236 (crypto 544, other 692; +30), en 437 (crypto 195, other 242).
 **Fixed.** Nothing needed.
 **Proposals.** (1) Threads: unlock the account or drop it from the task (7 days with no post). (2) Assets added since 24.12 (e.g. EPD with its analysis) 404 until the next deploy: worth including in the planned deploy.
+
+## Boss check 2026-12-28 (private repo whatif-private not available to this run, so the report is here)
+**Site.** Data workflows green: update-prices 27.12 07:11Z, stock-stats 27.12 11:24Z, exchanges 27.12 10:04Z, coin-markets 27.12 12:04Z, site-check 27.12 11:14Z, feed 28.12 05:28Z (one cancelled feed run = superseded, fine); alerts.yml off on purpose since 08.12. Last deploy 24.12 14:43Z (deploy.yml success, 9e8db8b; Vercel commit status still «pending», hook deploys never update it). No deploy is scheduled: the next one needs the owner's «так».
+**Site check: BLIND.** reports/site-check.md (27.12) = 10,008 «broken», of them 9,998 HTTP 429. This is not a site failure: since the owner switched Vercel Bot Protection to Challenge on 27.12, every request from a datacenter (GitHub runner, this cloud run, headless Chromium) gets the «Vercel Security Checkpoint» page. Live check from here: /, /en/btc/, /en/aapl/, /memes/, /en/stocks/ = 429 checkpoint; bypass paths work (/api/quote 200 with AAPL 345.53, /robots.txt, /sitemap.xml, /mcp/ 200; MCP get_price btc = $48,339 live). Real browsers and verified bots (Googlebot by IP) should pass, but this run cannot prove it, so for now nothing checks the live pages automatically.
+**Vercel cost.** Not read: no browser in this cloud run.
+**Tasks (last 26 h)**
+
+| task | ran | produced | verdict |
+|---|---|---|---|
+| Stock analyses (uk) | ok | 12 (fast-retailing refresh, d05, bhartiartl, team, vale, tri-etf, mdb, samsung-biologics, samsung-electro-mechanics, gxo, ng, irm, cpng) | keep |
+| Crypto analyses (uk) | ok | 10 (xem, mln, rsc, seda, honey, movr, bone, ali, bless, tread) | keep |
+| News briefs | ok | 4 new (Russia mining law, last week of 2026/Fed minutes, why bitcoin falls −19%/month, Bitway −21%) | keep |
+| Market wrap | ok | 27.12 | keep |
+| Race video | ok | 2 (adbe-intu, pypl-xyz) | keep |
+| Threads + Bluesky | ok | Bluesky 1; Threads NOT posted, 8th day (account checkpoint / suspended) | owner decision |
+| Indexing + topics | ok | 10 requests, 0 new topics; GSC 28 d: 31 clicks, 117 impressions | keep |
+| Telegram backup | ok | 2 posts | keep |
+| Binance Square | ok | other project | keep |
+| Deposits / Blog platforms / Growth | not due | Thu / Mon+Thu / today Mon 08:37Z | — |
+
+**Coverage.** 3,464 assets (−18, coin filters); page_ok uk 3,449 / en 3,457 / de 3,408 / ja 3,408; index_ok uk 1,148 (+49 drip), en 1,153. Analyses: uk 1,267 (+31), en 437 (crypto 202, stocks 235); 386 analyses exist in all 20 languages.
+**Fixed.** scripts/site_check.py + site-check.yml: a firewall challenge (429 + x-vercel-mitigated: challenge) is now counted apart («N pages NOT checked») instead of as 10k broken pages; the check sends header x-wis-check from GitHub secret SITE_CHECK_KEY when it exists.
+**Proposals.** (1) Vercel Firewall: add a custom rule «Bypass site check» (header x-wis-check equals a random secret → Bypass) and put the same value into GitHub secret SITE_CHECK_KEY; then the daily check sees real pages again. Also check in Search Console → URL inspection (live test) once that Googlebot still gets 200. (2) Threads: unlock the account or drop it from the task (8 days with no post).

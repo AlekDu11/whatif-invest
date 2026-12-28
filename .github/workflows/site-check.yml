@@ -11,6 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/site_check.py
+        env: { SITE_CHECK_KEY: '${{ secrets.SITE_CHECK_KEY }}' }
       - name: Save the report
         run: |
           git config user.name "whatif-bot" && git config user.email "whatif-bot@users.noreply.github.com"
