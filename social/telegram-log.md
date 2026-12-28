@@ -110,3 +110,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-26 21:21 | 📰 Best of the day | auto: article "Market wrap Dec 10: Dow −1,587 points, S&P 500 −2.9% as bitcoin slides to $47K" (backup bot) | whatifstack.com/en/blog/market-wrap-2026-12-10/ | |
 | 2026-12-27 15:20 | 💵 $10 a day | auto: 5 years of $10/day: Nvidia +211%, Apple +73.6%, Microsoft +31.4% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-27 21:18 | 📰 Best of the day | auto: article "Broadcom rose 2% as the S&P 500 fell 2.9%: its $125 billion AI forecast" (backup bot) | whatifstack.com/en/blog/broadcom-results-ai-125-billion/ | |
+| 2026-12-28 15:17 | 💵 $10 a day | auto: 5 years of $10/day: Spotify +187%, Walt Disney Company (The) +35.1%, Netflix +33.3% (backup bot) | whatifstack.com/en/compare/ | |
