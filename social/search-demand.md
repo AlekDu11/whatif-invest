@@ -194,6 +194,9 @@ date | topic | queries (impr / pos) | languages | slugs | status
 2026-12-12 | regional zh: 港股高股息股票有哪些 — 汇丰、建行、工行、中行、中国移动、中海油、中国石油、中电控股 每天10美元×5年: $146.08k → ~$265.1k (+81.5%) vs SPY +40.8%; HSBC +107.1%, CCB +104.3%, PetroChina +100.6%, BOC +96.1%, ICBC +90.7%, CNOOC +77.8%, China Mobile +38.6%, CLP +36.6%; 4 banks +99.5%; 5 tech (Tencent, Alibaba, Meituan, Xiaomi, JD) −8.2%; 1 y +2.3%; Yahoo 12-m yields CCB 4.8%, ICBC 5.0%, BOC 4.8%, CM 7.0%, CNOOC 6.9%, PetroChina 6.4%, CLP 3.2%; 港股通 H-share dividend 20% withholding (财税〔2014〕81号) | regional — zh oldest of uk/es/ru/zh regionals (zh 11-25, uk/ru 12-08, es 12-09); Baidu-style «港股高股息 / 收息股 / 高股息股票有哪些» | zh | ganggu-gaoguxi-10-meiyuan-5-nian | published (regional) — no crypto, no partner links; links largest-hong-kong-companies, how-to-invest-in-hong-kong-stocks, meituan-stock-why-falling, /stocks-hong-kong/
 
 ## Snapshots
+### 2026-12-29 (last 28 days 30.11–27.12: 32 clicks, 105 impressions, CTR 30.5%, avg pos 8.5) — indexing task
+Same 5 queries as 28.12, all 1 impression: биткоин 1 click/1 · індикатор hash ribbons 1 (uk, queued 23.12) · fd पर कंपाउंड इंटरेस्ट 1 · wallchain 1 · крипто сайт 1.
+Top pages (clicks/impr): / 27/67 · /en/ 2/12 · /ru/ 2/7 · /en/largest-companies/taiwan/ 1/4 · /en/chwy/market-cap/ 1/2 · /ja/ 0/6 · /es/ 0/4 · /ru/home/ 0/4 (45 URLs). No new Ukrainian query groups (0 Google topics queued). Bing: not due (snapshot 28.12).
 ### 2026-12-28 (last 28 days 29.11–26.12: 32 clicks, 106 impressions, CTR 30.2%, avg pos 8.6) — indexing task
 Only 5 queries left in the window, all 1 impression: биткоин 1 click/1 · індикатор hash ribbons 1 (uk, queued 23.12) · fd पर कंपाउंड इंटरेस्ट 1 · wallchain 1 · крипто сайт 1.
 Top pages (clicks/impr): / 27/68 · /en/ 2/12 · /ru/ 2/7 · /en/largest-companies/taiwan/ 1/4 · /en/chwy/market-cap/ 1/2 · /ja/ 0/6 · /es/ 0/4 · /ru/home/ 0/4. No new Ukrainian query groups (0 Google topics queued).
