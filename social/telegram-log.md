@@ -113,3 +113,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-28 15:17 | 💵 $10 a day | auto: 5 years of $10/day: Spotify +187%, Walt Disney Company (The) +35.1%, Netflix +33.3% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-28 20:53 | 📰 Best of the day | auto: article "A simple 2–3 ETF portfolio for beginners: how to build one, step by step" (backup bot) | whatifstack.com/en/blog/simple-etf-portfolio-for-beginners/ | |
 | 2026-12-29 15:16 | 💵 $10 a day | auto: 5 years of $10/day: Spotify +186%, Walt Disney Company (The) +34.1%, Netflix +31.3% (backup bot) | whatifstack.com/en/compare/ | |
+| 2026-12-29 21:20 | 📰 Best of the day | auto: article "Backtesting in plain words: how to test a trading idea on history, step by step" (backup bot) | whatifstack.com/en/blog/backtesting-explained/ | |

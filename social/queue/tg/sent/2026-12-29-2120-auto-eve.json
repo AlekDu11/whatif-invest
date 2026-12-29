@@ -1,0 +1,15 @@
+{
+ "lines": [
+  [
+   "b",
+   "📰 Backtesting in plain words: how to test a trading idea on history, step by step"
+  ],
+  "",
+  "A backtest checks how a trading rule would have done in the past. How to run a simple one, a real S&P 500 example, and the 3 traps that make backtests lie.",
+  "",
+  "👉 Read it: whatifstack.com/en/blog/backtesting-explained/"
+ ],
+ "photo": "content/covers/x/en/tg-2026-12-29-2120.jpg",
+ "sent": "2026-12-29T19:20:26+00:00",
+ "message_id": 1611
+}
