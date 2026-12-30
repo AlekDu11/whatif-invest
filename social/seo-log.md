@@ -371,6 +371,17 @@ Rule (owner 2026-11-25): each URL is requested ONCE — never request a URL that
 | 2026-12-29 | https://whatifstack.com/stm/ | not indexed (URL is unknown to Google) | requested → Indexing requested |
 | 2026-12-29 | https://whatifstack.com/fitb/ | not indexed (Crawled - currently not indexed) | requested → Indexing requested |
 | 2026-12-29 | https://whatifstack.com/stt/ | not indexed (URL is unknown to Google) | requested → Indexing requested |
+| 2026-12-30 | https://whatifstack.com/news/why-are-rare-earth-stocks-up-china-export-ban-december-2026/ | not indexed (URL is unknown to Google) | requested → Indexing requested |
+| 2026-12-30 | https://whatifstack.com/news/why-is-alphabet-stock-down-gemini-code-stolen-december-2026/ | not indexed (URL is not on Google) | requested → Indexing requested |
+| 2026-12-30 | https://whatifstack.com/news/why-is-magma-finance-up-upbit-listing-december-2026/ | not indexed (URL is unknown to Google) | requested → Indexing requested |
+| 2026-12-30 | https://whatifstack.com/news/why-is-venice-token-vvv-up-record-december-2026/ | not indexed (URL is unknown to Google) | requested → Indexing requested |
+| 2026-12-30 | https://whatifstack.com/blog/market-wrap-2026-12-29/ | not indexed (URL is unknown to Google) | requested → Indexing requested |
+| 2026-12-30 | https://whatifstack.com/zts/ | not indexed (URL is unknown to Google) | requested → Indexing requested |
+| 2026-12-30 | https://whatifstack.com/ntap/ | not indexed (URL is unknown to Google) | requested → Indexing requested |
+| 2026-12-30 | https://whatifstack.com/mdb/ | not indexed (URL is unknown to Google) | requested → Indexing requested |
+| 2026-12-30 | https://whatifstack.com/sqm-b/ | not indexed (URL is unknown to Google) | requested → Indexing requested |
+| 2026-12-30 | https://whatifstack.com/hd-hyundai-heavy-industries/ | URL is on Google | already indexed — skipped |
+| 2026-12-30 | https://whatifstack.com/cci/ | not indexed (Crawled - currently not indexed) | requested → Indexing requested |
 
 Note 2026-12-10 (indexing task): «Квота превышена» on the first request (https://whatifstack.com/en/blog/how-to-buy-bitcoin-in-the-united-states/ — inspected: not indexed, URL unknown to Google). NOT requested, so not added to the table — retry it next run, then: /en/blog/how-to-buy-bitcoin-in-the-uk/, /es/blog/how-to-buy-bitcoin-in-the-united-states/, /en|id|ja/blog/largest-indonesian-companies/, /en/blog/rea-group-qbe-asx-shares/, /en|zh/blog/xiaomi-stock-why-falling/, /ja/blog/megabank-kabu-10-doru-5-nen/, /en/news/fed-raises-rates-december-2026-more-hikes-2027/ (all 200, indexable on 2026-12-10).
 Note 2026-12-11 (indexing task): 10 requests, no quota error (all 10 checked live 200 + indexable first). Still to request next run: /id/blog/largest-indonesian-companies/, /ja/blog/largest-indonesian-companies/, /ja/blog/megabank-kabu-10-doru-5-nen/, /ru/blog/crypto-exchange-sign-up-bonuses/.
@@ -405,3 +416,5 @@ Note 2026-12-28 (indexing task): 11 URLs requested, no quota error — 4 uk news
 
 
 Note 2026-12-29 (indexing task): 10 URLs requested, no quota error — 5 uk posts of 28–29.12 (market wrap 28.12 + 4 news) and 5 drip-open uk analyses (pins, bidu, stm, fitb, stt; all 200 in the browser, robots «max-image-preview:large», no googlebot noindex, title with «аналіз»); hanwha-aerospace already on Google. /epd/ (uk analysis dated 25.12) answers 404 on the live site — asset page missing, not requested (for the boss/analysis task to check). ~390 more drip-open analyses from 22–26.12 are still not requested (e.g. argx-etf, cf, clx, cnp, foxa, slc, agricultural-bank-of-china, atd, asx, bxp, chd, b3). GSC 28 d (30.11–27.12): 32 clicks, 105 impr, pos 8.5; no new Ukrainian query groups (0 Google topics). Bing: weekly snapshot done 28.12 (not due), sitemap-bing.xml already submitted 23.12.
+
+Note 2026-12-30 (indexing task): 10 URLs requested, no quota error — 5 uk posts of 29–30.12 (market wrap 29.12 + news rare-earth, alphabet/Gemini, Magma, Venice) and 5 drip-open uk analyses (zts, ntap, mdb, sqm-b, cci; all 200 in the browser, robots «max-image-preview:large», no googlebot noindex, title with «аналіз»); hd-hyundai-heavy-industries already on Google. Minor for the boss: the uk title of /ntap/ ends «$202.83» (en number format) while the others end «82,91 $». GSC 28 d (1–28.12): 32 clicks, 104 impr, pos 8.5; same 5 one-impression queries; no new Ukrainian query groups (0 Google topics). Bing: weekly snapshot not due (last 28.12), sitemap-bing.xml already submitted 23.12. ~490 more drip-open analyses not requested yet (e.g. kat, slc, agricultural-bank-of-china, atd, asx, b3, bxp, chd, cinf, frhc, ter, cfg, enel, eqt, mchp, novo-b).
