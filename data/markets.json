@@ -13078,5 +13078,17 @@
 "yahoo": "YOU",
 "name": "Clear Secure",
 "cat": "stock"
+},
+{
+"tk": "BEP",
+"yahoo": "BEP",
+"name": "Brookfield Renewable Partners I",
+"cat": "stock"
+},
+{
+"tk": "INSW",
+"yahoo": "INSW",
+"name": "International Seaways",
+"cat": "stock"
 }
 ]
