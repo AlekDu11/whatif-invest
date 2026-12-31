@@ -180,3 +180,29 @@ Telegram Ads (ads/log.md): unchanged, only set D active, balance ≈0.24 left.
 **Coverage.** 3,486 assets (−1); page_ok uk 3,469 / en 3,478 / de 3,428 / ja 3,428; index_ok uk 1,274 (+58 drip), en 1,155. Analyses: uk 1,327 (+29; crypto 587, other 740), en 437.
 **Fixed.** Nothing needed.
 **Proposals.** (1) Vercel Firewall rule «Bypass site check» (header x-wis-check = secret) + same value in GitHub secret SITE_CHECK_KEY, so the daily check sees real pages again (3rd day blind). (2) Threads: unlock the account or drop it from the task (10 days with no post; Bluesky posts also get 0 likes).
+
+## Boss check 2026-12-31 (private repo whatif-private not available to this run, so the report is here)
+**Site.** Data workflows green: update-prices 31.12 01:55Z, stock-stats 30.12 12:11Z, exchanges 30.12 10:34Z, coin-markets 30.12 13:09Z, site-check 30.12 11:58Z, feed 31.12 05:33Z (one feed run 04:17Z cancelled, superseded by the next one a minute later); alerts.yml off on purpose since 08.12. Last deploy 24.12 14:42Z (deploy.yml success; hook deploys leave no commit status, marker 9e8db8b = «pending»). No deploy scheduled: the next one needs the owner's «так»; 7 days of committed code wait for it (news, wrap and analyses are already live without a deploy).
+**Site check: still BLIND (4th day).** reports/site-check.md (30.12): 950 sampled pages, 0 broken, but all 950 got the Vercel Firewall challenge (429), so none was really checked. WebFetch of / , /en/btc/ , /en/aapl/ , /memes/ , /en/stocks/ not available in this run (permission not answered). Bypass paths work: MCP get_price btc live $51,168 (rank 1, −59 % from record), aapl live $339.84.
+**Vercel cost.** Not read: no browser in this cloud run.
+**Tasks (last 26 h)**
+
+| task | ran | produced | verdict |
+|---|---|---|---|
+| Stock analyses (uk) | ok | 15 new + 3 refresh (wtw, mtd, wet, stld, exr, p, rkt, hft, vrsn, stz, sbin, china-merchants-bank, cnooc, cms, abbv; refresh jst, cah, mmm) | keep |
+| Crypto analyses (uk) | ok | 15 + 1 refresh (navx, sonic, sd, cbrs, resolv, gun, zkp, newt, zent, bill-token, note, duplicates, cat-token, broccoli, elizaos, cookie) | keep |
+| News briefs | ok | 4 new (Google Gemini code leak / Alphabet −1.6 %, Magma Finance +250 %, Zcash +16 %, cybersecurity stocks +5–9 %); 06:13Z run due | keep |
+| Market wrap | ok | 29.12 + 30.12 | keep |
+| Race video | ok | 2 (snap-pins, dis-cmcsa) | keep |
+| Threads + Bluesky | ok | Bluesky 1 (0 likes); Threads NOT posted, 11th day (account checkpoint) | owner decision |
+| Indexing + topics | ok | 10 requests, 0 new topics | keep |
+| Telegram backup | ok | 2 posts | keep |
+| Blog platforms (Mon/Thu) | due today 21:37 Kyiv | — | — |
+| Deposits UA | due today 11:23 Kyiv | — | — |
+| Weekly growth (Mon) | not due | 04.01 | — |
+| Binance Square | ok | other project | keep |
+
+Telegram Ads (ads/log.md): unchanged, only set D active, balance ≈0.24 left.
+**Coverage.** 3,497 assets (+11); page_ok uk 3,480 / en 3,491 / de 3,439 / ja 3,439; index_ok uk 1,336 (+62 drip), en 1,156. Analyses: uk 1,355 (+28; crypto 605, other 750), en 437.
+**Fixed.** Nothing needed.
+**Proposals.** (1) Vercel Firewall rule «Bypass site check» (header x-wis-check = secret) + same value in GitHub secret SITE_CHECK_KEY, so the daily check sees real pages again (4th day blind). (2) Threads: unlock the account or drop it from the task (11 days with no post; Bluesky posts also get 0 likes).
