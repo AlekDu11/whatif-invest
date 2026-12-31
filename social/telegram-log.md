@@ -116,3 +116,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-29 21:20 | 📰 Best of the day | auto: article "Backtesting in plain words: how to test a trading idea on history, step by step" (backup bot) | whatifstack.com/en/blog/backtesting-explained/ | |
 | 2026-12-30 15:17 | 💵 $10 a day | auto: 5 years of $10/day: Solana +14.9%, Bitcoin +12.4%, Ethereum −26.6% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-30 21:19 | 📰 Best of the day | auto: article "How to follow famous investors with 13F filings: step by step, and the limits" (backup bot) | whatifstack.com/en/blog/famous-investors-13f-filings/ | |
+| 2026-12-31 15:17 | 💵 $10 a day | auto: 5 years of $10/day: BNB +12.9%, XRP +7.61%, Cardano −64.2% (backup bot) | whatifstack.com/en/compare/ | |
