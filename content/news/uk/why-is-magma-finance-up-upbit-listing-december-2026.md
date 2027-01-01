@@ -2,11 +2,14 @@
 title: Чому росте Magma Finance (MAGMA)? +250% за добу після лістингу на Upbit
 description: Чому росте MAGMA сьогодні? 29 грудня токен біржі Magma на Sui злетів більш ніж на 250% після лістингу на корейській Upbit, а шорти втратили понад $20 млн.
 date: 2026-12-30 06:40
+updated: 2027-01-01 15:55
 tags: movers, defi
 assets: magma, btc
 stat: +250%
 stat_label: MAGMA за добу, 29 грудня
 ---
+**Оновлення 1 січня, 15:55 UTC:** злет швидко змінився падінням. 30 грудня MAGMA оновила рекорд біля $7,57, а вже 31 грудня і 1 січня стала найгіршою монетою серед 89 великих криптовалют: о 08:06 UTC 1 січня вона коштувала $2,82, мінус 42% за добу (EconoTimes), о 12:06 UTC близько $2,99. Отже, від піку токен втратив близько 60%. Окремої новини про проєкт не було, це типовий відкат після стрибка на лістингу, на який наклалося загальне падіння ринку: біткоїн на Новий рік опустився нижче $50 000.
+
 MAGMA росте насамперед через лістинг на Upbit, найбільшій криптобіржі Південної Кореї. У вівторок, 29 грудня, токен децентралізованої біржі Magma Finance у блокчейні Sui подорожчав більш ніж на 250% за добу: з приблизно $0,64 до зони $2,5, а капіталізація перевищила $450 млн. У ніч на 30 грудня зростання продовжилося, актуальну ціну видно в розділі «Цифри зараз».
 
 > **Головне**
@@ -35,6 +38,8 @@ MAGMA коштує {{price:magma}}, за 12 місяців {{chg1y:magma}}; ре
 
 ## Джерела
 
+- [EconoTimes, Magma Finance leads crypto losses as 73 of 89 assets decline](https://econotimes.com/Magma-Finance-Leads-Crypto-Losses-as-73-of-89-Assets-Decline-1791309)
+- [TokenPost, MemeCore falls 29.22% to lead declines among major cryptocurrencies](https://www.tokenpost.com/news/investing/85089)
 - [The Crypto Times, MAGMA coin surges over 250% in 24 hours following Upbit listing](https://www.cryptotimes.io/2026/12/29/magma-coin-surges-over-250-in-24-hours-following-upbit-listing/)
 - [Bitcoin Foundation News, Upbit delays MAGMA debut by 3 hours after 55% pre-notice rally](https://bitcoinfoundation.org/news/altcoins/upbit-delays-magma-debut-by-3-hours-after-55-pre-notice-rally/)
 - [TokenPost, Magma Finance token gains as tracked Sui pool holdings fall](https://www.tokenpost.com/news/investing/83591)
