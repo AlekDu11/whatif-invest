@@ -206,3 +206,29 @@ Telegram Ads (ads/log.md): unchanged, only set D active, balance ≈0.24 left.
 **Coverage.** 3,497 assets (+11); page_ok uk 3,480 / en 3,491 / de 3,439 / ja 3,439; index_ok uk 1,336 (+62 drip), en 1,156. Analyses: uk 1,355 (+28; crypto 605, other 750), en 437.
 **Fixed.** Nothing needed.
 **Proposals.** (1) Vercel Firewall rule «Bypass site check» (header x-wis-check = secret) + same value in GitHub secret SITE_CHECK_KEY, so the daily check sees real pages again (4th day blind). (2) Threads: unlock the account or drop it from the task (11 days with no post; Bluesky posts also get 0 likes).
+
+## Boss check 2027-01-01 (private repo whatif-private not available to this run, so the report is here)
+**Site.** update-prices.yml FAILED 01.01 02:07Z: the build crashed (IndexError in bp_path, portfolios pages). Cause: first run of the new month; MOEX ISS was unreachable again (SSL error on GitHub runners), so 167 Russian stocks got no January price point and bp_path read past the end of their history. Prices on the site stayed at 31.12 data (live prices in the browser are unaffected). Other data workflows green: stock-stats 31.12 12:39Z, exchanges 31.12 10:36Z, coin-markets 31.12 13:28Z, site-check 31.12 12:27Z, feed 01.01 05:29Z; alerts.yml off on purpose since 08.12. Last deploy 24.12 14:42Z; no deploy scheduled, the next one needs the owner's «так» (8 days of committed code wait).
+**Site check: still BLIND (5th day).** reports/site-check.md (31.12): 950 sampled, 0 broken, but all 950 got the Vercel Firewall challenge (429). WebFetch of live pages not available in this run (permission not answered). MCP connector works: get_price btc live $49,111 (rank 1, −61 % from record).
+**Vercel cost.** Not read: no browser in this cloud run.
+**Tasks (last 26 h)**
+
+| task | ran | produced | verdict |
+|---|---|---|---|
+| Stock analyses (uk) | ok | 14 (samsung-sdi, scco, jbl, dgx, gis, dd, nokia, rya, inga, eni, tdy, rbrk + 2 earlier) | keep |
+| Crypto analyses (uk) | ok | 14 (bel-token, atm, data, juv, min, atlas, haedal, mavia, ace, og, ovr, acs-token …) | keep |
+| News briefs | ok | 2 new (copper +15 % US tariff, bitcoin 31.12); 06:13Z run today due | keep |
+| Market wrap | ok | 31.12 | keep |
+| Race video | ok | asml-tsm (+ v-ma) | keep |
+| Threads + Bluesky | ok | Bluesky 1; Threads NOT posted, 12th day (checkpoint) | owner decision |
+| Indexing + topics | ok | ran 31.12 (no commit in window) | keep |
+| Deposits UA (Thu) | ok | no new Minfin review, nothing committed | keep |
+| Blog platforms (Mon/Thu) | ok | «2026 year in numbers» drafts | keep |
+| Telegram backup | ok | 2 posts | keep |
+| Weekly growth (Mon) | not due | 04.01 | — |
+| Binance Square | ok | other project | keep |
+
+Telegram Ads (ads/log.md): unchanged, balance ≈0.24 left.
+**Coverage.** 3,499 assets (+2); page_ok uk 3,482 / en 3,493 / de 3,440 / ja 3,440; all 20 languages 3,440; index_ok uk 1,383 (+47 drip), en 1,156. Analyses: uk 1,388 (+33; crypto 625, other 763), en 437.
+**Fixed.** scripts/build.py bp_path: an asset whose history ends before the current month holds its last price (same as simulate()); full build OK locally (96,169 pages). Re-ran update-prices.yml on the fix.
+**Proposals.** (1) Vercel Firewall bypass rule for the site check (header x-wis-check + GitHub secret SITE_CHECK_KEY), 5th day blind. (2) Threads: unlock the account or drop it from the task.
