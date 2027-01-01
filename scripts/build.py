@@ -7135,12 +7135,14 @@ def bp_path(comp, st):
     inv = [0.0] * len(months); val = [0.0] * len(months); per = {}
     for a, w in comp.items():
         P = A[a]; s0 = ym2i(P['start']); amt = AMOUNT * w; u = ii = 0.0
+        last = len(P['p']) - 1   # an asset whose data ends before END_I (e.g. MOEX unreachable) holds its last price
         anniv = (END_I - st) % 12 == 0
         for j, i in enumerate(months):
             c = amt * (per_month(i) - (END_DAY if anniv and j == 0 else 0))
-            u += c / P['p'][i - s0]; ii += c
-            val[j] += u * P['p'][i - s0]
-        per[a] = dict(inv=ii, val=u * P['p'][END_I - s0])
+            px = P['p'][min(i - s0, last)]
+            u += c / px; ii += c
+            val[j] += u * px
+        per[a] = dict(inv=ii, val=u * P['p'][min(END_I - s0, last)])
     # cumulative invested (all assets)
     tot = 0.0
     for j, i in enumerate(months):
