@@ -119,3 +119,4 @@ Note (2026-11-25 16:45): header shows 6,988 subscribers. Caption modal rendered 
 | 2026-12-31 15:17 | 💵 $10 a day | auto: 5 years of $10/day: BNB +12.9%, XRP +7.61%, Cardano −64.2% (backup bot) | whatifstack.com/en/compare/ | |
 | 2026-12-31 21:17 | 📰 Best of the day | auto: article "Why is Moutai stock rising? ¥130.97bn 9-month revenue and i-Moutai +361%: 5 reasons" (backup bot) | whatifstack.com/en/blog/moutai-stock-why-rising/ | |
 | 2027-01-01 15:18 | 💵 $10 a day | auto: 5 years of $10/day: Nvidia +195%, Apple +69.3%, Microsoft +28.7% (backup bot) | whatifstack.com/en/compare/ | |
+| 2027-01-01 20:49 | 📰 Best of the day | auto: article "Constellation Software (CSU): what the $11.6 billion software buyer does, and 5 years of $10 a day" (backup bot) | whatifstack.com/en/blog/constellation-software-stock/ | |
