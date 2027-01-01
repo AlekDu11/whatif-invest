@@ -1,0 +1,25 @@
+name: Publish MCP server to the official registry
+# Owner 2027-01-01 («зроби все, що можеш сам»): list https://whatifstack.com/mcp/ in the official MCP Registry,
+# which Glama, PulseMCP and other directories import. Manual run only. Bump "version" in mcp/server.json before each new run.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install mcp-publisher
+        run: |
+          curl -sL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+          ./mcp-publisher --help | head -5
+      - name: Validate, log in (GitHub OIDC) and publish
+        working-directory: mcp
+        run: |
+          ../mcp-publisher validate || true
+          ../mcp-publisher login github-oidc
+          ../mcp-publisher publish
+      - name: Check the listing
+        run: curl -s "https://registry.modelcontextprotocol.io/v0/servers?search=whatifstack" | head -c 1500

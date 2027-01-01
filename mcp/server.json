@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.AlekDu11/whatifstack",
+  "title": "WhatIfStack",
+  "description": "Live prices, what-if calculators and plain-language analysis for crypto, stocks, ETFs and gold.",
+  "version": "1.1.0",
+  "websiteUrl": "https://whatifstack.com/en/ai/connect/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://whatifstack.com/mcp/"
+    }
+  ]
+}
