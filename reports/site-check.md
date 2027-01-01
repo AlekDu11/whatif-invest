@@ -1,4 +1,4 @@
-# Site check 2026-12-31 12:28 UTC
+# Site check 2027-01-01 12:56 UTC
 
 Checked **950** pages in 2 s (daily sample: 150 uk + 150 en + 15 per other language; full check on Sundays, 19 hubs × 20 languages).
 Broken: **0**
