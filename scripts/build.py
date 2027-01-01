@@ -4889,7 +4889,7 @@ DRIP_EXTRA = {}
 
 def drip_ok(aid):
     """Owner 2026-12-22: analyses are written 3× faster, but Google gets new Ukrainian analysis pages at an even pace —
-    every analysis that existed on 2026-12-22 (data/drip.json «base») stays indexable; newer ones open per_day a day,
+    every analysis that existed on 2026-12-22 (data/drip.json «base») stays indexable; newer ones open per_day a day (until hold_from, see below),
     oldest first (by their front-matter date). Pages stay live for people; a held page is noindex,follow and out of the
     sitemap until its day comes, then joins by itself (static build or the live api/page.py render)."""
     global _DRIP
@@ -4911,6 +4911,11 @@ def drip_ok(aid):
         return True
     import datetime as _dt
     day = _dt.date.fromisoformat(_DRIP['start']) + _dt.timedelta(days=k // max(1, int(_DRIP.get('per_day', 60))))
+    # Owner 2027-01-01: «аналізи робити і зберігати, просто не подавати кожного дня … потім подамо пакетами».
+    # hold_from = date from which no more analyses open to Google; the ones opened before stay open.
+    # Remove hold_from (or move it) to release the next batch.
+    if _DRIP.get('hold_from') and day >= _dt.date.fromisoformat(_DRIP['hold_from']):
+        return False
     return _dt.date.today() >= day
 
 
