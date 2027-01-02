@@ -2,11 +2,14 @@
 title: Чому падає біткоїн 1 січня? BTC нижче $50 000 через новини про Іран і дорогу нафту
 description: Чому падає біткоїн: 1 січня 2027 року BTC опустився нижче $50 000 і втратив близько 4% за добу на тлі новин про можливі удари США по Ірану та стрибка нафти.
 date: 2027-01-01 06:40
+updated: 2027-01-02 06:30
 tags: movers, bitcoin, markets
 assets: btc, eth, brent
 stat: −4%
 stat_label: біткоїн за 24 години станом на ранок 1 січня
 ---
+**Оновлення 2 січня, 06:30 UTC:** у ніч на суботу США та Ізраїль завдали нових ударів по Ірану, і біткоїн продовжив падіння. О 00:26 UTC він опустився до $46 346, найнижче з 23 грудня, а потім торгувався біля $47 000, приблизно −4,5% за добу (CryptoTicker, Investing.com). За годину на крипторинку ліквідували близько $170 млн позицій, понад $159 млн з них лонги (CoinGlass). Ефір подешевшав до ~$1 540. Детально про удари й ринки: [окрема новина]({lang}/news/us-israel-strikes-iran-markets-oil-gold-bitcoin-january-2027/).
+
 Біткоїн почав 2027 рік із падіння: за добу він втратив близько 4% і опустився нижче $50 000, до приблизно $49 100 вранці 1 січня. Головна причина в новинах поза криптою. З 31 грудня ЗМІ пишуть, що Дональд Трамп зважує нові удари по Ірану, нафта Brent подорожчала понад 7%, і інвестори почали продавати ризикові активи.
 
 > **Головне**
@@ -37,6 +40,7 @@ stat_label: біткоїн за 24 години станом на ранок 1 �
 
 ## Джерела
 
+- [CryptoTicker: Bitcoin falls below $47,000](https://cryptoticker.io/en/us-israel-strike-iran-crypto-news-bitcoin-47000/)
 - [Finwire: Why is Bitcoin price down today, January 1?](https://finwire.io/news/crypto-news/why-is-bitcoin-price-down-today-january-1)
 - [The Crypto Times: Bitcoin enters 2027 near $49K](https://www.cryptotimes.io/2027/01/01/bitcoin-enters-2027-near-49k-cryptoquant-projects-99k-price-with-post-quantum-caveat/)
 - [The Crypto Basic: Bitcoin ends 2026 at $49,331](https://thecryptobasic.com/2027/01/01/crypto-price-analysis-btc-xrp-cc-ena-and-hype-jan-1-bitcoin-ends-2026-at-49331-after-losing-51000-as-xrp-barely-holds-0-73879/)
