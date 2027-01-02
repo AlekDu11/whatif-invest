@@ -56,7 +56,7 @@ function refFor(a){ const RL=(window.REF_LANG||{})[a.c]; let r=REF[a.i];
   if(!r&&a.c==='crypto'){ if(a.bn) r=(RL&&RL.langs.includes(lang)&&a.o<=150)?RL:REF_DEFAULT.crypto; else r=XREF[a.x]||null }
   if(!r) r=(RL&&RL.langs.includes(lang)?RL:null)||(a.c==='crypto'?null:REF_DEFAULT[a.c]);
   return r&&r.url?Object.assign({},r,{url:goUrl(r.url)}):null }
-function buyBtn(a){ const r=refFor(a); return r?`<a class="buy" href="${esc(r.url)}" target="_blank" rel="sponsored noopener" title="${esc(r.where)} · ${T.aff}" aria-label="${esc(T.buy+' · '+r.where)}">${T.buy}</a>`:'' }
+function buyBtn(a){ const r=refFor(a); return r?`<a data-nosnippet class="buy" href="${esc(r.url)}" target="_blank" rel="sponsored noopener" title="${esc(r.where)} · ${T.aff}" aria-label="${esc(T.buy+' · '+r.where)}">${T.buy}</a>`:'' }
 window.WIX={T,nm,url,esc,fmtUsd,fmtPrice,fmtPct,cls,icon,spark,buyBtn,BYID,IDX,lang};
 const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.dataset.id]); if(r) bs.innerHTML=`<a class="btn" href="${esc(r.url)}" target="_blank" rel="sponsored noopener">${T.buy} ${esc(BYID[bs.dataset.id].t)} · ${esc(r.where)}</a>` }
 
@@ -135,11 +135,11 @@ const bs=$('#buyslot'); if(bs&&BYID[bs.dataset.id]){ const r=refFor(BYID[bs.data
       <td class="hide-sm">${spark(a.k7||a.sp,150,44)}</td>`;
     const tr=(a,i)=>a.st?`<tr class="strow">
       <td class="l n hide-sm">${off+i+1}</td>
-      <td class="l"><button class="star" data-s="${a.i}" aria-label="☆">☆</button><a class="asset" href="${PAGE.prefix}/${a.t.toLowerCase()}/">${icon(a)}<span><span class="nm">${esc(a.n)}</span><span class="tk">${esc(a.t)} · ${esc(T.mk_stable||'Stablecoin')}</span></span></a></td>
+      <td class="l"><button data-nosnippet class="star" data-s="${a.i}" aria-label="☆">☆</button><a class="asset" href="${PAGE.prefix}/${a.t.toLowerCase()}/">${icon(a)}<span><span class="nm">${esc(a.n)}</span><span class="tk">${esc(a.t)} · ${esc(T.mk_stable||'Stablecoin')}</span></span></a></td>
       <td class="hide-sm"></td><td class="num">${fmtPrice(a.pr)}</td><td class="num ${cls(a.ch)}">${fmtPct(a.ch)}</td>${cells(a)}
       <td class="hide-sm"></td></tr>`:`<tr>
       <td class="l n hide-sm">${off+i+1}</td>
-      <td class="l"><button class="star" data-s="${a.i}" aria-label="☆">☆</button><a class="asset" href="${url(a.i)}">${icon(a)}<span><span class="nm">${esc(nm(a))}</span><span class="tk">${esc(a.t)}${lang!=='en'&&url(a.i).startsWith(BASE+'/en/')?'<i class="enb" title="English">EN</i>':''}</span></span></a></td>
+      <td class="l"><button data-nosnippet class="star" data-s="${a.i}" aria-label="☆">☆</button><a class="asset" href="${url(a.i)}">${icon(a)}<span><span class="nm">${esc(nm(a))}</span><span class="tk">${esc(a.t)}${lang!=='en'&&url(a.i).startsWith(BASE+'/en/')?'<i class="enb" title="English">EN</i>':''}</span></span></a></td>
       <td class="hide-sm">${buyBtn(a)}</td>
       <td class="num" data-p="${a.i}">${fmtPrice(a.pr)}</td>
       <td class="num ${cls(a.ch)}" data-c="${a.i}">${fmtPct(a.ch)}</td>${cells(a)}
@@ -742,7 +742,7 @@ new MutationObserver(()=>{ clearTimeout(window._wiStar); window._wiStar=setTimeo
   function drawTable(){ const r=R, f=($('#pffilter').value||'').trim().toLowerCase();
     if(!r.live.length){ $('#hold').innerHTML=`<div class="card pfempty"><p>${esc(q.empty)}</p><button class="btn" type="button" data-new>＋ ${esc(q.addtx)}</button></div>`; $('#hold [data-new]').onclick=()=>openTx(1); return }
     const L=r.live.filter(g=>!f||nm(g.a).toLowerCase().includes(f)||g.a.t.toLowerCase().includes(f));
-    $('#hold').innerHTML=`<div class="tw"><table class="mt pft"><thead><tr><th class="l">${esc(T.name||'')}</th><th>${esc(T.price||'')}</th><th class="hide-sm">${esc(q.p24)}</th><th>${esc(q.pnl.split('/')[0].trim())}</th><th class="hide-sm">${esc(q.avg)}</th><th>${esc(q.hold)}</th><th>${esc(q.act)}</th></tr></thead><tbody>`+
+    $('#hold').innerHTML=`<div class="tw"><table data-nosnippet class="mt pft"><thead><tr><th class="l">${esc(T.name||'')}</th><th>${esc(T.price||'')}</th><th class="hide-sm">${esc(q.p24)}</th><th>${esc(q.pnl.split('/')[0].trim())}</th><th class="hide-sm">${esc(q.avg)}</th><th>${esc(q.hold)}</th><th>${esc(q.act)}</th></tr></thead><tbody>`+
       L.map(g=>{ const a=g.a, r1=g.cost?g.val/g.cost-1:0, p24=g.val*(a.ch||0)/(1+(a.ch||0));
         return `<tr><td class="l"><a class="asset" href="${url(a.i)}">${icon(a)}<span><span class="nm">${esc(nm(a))}</span><span class="tk">${esc(a.t)}</span></span></a></td>
         <td class="num" data-p="${a.i}">${fmtPrice(a.pr)}</td><td class="num hide-sm ${cls(p24)}">${H(sgn(p24))}<br><small>${fmtPct(a.ch)}</small></td>
@@ -758,10 +758,10 @@ new MutationObserver(()=>{ clearTimeout(window._wiStar); window._wiStar=setTimeo
     const tv=r.tv||1; let acc=0; const R0=60, cx=80, cy=80, C0=2*Math.PI*R0;
     const arcs=L.map((x,i)=>{ const f=x.v/tv, s=`<circle r="${R0}" cx="${cx}" cy="${cy}" fill="none" stroke="${PAL[i%PAL.length]}" stroke-width="22" stroke-dasharray="${(f*C0).toFixed(2)} ${C0.toFixed(2)}" stroke-dashoffset="${(-acc*C0).toFixed(2)}" transform="rotate(-90 ${cx} ${cy})"><title>${esc(x.t||x.n)} ${(f*100).toFixed(1)}%</title></circle>`; acc+=f; return s }).join('');
     box.innerHTML=`<div class="pfal"><svg viewBox="0 0 160 160" width="190" height="190" role="img" aria-label="${esc(q.t_alloc)}">${arcs}<text x="80" y="76" text-anchor="middle" class="dt">${esc(L[0].t||L[0].n)}</text><text x="80" y="96" text-anchor="middle" class="dv">${(L[0].v/tv*100).toFixed(1)}%</text></svg>
-      <table class="mt pfat"><thead><tr><th class="l">${esc(q.asset)}</th><th>${esc(q.hold)}</th><th>%</th></tr></thead><tbody>${L.map((x,i)=>`<tr><td class="l"><i class="dot" style="background:${PAL[i%PAL.length]}"></i>${x.a?icon(x.a):''}<b>${esc(x.t||x.n)}</b> <span class="muted">${esc(x.t?x.n:'')}</span></td><td class="num">${H(usd(x.v))}</td><td class="num">${(x.v/tv*100).toFixed(2)}%</td></tr>`).join('')}</tbody></table></div>` }
+      <table data-nosnippet class="mt pfat"><thead><tr><th class="l">${esc(q.asset)}</th><th>${esc(q.hold)}</th><th>%</th></tr></thead><tbody>${L.map((x,i)=>`<tr><td class="l"><i class="dot" style="background:${PAL[i%PAL.length]}"></i>${x.a?icon(x.a):''}<b>${esc(x.t||x.n)}</b> <span class="muted">${esc(x.t?x.n:'')}</span></td><td class="num">${H(usd(x.v))}</td><td class="num">${(x.v/tv*100).toFixed(2)}%</td></tr>`).join('')}</tbody></table></div>` }
   function drawTx(){ const p=PFS.cur(), box=$('#pftx'); if(!p.tx.length){ box.innerHTML=`<p class="muted">${esc(q.nochart)}</p>`; return }
     const L=p.tx.map((x,k)=>Object.assign({k},x)).filter(x=>BYID[x.a]).sort((a,b)=>a.t<b.t?1:a.t>b.t?-1:b.k-a.k); let day='';
-    box.innerHTML=`<div class="tw"><table class="mt pftx"><thead><tr><th class="l">${esc(q.type)}</th><th>${esc(q.qty)}</th><th class="hide-sm">${esc(q.price)}</th><th>${esc(C.t.total||'Total')}</th><th class="hide-sm">${esc(q.when)}</th><th></th></tr></thead><tbody>`+
+    box.innerHTML=`<div class="tw"><table data-nosnippet class="mt pftx"><thead><tr><th class="l">${esc(q.type)}</th><th>${esc(q.qty)}</th><th class="hide-sm">${esc(q.price)}</th><th>${esc(C.t.total||'Total')}</th><th class="hide-sm">${esc(q.when)}</th><th></th></tr></thead><tbody>`+
       L.map(x=>{ const a=BYID[x.a], d=(x.t||'').slice(0,10), hd=d!==day?(day=d,`<tr class="pfday"><td colspan="6">${esc(new Date(d+'T12:00').toLocaleDateString(T.intl||'en',{year:'numeric',month:'short',day:'numeric'}))}</td></tr>`):'';
         const tot=x.q*x.p+(x.s>0?1:-1)*(x.f||0);
         return hd+`<tr><td class="l"><span class="txi ${x.s>0?'good':'bad'}">${x.s>0?'↓':'↑'}</span> ${esc(x.s>0?q.buy:q.sell)} <b>${esc(a.t)}</b>${x.m?`<br><small class="muted">${esc(x.m)}</small>`:''}</td>
@@ -877,8 +877,8 @@ new MutationObserver(()=>{ clearTimeout(window._wiStar); window._wiStar=setTimeo
     sum.innerHTML=`<div class="card"><div class="k">${esc(q.wl_mcap)}</div><div class="v">${mc?'$'+fb(mc):'—'}</div></div>
       <div class="card"><div class="k">${esc(q.wl_gl)}</div><div class="v"><span class="good">${up}</span> / <span class="bad">${dn}</span></div><div class="glbar"><i style="width:${(up/((up+dn)||1)*100).toFixed(1)}%"></i></div></div>
       <div class="card"><div class="k">${esc(q.wl_avg)}</div><div class="v ${cls(avg)}">${fmtPct(avg)}</div></div>`;
-    box.innerHTML=`<div class="tw"><table class="mt"><thead><tr><th class="l">${esc(T.name||'')}</th><th>${esc(T.price||'')}</th><th>${esc(T.chg||'')}</th><th class="hide-sm">${esc(T.mk_d7||'7d')}</th><th class="hide-md">${esc(T.mk_mcap||'')}</th><th class="hide-md">${esc(T.mk_vol||'')}</th><th class="hide-sm">${esc(T.mk_k7||'')}</th><th></th></tr></thead><tbody>`+
-      w.map(i=>{ const a=BYID[i], k=m(i); return `<tr><td class="l"><button class="star" data-s="${a.i}">★</button><a class="asset" href="${url(a.i)}">${icon(a)}<span><span class="nm">${esc(nm(a))}</span><span class="tk">${esc(a.t)}</span></span></a></td>
+    box.innerHTML=`<div class="tw"><table data-nosnippet class="mt"><thead><tr><th class="l">${esc(T.name||'')}</th><th>${esc(T.price||'')}</th><th>${esc(T.chg||'')}</th><th class="hide-sm">${esc(T.mk_d7||'7d')}</th><th class="hide-md">${esc(T.mk_mcap||'')}</th><th class="hide-md">${esc(T.mk_vol||'')}</th><th class="hide-sm">${esc(T.mk_k7||'')}</th><th></th></tr></thead><tbody>`+
+      w.map(i=>{ const a=BYID[i], k=m(i); return `<tr><td class="l"><button data-nosnippet class="star" data-s="${a.i}">★</button><a class="asset" href="${url(a.i)}">${icon(a)}<span><span class="nm">${esc(nm(a))}</span><span class="tk">${esc(a.t)}</span></span></a></td>
         <td class="num" data-p="${a.i}">${fmtPrice(a.pr)}</td><td class="num ${cls(a.ch)}" data-c="${a.i}">${fmtPct(a.ch)}</td><td class="num hide-sm ${cls(k[2])}">${k[2]!=null?fmtPct(k[2]):'—'}</td>
         <td class="num hide-md">${k[0]?'$'+fb(k[0]):'—'}</td><td class="num hide-md">${k[1]?'$'+fb(k[1]):'—'}</td><td class="hide-sm">${spark(k[3]||k[5]||a.sp)}</td><td class="pfact"><button class="pb" type="button" data-pfa="${a.i}" title="${esc(q.addtx)}">＋</button></td></tr>` }).join('')+'</tbody></table></div>';
     $$('#watch [data-pfa]').forEach(b=>b.onclick=()=>{ location.href=`${W.me}?add=${encodeURIComponent(b.dataset.pfa)}` }) }
@@ -955,7 +955,7 @@ $$('section.mkt').forEach(sec=>{ const rows=[...sec.querySelectorAll('tbody tr')
       +(ok&&Object.values(by).filter(g=>g.a).length>1?`<div class="s">≈ ${esc(nf(loc_,M.code))} ${esc(t.in_ccy.replace('{c}',M.code))}</div>`:'')+`</div>`
       +`<div class="card"><div class="k">${esc(t.earned)}</div><div class="v good">${Object.entries(by).filter(([c,g])=>g.a).map(([c,g])=>'+'+esc(nf(g.acc,c))).join('<br>')||'—'}</div><div class="s">${esc(t.income)}: ${Object.entries(by).filter(([c,g])=>g.a).map(([c,g])=>'+'+esc(nf(g.inc,c))).join(' · ')}</div></div>`
       +(nx?`<div class="card"><div class="k">${esc(t.next)}</div><div class="v">${esc(loc(nx.b.e))}</div><div class="s">${esc(nx.b.n||bname(nx.b))} · ${esc(nf(nx.fin,nx.b.c))} · ${nx.left} ${esc(t.days)}</div></div>`:'');
-    box.innerHTML=`<div class="tw"><table class="mt bdt"><thead><tr><th class="l">${esc(t.name)}</th><th>${esc(t.amt)}</th><th>%</th><th class="hide-sm">${esc(t.start)} → ${esc(t.end)}</th><th>${esc(t.earned)}</th><th class="hide-sm">${esc(t.at_end)}</th><th></th></tr></thead><tbody>`+
+    box.innerHTML=`<div class="tw"><table data-nosnippet class="mt bdt"><thead><tr><th class="l">${esc(t.name)}</th><th>${esc(t.amt)}</th><th>%</th><th class="hide-sm">${esc(t.start)} → ${esc(t.end)}</th><th>${esc(t.earned)}</th><th class="hide-sm">${esc(t.at_end)}</th><th></th></tr></thead><tbody>`+
       rows.map(r=>{ const b=r.b, c=b.c||'UAH';
         return `<tr class="${r.done?'bdone':''}"><td class="l"><b>${esc(b.n||(b.k==='dep'?K.dname:'ОВДП'))}</b><br><small class="muted">${esc(bname(b))}${b.k==='dep'?' · '+esc(K.net):''}${b.q?' · '+esc(t.qty)+' '+b.q:''}</small></td>
         <td class="num">${esc(nf(b.a,c))}</td><td class="num">${(+b.r).toFixed(2).replace(/\.?0+$/,'')}%</td>
@@ -1013,7 +1013,7 @@ const DEXU=(()=>{
   const GM=new Set(['solana','base','bsc','eth','tron']);
   const go=(r,p,where)=>`/go/${p}?from=${encodeURIComponent('memes-'+where+':'+r.n)}&l=${lang}&c=${encodeURIComponent(r.n)}&a=${encodeURIComponent(r.a)}`;
   const BW=new Set(['solana','bsc','base']);   // Binance Wallet (owner's referral, token deep link via /go/binance-web3)
-  const btns=(r,w)=>`<span class="dexgo">${BW.has(r.n)?`<a class="buy bnw" href="${go(r,'binance-web3',w)}" target="_blank" rel="sponsored nofollow noopener">Binance</a>`:''}${GM.has(r.n)?`<a class="buy" href="${go(r,'gmgn',w)}" target="_blank" rel="sponsored nofollow noopener">GMGN</a>`:''}<a class="buy" href="${go(r,'okx-wallet',w)}" target="_blank" rel="sponsored nofollow noopener">OKX</a></span>`;
+  const btns=(r,w)=>`<span class="dexgo">${BW.has(r.n)?`<a class="buy bnw" href="${go(r,'binance-web3',w)}" target="_blank" rel="sponsored nofollow noopener">Binance</a>`:''}${GM.has(r.n)?`<a data-nosnippet class="buy" href="${go(r,'gmgn',w)}" target="_blank" rel="sponsored nofollow noopener">GMGN</a>`:''}<a data-nosnippet class="buy" href="${go(r,'okx-wallet',w)}" target="_blank" rel="sponsored nofollow noopener">OKX</a></span>`;
   const ic=(r,sz=26)=>r.img?`<span class="ic"><img src="${esc(r.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" width="${sz}" height="${sz}" onerror="this.parentNode.textContent='${esc((r.s||'?').slice(0,2)).replace(/'/g,'')}'"></span>`:`<span class="ic" style="background:#64748b">${esc((r.s||'?').slice(0,2))}</span>`;
   const api=q=>fetch('/api/chart?'+q).then(r=>{ if(!r.ok) throw r.status; return r.json() });
   /* traffic light in plain words (owner 2026-11-22): Binance numbers → 🟢🟡🔴 + short reasons; F = strings MEM5 */
@@ -1330,17 +1330,17 @@ const DEXW={ key:'wi_dexw',
     if(!P){ try{ P=await fetch(`${BASE}/assets/p/${C.id}.json?v=${WI.v}`).then(r=>r.json()) }catch(e){ g.innerHTML=''; return } }
     const M=monthly(); cards(M);
     if(mode==='m'){ const ys=Object.keys(M.rows).map(Number).sort((a,b)=>b-a);
-      g.innerHTML=`<table class="seast"><thead><tr><th></th>${MN.map(x=>`<th>${esc(x)}</th>`).join('')}<th>${esc(L('year','Year'))}</th></tr></thead><tbody>`+
+      g.innerHTML=`<table data-nosnippet class="seast"><thead><tr><th></th>${MN.map(x=>`<th>${esc(x)}</th>`).join('')}<th>${esc(L('year','Year'))}</th></tr></thead><tbody>`+
         `<tr class="med"><th>${esc(t.med)}</th>${MN.map((_,m)=>{ const a=ys.filter(y=>y*12+m<M.last).map(y=>M.rows[y][m]).filter(v=>v!=null); return cell(a.length?med(a):null) }).join('')}<td></td></tr>`+
         (all?ys:ys.slice(0,SHOW)).map(y=>`<tr><th>${y}</th>${MN.map((_,m)=>cell(M.rows[y][m], y*12+m===M.last)).join('')}${cell(M.yr[y], y===Math.floor(M.last/12))}</tr>`).join('')+'</tbody></table>'+more(ys); bindMore(); return }
     if(mode==='q'){ const Q=qrows(), ys=Object.keys(Q.rows).map(Number).sort((a,b)=>b-a);
-      g.innerHTML=`<table class="seast q"><thead><tr><th></th>${[1,2,3,4].map(q=>`<th>Q${q}</th>`).join('')}<th>${esc(L('year','Year'))}</th></tr></thead><tbody>`+
+      g.innerHTML=`<table data-nosnippet class="seast q"><thead><tr><th></th>${[1,2,3,4].map(q=>`<th>Q${q}</th>`).join('')}<th>${esc(L('year','Year'))}</th></tr></thead><tbody>`+
         (all?ys:ys.slice(0,SHOW)).map(y=>`<tr><th>${y}</th>${[0,1,2,3].map(q=>cell(Q.rows[y][q], y*12+q*3+2>Q.last)).join('')}${cell(M.yr[y], y===Math.floor(M.last/12))}</tr>`).join('')+'</tbody></table>'+more(ys); bindMore(); return }
     if(!D){ g.innerHTML='<div class="bload"><i></i></div>';
       try{ D=await fetch(`https://data-api.binance.vision/api/v3/klines?symbol=${C.bn}&interval=1d&limit=400`).then(r=>r.json()) }catch(e){ D=[] } }
     const by={}; D.forEach((k,i)=>{ if(!i) return; const d=new Date(k[0]), key=d.getUTCFullYear()*12+d.getUTCMonth(); (by[key]=by[key]||{})[d.getUTCDate()]=k[4]/D[i-1][4]-1 });
     const keys=Object.keys(by).map(Number).sort((a,b)=>b-a).slice(0,12), today=new Date();
-    g.innerHTML=`<table class="seast d"><thead><tr><th></th>${Array.from({length:31},(_,i)=>`<th>${i+1}</th>`).join('')}</tr></thead><tbody>`+
+    g.innerHTML=`<table data-nosnippet class="seast d"><thead><tr><th></th>${Array.from({length:31},(_,i)=>`<th>${i+1}</th>`).join('')}</tr></thead><tbody>`+
       keys.map(k=>`<tr><th>${esc(MN[k%12])} ${String(Math.floor(k/12)).slice(2)}</th>${Array.from({length:31},(_,i)=>cell(by[k][i+1], k===today.getUTCFullYear()*12+today.getUTCMonth()&&i+1===today.getUTCDate())).join('')}</tr>`).join('')+
       `</tbody></table><p class="muted" style="font-size:12px;margin:8px 0 0">${esc(t.dnote)}</p>` }
   const io=new IntersectionObserver(es=>{ if(es.some(e=>e.isIntersecting)){ io.disconnect(); draw() } },{rootMargin:'400px'}); io.observe(box);

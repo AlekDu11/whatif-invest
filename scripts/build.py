@@ -14,6 +14,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from i18n import LANGS as TR, ORDER, FULL, DEFAULT  # noqa: E402
 from i18n_t import T as TT  # noqa: E402
 from i18n_e import E as EX  # noqa: E402
+from i18n_hubfaq import HUB_FAQ  # noqa: E402
 from i18n_n import N as NW, FOOT, SHARE, HOT
 from i18n_s import S as SEA  # noqa: E402
 from i18n_i import I as INF  # noqa: E402
@@ -1156,8 +1157,32 @@ def dedash_html(h):
                    for i, x in enumerate(_DD_RE.split(h)))
 
 
+def hub_faq(p):
+    """FAQ pairs of a hub page with live counts filled in (scripts/i18n_hubfaq.py)."""
+    sp = lambda n: f'{n:,}'.replace(',', '\u202f')
+    cr = [i for i in A if A[i].get('cat') == 'crypto']
+    st = [i for i in A if A[i].get('cat') in ('stock', 'etf')]
+    try:
+        top = max((i for i in A if A[i].get('cat') == 'stock'), key=_mc)
+        _nm = A[top]['name']
+        top_co = (_nm.get('uk') or _nm.get('en')) if isinstance(_nm, dict) else _nm
+    except ValueError:
+        top_co = '—'
+    try:
+        _inv = json.load(open(os.path.join(ROOT, 'data', 'investors.json')))
+        n_inv, inv_upd = len(_inv.get('inv') or []), str(_inv.get('updated', ''))[:10]
+        inv_upd = '.'.join(reversed(inv_upd.split('-'))) if inv_upd else ''
+    except (OSError, ValueError):
+        n_inv, inv_upd = 16, ''
+    f = dict(n_crypto=sp(len(cr)), n_stock=sp(len(st)), n_mkt=len({A[i].get('mkt') for i in st if A[i].get('mkt')}) or 49,
+             n_total=sp(len(A)), top_co=top_co, n_inv=n_inv, inv_upd=inv_upd)
+    return [(q.format(**f), a.format(**f)) for q, a in HUB_FAQ[p]]
+
+
 def shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
     h = fix_labels(_shell(lang, p, title, desc, body, cfg, ver, jsonld))
+    # Owner «так» 2027-01-02: tables, ☆ and buy buttons never become the Google snippet («1, ☆ BitcoinBTC · Купити, …»)
+    h = h.replace('<table', '<table data-nosnippet').replace('<button class="star"', '<button data-nosnippet class="star"').replace('<a class="buy"', '<a data-nosnippet class="buy"')
     if lang == 'uk':
         h = dedash_html(h)
     if 'max-image-preview' not in h:   # 2026-12-15: large images in Google Discover / Top Stories (only widens snippets, restricts nothing)
@@ -1184,6 +1209,13 @@ def _shell(lang, p, title, desc, body, cfg, ver, jsonld=()):
         if len(_items) >= 2:
             jsonld = list(jsonld) + [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": i + 1, "name": html.unescape(t), "item": h} for i, (t, h) in enumerate(_items)]}]
+    # Owner «так» 2027-01-02: a short FAQ on the main Ukrainian hubs (scripts/i18n_hubfaq.py), only where the page has no FAQ yet
+    if lang == 'uk' and p in HUB_FAQ and 'FAQPage' not in json.dumps(list(jsonld)) and 'FAQPage' not in body:
+        _qa = hub_faq(p)
+        body = body + ('<section class="section hubfaq"><h2>Часті питання</h2>'
+                       + ''.join(f'<details class="card faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in _qa) + '</section>')
+        jsonld = list(jsonld) + [{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": S['loc'],
+                                  "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in _qa]}]
     ld = ''.join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in jsonld)
     # SEO: Google cuts snippets at ~160 characters — trim long descriptions at a word boundary instead of mid-word
     if len(desc) > 160:
