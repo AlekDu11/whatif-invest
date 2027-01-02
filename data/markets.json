@@ -13096,5 +13096,11 @@
 "yahoo": "SCCO",
 "name": "Southern Copper",
 "cat": "stock"
+},
+{
+"tk": "PBR",
+"yahoo": "PBR",
+"name": "Petroleo Brasileiro S.A. Petrob",
+"cat": "stock"
 }
 ]
