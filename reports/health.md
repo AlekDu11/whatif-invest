@@ -232,3 +232,30 @@ Telegram Ads (ads/log.md): unchanged, balance ≈0.24 left.
 **Coverage.** 3,499 assets (+2); page_ok uk 3,482 / en 3,493 / de 3,440 / ja 3,440; all 20 languages 3,440; index_ok uk 1,383 (+47 drip), en 1,156. Analyses: uk 1,388 (+33; crypto 625, other 763), en 437.
 **Fixed.** scripts/build.py bp_path: an asset whose history ends before the current month holds its last price (same as simulate()); full build OK locally (96,169 pages). Re-ran update-prices.yml on the fix.
 **Proposals.** (1) Vercel Firewall bypass rule for the site check (header x-wis-check + GitHub secret SITE_CHECK_KEY), 5th day blind. (2) Threads: unlock the account or drop it from the task.
+
+## Boss check 2027-01-02 (private repo whatif-private not available to this run, so the report is here)
+**Site.** All data workflows green: update-prices 02.01 02:12Z (yesterday's bp_path fix held; the 01.01 08:15Z run was cancelled, superseded), stock-stats 01.01 13:07Z, exchanges 01.01 10:55Z, coin-markets 01.01 13:57Z, site-check 01.01 12:55Z, feed 02.01 05:28Z; alerts.yml off on purpose since 08.12. Last deploy 24.12 14:42Z (Vercel success on 93bacdd); no deploy scheduled: the next one needs the owner's «так» (9 days of committed code wait, incl. today's Hub FAQ + nosnippet, IndexNow key, drip HOLD in api/page.py).
+**Site check: still BLIND (6th day).** reports/site-check.md (01.01): 950 sampled, 0 broken, all 950 answered with the Vercel Firewall challenge (429). WebFetch of live pages not available in this run (permission not answered). MCP connector works live: market_overview BTC $46,768 (−4.7 % 24 h), ETH $1,523, SPY $722, gold $3,589, Fear & Greed 19.
+**Vercel cost.** Not read: no browser in this cloud run.
+**Tasks (last 26 h)**
+
+| task | ran | produced | verdict |
+|---|---|---|---|
+| Stock analyses (uk) | ok | 11 commits (otis, on, eqnr, ping-an-insurance, inve-b, gfinburo, vmrk ×2, vylr, bmo, china-yangtze-power) | keep |
+| Crypto analyses (uk) | ok | 8 (zeus, towns, mito, ultima, santos, sto-token, klv, city); 05:43Z run in progress | keep |
+| News briefs | ok | 2 new (MemeCore −37 %, US tariffs on Canadian cars 35 %) + 1 update (Magma); 06:13Z run due | keep |
+| Market wrap | ok | 01.01 | keep |
+| Race video | ok | mu-intc + zm-msft (X, TikTok, YT, Bluesky, TG); Facebook + Instagram skipped: browser signed in as DIYA TORG / @diyatorg | owner: sign back in |
+| Threads + Bluesky | ok | Bluesky 1 (0 likes, all posts 0 likes for 7+ days); Threads NOT posted, 13th day (checkpoint) | owner decision |
+| Indexing + topics | ok | 01.01 ran (files committed together with another task) | keep |
+| Deposits UA (Thu) | not due | 07.01 | — |
+| Blog platforms (Mon/Thu) | not due | 04.01 | — |
+| Telegram backup | ok | 1 post | keep |
+| Weekly growth (Mon) | not due | 04.01 | — |
+| Binance Square | ok | other project | keep |
+
+Telegram Ads (ads/log.md): unchanged, set D only, balance ≈0.24 left.
+**Coverage** (len(build.A); yesterday's 3,499 was counted another way, so compare with this line from now on). 3,312 assets (stock 2,241, crypto 1,004, etf 44, cmd 17, metal 6); page_ok uk 3,296 / en 3,308 / de 3,255 / ja 3,255; index_ok uk 1,389 (drip HOLD from today), en 1,157. Analyses: uk 1,417 (crypto 629, other 788), en 437 (crypto 195, other 242).
+With yesterday's market.json the same count is 3,322: 24 coins dropped today, all by the «inactive» rule (24 h volume < $25k on ONE exchange, e.g. scrt, perp, myst, mln, dimo, xrd, stg, xem, mnde, sauce, tread). 15 Ukrainian analyses now sit on hidden assets (those 11 + arb and ub missing from market.json, cocoa stale since 2026-05, 11b = duplicate of 11-bit-studios).
+**Fixed.** Nothing needed.
+**Proposals.** (1) Vercel Firewall bypass rule for the site check (header x-wis-check + GitHub secret SITE_CHECK_KEY), 6th day blind. (2) Inactive filter flips coins with analyses in and out daily (page ↔ redirect stub): judge on 7-day average volume, or keep coins that have a Ukrainian analysis (needs owner «так», touches index).
